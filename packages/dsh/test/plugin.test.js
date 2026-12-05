@@ -10,7 +10,7 @@ const MCP_URL = "https://api.feedmcp.com/mcp";
 
 test("package.json declares a valid DSH bundle manifest", () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"));
-  assert.strictEqual(pkg.name, "dsh-feedmcp");
+  assert.strictEqual(pkg.name, "@feedmcp/dsh");
   assert.strictEqual(pkg.dsh?.bundle?.patch, "./cordis.patch.yml");
   assert.ok(fs.existsSync(path.join(root, pkg.dsh.bundle.patch)));
   assert.ok(pkg.keywords.includes("dsh-plugin"));
@@ -35,7 +35,7 @@ test("cordis.patch.yml wires dsh-mcp-client and dsh-skill-filesystem", () => {
   assert.ok(patch.includes(`url: ${MCP_URL}`));
   assert.match(patch, /process\.env\.FEEDMCP_API_KEY/);
   assert.match(patch, /name: '@deepseek-ai\/dsh-skill-filesystem'/);
-  assert.match(patch, /resolve\('dsh-feedmcp\/package\.json'\)/);
+  assert.match(patch, /resolve\('@feedmcp\/dsh\/package\.json'\)/);
 });
 
 test("bundled skill has valid frontmatter and dsh_plugin attribution link", () => {

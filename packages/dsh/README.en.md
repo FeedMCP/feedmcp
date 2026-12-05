@@ -1,4 +1,4 @@
-# FeedMCP for DeepSeek Harness (`dsh-feedmcp`)
+# FeedMCP for DeepSeek Harness (`@feedmcp/dsh`)
 
 [中文](README.md) | English
 
@@ -14,7 +14,7 @@ Query live public social media, creator marketing, ad library, and e-commerce da
 ## Install
 
 ```sh
-dsh plugin --profile desktop add dsh-feedmcp
+dsh plugin --profile desktop add @feedmcp/dsh
 ```
 
 Replace `desktop` with your active profile name (`web`, `tui`, etc.).

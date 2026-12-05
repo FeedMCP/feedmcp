@@ -1,5 +1,5 @@
 {
-  "name": "dsh-feedmcp",
+  "name": "@feedmcp/dsh",
   "version": "0.1.0",
   "description": "DeepSeek Harness plugin: connects FeedMCP's remote MCP server (4 tools: find, describe, call, account) and adds a skill for live public social media, creator marketing, ad library, and e-commerce data across 21 global and Chinese platforms (193 endpoints).",
   "main": "index.js",

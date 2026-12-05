@@ -1,4 +1,4 @@
-# FeedMCP for DeepSeek Harness (`dsh-feedmcp`)
+# FeedMCP for DeepSeek Harness (`@feedmcp/dsh`)
 
 中文 | [English](README.en.md)
 
@@ -16,10 +16,10 @@
 ## 安装
 
 ```sh
-dsh plugin --profile desktop add dsh-feedmcp
+dsh plugin --profile desktop add @feedmcp/dsh
 ```
 
-*(若你使用 `web` 或 `tui` Profile，把 `desktop` 替换成对应的 Profile 名即可；也可直接在 DSH 插件市场搜索 `dsh-feedmcp` 一键安装。)*
+*(若你使用 `web` 或 `tui` Profile，把 `desktop` 替换成对应的 Profile 名即可；也可直接在 DSH 插件市场搜索 `@feedmcp/dsh` 或 `feedmcp` 一键安装。)*
 
 ## 配置 API Key
 

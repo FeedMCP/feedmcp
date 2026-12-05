@@ -57,7 +57,7 @@ http_headers = { Authorization = "Bearer fmk_live_YOUR_KEY" }
 
 ### DeepSeek Harness (DSH) Plugin (`packages/dsh`)
 ```bash
-dsh plugin --profile desktop add dsh-feedmcp
+dsh plugin --profile desktop add @feedmcp/dsh
 ```
 See [`packages/dsh/README.en.md`](./packages/dsh/README.en.md) for setup and `FEEDMCP_API_KEY` configuration.
 
