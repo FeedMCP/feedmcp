@@ -1,6 +1,8 @@
-# FeedMCP — Social Media Data MCP Server, REST API & SDKs
+# FeedMCP — 小红书、抖音、公众号、TikTok 等 21 平台社媒数据 MCP & API | Social Media Data MCP Server, REST API & SDKs
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
+
+> **中文简介**：一把 API Key、一套统一返回格式，让 Claude、Cursor、Codex、DeepSeek Harness (DSH)、WorkBuddy 直接读取**小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、知乎、B 站、快手**及 **TikTok、YouTube、Instagram、X、Reddit、LinkedIn、四大广告库**等 21 个平台（193 个公开接口）。按次付费 **$0.0003 起，失败不收费，注册送 $0.10**。👉 **[中文说明](./README.zh-CN.md)** · **[中文完整文档（700+ 篇）](./docs/zh/README.md)** · **[免费领 Key](https://feedmcp.com/zh/console/keys/?utm_source=github)**
 
 [中文文档](./README.zh-CN.md) · [Website](https://feedmcp.com/?utm_source=github) · [Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=github) · [Docs](https://feedmcp.com/docs/?utm_source=github) · [Integrations](https://feedmcp.com/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [`llms.txt`](https://feedmcp.com/llms.txt)
 
