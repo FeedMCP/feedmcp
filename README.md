@@ -55,6 +55,12 @@ url = "https://api.feedmcp.com/mcp"
 http_headers = { Authorization = "Bearer fmk_live_YOUR_KEY" }
 ```
 
+### DeepSeek Harness (DSH) Plugin (`packages/dsh`)
+```bash
+dsh plugin --profile desktop add dsh-feedmcp
+```
+See [`packages/dsh/README.en.md`](./packages/dsh/README.en.md) for setup and `FEEDMCP_API_KEY` configuration.
+
 More client guides (Claude Desktop, Windsurf, Cherry Studio, ChatGPT Actions, DeepSeek, WorkBuddy, Doubao/Coze, Qwen, Dify & n8n): [docs/mcp-setup.md](./docs/mcp-setup.md) or [feedmcp.com/integrations/](https://feedmcp.com/integrations/?utm_source=github).
 
 ---

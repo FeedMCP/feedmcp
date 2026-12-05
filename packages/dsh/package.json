@@ -1,0 +1,48 @@
+{
+  "name": "dsh-feedmcp",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin: connects FeedMCP's remote MCP server (4 tools: find, describe, call, account) and adds a skill for live public social media, creator marketing, ad library, and e-commerce data across 21 global and Chinese platforms (193 endpoints).",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "FeedMCP <support@feedmcp.com>",
+  "homepage": "https://feedmcp.com/zh/?utm_source=dsh_plugin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FeedMCP/feedmcp.git",
+    "directory": "packages/dsh"
+  },
+  "bugs": {
+    "url": "https://github.com/FeedMCP/feedmcp/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "cordis-plugin",
+    "mcp",
+    "feedmcp",
+    "xiaohongshu",
+    "douyin",
+    "wechat",
+    "weibo",
+    "tiktok",
+    "social-media-data"
+  ],
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "LICENSE",
+    "README.md",
+    "README.en.md"
+  ],
+  "scripts": {
+    "test": "node --test test/plugin.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

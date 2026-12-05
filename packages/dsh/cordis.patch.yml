@@ -1,0 +1,22 @@
+# FeedMCP for DeepSeek Harness (dsh-feedmcp)
+# 1. Connects FeedMCP's remote MCP server (Streamable HTTP) through DSH's own MCP client.
+#    Its four tools appear as mcp__feedmcp__find, describe, call, and account.
+#    find and describe (discover endpoints, parameters and prices) need no key;
+#    call and account read FEEDMCP_API_KEY from the environment DSH starts from.
+# 2. Registers the bundled skill (skills/feedmcp-data/SKILL.md) through DSH's filesystem
+#    skill provider, scoped strictly to this package's skills directory.
+- insert:
+    - id: feedmcp-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: feedmcp
+        transport: streamable-http
+        url: https://api.feedmcp.com/mcp
+        headers: !!js "process.env.FEEDMCP_API_KEY ? { Authorization: 'Bearer ' + process.env.FEEDMCP_API_KEY.trim() } : {}"
+        toolCallTimeoutMs: 120000
+    - id: feedmcp-skill
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: feedmcp
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-feedmcp/package.json')), 'skills')

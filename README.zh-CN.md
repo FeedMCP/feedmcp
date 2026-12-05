@@ -43,6 +43,12 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 }
 ```
 
+### DeepSeek Harness (DSH) 官方插件（`packages/dsh`）
+```bash
+dsh plugin --profile desktop add dsh-feedmcp
+```
+详见 [`packages/dsh/README.md`](./packages/dsh/README.md)（自动接入远程 MCP 与 `feedmcp-data` 技能，环境变量 `FEEDMCP_API_KEY` 鉴权）。
+
 更多客户端（Claude Desktop、Codex、Windsurf、Cherry Studio、ChatGPT Actions、DeepSeek、WorkBuddy、豆包/扣子、通义千问、Dify & n8n）见 [docs/mcp-setup.md](./docs/mcp-setup.md) 或 [feedmcp.com/zh/integrations/](https://feedmcp.com/zh/integrations/?utm_source=github)。
 
 ---
