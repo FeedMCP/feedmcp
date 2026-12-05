@@ -1,37 +1,37 @@
 ---
-title: "今日B 站热搜榜（实时榜单 + 90 天每日历史存档）| FeedMCP"
-description: "今日B 站热搜榜完整排名与热度值，每天自动更新；可回溯近 90 天每日存档，免费导出 JSON/CSV，也可通过 API/MCP 获取。"
+title: "2026-12-05 B 站热搜榜 | FeedMCP"
+description: "2026-12-05 B 站热搜榜实时热度排名与历史存档（API: bilibili.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/bilibili/"
 ---
-# 今日B 站热搜榜
 
-今日B 站热搜榜完整排名与热度值，每天自动更新；可回溯近 90 天每日存档，免费导出 JSON/CSV，也可通过 API/MCP 获取。
+# 2026-12-05 B 站热搜榜 | FeedMCP
 
-## 同源接口与文档
+抓取时间: 2026-12-05T04:00:27.660Z · API: `bilibili.trends.list` ($0.002/call)
 
-- 实时快照 JSON: `GET https://api.feedmcp.com/v1/trends/bilibili`
+| # | 热搜词 | 热度 |
+| --- | --- | --- |
+| 1 | 韩立获得庚精 | 4818.6 万 |
+| 2 | 徐静雨评詹姆斯28分难挽败局 | 261.2 万 |
+| 3 | 欧美日多国陷入国债危机了吗 | 249.4 万 |
+| 4 | 韩国的国民主权日是什么 | 242.2 万 |
+| 5 | 宁德福鼎隧道事故致26死 | 139.9 万 |
+| 6 | 巴萨晋级VCT启点赛 | 139.5 万 |
+| 7 | 国行特斯拉FSD夜闯纽北首测 | 129.7 万 |
+| 8 | NBA杯老鹰淘汰76人 | 129.7 万 |
+| 9 | 黄渤某幻海洋纪录片开播 | 120.2 万 |
+| 10 | 面临断代的方言该如何抢救 | 117.7 万 |
+| 11 | 罗小黑战记学前篇完结 | 117.7 万 |
+| 12 | 神界 下周我们就越狱 | 117.7 万 |
+| 13 | 谁会是LCK转会期最大赢家 | 117.7 万 |
+| 14 | 华强买瓜剧组的日常 | 117.7 万 |
+| 15 | 拉宏桑被俄罗斯陌生人留宿 | 117.7 万 |
+| 16 | 80分钟讲解蔡天凤案来龙去脉 | 117.7 万 |
+| 17 | 星布谷地公测PV | 117.7 万 |
+| 18 | 探秘藏在纽约的中国县城 | 117.7 万 |
+| 19 | 原神7.3版本PV | 117.7 万 |
+| 20 | GTA6主线设计有哪些问题 | 117.7 万 |
 
-- 按需实时接口文档: [bilibili.trends.list](https://feedmcp.com/zh/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)
-
-- 全部热搜聚合页: [今日全网热搜榜](https://feedmcp.com/zh/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)
-
-## 常见问题
-
-### 热搜榜多久更新一次？
-
-系统每天北京时间 12:00 自动抓取一次抖音、微博、B 站、知乎、快手和 X 的公开热榜快照；如需实时数据，可直接通过 FeedMCP API 或 MCP 实时调用对应接口。
-
-### 历史每日热搜存档会保留多久？
-
-每个平台的每日热搜快照保留最近 90 天，每天都有独立的永久存档网址（例如 `/tools/hot-search/douyin/2026-11-21/`），方便复盘热点趋势与选题研究。
-
-### 可以把热搜数据接入 AI Agent、飞书机器人或自动化脚本吗？
-
-可以。点击页面上的「导出 JSON / CSV」可免费下载当前榜单；如需定时拉取或让 Claude / Cursor / Codex 自动分析热点，接入 FeedMCP MCP（`https://api.feedmcp.com/mcp`）或 REST API 即可，按次付费每次 $0.002 起。
-
----
-
-网页版: https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
+HTML: https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 
 ---
 

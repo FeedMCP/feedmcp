@@ -1,6 +1,6 @@
 # FeedMCP 中文完整文档索引（21 平台 · 193 接口）
 
-> 本目录由 [FeedMCP 官网](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 自动镜像同步，包含全部中文 MCP 接入指南、AI 客户端配置、21 平台 193 个 API 接口参考、常见报错问答与竞品对比。
+> 本目录由 [FeedMCP 官网](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 每日自动镜像同步，包含全部中文 MCP 接入指南、AI 客户端配置、21 平台 193 个 API 接口参考、常见报错问答与竞品对比。
 >
 > **远程 MCP 地址**：`https://api.feedmcp.com/mcp`（Streamable HTTP，`find` / `describe` 免费免 Key）
 > **免费试用**：前往 [FeedMCP 控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 用邮箱注册即送 **$0.10**（免绑卡） · [完整定价表](./pricing.md) · [English Docs](../README.md)
@@ -93,15 +93,15 @@
 
 ## 6. 免费实时热搜榜与历史存档
 
-- [今日全网热搜榜：抖音、微博、B 站、知乎、快手、X](./tools/hot-search.md)
-- [今日B 站热搜榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/bilibili.md)
-- [今日抖音热搜榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/douyin.md)
-- [今日快手热榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/kuaishou.md)
-- [今日微博热搜榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/weibo.md)
-- [今日X (Twitter) 热门趋势（实时榜单 + 90 天每日历史存档）](./tools/hot-search/x.md)
-- [今日知乎热榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/zhihu.md)
+- [今日全网热搜榜与每日存档](./tools/hot-search.md)
+- [2026-12-05 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-05 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-05 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-05 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-11-21 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-05 知乎热榜](./tools/hot-search/zhihu.md)
 
-## 7. 56 篇常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
+## 7. 常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
 
 - [调 B 站接口报 -412 或 -352 风控怎么解决？](./answers/bilibili-error-412-and-352.md)
 - [怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？](./answers/can-ai-read-bilibili.md)

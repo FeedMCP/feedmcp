@@ -1,6 +1,6 @@
 # FeedMCP Full Documentation Mirror (21 Platforms · 193 Endpoints)
 
-> Mirrored from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
+> Mirrored daily from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
 >
 > **Remote MCP endpoint**: `https://api.feedmcp.com/mcp` (Streamable HTTP — `find` and `describe` are free with no key)
 > **Free trial**: Sign up at [FeedMCP Console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) for **$0.10 free credit** (no card) · [Pricing](./pricing.md) · [MCP Setup](./mcp-setup.md) · [Spend Guardrails](./guardrails.md)
@@ -94,15 +94,15 @@
 
 ## 6. Free Hot Search Tools
 
-- [Hot Search Today: Douyin, Weibo, Bilibili, Zhihu & X](./tools/hot-search.md)
-- [Bilibili Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/bilibili.md)
-- [Douyin Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/douyin.md)
-- [Kuaishou Trending Today — Live List & 90-Day Archive](./tools/hot-search/kuaishou.md)
-- [Weibo Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/weibo.md)
-- [X (Twitter) Trends Today — Live List & 90-Day Archive](./tools/hot-search/x.md)
-- [Zhihu Hot List Today — Live List & 90-Day Archive](./tools/hot-search/zhihu.md)
+- [Hot Search Today & Daily Archives](./tools/hot-search.md)
+- [2026-12-05 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-05 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-05 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-05 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-11-21 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-05 Zhihu Hot List](./tools/hot-search/zhihu.md)
 
-## 7. Answers & Troubleshooting (56 Guides)
+## 7. Answers & Troubleshooting
 
 - [How do I fix Bilibili API error -412 or -352 anti-bot blocks?](./answers/bilibili-error-412-and-352.md)
 - [How can AI read Bilibili videos, comments, creator uploads and trending charts?](./answers/can-ai-read-bilibili.md)

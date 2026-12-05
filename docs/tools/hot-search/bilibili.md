@@ -1,37 +1,37 @@
 ---
-title: "Bilibili Hot Search Today — Live List & 90-Day Archive | FeedMCP"
-description: "Today’s full Bilibili Hot Search list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API."
+title: "2026-12-05 Bilibili Hot Search | FeedMCP"
+description: "2026-12-05 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
-# Bilibili Hot Search Today
 
-Today’s full Bilibili Hot Search list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API.
+# 2026-12-05 Bilibili Hot Search | FeedMCP
 
-## API & MCP Endpoint
+Fetched at: 2026-12-05T04:00:27.660Z · API: `bilibili.trends.list` ($0.002/call)
 
-- Free snapshot JSON: `GET https://api.feedmcp.com/v1/trends/bilibili`
+| # | Topic | Heat |
+| --- | --- | --- |
+| 1 | 韩立获得庚精 | 48.2M |
+| 2 | 徐静雨评詹姆斯28分难挽败局 | 2.6M |
+| 3 | 欧美日多国陷入国债危机了吗 | 2.5M |
+| 4 | 韩国的国民主权日是什么 | 2.4M |
+| 5 | 宁德福鼎隧道事故致26死 | 1.4M |
+| 6 | 巴萨晋级VCT启点赛 | 1.4M |
+| 7 | 国行特斯拉FSD夜闯纽北首测 | 1.3M |
+| 8 | NBA杯老鹰淘汰76人 | 1.3M |
+| 9 | 黄渤某幻海洋纪录片开播 | 1.2M |
+| 10 | 面临断代的方言该如何抢救 | 1.2M |
+| 11 | 罗小黑战记学前篇完结 | 1.2M |
+| 12 | 神界 下周我们就越狱 | 1.2M |
+| 13 | 谁会是LCK转会期最大赢家 | 1.2M |
+| 14 | 华强买瓜剧组的日常 | 1.2M |
+| 15 | 拉宏桑被俄罗斯陌生人留宿 | 1.2M |
+| 16 | 80分钟讲解蔡天凤案来龙去脉 | 1.2M |
+| 17 | 星布谷地公测PV | 1.2M |
+| 18 | 探秘藏在纽约的中国县城 | 1.2M |
+| 19 | 原神7.3版本PV | 1.2M |
+| 20 | GTA6主线设计有哪些问题 | 1.2M |
 
-- Live API docs: [bilibili.trends.list](https://feedmcp.com/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
-
-- All trending boards: [Hot Search Today](https://feedmcp.com/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
-
-## FAQ
-
-### How often are the hot search boards updated?
-
-Snapshots are taken automatically once a day at 04:00 UTC across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X. For real-time on-demand queries, call the corresponding FeedMCP API or MCP endpoint directly.
-
-### How long are daily hot search archives kept?
-
-Each platform keeps 90 days of daily archive snapshots with permanent URLs (for example `/tools/hot-search/douyin/2026-11-21/`), useful for trend research and content planning.
-
-### Can I connect this trending data to an AI agent or automated workflow?
-
-Yes. Export JSON or CSV right from this page for free, or connect your agent/script to FeedMCP MCP (`https://api.feedmcp.com/mcp`) or REST API starting at $0.002 per call.
-
----
-
-HTML version: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
+HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 
 ---
 

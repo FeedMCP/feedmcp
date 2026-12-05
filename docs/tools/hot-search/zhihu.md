@@ -1,37 +1,47 @@
 ---
-title: "Zhihu Hot List Today — Live List & 90-Day Archive | FeedMCP"
-description: "Today’s full Zhihu Hot List list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API."
+title: "2026-12-05 Zhihu Hot List | FeedMCP"
+description: "2026-12-05 Zhihu Hot List live rankings and daily archive (API: zhihu.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/zhihu/"
 ---
-# Zhihu Hot List Today
 
-Today’s full Zhihu Hot List list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API.
+# 2026-12-05 Zhihu Hot List | FeedMCP
 
-## API & MCP Endpoint
+Fetched at: 2026-12-05T04:00:28.679Z · API: `zhihu.trends.list` ($0.002/call)
 
-- Free snapshot JSON: `GET https://api.feedmcp.com/v1/trends/zhihu`
+| # | Topic | Heat |
+| --- | --- | --- |
+| 1 | 沈海高速一隧道内发生交通事故，已致 26 人死亡，具体情况如何？隧道内发生事故该如何逃生？ | 10.2M |
+| 2 | DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？ | 5.7M |
+| 3 | 怎样看待腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分？ | 3.5M |
+| 4 | 如何评价“全面实行中小学生每天一节体育课”？ | 3.4M |
+| 5 | 如何看待『中国光学工程学会』用「修仙」讲解物理爆火后，官方却突然叫停该项目？ | 2.5M |
+| 6 | 如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？ | 2.0M |
+| 7 | 路虎卫士倒车能爬上轿车车顶，这种越野能力放在城市道路上，到底是本事还是隐患？ | 1.9M |
+| 8 | 闲鱼等二手平台交易数据现身个税APP，平台称报送不等于征税，个人折价卖闲置不缴个税但应申报，如何解读？ | 1.9M |
+| 9 | 《西游记》中，真的是大海里是水，但龙宫内是干的吗？如果是的话，各个人物进龙宫时怎么晾干衣服？ | 1.9M |
+| 10 | 怎么评价电影《欢迎来龙餐馆》？ | 1.9M |
+| 11 | 怎么看 OpenAI  业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？ | 1.9M |
+| 12 | 谷歌突然宣布淘汰P-256 CA证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？ | 1.9M |
+| 13 | 特斯拉 FSD 辅助驾驶面向中国大陆开放，售价 6.4 万，意味着什么？这个价格值得入手吗？ | 1.9M |
+| 14 | 美国11月非农就业人数减少0.6万人，预估增加9万人，远低于市场预期，意味着什么？将带来哪些影响？ | 1.9M |
+| 15 | 引力为何没能阻止宇宙膨胀？ | 1.9M |
+| 16 | 如何评价《一人之下》最新话：黑管儿就是张楚岚的爹？ | 1.8M |
+| 17 | 小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？ | 1.6M |
+| 18 | 我在体制内单位工作了十年，连续多次评为优秀获得嘉奖，前段时间单位提拔干部，我没获机会很失落应怎么办？ | 1.5M |
+| 19 | 马的性子那么烈怎么被驯服的？ | 1.5M |
+| 20 | 如何评价小米YU7GT 将于 2027 年 1 月 1 日起上调售价至 40.99 万元起？ | 1.4M |
+| 21 | 比特币跌破43000美元，日内跌超16%，创2024年2月以来新低，还会持续下跌吗？ | 1.3M |
+| 22 | 黄仁勋的美国参议院听证会为何议员会问出「猫王还活着吗」「晚上出发能登陆太阳吗」这种离谱问题？有何用意？ | 1.3M |
+| 23 | 《后会友期》中厉娜称患强直风湿被建议调理心态，许飞称无不适被诊为太要强感受不到疼，如何从医学角度理解？ | 1.2M |
+| 24 | 《后会友期》中嘉宾买齐火锅食材，晚餐却全员吃盒饭，第二天才吃上火锅，中间发生了啥？具体是咋回事？ | 1.2M |
+| 25 | 正职领导与副职领导都想拉拢你，但是他们之间有矛盾，代表不同势力，作为下属怎么办？ | 1.2M |
+| 26 | 日本没有老虎 “虎”这个汉字的训读とら是怎么来的？ | 1.2M |
+| 27 | 如何评价前智界执行董事、执行副总裁赵长江，调任奇瑞股份市场与营销副主任兼iCAR执行副总，你怎么看？ | 1.2M |
+| 28 | 2627赛季NBA杯1/4决赛76 人 98:107 老鹰，如何评价这场比赛？ | 1.0M |
+| 29 | 如何评价郑晓龙执导，郭京飞、宋茜主演的谍战剧《疾风劲草》？ | 910.0K |
+| 30 | 玻璃硬盘空间大，能不能代替普通硬盘？ | 890.0K |
 
-- Live API docs: [zhihu.trends.list](https://feedmcp.com/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
-
-- All trending boards: [Hot Search Today](https://feedmcp.com/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
-
-## FAQ
-
-### How often are the hot search boards updated?
-
-Snapshots are taken automatically once a day at 04:00 UTC across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X. For real-time on-demand queries, call the corresponding FeedMCP API or MCP endpoint directly.
-
-### How long are daily hot search archives kept?
-
-Each platform keeps 90 days of daily archive snapshots with permanent URLs (for example `/tools/hot-search/douyin/2026-11-21/`), useful for trend research and content planning.
-
-### Can I connect this trending data to an AI agent or automated workflow?
-
-Yes. Export JSON or CSV right from this page for free, or connect your agent/script to FeedMCP MCP (`https://api.feedmcp.com/mcp`) or REST API starting at $0.002 per call.
-
----
-
-HTML version: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
+HTML: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 
 ---
 

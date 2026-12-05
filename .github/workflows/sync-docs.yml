@@ -1,0 +1,43 @@
+name: Sync Live Docs from feedmcp.com
+
+on:
+  schedule:
+    # 每天 06:20 UTC（北京时间 14:20，热搜榜 12:00 更新后）自动检查并同步官网最新文档与目录
+    - cron: '20 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-live-docs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync docs from https://feedmcp.com
+        run: node scripts/sync-from-live.mjs
+
+      - name: Commit and push if changed
+        run: |
+          if [ -z "$(git status --porcelain docs)" ]; then
+            echo "No documentation changes detected."
+            exit 0
+          fi
+          CHANGED=$(git status --porcelain docs | wc -l | tr -d ' ')
+          TODAY=$(date -u +%Y-%m-%d)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "docs: sync live FeedMCP catalog & docs (${TODAY}, ${CHANGED} files updated)"
+          git push origin HEAD:main
