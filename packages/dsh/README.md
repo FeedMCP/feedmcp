@@ -30,7 +30,7 @@ dsh plugin --profile desktop add @feedmcp/dsh
 3. 启动 DSH 前在环境变量中设置 `FEEDMCP_API_KEY`（不会写入配置文件，也不会拼进 URL）：
 
 ```sh
-export FEEDMCP_API_KEY="fmk_live_你的Key"
+export FEEDMCP_API_KEY="<your-feedmcp-api-key>"
 ```
 
 修改环境变量后重启 DeepSeek Harness 即可生效。

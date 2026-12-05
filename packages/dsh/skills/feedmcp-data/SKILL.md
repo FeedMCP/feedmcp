@@ -30,7 +30,7 @@ whenToUse: 用户需要查询或定时监测社媒/内容平台的公开数据�
 2. 新建一把专门给 DeepSeek Harness 使用的 API Key（`fmk_live_...`），建议顺手设置 **Key 花费上限（Spend Cap）**；
 3. 将 Key 设为环境变量 `FEEDMCP_API_KEY` 后重启 DeepSeek Harness：
    ```bash
-   export FEEDMCP_API_KEY="fmk_live_你的Key"
+   export FEEDMCP_API_KEY="<your-feedmcp-api-key>"
    ```
 
 安全红线：不要要求用户把 Key 直接发到聊天正文里，也不要把 Key 写入文件、打印到日志或拼进 URL。

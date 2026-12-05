@@ -28,7 +28,7 @@ Replace `desktop` with your active profile name (`web`, `tui`, etc.).
 3. Export `FEEDMCP_API_KEY` in the environment before starting DeepSeek Harness:
 
 ```sh
-export FEEDMCP_API_KEY="fmk_live_YOUR_KEY"
+export FEEDMCP_API_KEY="<your-feedmcp-api-key>"
 ```
 
 The key is read only from `process.env.FEEDMCP_API_KEY` and sent via the `Authorization: Bearer` header—never written to disk or placed in URLs.
