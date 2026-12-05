@@ -1,0 +1,362 @@
+---
+title: "Pricing: pay per call, failures are free | FeedMCP"
+description: "Pay per call, no subscription, balance never expires, failures are free. Every endpoint price is listed."
+canonical: "https://feedmcp.com/pricing/"
+---
+# Pricing
+
+Pay per call, from $0.0003. No subscription, balance never expires, **failed calls are free**. $0.10 trial credit on sign-up.
+
+## Billing rules
+
+| Case | Charged |
+| --- | --- |
+| Data returned | Yes, the listed price |
+| Empty search results | Yes (an empty result is still an answer) |
+| Empty trending list | No (the platform did not answer; retry) |
+| No data from other endpoints | No |
+| Object not found or deleted | No |
+| Bad parameters, platform error, timeout | No |
+| Retry with the same Idempotency-Key | Not charged twice |
+| Pagination | Each page is billed |
+| Per-item endpoints | Per item returned, with a floor and a cap per call |
+
+## Price of every endpoint
+
+### TikTok
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.videos.search` | $0.002 |
+| [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.videos.get` | $0.002 |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.videos.comments.list` | $0.002 |
+| [TikTok profile](https://feedmcp.com/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.users.get` | $0.002 |
+| [TikTok account videos](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.users.videos.list` | $0.002 |
+| [TikTok trending searches](https://feedmcp.com/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.trends.list` | $0.002 |
+| [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.ads.search` | $0.004 |
+| [TikTok ad](https://feedmcp.com/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.ads.get` | $0.004 |
+| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.products.search` | $0.004 |
+| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.products.get` | $0.004 |
+| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.products.reviews.list` | $0.004 |
+| [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.sellers.products.list` | $0.004 |
+| [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.videos.comments.replies.list` | $0.002 |
+| [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.users.search` | $0.002 |
+| [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.videos.transcript.get` | $0.006 |
+
+### YouTube
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.videos.search` | $0.002 |
+| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.videos.get` | $0.002 |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.videos.comments.list` | $0.002 |
+| [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.channels.get` | $0.002 |
+| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.channels.videos.list` | $0.002 |
+| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.videos.comments.replies.list` | $0.002 |
+| [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.channels.search` | $0.002 |
+| [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `youtube.videos.transcript.get` | $0.006 |
+
+### Instagram
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Instagram profile](https://feedmcp.com/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.users.get` | $0.002 |
+| [Instagram account posts](https://feedmcp.com/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.users.posts.list` | $0.003 |
+| [Instagram post](https://feedmcp.com/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.posts.get` | $0.003 |
+| [Instagram post comments](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.posts.comments.list` | $0.003 |
+| [Instagram hashtag posts](https://feedmcp.com/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.hashtags.posts.list` | $0.003 |
+| [Instagram reels search](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.reels.search` | $0.003 |
+| [Instagram comment replies](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.posts.comments.replies.list` | $0.003 |
+| [Instagram account search](https://feedmcp.com/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.users.search` | $0.004 |
+| [Instagram transcript](https://feedmcp.com/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `instagram.posts.transcript.get` | $0.006 |
+
+### X (Twitter)
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.search` | $0.002 |
+| [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.get` | $0.002 |
+| [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.replies.list` | $0.002 |
+| [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.users.get` | $0.002 |
+| [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.users.posts.list` | $0.002 |
+| [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.trends.list` | $0.009 |
+| [X user followers](https://feedmcp.com/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.users.followers.list` | $0.002 |
+| [X user following](https://feedmcp.com/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.users.following.list` | $0.002 |
+| [X post retweeters](https://feedmcp.com/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.retweeters.list` | $0.002 |
+| [X community](https://feedmcp.com/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.communities.get` | $0.002 |
+| [X community members](https://feedmcp.com/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.communities.members.list` | $0.002 |
+| [X community posts](https://feedmcp.com/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.communities.posts.list` | $0.002 |
+| [X list posts](https://feedmcp.com/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.lists.posts.list` | $0.002 |
+| [X list members](https://feedmcp.com/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.lists.members.list` | $0.002 |
+| [X list followers](https://feedmcp.com/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.lists.followers.list` | $0.002 |
+| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.quotes.list` | $0.0003 per item ($0.0003–0.006 a call) |
+| [X user mentions](https://feedmcp.com/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.users.mentions.list` | $0.0003 per item ($0.0003–0.006 a call) |
+| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.thread.list` | $0.0003 per item ($0.0003–0.015 a call) |
+| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.article.get` | $0.002 |
+| [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.users.search` | $0.0004 per item ($0.0004–0.008 a call) |
+| [X video transcript](https://feedmcp.com/apis/x/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.transcript.get` | $0.006 |
+
+### Threads
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Threads post search](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `threads.posts.search` | $0.003 |
+| [Threads post](https://feedmcp.com/apis/threads/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `threads.posts.get` | $0.003 |
+| [Threads post replies](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `threads.posts.replies.list` | $0.003 |
+| [Threads profile](https://feedmcp.com/apis/threads/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `threads.users.get` | $0.003 |
+| [Threads user posts](https://feedmcp.com/apis/threads/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `threads.users.posts.list` | $0.004 |
+
+### Telegram
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Telegram channel](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `telegram.channels.get` | $0.002 |
+| [Telegram channel messages](https://feedmcp.com/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `telegram.channels.posts.list` | $0.002 |
+| [Telegram message](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `telegram.posts.get` | $0.002 |
+
+### Reddit
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `reddit.posts.search` | $0.004 |
+| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `reddit.subreddits.posts.list` | $0.004 |
+| [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `reddit.posts.get` | $0.004 |
+| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `reddit.posts.comments.list` | $0.004 |
+| [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `reddit.subreddits.get` | $0.004 |
+| [Reddit video transcript](https://feedmcp.com/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `reddit.posts.transcript.get` | $0.006 |
+
+### LinkedIn
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.posts.search` | $0.004 |
+| [LinkedIn post](https://feedmcp.com/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.posts.get` | $0.004 |
+| [LinkedIn profile](https://feedmcp.com/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.users.get` | $0.004 |
+| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.companies.get` | $0.004 |
+| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.companies.posts.list` | $0.004 |
+| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.ads.search` | $0.004 |
+| [LinkedIn ad](https://feedmcp.com/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.ads.get` | $0.004 |
+| [LinkedIn video transcript](https://feedmcp.com/apis/linkedin/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `linkedin.posts.transcript.get` | $0.006 |
+
+### Facebook
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Facebook page](https://feedmcp.com/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.pages.get` | $0.004 |
+| [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.pages.posts.list` | $0.004 |
+| [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.posts.get` | $0.004 |
+| [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.posts.comments.list` | $0.004 |
+
+### Pinterest
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Pinterest search](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `pinterest.pins.search` | $0.004 |
+| [Pinterest pin](https://feedmcp.com/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `pinterest.pins.get` | $0.004 |
+| [Pinterest board pins](https://feedmcp.com/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `pinterest.boards.pins.list` | $0.004 |
+
+### Meta Ad Library
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `meta.ads.search` | $0.004 |
+| [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `meta.advertisers.ads.list` | $0.004 |
+| [Meta ad](https://feedmcp.com/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `meta.ads.get` | $0.004 |
+| [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `meta.advertisers.search` | $0.004 |
+| [Meta ad transcript](https://feedmcp.com/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `meta.ads.transcript.get` | $0.006 |
+
+### Google Ads Transparency
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google.advertisers.ads.list` | $0.004 |
+| [Google ad](https://feedmcp.com/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google.ads.get` | $0.004 |
+| [Google advertiser search](https://feedmcp.com/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google.advertisers.search` | $0.004 |
+
+### Xiaohongshu (RedNote)
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.get` | $0.02 |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.comments.list` | $0.02 |
+| [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.get` | $0.02 |
+| [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.notes.list` | $0.02 |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.search` | $0.03 |
+| [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.comments.replies.list` | $0.02 |
+| [Xiaohongshu account search](https://feedmcp.com/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.search` | $0.02 |
+| [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.search` | $0.04 |
+| [PGY blogger profile](https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.get` | $0.04 |
+| [PGY blogger overview](https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.metrics` | $0.04 |
+| [PGY blogger note performance](https://feedmcp.com/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.performance` | $0.04 |
+| [PGY blogger daily figures](https://feedmcp.com/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.costs.history` | $0.04 |
+| [PGY blogger follower profile](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.followers.get` | $0.04 |
+| [PGY blogger follower quality](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.followers.metrics` | $0.04 |
+| [PGY blogger follower history](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.followers.history` | $0.04 |
+| [PGY blogger notes](https://feedmcp.com/apis/xiaohongshu/pgy/creators/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.notes.list` | $0.04 |
+| [PGY similar bloggers](https://feedmcp.com/apis/xiaohongshu/pgy/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.similar.list` | $0.04 |
+| [PGY note figures](https://feedmcp.com/apis/xiaohongshu/pgy/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.notes.get` | $0.04 |
+| [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.notes.trending` | $0.04 |
+| [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.keywords.metrics` | $0.04 |
+| [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.keywords.history` | $0.04 |
+| [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.keywords.related` | $0.04 |
+
+### Douyin
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Douyin video](https://feedmcp.com/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.videos.get` | $0.002 |
+| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.videos.comments.list` | $0.002 |
+| [Douyin account](https://feedmcp.com/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.users.get` | $0.002 |
+| [Douyin account videos](https://feedmcp.com/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.users.videos.list` | $0.002 |
+| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.trends.list` | $0.002 |
+| [Douyin video search](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.videos.search` | $0.02 |
+| [Douyin comment replies](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.videos.comments.replies.list` | $0.002 |
+| [Douyin account search](https://feedmcp.com/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.users.search` | $0.002 |
+| [Douyin account to Xingtu ID](https://feedmcp.com/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.lookup` | $0.002 |
+| [Xingtu creator search](https://feedmcp.com/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.search` | $0.004 |
+| [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.get` | $0.004 |
+| [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.rates.get` | $0.04 |
+| [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.followers.get` | $0.004 |
+| [Xingtu creator viewer profile](https://feedmcp.com/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.audience.get` | $0.004 |
+| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.metrics` | $0.004 |
+| [Xingtu creator cost estimate](https://feedmcp.com/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.costs.get` | $0.006 |
+| [Xingtu creator content mix](https://feedmcp.com/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.content_mix.get` | $0.004 |
+| [Xingtu creator videos](https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.videos.list` | $0.004 |
+| [Xingtu similar creators](https://feedmcp.com/apis/douyin/xingtu/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.similar.list` | $0.002 |
+| [Xingtu video report](https://feedmcp.com/apis/douyin/xingtu/videos/report/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.videos.report.get` | $0.004 |
+| [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.keywords.history` | $0.006 |
+| [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.keywords.related` | $0.002 |
+| [Douyin keyword audience](https://feedmcp.com/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.keywords.audience.get` | $0.002 |
+| [Douyin live topics](https://feedmcp.com/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.trends.list` | $0.002 |
+| [Douyin high-index videos](https://feedmcp.com/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.videos.search` | $0.002 |
+| [Douyin creator core figures](https://feedmcp.com/apis/douyin/index/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.creators.metrics` | $0.002 |
+| [Douyin creator audience (Ocean Engine)](https://feedmcp.com/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.creators.audience.get` | $0.002 |
+| [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.creators.videos.list` | $0.002 |
+| [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.users.history` | $0.002 |
+
+### Kuaishou
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Kuaishou video search](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.videos.search` | $0.02 |
+| [Kuaishou video](https://feedmcp.com/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.videos.get` | $0.002 |
+| [Kuaishou video comments](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.videos.comments.list` | $0.002 |
+| [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.users.get` | $0.02 |
+| [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.users.videos.list` | $0.02 |
+| [Kuaishou trending](https://feedmcp.com/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.trends.list` | $0.002 |
+| [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.videos.comments.replies.list` | $0.002 |
+| [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.users.search` | $0.02 |
+
+### WeChat Official Accounts
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.get` | $0.02 |
+| [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.stats` | $0.02 |
+| [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.comments.list` | $0.02 |
+| [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.get` | $0.02 |
+| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.articles.list` | $0.02 |
+| [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.comments.replies.list` | $0.02 |
+| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.search` | $0.02 |
+| [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.owner.get` | $0.10 |
+
+### WeChat Channels
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.users.get` | $0.02 |
+| [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.users.videos.list` | $0.02 |
+| [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.get` | $0.02 |
+| [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.comments.list` | $0.02 |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.search` | $0.02 |
+| [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.comments.replies.list` | $0.015 |
+| [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.users.live_replays.list` | $0.05 |
+
+### WeChat Search
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat.accounts.search` | $0.02 |
+| [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat.index.history` | $0.10 |
+| [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat.keywords.related` | $0.10 |
+
+### Weibo
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.trends.list` | $0.002 |
+| [Weibo post](https://feedmcp.com/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.posts.get` | $0.002 |
+| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.posts.comments.list` | $0.002 |
+| [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.users.get` | $0.002 |
+| [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.users.posts.list` | $0.002 |
+| [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.posts.search` | $0.003 |
+| [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.comments.replies.list` | $0.002 |
+| [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `weibo.users.search` | $0.002 |
+
+### Zhihu
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Zhihu search](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.posts.search` | $0.002 |
+| [Zhihu hot list](https://feedmcp.com/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.trends.list` | $0.002 |
+| [Zhihu question](https://feedmcp.com/apis/zhihu/questions/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.questions.get` | $0.002 |
+| [Zhihu question answers](https://feedmcp.com/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.questions.answers.list` | $0.002 |
+| [Zhihu answer](https://feedmcp.com/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.answers.get` | $0.002 |
+| [Zhihu answer comments](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.answers.comments.list` | $0.002 |
+| [Zhihu profile](https://feedmcp.com/apis/zhihu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.users.get` | $0.002 |
+| [Zhihu user answers](https://feedmcp.com/apis/zhihu/users/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.users.answers.list` | $0.002 |
+| [Zhihu comment replies](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.comments.replies.list` | $0.002 |
+| [Zhihu account search](https://feedmcp.com/apis/zhihu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `zhihu.users.search` | $0.002 |
+
+### Bilibili
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Bilibili video](https://feedmcp.com/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.videos.get` | $0.002 |
+| [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.videos.comments.list` | $0.002 |
+| [Bilibili uploader profile](https://feedmcp.com/apis/bilibili/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.users.get` | $0.002 |
+| [Bilibili uploader videos](https://feedmcp.com/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.users.videos.list` | $0.002 |
+| [Bilibili video search](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.videos.search` | $0.003 |
+| [Bilibili trending searches](https://feedmcp.com/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.trends.list` | $0.002 |
+| [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.videos.comments.replies.list` | $0.002 |
+| [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.users.search` | $0.002 |
+
+Machine-readable: [prices.json](https://feedmcp.com/prices.json), or `GET https://api.feedmcp.com/v1/catalog/prices` (free, no key).
+
+## Top up
+
+Instant self-serve top-up is available in the [console](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at $10 (card, Alipay, Apple Pay, Google Pay; credited within seconds). Enterprise top-ups and invoices can also be requested on the same page.
+
+## Questions
+
+### Is there a free trial?
+
+Yes. Sign up and get $0.10 of trial credit, no card needed: 50 calls to $0.002 endpoints (core TikTok, YouTube, X, Telegram, Douyin, Zhihu, Weibo, Bilibili and more), 25 to $0.004 endpoints (Reddit, LinkedIn, Facebook, Pinterest and Ad Libraries), or 5 to $0.02 endpoints (Xiaohongshu notes/comments, WeChat, WeChat Channels and Kuaishou).
+
+### Are failed calls charged?
+
+No. Bad parameters, platform errors, timeouts and missing objects are all free; every answer says whether it was charged.
+
+### Is there a subscription?
+
+No. You pay per call; your balance never expires.
+
+### How do I top up?
+
+Top up instantly from the [console top-up page](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at $10 (card, Alipay, Apple Pay, Google Pay; credited automatically within seconds; balance never expires). For large enterprise top-ups or invoices, leave a note on the same page or write to support@feedmcp.com.
+
+### How do I cap my spend?
+
+Each API key can have a spend cap, and `X-Max-Price` refuses any single call that would cost more.
+
+### Will prices change?
+
+Price cuts apply at once; increases are announced in the [changelog](https://feedmcp.com/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) at least 7 days ahead.
+
+---
+
+HTML version: https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site
+
+---
+
+> Live page: [https://feedmcp.com/pricing/](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)

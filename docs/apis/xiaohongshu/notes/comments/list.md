@@ -1,0 +1,221 @@
+---
+title: "Xiaohongshu note comments API: $0.02 a call | FeedMCP"
+description: "Comments under a note: text, time, commenter, likes and reply count, page by page. $0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+canonical: "https://feedmcp.com/apis/xiaohongshu/notes/comments/list/"
+---
+[Data APIs](../../../../apis.md) / [Xiaohongshu (RedNote)](../../../xiaohongshu.md)
+
+
+# Xiaohongshu note comments API
+
+Comments under a note: text, time, commenter, likes and reply count, page by page.
+
+| Item | Value |
+| --- | --- |
+| Endpoint | `GET https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list` |
+| ID | `xiaohongshu.notes.comments.list` |
+| Price | **$0.02** / call |
+| Returns | A page of Comment objects |
+| Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
+
+## Parameters
+
+| Name | Type | Required | Description |
+| --- | --- | --- | --- |
+| `id` | string | <span class="nw">one of</span> | Note ID |
+| `url` | string | <span class="nw">one of</span> | Note link or share link |
+| `sort` | `default` / `latest` / `likes` | no | Order: default, latest or likes; default `latest` |
+| `cursor` | string | no | Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own |
+
+## Returned fields
+
+`data.items` is a list of Comment objects, with the same fields on every platform:
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | string | Comment ID |
+| `platform` | string | Platform |
+| `text` | string \| null | Comment text |
+| `created_at` | string \| null | Posted at, ISO 8601, UTC |
+| `author.id` | string \| null | Commenter ID (none for WeChat comments) |
+| `author.name` | string \| null | Commenter name |
+| `likes` | number \| null | Likes (score on Reddit, reactions on Facebook) |
+| `reply_count` | number \| null | Replies |
+| `replies_token` | string \| null | Token for this comment’s replies (YouTube only; pass it to the replies endpoint) |
+| `rating` | number \| null | Stars, 1–5 (TikTok Shop reviews only) |
+| `variant` | string \| null | Variant bought (TikTok Shop reviews only) |
+| `images` | string[] | Buyer photos (TikTok Shop reviews only) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop reviews only) |
+
+## When you are charged
+
+$0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+
+Each answer carries `meta.billing`: what this call cost and the balance left.
+
+## Request
+
+### cURL
+
+```bash
+curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list?id=6752f0f6000000000700e5b0" \
+  -H "Authorization: Bearer $FEEDMCP_API_KEY"
+```
+
+### Python
+
+```python
+import os, requests
+
+r = requests.get(
+    "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list",
+    params={"id": "6752f0f6000000000700e5b0"},
+    headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
+    timeout=30,
+)
+print(r.json())
+```
+
+### JavaScript
+
+```js
+const res = await fetch("https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list?id=6752f0f6000000000700e5b0", {
+  headers: { Authorization: `Bearer ${process.env.FEEDMCP_API_KEY}` },
+});
+console.log(await res.json());
+```
+
+### MCP
+
+From an AI with FeedMCP installed, the `call` tool:
+
+```json
+{
+  "endpoint": "xiaohongshu.notes.comments.list",
+  "params": {
+    "id": "6752f0f6000000000700e5b0"
+  },
+  "max_price": "0.02"
+}
+```
+
+## Response
+
+The data below is made up; the shape is the real one.
+
+```json
+{
+  "code": "ok",
+  "request_id": "req_7Qm2kXb9TzLp",
+  "data": {
+    "items": [
+      {
+        "id": "6753c1",
+        "platform": "xiaohongshu",
+        "text": "请问帐篷是哪个牌子 1",
+        "created_at": "2025-11-18T21:05:40.000Z",
+        "author": {
+          "id": "u1",
+          "name": "用户1"
+        },
+        "likes": 12,
+        "reply_count": 1
+      },
+      {
+        "id": "6753c2",
+        "platform": "xiaohongshu",
+        "text": "请问帐篷是哪个牌子 2",
+        "created_at": "2025-11-18T21:04:40.000Z",
+        "author": {
+          "id": "u2",
+          "name": "用户2"
+        },
+        "likes": 12,
+        "reply_count": 1
+      }
+    ]
+  },
+  "page": {
+    "next_cursor": "eyJjdXJzb3IiOjIwfQ",
+    "has_more": true
+  },
+  "warnings": [],
+  "meta": {
+    "endpoint": "xiaohongshu.notes.comments.list",
+    "platform": "xiaohongshu",
+    "fetched_at": "2026-11-19T08:00:00.000Z",
+    "source": "FeedMCP",
+    "catalog_revision": "b955e95d90dcfc12",
+    "billing": {
+      "charged": true,
+      "amount": "0.02",
+      "currency": "USD",
+      "balance": "9.98"
+    }
+  }
+}
+```
+
+Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis): each says whether you were charged (`charged`) and whether to retry (`retry`).
+
+## Other Xiaohongshu (RedNote) endpoints
+
+- [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu account search](https://feedmcp.com/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger profile](https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger overview](https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger note performance](https://feedmcp.com/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger daily figures](https://feedmcp.com/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger follower profile](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger follower quality](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger follower history](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger notes](https://feedmcp.com/apis/xiaohongshu/pgy/creators/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY similar bloggers](https://feedmcp.com/apis/xiaohongshu/pgy/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY note figures](https://feedmcp.com/apis/xiaohongshu/pgy/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+
+## Questions
+
+### How much does the Xiaohongshu note comments endpoint cost?
+
+$0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+
+### Do I need a platform account?
+
+No. Only public data is read.
+
+### Where do I find the ID or link?
+
+A note ID is the part after /explore/ in a note link; a share link (xhslink.com) works too.
+
+### How do I get more items?
+
+When the answer has `page.next_cursor`, pass it back as `cursor` for the next page. Each page is billed on its own.
+
+### How do I use it from an AI?
+
+Install the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) and ask; your AI calls `xiaohongshu.notes.comments.list`.
+
+## Related answers & guides
+
+- [Guide：Xiaohongshu API Python Guide: Notes & Comments to CSV](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?](https://feedmcp.com/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
+---
+
+HTML version: https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis
+
+---
+
+> Live page: [https://feedmcp.com/apis/xiaohongshu/notes/comments/list/](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

@@ -1,0 +1,1566 @@
+{
+  "revision": "b955e95d90dcfc12",
+  "price_book": 4,
+  "currency": "USD",
+  "base_url": "https://api.feedmcp.com",
+  "rules": {
+    "failed_call": "not charged",
+    "empty_result": "not charged, except search (an empty search is still an answer); an empty trending list is a platform error and free",
+    "object_not_found": "not charged",
+    "pagination": "each page is charged on its own"
+  },
+  "endpoints": [
+    {
+      "id": "xiaohongshu.notes.get",
+      "path": "/v1/xiaohongshu/notes/get",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/notes/get/"
+    },
+    {
+      "id": "xiaohongshu.notes.comments.list",
+      "path": "/v1/xiaohongshu/notes/comments/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/notes/comments/list/"
+    },
+    {
+      "id": "xiaohongshu.users.get",
+      "path": "/v1/xiaohongshu/users/get",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/users/get/"
+    },
+    {
+      "id": "xiaohongshu.users.notes.list",
+      "path": "/v1/xiaohongshu/users/notes/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/users/notes/list/"
+    },
+    {
+      "id": "xiaohongshu.notes.search",
+      "path": "/v1/xiaohongshu/notes/search",
+      "unit": "call",
+      "price": "0.03",
+      "charge_when_empty": "0.03",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/notes/search/"
+    },
+    {
+      "id": "douyin.videos.get",
+      "path": "/v1/douyin/videos/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/videos/get/"
+    },
+    {
+      "id": "douyin.videos.comments.list",
+      "path": "/v1/douyin/videos/comments/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/videos/comments/list/"
+    },
+    {
+      "id": "douyin.users.get",
+      "path": "/v1/douyin/users/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/users/get/"
+    },
+    {
+      "id": "douyin.users.videos.list",
+      "path": "/v1/douyin/users/videos/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/users/videos/list/"
+    },
+    {
+      "id": "douyin.trends.list",
+      "path": "/v1/douyin/trends/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/douyin/trends/list/"
+    },
+    {
+      "id": "douyin.videos.search",
+      "path": "/v1/douyin/videos/search",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.02",
+      "docs": "https://feedmcp.com/apis/douyin/videos/search/"
+    },
+    {
+      "id": "wechat_mp.articles.get",
+      "path": "/v1/wechat_mp/articles/get",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_mp/articles/get/"
+    },
+    {
+      "id": "wechat_mp.articles.stats",
+      "path": "/v1/wechat_mp/articles/stats",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_mp/articles/stats/"
+    },
+    {
+      "id": "wechat_mp.articles.comments.list",
+      "path": "/v1/wechat_mp/articles/comments/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_mp/articles/comments/list/"
+    },
+    {
+      "id": "wechat_mp.accounts.get",
+      "path": "/v1/wechat_mp/accounts/get",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_mp/accounts/get/"
+    },
+    {
+      "id": "wechat_mp.accounts.articles.list",
+      "path": "/v1/wechat_mp/accounts/articles/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_mp/accounts/articles/list/"
+    },
+    {
+      "id": "weibo.trends.list",
+      "path": "/v1/weibo/trends/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/weibo/trends/list/"
+    },
+    {
+      "id": "weibo.posts.get",
+      "path": "/v1/weibo/posts/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/weibo/posts/get/"
+    },
+    {
+      "id": "weibo.posts.comments.list",
+      "path": "/v1/weibo/posts/comments/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/weibo/posts/comments/list/"
+    },
+    {
+      "id": "weibo.users.get",
+      "path": "/v1/weibo/users/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/weibo/users/get/"
+    },
+    {
+      "id": "weibo.users.posts.list",
+      "path": "/v1/weibo/users/posts/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/weibo/users/posts/list/"
+    },
+    {
+      "id": "weibo.posts.search",
+      "path": "/v1/weibo/posts/search",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.003",
+      "docs": "https://feedmcp.com/apis/weibo/posts/search/"
+    },
+    {
+      "id": "bilibili.videos.get",
+      "path": "/v1/bilibili/videos/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/bilibili/videos/get/"
+    },
+    {
+      "id": "bilibili.videos.comments.list",
+      "path": "/v1/bilibili/videos/comments/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/bilibili/videos/comments/list/"
+    },
+    {
+      "id": "bilibili.users.get",
+      "path": "/v1/bilibili/users/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/bilibili/users/get/"
+    },
+    {
+      "id": "bilibili.users.videos.list",
+      "path": "/v1/bilibili/users/videos/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/bilibili/users/videos/list/"
+    },
+    {
+      "id": "bilibili.videos.search",
+      "path": "/v1/bilibili/videos/search",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.003",
+      "docs": "https://feedmcp.com/apis/bilibili/videos/search/"
+    },
+    {
+      "id": "bilibili.trends.list",
+      "path": "/v1/bilibili/trends/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/bilibili/trends/list/"
+    },
+    {
+      "id": "tiktok.videos.search",
+      "path": "/v1/tiktok/videos/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/tiktok/videos/search/"
+    },
+    {
+      "id": "tiktok.videos.get",
+      "path": "/v1/tiktok/videos/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/videos/get/"
+    },
+    {
+      "id": "tiktok.videos.comments.list",
+      "path": "/v1/tiktok/videos/comments/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/videos/comments/list/"
+    },
+    {
+      "id": "tiktok.users.get",
+      "path": "/v1/tiktok/users/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/users/get/"
+    },
+    {
+      "id": "tiktok.users.videos.list",
+      "path": "/v1/tiktok/users/videos/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/users/videos/list/"
+    },
+    {
+      "id": "tiktok.trends.list",
+      "path": "/v1/tiktok/trends/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/tiktok/trends/list/"
+    },
+    {
+      "id": "tiktok.ads.search",
+      "path": "/v1/tiktok/ads/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/tiktok/ads/search/"
+    },
+    {
+      "id": "tiktok.ads.get",
+      "path": "/v1/tiktok/ads/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/ads/get/"
+    },
+    {
+      "id": "tiktok.shop.products.search",
+      "path": "/v1/tiktok/shop/products/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/products/search/"
+    },
+    {
+      "id": "tiktok.shop.products.get",
+      "path": "/v1/tiktok/shop/products/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/products/get/"
+    },
+    {
+      "id": "tiktok.shop.products.reviews.list",
+      "path": "/v1/tiktok/shop/products/reviews/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/products/reviews/list/"
+    },
+    {
+      "id": "tiktok.shop.sellers.products.list",
+      "path": "/v1/tiktok/shop/sellers/products/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/sellers/products/list/"
+    },
+    {
+      "id": "youtube.videos.search",
+      "path": "/v1/youtube/videos/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/youtube/videos/search/"
+    },
+    {
+      "id": "youtube.videos.get",
+      "path": "/v1/youtube/videos/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/youtube/videos/get/"
+    },
+    {
+      "id": "youtube.videos.comments.list",
+      "path": "/v1/youtube/videos/comments/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/youtube/videos/comments/list/"
+    },
+    {
+      "id": "youtube.channels.get",
+      "path": "/v1/youtube/channels/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/youtube/channels/get/"
+    },
+    {
+      "id": "youtube.channels.videos.list",
+      "path": "/v1/youtube/channels/videos/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/youtube/channels/videos/list/"
+    },
+    {
+      "id": "instagram.users.get",
+      "path": "/v1/instagram/users/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/instagram/users/get/"
+    },
+    {
+      "id": "instagram.users.posts.list",
+      "path": "/v1/instagram/users/posts/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/instagram/users/posts/list/"
+    },
+    {
+      "id": "instagram.posts.get",
+      "path": "/v1/instagram/posts/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/instagram/posts/get/"
+    },
+    {
+      "id": "instagram.posts.comments.list",
+      "path": "/v1/instagram/posts/comments/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/instagram/posts/comments/list/"
+    },
+    {
+      "id": "instagram.hashtags.posts.list",
+      "path": "/v1/instagram/hashtags/posts/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.003",
+      "docs": "https://feedmcp.com/apis/instagram/hashtags/posts/list/"
+    },
+    {
+      "id": "instagram.reels.search",
+      "path": "/v1/instagram/reels/search",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.003",
+      "docs": "https://feedmcp.com/apis/instagram/reels/search/"
+    },
+    {
+      "id": "x.posts.search",
+      "path": "/v1/x/posts/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/x/posts/search/"
+    },
+    {
+      "id": "x.posts.get",
+      "path": "/v1/x/posts/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/posts/get/"
+    },
+    {
+      "id": "x.posts.replies.list",
+      "path": "/v1/x/posts/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/posts/replies/list/"
+    },
+    {
+      "id": "x.users.get",
+      "path": "/v1/x/users/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/users/get/"
+    },
+    {
+      "id": "x.users.posts.list",
+      "path": "/v1/x/users/posts/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/users/posts/list/"
+    },
+    {
+      "id": "x.trends.list",
+      "path": "/v1/x/trends/list",
+      "unit": "call",
+      "price": "0.009",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/trends/list/"
+    },
+    {
+      "id": "threads.posts.search",
+      "path": "/v1/threads/posts/search",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.003",
+      "docs": "https://feedmcp.com/apis/threads/posts/search/"
+    },
+    {
+      "id": "threads.posts.get",
+      "path": "/v1/threads/posts/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/threads/posts/get/"
+    },
+    {
+      "id": "threads.posts.replies.list",
+      "path": "/v1/threads/posts/replies/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/threads/posts/replies/list/"
+    },
+    {
+      "id": "threads.users.get",
+      "path": "/v1/threads/users/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/threads/users/get/"
+    },
+    {
+      "id": "threads.users.posts.list",
+      "path": "/v1/threads/users/posts/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/threads/users/posts/list/"
+    },
+    {
+      "id": "telegram.channels.get",
+      "path": "/v1/telegram/channels/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/telegram/channels/get/"
+    },
+    {
+      "id": "telegram.channels.posts.list",
+      "path": "/v1/telegram/channels/posts/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/telegram/channels/posts/list/"
+    },
+    {
+      "id": "telegram.posts.get",
+      "path": "/v1/telegram/posts/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/telegram/posts/get/"
+    },
+    {
+      "id": "reddit.posts.search",
+      "path": "/v1/reddit/posts/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/reddit/posts/search/"
+    },
+    {
+      "id": "reddit.subreddits.posts.list",
+      "path": "/v1/reddit/subreddits/posts/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/reddit/subreddits/posts/list/"
+    },
+    {
+      "id": "reddit.posts.get",
+      "path": "/v1/reddit/posts/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/reddit/posts/get/"
+    },
+    {
+      "id": "reddit.posts.comments.list",
+      "path": "/v1/reddit/posts/comments/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/reddit/posts/comments/list/"
+    },
+    {
+      "id": "reddit.subreddits.get",
+      "path": "/v1/reddit/subreddits/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/reddit/subreddits/get/"
+    },
+    {
+      "id": "linkedin.posts.search",
+      "path": "/v1/linkedin/posts/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/linkedin/posts/search/"
+    },
+    {
+      "id": "linkedin.posts.get",
+      "path": "/v1/linkedin/posts/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/linkedin/posts/get/"
+    },
+    {
+      "id": "linkedin.users.get",
+      "path": "/v1/linkedin/users/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/linkedin/users/get/"
+    },
+    {
+      "id": "linkedin.companies.get",
+      "path": "/v1/linkedin/companies/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/linkedin/companies/get/"
+    },
+    {
+      "id": "linkedin.companies.posts.list",
+      "path": "/v1/linkedin/companies/posts/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/linkedin/companies/posts/list/"
+    },
+    {
+      "id": "linkedin.ads.search",
+      "path": "/v1/linkedin/ads/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/linkedin/ads/search/"
+    },
+    {
+      "id": "linkedin.ads.get",
+      "path": "/v1/linkedin/ads/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/linkedin/ads/get/"
+    },
+    {
+      "id": "facebook.pages.get",
+      "path": "/v1/facebook/pages/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/facebook/pages/get/"
+    },
+    {
+      "id": "facebook.pages.posts.list",
+      "path": "/v1/facebook/pages/posts/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/facebook/pages/posts/list/"
+    },
+    {
+      "id": "facebook.posts.get",
+      "path": "/v1/facebook/posts/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/facebook/posts/get/"
+    },
+    {
+      "id": "facebook.posts.comments.list",
+      "path": "/v1/facebook/posts/comments/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/facebook/posts/comments/list/"
+    },
+    {
+      "id": "pinterest.pins.search",
+      "path": "/v1/pinterest/pins/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/pinterest/pins/search/"
+    },
+    {
+      "id": "pinterest.pins.get",
+      "path": "/v1/pinterest/pins/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/pinterest/pins/get/"
+    },
+    {
+      "id": "pinterest.boards.pins.list",
+      "path": "/v1/pinterest/boards/pins/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/pinterest/boards/pins/list/"
+    },
+    {
+      "id": "meta.ads.search",
+      "path": "/v1/meta/ads/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/meta/ads/search/"
+    },
+    {
+      "id": "meta.advertisers.ads.list",
+      "path": "/v1/meta/advertisers/ads/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/meta/advertisers/ads/list/"
+    },
+    {
+      "id": "meta.ads.get",
+      "path": "/v1/meta/ads/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/meta/ads/get/"
+    },
+    {
+      "id": "meta.advertisers.search",
+      "path": "/v1/meta/advertisers/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/meta/advertisers/search/"
+    },
+    {
+      "id": "google.advertisers.ads.list",
+      "path": "/v1/google/advertisers/ads/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/google/advertisers/ads/list/"
+    },
+    {
+      "id": "google.ads.get",
+      "path": "/v1/google/ads/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google/ads/get/"
+    },
+    {
+      "id": "google.advertisers.search",
+      "path": "/v1/google/advertisers/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/google/advertisers/search/"
+    },
+    {
+      "id": "kuaishou.videos.search",
+      "path": "/v1/kuaishou/videos/search",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.02",
+      "docs": "https://feedmcp.com/apis/kuaishou/videos/search/"
+    },
+    {
+      "id": "kuaishou.videos.get",
+      "path": "/v1/kuaishou/videos/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/kuaishou/videos/get/"
+    },
+    {
+      "id": "kuaishou.videos.comments.list",
+      "path": "/v1/kuaishou/videos/comments/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/kuaishou/videos/comments/list/"
+    },
+    {
+      "id": "kuaishou.users.get",
+      "path": "/v1/kuaishou/users/get",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/kuaishou/users/get/"
+    },
+    {
+      "id": "kuaishou.users.videos.list",
+      "path": "/v1/kuaishou/users/videos/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/kuaishou/users/videos/list/"
+    },
+    {
+      "id": "kuaishou.trends.list",
+      "path": "/v1/kuaishou/trends/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/kuaishou/trends/list/"
+    },
+    {
+      "id": "wechat_channels.users.get",
+      "path": "/v1/wechat_channels/users/get",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_channels/users/get/"
+    },
+    {
+      "id": "wechat_channels.users.videos.list",
+      "path": "/v1/wechat_channels/users/videos/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_channels/users/videos/list/"
+    },
+    {
+      "id": "wechat_channels.videos.get",
+      "path": "/v1/wechat_channels/videos/get",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_channels/videos/get/"
+    },
+    {
+      "id": "wechat_channels.videos.comments.list",
+      "path": "/v1/wechat_channels/videos/comments/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_channels/videos/comments/list/"
+    },
+    {
+      "id": "zhihu.posts.search",
+      "path": "/v1/zhihu/posts/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/zhihu/posts/search/"
+    },
+    {
+      "id": "zhihu.trends.list",
+      "path": "/v1/zhihu/trends/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/zhihu/trends/list/"
+    },
+    {
+      "id": "zhihu.questions.get",
+      "path": "/v1/zhihu/questions/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/zhihu/questions/get/"
+    },
+    {
+      "id": "zhihu.questions.answers.list",
+      "path": "/v1/zhihu/questions/answers/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/zhihu/questions/answers/list/"
+    },
+    {
+      "id": "zhihu.answers.get",
+      "path": "/v1/zhihu/answers/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/zhihu/answers/get/"
+    },
+    {
+      "id": "zhihu.answers.comments.list",
+      "path": "/v1/zhihu/answers/comments/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/zhihu/answers/comments/list/"
+    },
+    {
+      "id": "zhihu.users.get",
+      "path": "/v1/zhihu/users/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/zhihu/users/get/"
+    },
+    {
+      "id": "zhihu.users.answers.list",
+      "path": "/v1/zhihu/users/answers/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/zhihu/users/answers/list/"
+    },
+    {
+      "id": "tiktok.videos.comments.replies.list",
+      "path": "/v1/tiktok/videos/comments/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/videos/comments/replies/list/"
+    },
+    {
+      "id": "douyin.videos.comments.replies.list",
+      "path": "/v1/douyin/videos/comments/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/videos/comments/replies/list/"
+    },
+    {
+      "id": "xiaohongshu.notes.comments.replies.list",
+      "path": "/v1/xiaohongshu/notes/comments/replies/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/"
+    },
+    {
+      "id": "kuaishou.videos.comments.replies.list",
+      "path": "/v1/kuaishou/videos/comments/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/"
+    },
+    {
+      "id": "zhihu.comments.replies.list",
+      "path": "/v1/zhihu/comments/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/zhihu/comments/replies/list/"
+    },
+    {
+      "id": "weibo.comments.replies.list",
+      "path": "/v1/weibo/comments/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/weibo/comments/replies/list/"
+    },
+    {
+      "id": "instagram.posts.comments.replies.list",
+      "path": "/v1/instagram/posts/comments/replies/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/instagram/posts/comments/replies/list/"
+    },
+    {
+      "id": "bilibili.videos.comments.replies.list",
+      "path": "/v1/bilibili/videos/comments/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/bilibili/videos/comments/replies/list/"
+    },
+    {
+      "id": "wechat_mp.articles.comments.replies.list",
+      "path": "/v1/wechat_mp/articles/comments/replies/list",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/"
+    },
+    {
+      "id": "youtube.videos.comments.replies.list",
+      "path": "/v1/youtube/videos/comments/replies/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/youtube/videos/comments/replies/list/"
+    },
+    {
+      "id": "tiktok.users.search",
+      "path": "/v1/tiktok/users/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/tiktok/users/search/"
+    },
+    {
+      "id": "douyin.users.search",
+      "path": "/v1/douyin/users/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/douyin/users/search/"
+    },
+    {
+      "id": "xiaohongshu.users.search",
+      "path": "/v1/xiaohongshu/users/search",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.02",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/users/search/"
+    },
+    {
+      "id": "kuaishou.users.search",
+      "path": "/v1/kuaishou/users/search",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.02",
+      "docs": "https://feedmcp.com/apis/kuaishou/users/search/"
+    },
+    {
+      "id": "zhihu.users.search",
+      "path": "/v1/zhihu/users/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/zhihu/users/search/"
+    },
+    {
+      "id": "weibo.users.search",
+      "path": "/v1/weibo/users/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/weibo/users/search/"
+    },
+    {
+      "id": "instagram.users.search",
+      "path": "/v1/instagram/users/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/instagram/users/search/"
+    },
+    {
+      "id": "youtube.channels.search",
+      "path": "/v1/youtube/channels/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/youtube/channels/search/"
+    },
+    {
+      "id": "bilibili.users.search",
+      "path": "/v1/bilibili/users/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/bilibili/users/search/"
+    },
+    {
+      "id": "douyin.xingtu.creators.lookup",
+      "path": "/v1/douyin/xingtu/creators/lookup",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/lookup/"
+    },
+    {
+      "id": "douyin.xingtu.creators.search",
+      "path": "/v1/douyin/xingtu/creators/search",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.004",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/search/"
+    },
+    {
+      "id": "douyin.xingtu.creators.get",
+      "path": "/v1/douyin/xingtu/creators/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/get/"
+    },
+    {
+      "id": "douyin.xingtu.creators.rates.get",
+      "path": "/v1/douyin/xingtu/creators/rates/get",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/"
+    },
+    {
+      "id": "douyin.xingtu.creators.followers.get",
+      "path": "/v1/douyin/xingtu/creators/followers/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/"
+    },
+    {
+      "id": "douyin.xingtu.creators.audience.get",
+      "path": "/v1/douyin/xingtu/creators/audience/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/audience/get/"
+    },
+    {
+      "id": "douyin.xingtu.creators.metrics",
+      "path": "/v1/douyin/xingtu/creators/metrics",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/metrics/"
+    },
+    {
+      "id": "douyin.xingtu.creators.costs.get",
+      "path": "/v1/douyin/xingtu/creators/costs/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/costs/get/"
+    },
+    {
+      "id": "douyin.xingtu.creators.content_mix.get",
+      "path": "/v1/douyin/xingtu/creators/content_mix/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/content_mix/get/"
+    },
+    {
+      "id": "douyin.xingtu.creators.videos.list",
+      "path": "/v1/douyin/xingtu/creators/videos/list",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/"
+    },
+    {
+      "id": "douyin.xingtu.creators.similar.list",
+      "path": "/v1/douyin/xingtu/creators/similar/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/creators/similar/list/"
+    },
+    {
+      "id": "douyin.xingtu.videos.report.get",
+      "path": "/v1/douyin/xingtu/videos/report/get",
+      "unit": "call",
+      "price": "0.004",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/xingtu/videos/report/get/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.search",
+      "path": "/v1/xiaohongshu/pgy/creators/search",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.04",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.get",
+      "path": "/v1/xiaohongshu/pgy/creators/get",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.metrics",
+      "path": "/v1/xiaohongshu/pgy/creators/metrics",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.performance",
+      "path": "/v1/xiaohongshu/pgy/creators/performance",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/performance/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.costs.history",
+      "path": "/v1/xiaohongshu/pgy/creators/costs/history",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/costs/history/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.followers.get",
+      "path": "/v1/xiaohongshu/pgy/creators/followers/get",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/get/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.followers.metrics",
+      "path": "/v1/xiaohongshu/pgy/creators/followers/metrics",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/metrics/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.followers.history",
+      "path": "/v1/xiaohongshu/pgy/creators/followers/history",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/history/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.notes.list",
+      "path": "/v1/xiaohongshu/pgy/creators/notes/list",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/notes/list/"
+    },
+    {
+      "id": "xiaohongshu.pgy.creators.similar.list",
+      "path": "/v1/xiaohongshu/pgy/creators/similar/list",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/creators/similar/list/"
+    },
+    {
+      "id": "xiaohongshu.pgy.notes.get",
+      "path": "/v1/xiaohongshu/pgy/notes/get",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/notes/get/"
+    },
+    {
+      "id": "xiaohongshu.pgy.notes.trending",
+      "path": "/v1/xiaohongshu/pgy/notes/trending",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.04",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/"
+    },
+    {
+      "id": "xiaohongshu.pgy.keywords.metrics",
+      "path": "/v1/xiaohongshu/pgy/keywords/metrics",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/"
+    },
+    {
+      "id": "xiaohongshu.pgy.keywords.history",
+      "path": "/v1/xiaohongshu/pgy/keywords/history",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/"
+    },
+    {
+      "id": "xiaohongshu.pgy.keywords.related",
+      "path": "/v1/xiaohongshu/pgy/keywords/related",
+      "unit": "call",
+      "price": "0.04",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/"
+    },
+    {
+      "id": "douyin.index.keywords.history",
+      "path": "/v1/douyin/index/keywords/history",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.006",
+      "docs": "https://feedmcp.com/apis/douyin/index/keywords/history/"
+    },
+    {
+      "id": "douyin.index.keywords.related",
+      "path": "/v1/douyin/index/keywords/related",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/douyin/index/keywords/related/"
+    },
+    {
+      "id": "douyin.index.keywords.audience.get",
+      "path": "/v1/douyin/index/keywords/audience/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/index/keywords/audience/get/"
+    },
+    {
+      "id": "douyin.index.trends.list",
+      "path": "/v1/douyin/index/trends/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/index/trends/list/"
+    },
+    {
+      "id": "douyin.index.videos.search",
+      "path": "/v1/douyin/index/videos/search",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.002",
+      "docs": "https://feedmcp.com/apis/douyin/index/videos/search/"
+    },
+    {
+      "id": "douyin.index.creators.metrics",
+      "path": "/v1/douyin/index/creators/metrics",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/index/creators/metrics/"
+    },
+    {
+      "id": "douyin.index.creators.audience.get",
+      "path": "/v1/douyin/index/creators/audience/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/index/creators/audience/get/"
+    },
+    {
+      "id": "douyin.index.creators.videos.list",
+      "path": "/v1/douyin/index/creators/videos/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/index/creators/videos/list/"
+    },
+    {
+      "id": "douyin.users.history",
+      "path": "/v1/douyin/users/history",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/users/history/"
+    },
+    {
+      "id": "wechat_mp.articles.search",
+      "path": "/v1/wechat_mp/articles/search",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.02",
+      "docs": "https://feedmcp.com/apis/wechat_mp/articles/search/"
+    },
+    {
+      "id": "wechat_channels.videos.search",
+      "path": "/v1/wechat_channels/videos/search",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.02",
+      "docs": "https://feedmcp.com/apis/wechat_channels/videos/search/"
+    },
+    {
+      "id": "wechat.accounts.search",
+      "path": "/v1/wechat/accounts/search",
+      "unit": "call",
+      "price": "0.02",
+      "charge_when_empty": "0.02",
+      "docs": "https://feedmcp.com/apis/wechat/accounts/search/"
+    },
+    {
+      "id": "wechat.index.history",
+      "path": "/v1/wechat/index/history",
+      "unit": "call",
+      "price": "0.10",
+      "charge_when_empty": "0.10",
+      "docs": "https://feedmcp.com/apis/wechat/index/history/"
+    },
+    {
+      "id": "wechat.keywords.related",
+      "path": "/v1/wechat/keywords/related",
+      "unit": "call",
+      "price": "0.10",
+      "charge_when_empty": "0.10",
+      "docs": "https://feedmcp.com/apis/wechat/keywords/related/"
+    },
+    {
+      "id": "wechat_mp.accounts.owner.get",
+      "path": "/v1/wechat_mp/accounts/owner/get",
+      "unit": "call",
+      "price": "0.10",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_mp/accounts/owner/get/"
+    },
+    {
+      "id": "wechat_channels.videos.comments.replies.list",
+      "path": "/v1/wechat_channels/videos/comments/replies/list",
+      "unit": "call",
+      "price": "0.015",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/"
+    },
+    {
+      "id": "wechat_channels.users.live_replays.list",
+      "path": "/v1/wechat_channels/users/live_replays/list",
+      "unit": "call",
+      "price": "0.05",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/wechat_channels/users/live_replays/list/"
+    },
+    {
+      "id": "x.users.followers.list",
+      "path": "/v1/x/users/followers/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/users/followers/list/"
+    },
+    {
+      "id": "x.users.following.list",
+      "path": "/v1/x/users/following/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/users/following/list/"
+    },
+    {
+      "id": "x.posts.retweeters.list",
+      "path": "/v1/x/posts/retweeters/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/posts/retweeters/list/"
+    },
+    {
+      "id": "x.communities.get",
+      "path": "/v1/x/communities/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/communities/get/"
+    },
+    {
+      "id": "x.communities.members.list",
+      "path": "/v1/x/communities/members/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/communities/members/list/"
+    },
+    {
+      "id": "x.communities.posts.list",
+      "path": "/v1/x/communities/posts/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/communities/posts/list/"
+    },
+    {
+      "id": "x.lists.posts.list",
+      "path": "/v1/x/lists/posts/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/lists/posts/list/"
+    },
+    {
+      "id": "x.lists.members.list",
+      "path": "/v1/x/lists/members/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/lists/members/list/"
+    },
+    {
+      "id": "x.lists.followers.list",
+      "path": "/v1/x/lists/followers/list",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/lists/followers/list/"
+    },
+    {
+      "id": "x.posts.quotes.list",
+      "path": "/v1/x/posts/quotes/list",
+      "unit": "item",
+      "price": "0.0003",
+      "min_per_call": "0.0003",
+      "max_per_call": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/posts/quotes/list/"
+    },
+    {
+      "id": "x.users.mentions.list",
+      "path": "/v1/x/users/mentions/list",
+      "unit": "item",
+      "price": "0.0003",
+      "min_per_call": "0.0003",
+      "max_per_call": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/users/mentions/list/"
+    },
+    {
+      "id": "x.posts.thread.list",
+      "path": "/v1/x/posts/thread/list",
+      "unit": "item",
+      "price": "0.0003",
+      "min_per_call": "0.0003",
+      "max_per_call": "0.015",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/posts/thread/list/"
+    },
+    {
+      "id": "x.posts.article.get",
+      "path": "/v1/x/posts/article/get",
+      "unit": "call",
+      "price": "0.002",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/posts/article/get/"
+    },
+    {
+      "id": "x.users.search",
+      "path": "/v1/x/users/search",
+      "unit": "item",
+      "price": "0.0004",
+      "min_per_call": "0.0004",
+      "max_per_call": "0.008",
+      "charge_when_empty": "0.0004",
+      "docs": "https://feedmcp.com/apis/x/users/search/"
+    },
+    {
+      "id": "youtube.videos.transcript.get",
+      "path": "/v1/youtube/videos/transcript/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/youtube/videos/transcript/get/"
+    },
+    {
+      "id": "tiktok.videos.transcript.get",
+      "path": "/v1/tiktok/videos/transcript/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/videos/transcript/get/"
+    },
+    {
+      "id": "instagram.posts.transcript.get",
+      "path": "/v1/instagram/posts/transcript/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/instagram/posts/transcript/get/"
+    },
+    {
+      "id": "x.posts.transcript.get",
+      "path": "/v1/x/posts/transcript/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/x/posts/transcript/get/"
+    },
+    {
+      "id": "linkedin.posts.transcript.get",
+      "path": "/v1/linkedin/posts/transcript/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/linkedin/posts/transcript/get/"
+    },
+    {
+      "id": "reddit.posts.transcript.get",
+      "path": "/v1/reddit/posts/transcript/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/reddit/posts/transcript/get/"
+    },
+    {
+      "id": "meta.ads.transcript.get",
+      "path": "/v1/meta/ads/transcript/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/meta/ads/transcript/get/"
+    }
+  ]
+}

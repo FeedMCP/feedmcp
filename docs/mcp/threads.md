@@ -1,0 +1,73 @@
+---
+title: "Threads MCP Server: 5 Endpoints for AI Agents | FeedMCP"
+description: "Threads remote MCP server for Claude Code, Cursor & Codex: 5 endpoints from $0.003/call, set up with one command."
+canonical: "https://feedmcp.com/mcp/threads/"
+---
+[MCP](../mcp.md) / [Threads](../apis/threads.md)
+
+
+# Threads MCP Server: Let Claude, Cursor & AI Agents Read Threads Data
+
+Connect the **Threads MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **5 Threads public data endpoints** in plain language. From **$0.003/call**, failed calls free, no Threads login or cookies needed.
+
+## 1. Add the MCP server to your AI
+
+### Claude Code
+
+```bash
+claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
+  --header "Authorization: Bearer $FEEDMCP_API_KEY"
+```
+
+### Cursor (`~/.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "feedmcp": {
+      "url": "https://api.feedmcp.com/mcp",
+      "headers": {
+        "Authorization": "Bearer fmk_live_YOUR_KEY"
+      }
+    }
+  }
+}
+```
+
+Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [12 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
+
+## 2. All 5 Threads endpoints available via MCP
+
+| Endpoint | ID | What it returns | Price |
+| --- | --- | --- | --- |
+| [Threads post search](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `threads.posts.search` | Search posts by keyword, with likes, replies, reposts and quotes | $0.003 |
+| [Threads post](https://feedmcp.com/apis/threads/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `threads.posts.get` | One post: text, image, author, likes, replies, reposts and quotes | $0.003 |
+| [Threads post replies](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `threads.posts.replies.list` | The first batch of replies under a post: text, time, author and likes | $0.003 |
+| [Threads profile](https://feedmcp.com/apis/threads/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `threads.users.get` | An account: name, username, bio, avatar, verification and followers | $0.003 |
+| [Threads user posts](https://feedmcp.com/apis/threads/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `threads.users.posts.list` | An account's latest posts (one batch, usually 15–30), with likes, replies, reposts and quotes | $0.004 |
+
+## 3. Example prompts to try
+
+- "Use FeedMCP `find` to list all Threads endpoints and their prices" (free)
+- "Call `threads.posts.search` and summarize the results in a Markdown table, capping max_price at $0.003"
+- "Check my remaining FeedMCP balance" (calls `account`, free)
+
+## Questions
+
+### How do I add the Threads MCP server to Claude Code or Cursor?
+
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.003/call with failed calls free.
+
+### Does the Threads MCP server require my own Threads login or cookies?
+
+No. FeedMCP is a hosted remote Streamable HTTP MCP server that reads public data only—no personal account login, QR scan or browser cookies required.
+
+### Which AI clients work with the Threads MCP server?
+
+Works with Claude Code, Claude Desktop, Cursor, Codex, Windsurf, Cherry Studio, WorkBuddy, DeepSeek, Dify, n8n, OpenClaw and Google Antigravity. See all [client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
+
+Related: [Threads HTTP API docs](https://feedmcp.com/apis/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) · [MCP overview](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) · [Full pricing](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) · [Answers](https://feedmcp.com/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp)
+
+---
+
+HTML version: https://feedmcp.com/mcp/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp

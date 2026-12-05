@@ -1,0 +1,232 @@
+---
+title: "PGY blogger profile API: $0.04 a call | FeedMCP"
+description: "A blogger on PGY: name, RED ID, location, tags, followers, likes and saves, sponsored notes, picture and video rates and agency. $0.04 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+canonical: "https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/"
+---
+[Data APIs](../../../../apis.md) / [Xiaohongshu (RedNote)](../../../xiaohongshu.md)
+
+
+# PGY blogger profile API
+
+A blogger on PGY: name, RED ID, location, tags, followers, likes and saves, sponsored notes, picture and video rates and agency.
+
+| Item | Value |
+| --- | --- |
+| Endpoint | `GET https://api.feedmcp.com/v1/xiaohongshu/pgy/creators/get` |
+| ID | `xiaohongshu.pgy.creators.get` |
+| Price | **$0.04** / call |
+| Returns | One Creator object |
+| Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
+
+## Parameters
+
+| Name | Type | Required | Description |
+| --- | --- | --- | --- |
+| `id` | string | yes | The blogger’s Xiaohongshu user ID (after /profile/ in the link), or the link itself |
+
+## Returned fields
+
+`data.item` is one Creator object, with the same fields on every platform:
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | string | The creator's ID on the marketing platform: the Xingtu ID on Douyin, the user ID on Xiaohongshu; every creator endpoint of that platform takes it |
+| `platform` | string | Platform: douyin or xiaohongshu |
+| `name` | string \| null | Name |
+| `avatar` | string \| null | Avatar |
+| `gender` | 'male' \| 'female' \| null | Gender |
+| `location` | string \| null | Location |
+| `account_id` | string \| null | The linked account ID (Douyin sec_user_id or Xiaohongshu user ID) for the account endpoints |
+| `handle` | string \| null | Douyin handle or RED ID |
+| `url` | string \| null | Creator page on Xingtu or PGY |
+| `mcn` | string \| null | Agency (PGY profiles only) |
+| `uid` | string \| null | Numeric Douyin uid (Xingtu only; the Ocean Engine creator endpoints take it) |
+| `tags` | string[] | Content tags |
+| `followers` | number \| null | Followers |
+| `prices` | {type, price}[] | Rates in CNY: 21–60s and 60s+ videos on Xingtu (search results only; use the rates endpoint for all), picture and video notes on PGY |
+| `metrics.expected_views` | number \| null | Expected views per video |
+| `metrics.views_median_30d` | number \| null | Median views, last 30 days |
+| `metrics.interaction_rate_30d` | number \| null | Interaction rate, last 30 days, 0–1 |
+| `metrics.completion_rate_30d` | number \| null | Completion rate, last 30 days, 0–1 |
+| `metrics.cpm_21_60s` | number \| null | Expected CPM for 21–60s videos (CNY) |
+| `metrics.star_index` | number \| null | Xingtu star index |
+| `metrics.read_median` | number \| null | PGY: median reads |
+| `metrics.engagement_median` | number \| null | PGY: median engagements |
+| `metrics.picture_read_cost` | number \| null | PGY: cost per read, picture notes (CNY) |
+
+## When you are charged
+
+$0.04 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+
+Each answer carries `meta.billing`: what this call cost and the balance left.
+
+## Request
+
+### cURL
+
+```bash
+curl "https://api.feedmcp.com/v1/xiaohongshu/pgy/creators/get?id=612722f1000000000101d7ec" \
+  -H "Authorization: Bearer $FEEDMCP_API_KEY"
+```
+
+### Python
+
+```python
+import os, requests
+
+r = requests.get(
+    "https://api.feedmcp.com/v1/xiaohongshu/pgy/creators/get",
+    params={"id": "612722f1000000000101d7ec"},
+    headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
+    timeout=30,
+)
+print(r.json())
+```
+
+### JavaScript
+
+```js
+const res = await fetch("https://api.feedmcp.com/v1/xiaohongshu/pgy/creators/get?id=612722f1000000000101d7ec", {
+  headers: { Authorization: `Bearer ${process.env.FEEDMCP_API_KEY}` },
+});
+console.log(await res.json());
+```
+
+### MCP
+
+From an AI with FeedMCP installed, the `call` tool:
+
+```json
+{
+  "endpoint": "xiaohongshu.pgy.creators.get",
+  "params": {
+    "id": "612722f1000000000101d7ec"
+  },
+  "max_price": "0.04"
+}
+```
+
+## Response
+
+The data below is made up; the shape is the real one.
+
+```json
+{
+  "code": "ok",
+  "request_id": "req_7Qm2kXb9TzLp",
+  "data": {
+    "item": {
+      "id": "612722f1000000000101d7ec",
+      "platform": "xiaohongshu",
+      "name": "山野博主",
+      "avatar": null,
+      "gender": null,
+      "location": "北京",
+      "account_id": "612722f1000000000101d7ec",
+      "handle": "aa1j11",
+      "url": "https://pgy.xiaohongshu.com/solar/pre-trade/blogger-detail/612722f1000000000101d7ec",
+      "tags": [
+        "户外爱好者"
+      ],
+      "followers": 14315,
+      "prices": [
+        {
+          "type": "图文笔记",
+          "price": 3500
+        },
+        {
+          "type": "视频笔记",
+          "price": 6000
+        }
+      ],
+      "metrics": {
+        "likes_and_saves": 136322,
+        "sponsored_notes": 51,
+        "read_median": null,
+        "engagement_median": null,
+        "picture_read_cost": null,
+        "video_read_cost": null,
+        "video_completion_rate": null,
+        "followers_growth_rate_30d": null,
+        "active_followers_rate": null
+      },
+      "mcn": "山野新媒体"
+    }
+  },
+  "page": null,
+  "warnings": [],
+  "meta": {
+    "endpoint": "xiaohongshu.pgy.creators.get",
+    "platform": "xiaohongshu",
+    "fetched_at": "2026-11-19T08:00:00.000Z",
+    "source": "FeedMCP",
+    "catalog_revision": "b955e95d90dcfc12",
+    "billing": {
+      "charged": true,
+      "amount": "0.04",
+      "currency": "USD",
+      "balance": "9.98"
+    }
+  }
+}
+```
+
+Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis): each says whether you were charged (`charged`) and whether to retry (`retry`).
+
+## Other Xiaohongshu (RedNote) endpoints
+
+- [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Xiaohongshu account search](https://feedmcp.com/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger overview](https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger note performance](https://feedmcp.com/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger daily figures](https://feedmcp.com/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger follower profile](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger follower quality](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger follower history](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY blogger notes](https://feedmcp.com/apis/xiaohongshu/pgy/creators/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY similar bloggers](https://feedmcp.com/apis/xiaohongshu/pgy/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY note figures](https://feedmcp.com/apis/xiaohongshu/pgy/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+- [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.04
+
+## Questions
+
+### How much does the PGY blogger profile endpoint cost?
+
+$0.04 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+
+### Do I need a platform account?
+
+No. Only public data is read.
+
+### Where do I find the ID or link?
+
+A note ID is the part after /explore/ in a note link; a share link (xhslink.com) works too.
+
+### How do I use it from an AI?
+
+Install the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) and ask; your AI calls `xiaohongshu.pgy.creators.get`.
+
+## Related answers & guides
+
+- [Guide：Xiaohongshu API Python Guide: Notes & Comments to CSV](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?](https://feedmcp.com/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
+---
+
+HTML version: https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis
+
+---
+
+> Live page: [https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/](https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

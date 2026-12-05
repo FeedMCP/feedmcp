@@ -149,7 +149,7 @@ Full live price book: [feedmcp.com/prices.json](https://feedmcp.com/prices.json)
 ## Agent & Protocol Discovery
 
 FeedMCP implements standard agent discovery endpoints:
-- `https://feedmcp.com/llms.txt` & `https://feedmcp.com/zh/?utm_source=githubllms.txt`
+- `https://feedmcp.com/llms.txt` & `https://feedmcp.com/zh/llms.txt`
 - `https://feedmcp.com/agents.md` & `https://feedmcp.com/auth.md`
 - `https://feedmcp.com/.well-known/api-catalog` (RFC 9727)
 - `https://feedmcp.com/.well-known/ard.json` & `https://feedmcp.com/.well-known/ai-catalog.json` (Agentic Resource Discovery)
@@ -158,6 +158,17 @@ FeedMCP implements standard agent discovery endpoints:
 - `Accept: text/markdown` content negotiation (with YAML frontmatter and `x-markdown-tokens`) supported on every public page
 - Browse by capability: [Comments API](https://feedmcp.com/roles/comments/?utm_source=github) · [Video Transcripts API](https://feedmcp.com/roles/transcripts/?utm_source=github) · [Trending & Index API](https://feedmcp.com/roles/trends/?utm_source=github) · [Ad Libraries API](https://feedmcp.com/roles/ads/?utm_source=github) · [Creator Rate Cards API](https://feedmcp.com/roles/creators/?utm_source=github)
 - Side-by-side comparison: [Best Social Media Data APIs & MCP Servers (2026)](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github) · [TikHub vs FeedMCP](https://feedmcp.com/compare/tikhub-vs-feedmcp/?utm_source=github)
+
+---
+
+## Full Documentation Mirror (`docs/`)
+
+All 700+ English and Chinese documentation pages (21 platform MCP guides, 193 endpoint references, 12 AI client setup guides, 56 troubleshooting answers, comparisons, and OpenAPI/prices specs) are mirrored directly in this repository:
+
+- **[English Documentation Index (`docs/README.md`)](./docs/README.md)** · **[中文完整文档索引 (`docs/zh/README.md`)](./docs/zh/README.md)**
+- Popular MCP guides: [Xiaohongshu (RedNote)](./docs/zh/mcp/xiaohongshu.md) · [Douyin & Xingtu](./docs/zh/mcp/douyin.md) · [WeChat Official Accounts](./docs/zh/mcp/wechat_mp.md) · [Weibo](./docs/zh/mcp/weibo.md) · [Bilibili](./docs/zh/mcp/bilibili.md) · [TikTok](./docs/mcp/tiktok.md) · [YouTube](./docs/mcp/youtube.md) · [Instagram](./docs/mcp/instagram.md) · [X (Twitter)](./docs/mcp/x.md) · [LinkedIn](./docs/mcp/linkedin.md)
+- Client integration guides: [DeepSeek](./docs/zh/integrations/deepseek.md) · [Claude Code](./docs/integrations/claude-code.md) · [Cursor](./docs/integrations/cursor.md) · [Codex](./docs/integrations/codex.md) · [WorkBuddy](./docs/zh/integrations/workbuddy.md) · [Cherry Studio](./docs/zh/integrations/cherry-studio.md) · [Dify & n8n](./docs/integrations/dify-n8n.md)
+- Machine specs: [`docs/agents.md`](./docs/agents.md) · [`docs/llms.txt`](./docs/llms.txt) · [`docs/zh/llms.txt`](./docs/zh/llms.txt) · [`docs/openapi.json`](./docs/openapi.json) · [`docs/prices.json`](./docs/prices.json)
 
 ---
 

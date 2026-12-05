@@ -1,0 +1,89 @@
+---
+title: "Production guardrails for AI agents: spend caps, X-Max-Price & idempotency | FeedMCP"
+description: "Three built-in guardrails in FeedMCP to prevent autonomous AI agents from overspending or double-billing on retries."
+canonical: "https://feedmcp.com/guides/ai-agent-cost-control/"
+---
+[Guides](../guides.md)
+
+
+# Production guardrails for AI agents: spend caps, X-Max-Price & idempotency
+
+When autonomous agents call paid APIs, two failure modes matter most: runaway pagination loops and duplicate charges on retry. FeedMCP enforces three hard guardrails at the API gateway.
+
+## Endpoints used
+
+| Endpoint | Path | Price |
+| --- | --- | --- |
+| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/trends/list` | $0.002 |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/videos/comments/list` | $0.002 |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.02 |
+
+## Steps
+
+### 1. Layer 1: Per-agent API keys with hard spend caps
+
+Issue one key per agent in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) with a dollar cap; hitting it returns `key_spend_cap_reached` cleanly.
+
+### 2. Layer 2: Per-call `X-Max-Price` / `max_price`
+
+Refuses accidental calls to higher-priced endpoints before touching any upstream provider (`price_above_max`, free).
+
+### 3. Layer 3: `Idempotency-Key` on retries
+
+Retrying a timed-out request with the same key guarantees a single charge within 24 hours (`Idempotent-Replayed: true`).
+
+## Complete code
+
+```python
+import os, time, uuid, requests
+
+def safe_call(path: str, params: dict, max_price: str = "0.02", retries: int = 2):
+    idem_key = str(uuid.uuid4())
+    for attempt in range(retries + 1):
+        r = requests.get(
+            f"https://api.feedmcp.com{path}",
+            params=params,
+            headers={
+                "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
+                "X-Max-Price": max_price,
+                "Idempotency-Key": idem_key,
+            },
+            timeout=30,
+        )
+        body = r.json()
+        if body.get("code") == "ok":
+            return body
+        # 严格遵循服务端 retry 建议：no / after_fix 立即停，不要盲目死循环
+        if body.get("retry") not in ("yes", "once", "same_key"):
+            raise RuntimeError(f"Stop: {body.get('code')} - {body.get('message')}")
+        time.sleep(body.get("retry_after_seconds") or (attempt + 1) * 2)
+    raise RuntimeError("Retries exhausted")
+```
+
+## Cost estimate
+
+Every error includes `charged: false` and an explicit `retry` enum so agents stay deterministic. See [Billing](https://feedmcp.com/docs/billing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [Errors](https://feedmcp.com/docs/errors/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+
+## Questions
+
+### How much does it cost to run this guide?
+
+Every error includes `charged: false` and an explicit `retry` enum so agents stay deterministic. See [Billing](https://feedmcp.com/docs/billing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [Errors](https://feedmcp.com/docs/errors/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+
+### Can I do this without writing code?
+
+Yes. Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) in Claude, Cursor or Cherry Studio and run the same workflow in plain language.
+
+## More guides
+
+- [Xiaohongshu API Python Guide: Notes & Comments to CSV](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Python guide: Douyin trending, video comments and Xingtu creator rates](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Python guide: fetch WeChat Official Account articles, stats and comments](https://feedmcp.com/guides/wechat-mp-articles-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+
+---
+
+HTML version: https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides

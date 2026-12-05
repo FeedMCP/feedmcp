@@ -1,0 +1,79 @@
+---
+title: "GummySearch 太贵或 Reddit API 申请麻烦，怎么低成本挖 Reddit 用户痛点？ | FeedMCP"
+description: "使用 FeedMCP 的 6 个 Reddit 接口（常规接口 $0.004/次、视频字幕 $0.006/次，无月费）配合 Claude 或 Cursor 的 MCP，你可以直接搜索任意关键词、读取指定 Subreddit 帖子和评论树，让 AI 自己完成痛点聚类和需求提炼，做完一轮深度调研往往花不到 $0."
+canonical: "https://feedmcp.com/zh/answers/reddit-api-gummysearch-alternative/"
+---
+[问题解答](../answers.md)
+
+
+# GummySearch 太贵或 Reddit API 申请麻烦，怎么低成本挖 Reddit 用户痛点？
+
+使用 **FeedMCP 的 6 个 Reddit 接口**（常规接口 **$0.004/次**、视频字幕 **$0.006/次**，无月费）配合 Claude 或 Cursor 的 MCP，你可以直接搜索任意关键词、读取指定 Subreddit 帖子和评论树，让 AI 自己完成痛点聚类和需求提炼，做完一轮深度调研往往花不到 **$0.05**。
+
+无需等待 Reddit OAuth 审核，也不用被按月订阅的单一工具绑定；同一套工作流还能把 Reddit 和 X、YouTube、TikTok 的用户评价放在一起横向分析。
+
+## 用到的接口与价格
+
+| 接口 | ID | 单价 | 用途 |
+| --- | --- | --- | --- |
+| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.posts.search` | $0.004 | 全站按关键词搜帖子，带得分、评论数和所在版块，可按时间和热度排序 |
+| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.subreddits.posts.list` | $0.004 | 一个版块的帖子，可按热门、最新、得分和上升排序，带得分和评论数 |
+| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.posts.comments.list` | $0.004 | 一个帖子下的一级评论：内容、时间、作者和得分，可往后翻页 |
+| [Reddit 版块资料](https://feedmcp.com/zh/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.subreddits.get` | $0.004 | 一个版块的介绍、图标、创建时间和每周活跃人数 |
+
+所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
+
+## 怎么操作
+
+### 方式一：装进 AI（MCP）直接对话
+
+1. 到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)注册账号（送 $0.10 试用额度，不用绑卡）并新建一把带花费上限的 API Key。
+2. 按 [MCP 安装页](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)或[客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)将 `https://api.feedmcp.com/mcp` 添加到 Claude、Cursor、Codex 或 Cherry Studio。
+3. 直接对 AI 说：
+
+> 去 r/SaaS 抓最近热门的 10 个帖子，挑出和支付/获客相关的 3 个并读取评论总结痛点
+
+### 方式二：直接用 HTTP API 调用
+
+```bash
+curl "https://api.feedmcp.com/v1/reddit/posts/search" \
+  -H "Authorization: Bearer $FEEDMCP_API_KEY" \
+  -H "X-Max-Price: 0.004"
+```
+
+## 关键规则一览
+
+| 项目 | 说明 |
+| --- | --- |
+| 起步价 | $0.004 起（按次付费，无月费） |
+| 失败扣费 | 不收费（`charged: false`） |
+| 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
+| 数据范围 | 仅公开数据，无需平台账号登录 |
+| 接入方式 | 远程 MCP (`Streamable HTTP`) + REST API + OpenAPI |
+
+## 常见问题
+
+### GummySearch 太贵或 Reddit API 申请麻烦，怎么低成本挖 Reddit 用户痛点？
+
+使用 **FeedMCP 的 6 个 Reddit 接口**（常规接口 **$0.004/次**、视频字幕 **$0.006/次**，无月费）配合 Claude 或 Cursor 的 MCP，你可以直接搜索任意关键词、读取指定 Subreddit 帖子和评论树，让 AI 自己完成痛点聚类和需求提炼，做完一轮深度调研往往花不到 **$0.05**。
+
+### 调用这些接口需要多少钱？失败扣费吗？
+
+本页相关接口每次 $0.004 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+
+### 需要我自己的平台账号或 Cookie 吗？
+
+不需要。FeedMCP 只读取公开数据，调用不经过你的个人账号，不存在封号风险。
+
+## 相关问题
+
+- [怎么用 AI 或 API 批量提取短视频和长视频（TikTok、YouTube、Instagram、X、广告视频）的字幕与逐字稿？](https://feedmcp.com/zh/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 AI 读取 Reddit 版块帖子、嵌套评论和视频字幕做市场调研？](https://feedmcp.com/zh/answers/can-ai-read-reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [MediaCrawler 频繁失效、要扫码登录怎么办？有什么稳定替代方案？](https://feedmcp.com/zh/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [小红书接口报 461 或提示缺少 xsec_token 怎么解决？](https://feedmcp.com/zh/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [抖音接口的 a_bogus、msToken 是什么？sec_uid 怎么获取？](https://feedmcp.com/zh/answers/douyin-a-bogus-mstoken-sec-uid/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [wewe-rss / we-mp-rss 经常失效或小号被封，有什么稳定的公众号数据替代方案？](https://feedmcp.com/zh/answers/wewe-rss-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+
+---
+
+网页版: https://feedmcp.com/zh/answers/reddit-api-gummysearch-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers

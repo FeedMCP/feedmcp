@@ -1,0 +1,91 @@
+---
+title: "Kuaishou API: 8 endpoints, pay per call | FeedMCP"
+description: "Kuaishou data API: posts, comments, accounts, search and trending, from $0.002 a call."
+canonical: "https://feedmcp.com/apis/kuaishou/"
+---
+[Data APIs](../apis.md) / Kuaishou
+
+
+# Kuaishou data API
+
+8 Kuaishou endpoints: posts, comments, accounts, search and trending, from $0.002 a call. Failures are free. No Kuaishou account needed.
+
+## The 8 endpoints
+
+### Posts (3)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Kuaishou video search](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Kuaishou videos by keyword, with plays, likes and comments | $0.02 |
+| [Kuaishou video](https://feedmcp.com/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, cover, duration, author, plays, likes, comments, shares and saves | $0.002 |
+| [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, with plays, page by page | $0.02 |
+
+### Comments (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Kuaishou video comments](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and replies, page by page | $0.002 |
+| [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Kuaishou comment: text, time, author and likes, page by page | $0.002 |
+
+### Accounts (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, Kuaishou ID, bio, avatar, verification, followers, following, videos and likes | $0.02 |
+| [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Kuaishou accounts by keyword: numeric user ID, name, avatar, bio, verification, followers and videos, 20 a page | $0.02 |
+
+### Trending (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Kuaishou trending](https://feedmcp.com/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Kuaishou trending terms and their heat right now | $0.002 |
+
+## A typical use and its bill
+
+One page of comments under a Kuaishou post (the platform decides how many, usually 10–40): $0.002 a page, billed per page.
+
+## Use it in your AI
+
+With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) installed (see the [Kuaishou MCP server guide](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)), you can say:
+
+- "What are people complaining about under this Kuaishou post? Top 20 by likes."
+- "How did this Kuaishou account's last 10 posts do?"
+- "What is trending on Kuaishou right now?"
+
+## Questions
+
+### How much does the Kuaishou API cost?
+
+From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+
+### Do I need a Kuaishou account?
+
+No. Only public data is read; no platform account, cookie or authorisation is needed.
+
+### Where do I find the IDs?
+
+A video ID is the 3x… code after photoId= in a share link; an account is the numeric user ID (author.id in a video).
+
+### How fresh is the data?
+
+Each call reads the platform at that moment; `meta.fetched_at` says when.
+
+### How do I let Claude or Cursor read Kuaishou?
+
+Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) in your AI and just ask; it picks the endpoint and calls it.
+
+### Can this get my account banned?
+
+No. Calls do not go through your account.
+
+## Related answers & guides
+
+- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
+---
+
+HTML version: https://feedmcp.com/apis/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis
+
+---
+
+> Live page: [https://feedmcp.com/apis/kuaishou/](https://feedmcp.com/apis/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

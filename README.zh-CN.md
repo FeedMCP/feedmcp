@@ -97,7 +97,7 @@ console.log(res.data.items, res.meta.billing);
 ## AI 协议发现与选型对比
 
 FeedMCP 原生支持完整的 AI Agent 自动发现协议与纯文本协商：
-- `https://feedmcp.com/zh/?utm_source=githubllms.txt` 与 `https://feedmcp.com/llms.txt`
+- `https://feedmcp.com/zh/llms.txt` 与 `https://feedmcp.com/llms.txt`
 - `https://feedmcp.com/agents.md` 与 `https://feedmcp.com/auth.md`
 - `https://feedmcp.com/.well-known/api-catalog`（RFC 9727）
 - `https://feedmcp.com/.well-known/ard.json` 与 `https://feedmcp.com/.well-known/ai-catalog.json`（ARD 智能体资源目录）
@@ -106,6 +106,18 @@ FeedMCP 原生支持完整的 AI Agent 自动发现协议与纯文本协商：
 - 全站所有页面支持 `.md` 后缀与 `Accept: text/markdown` 原生内容协商（附带 YAML Frontmatter 与 `x-markdown-tokens`）
 - 按数据类型浏览：[跨平台评论提取 API](https://feedmcp.com/zh/roles/comments/?utm_source=github) · [视频字幕/逐字稿提取 API](https://feedmcp.com/zh/roles/transcripts/?utm_source=github) · [全网实时热搜榜 API](https://feedmcp.com/zh/roles/trends/?utm_source=github) · [四大广告库 API](https://feedmcp.com/zh/roles/ads/?utm_source=github) · [星图与蒲公英达人报价 API](https://feedmcp.com/zh/roles/creators/?utm_source=github)
 - 选型对比：[2026 社媒数据 API 与 MCP 哪家好（FeedMCP vs DataXAPI vs Qovia vs AIsa vs TikHub）](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github) · [TikHub 与 FeedMCP 对比](https://feedmcp.com/zh/compare/tikhub-vs-feedmcp/?utm_source=github)
+
+---
+
+## 仓库内完整中文文档镜像（`docs/zh/`）
+
+本仓库已同步镜像官网全部 700+ 篇中英文文档（21 个平台 MCP 指南、193 个接口参数与定价文档、12 个 AI 客户端接入指南、56 篇常见报错与实操问答、竞品对比及 OpenAPI / 实时价格表）：
+
+- **[中文完整文档总索引（`docs/zh/README.md`）](./docs/zh/README.md)** · **[English Docs Index（`docs/README.md`）](./docs/README.md)**
+- 热门中文平台 MCP 文档：[小红书 + 蒲公英 MCP](./docs/zh/mcp/xiaohongshu.md) · [抖音 + 星图 + 巨量算数 MCP](./docs/zh/mcp/douyin.md) · [微信公众号 MCP](./docs/zh/mcp/wechat_mp.md) · [微信视频号 MCP](./docs/zh/mcp/wechat_channels.md) · [微博 MCP](./docs/zh/mcp/weibo.md) · [知乎 MCP](./docs/zh/mcp/zhihu.md) · [B 站 MCP](./docs/zh/mcp/bilibili.md) · [TikTok MCP](./docs/zh/mcp/tiktok.md)
+- AI 客户端接入指南：[DeepSeek](./docs/zh/integrations/deepseek.md) · [WorkBuddy](./docs/zh/integrations/workbuddy.md) · [Claude Code](./docs/zh/integrations/claude-code.md) · [Cursor](./docs/zh/integrations/cursor.md) · [Codex](./docs/zh/integrations/codex.md) · [Cherry Studio](./docs/zh/integrations/cherry-studio.md) · [豆包 / 扣子](./docs/zh/integrations/doubao.md) · [Dify & n8n](./docs/zh/integrations/dify-n8n.md)
+- 热门实操问答：[公众号导出历史文章与阅读数](./docs/zh/answers/export-wechat-mp-article-history.md) · [微信公众号 200013 限频替代方案](./docs/zh/answers/wechat-error-200013-rate-limit.md) · [小红书 461 / xsec_token 报错替代](./docs/zh/answers/xiaohongshu-error-461-xsec-token.md) · [2026 社媒数据 MCP 选型对比](./docs/zh/compare/best-social-media-data-apis.md)
+- 机器可读规范：[`docs/agents.md`](./docs/agents.md) · [`docs/zh/llms.txt`](./docs/zh/llms.txt) · [`docs/openapi.json`](./docs/openapi.json) · [`docs/prices.json`](./docs/prices.json)
 
 ---
 

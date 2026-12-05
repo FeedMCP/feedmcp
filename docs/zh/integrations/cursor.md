@@ -1,0 +1,90 @@
+---
+title: "怎么把社媒数据接进 Cursor（FeedMCP 接入指南） | FeedMCP"
+description: "在 Cursor 中配置 FeedMCP 的远程 MCP，不仅能让 Agent 在写代码时查实时社媒数据结构、跑选品和竞品分析，还能直接帮你生成基于 FeedMCP API 的自动化脚本。"
+canonical: "https://feedmcp.com/zh/integrations/cursor/"
+---
+[客户端接入](../integrations.md) / Cursor
+
+
+# 怎么把社媒数据接进 Cursor（FeedMCP 接入指南）
+
+在 Cursor 中配置 FeedMCP 的远程 MCP，不仅能让 Agent 在写代码时查实时社媒数据结构、跑选品和竞品分析，还能直接帮你生成基于 FeedMCP API 的自动化脚本。
+
+| 项目 | 说明 |
+| --- | --- |
+| 支持方式 | 原生远程 MCP（`~/.cursor/mcp.json`） |
+| MCP URL | `https://api.feedmcp.com/mcp` |
+| OpenAPI | https://feedmcp.com/openapi.json |
+| 覆盖范围 | 21 个平台 · 193 个接口 |
+| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10 |
+
+## 接入步骤
+
+### 1. 拿一把带花费上限的 API Key
+
+前往 [控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations) 用邮箱注册（送 $0.10 试用额度，不用绑卡），新建一把专门给 Cursor 使用的 API Key（`fmk_live_…`）并设置花费上限。
+
+### 2. 在 Cursor 中填入 FeedMCP 配置
+
+在全局 `~/.cursor/mcp.json` 或项目根目录 `.cursor/mcp.json` 中加入：
+
+```json
+{
+  "mcpServers": {
+    "feedmcp": {
+      "url": "https://api.feedmcp.com/mcp",
+      "headers": {
+        "Authorization": "Bearer fmk_live_你的Key"
+      }
+    }
+  }
+}
+```
+
+### 3. 验证连通性
+
+打开 Cursor Settings → MCP，确认 `feedmcp` 亮绿灯并列出 4 个工具；若放进项目目录 `.cursor/mcp.json`，记得把它加到 `.gitignore` 以防泄露 Key。
+
+## 第一次对话可以这样问
+
+| 可以直接复制的问题 | 预计花费 |
+| --- | --- |
+| 用 FeedMCP 的 describe 查看 douyin.videos.comments.list 的参数和返回字段，然后帮我写一个 Python CSV 导出脚本 | describe 免费 |
+| 查一下 Reddit 上 r/SaaS 最近热门的 10 篇帖子，帮我梳理用户痛点 | 1 次调用，$0.004 |
+| 帮我查一下 Meta 广告库里「AI video editor」在投广告的文案风格 | 1 次调用，$0.004 |
+
+## 注意事项
+
+让 Cursor 批量写采集脚本前，可以先让它用 `describe` 免费查字段定义，再单次 `call` 实测一条真实返回，开发效率极高。
+
+## 常见问题
+
+### Cursor 接 FeedMCP 要多少钱？
+
+按次付费、没有月费，每次 $0.0003 起（大多数平台 $0.002/次，小红书和微信 $0.02/次），失败调用不收费。注册送 $0.10 试用额度。
+
+### 怎么防止 Cursor 自动调用把余额花超？
+
+在控制台给这把 Key 设总花费上限，花到上限后自动停止；同时在请求或 MCP 调用中传 `X-Max-Price` / `max_price` 限制单次上限。
+
+### 在 Cursor 里能读哪些平台的数据？
+
+全部 21 个平台、193 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+
+## 其他 AI 客户端接入
+
+- [Claude Code](https://feedmcp.com/zh/integrations/claude-code/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（Streamable HTTP）
+- [Claude（Desktop / Web）](https://feedmcp.com/zh/integrations/claude/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：远程 MCP 服务器（Streamable HTTP）
+- [OpenAI Codex CLI](https://feedmcp.com/zh/integrations/codex/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`~/.codex/config.toml`）
+- [Windsurf](https://feedmcp.com/zh/integrations/windsurf/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`mcp_config.json`）
+- [Cherry Studio](https://feedmcp.com/zh/integrations/cherry-studio/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：可视化远程 MCP（可流式传输的 HTTP）
+- [ChatGPT（连接器 / Custom GPT Actions）](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：远程 MCP 连接器（OAuth 登录），或 OpenAPI Actions 导入（`/openapi.json`）
+- [DeepSeek](https://feedmcp.com/zh/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：MCP 客户端（Cherry Studio / Cline）或 Function Calling
+- [WorkBuddy](https://feedmcp.com/zh/integrations/workbuddy/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：远程 MCP（Streamable HTTP）或 `agents.md` 自动配置
+- [豆包 / 扣子（Coze）](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：扣子（Coze）插件 / OpenAPI 导入 + MCP
+- [通义千问（Qwen / 百炼 / 千问办公）](https://feedmcp.com/zh/integrations/qwen/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：远程 MCP（Streamable HTTP）或百炼自定义 HTTP 工具
+- [Dify 与 n8n 自动化工作流](https://feedmcp.com/zh/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：OpenAPI 导入 / HTTP Request 节点 / MCP 节点
+
+---
+
+网页版: https://feedmcp.com/zh/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations

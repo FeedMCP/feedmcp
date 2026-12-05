@@ -1,0 +1,39 @@
+---
+title: "AI 客户端接入指南：Claude、Cursor、ChatGPT、DeepSeek、WorkBuddy、豆包 | FeedMCP"
+description: "把 FeedMCP 社媒数据接进 12 个主流 AI 客户端和工作流平台（Claude Code、Cursor、Cherry Studio、ChatGPT、DeepSeek、WorkBuddy、豆包、千问、Dify、n8n）。"
+canonical: "https://feedmcp.com/zh/integrations/"
+---
+# 接入你的 AI 客户端和工作流
+
+把 FeedMCP 的远程 MCP（`https://api.feedmcp.com/mcp`）或 OpenAPI（`https://feedmcp.com/openapi.json`）接入你正在用的 AI 客户端，就能用自然语言读取 21 个社媒平台的 193 个公开数据接口。
+
+| 客户端 / 工具 | 接入方式 | 接入指南 |
+| --- | --- | --- |
+| Claude Code | 原生远程 MCP（Streamable HTTP） | [查看步骤 →](https://feedmcp.com/zh/integrations/claude-code/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| Claude（Desktop / Web） | 远程 MCP 服务器（Streamable HTTP） | [查看步骤 →](https://feedmcp.com/zh/integrations/claude/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| Cursor | 原生远程 MCP（`~/.cursor/mcp.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| OpenAI Codex CLI | 原生远程 MCP（`~/.codex/config.toml`） | [查看步骤 →](https://feedmcp.com/zh/integrations/codex/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| Windsurf | 原生远程 MCP（`mcp_config.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/windsurf/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| Cherry Studio | 可视化远程 MCP（可流式传输的 HTTP） | [查看步骤 →](https://feedmcp.com/zh/integrations/cherry-studio/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| ChatGPT（连接器 / Custom GPT Actions） | 远程 MCP 连接器（OAuth 登录），或 OpenAPI Actions 导入（`/openapi.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| DeepSeek | MCP 客户端（Cherry Studio / Cline）或 Function Calling | [查看步骤 →](https://feedmcp.com/zh/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| WorkBuddy | 远程 MCP（Streamable HTTP）或 `agents.md` 自动配置 | [查看步骤 →](https://feedmcp.com/zh/integrations/workbuddy/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| 豆包 / 扣子（Coze） | 扣子（Coze）插件 / OpenAPI 导入 + MCP | [查看步骤 →](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| 通义千问（Qwen / 百炼 / 千问办公） | 远程 MCP（Streamable HTTP）或百炼自定义 HTTP 工具 | [查看步骤 →](https://feedmcp.com/zh/integrations/qwen/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| Dify 与 n8n 自动化工作流 | OpenAPI 导入 / HTTP Request 节点 / MCP 节点 | [查看步骤 →](https://feedmcp.com/zh/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+
+## 让 AI 自动帮你配好
+
+如果你的 AI 编程助手可以联网读网页，直接把下面这句话贴给它：
+
+> 读一下 https://feedmcp.com/agents.md，帮我在这个环境里接好 FeedMCP。
+
+相关页面：[MCP 总览](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [定价](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [问题解答](https://feedmcp.com/zh/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [技术指南](https://feedmcp.com/zh/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+---
+
+网页版: https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site
+
+---
+
+> 在线文档：[https://feedmcp.com/zh/integrations/](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [免费获取 API Key（送 $0.10，免绑卡）](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)

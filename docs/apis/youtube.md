@@ -1,0 +1,97 @@
+---
+title: "YouTube API: 8 endpoints, pay per call | FeedMCP"
+description: "YouTube data API: posts, comments, accounts and search, from $0.002 a call."
+canonical: "https://feedmcp.com/apis/youtube/"
+---
+[Data APIs](../apis.md) / YouTube
+
+
+# YouTube data API
+
+8 YouTube endpoints: posts, comments, accounts and search, from $0.002 a call. Failures are free. No YouTube account needed.
+
+## The 8 endpoints
+
+### Posts (3)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search videos by keyword, within an upload window, language and country | $0.002 |
+| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: title, description, keywords, duration, channel, views, likes, comments and publish time | $0.002 |
+| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A channel's videos, newest first, with view counts, page by page | $0.002 |
+
+### Comments (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and replies, top or newest first | $0.002 |
+| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one YouTube comment: text, time, author and likes, page by page | $0.002 |
+
+### Accounts (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A channel: name, description, avatar, country, verification, subscribers, videos and total views | $0.002 |
+| [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find YouTube channels by keyword: UC… channel ID, name, @handle, description, avatar and subscribers, 20 a page | $0.002 |
+
+### Transcripts (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The full transcript of a YouTube video with timed segments, in a language of your choice; uses YouTube captions, any length | $0.006 |
+
+## A typical use and its bill
+
+One page of comments under a YouTube post (the platform decides how many, usually 10–40): $0.002 a page, billed per page.
+
+## Use it in your AI
+
+With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) installed (see the [YouTube MCP server guide](https://feedmcp.com/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)), you can say:
+
+- "What are people complaining about under this YouTube post? Top 20 by likes."
+- "How did this YouTube account's last 10 posts do?"
+- "Search YouTube for camping gear and give me the 10 posts with the most engagement."
+
+## Questions
+
+### How much does the YouTube API cost?
+
+From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+
+### Do I need a YouTube account?
+
+No. Only public data is read; no platform account, cookie or authorisation is needed.
+
+### Where do I find the IDs?
+
+A video ID is the 11 characters after v= in a link; a channel is the channel ID starting with UC (author.id in video and search results); @handles are not supported yet.
+
+### How fresh is the data?
+
+Each call reads the platform at that moment; `meta.fetched_at` says when.
+
+### How do I let Claude or Cursor read YouTube?
+
+Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) in your AI and just ask; it picks the endpoint and calls it.
+
+### Can this get my account banned?
+
+No. Calls do not go through your account.
+
+## Related answers & guides
+
+- [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How can AI fetch YouTube video transcripts, comments and channel videos?](https://feedmcp.com/answers/can-ai-read-youtube-transcripts/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How do I batch export transcripts and comments for a YouTube channel?](https://feedmcp.com/answers/export-youtube-comments-and-transcripts/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](https://feedmcp.com/answers/youtube-transcript-api-ip-blocked/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?](https://feedmcp.com/answers/social-media-sentiment-analysis-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
+---
+
+HTML version: https://feedmcp.com/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis
+
+---
+
+> Live page: [https://feedmcp.com/apis/youtube/](https://feedmcp.com/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

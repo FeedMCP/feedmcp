@@ -1,0 +1,121 @@
+---
+title: "TikTok API: 15 endpoints, pay per call | FeedMCP"
+description: "TikTok data API: posts, comments, accounts, ads, shop products, search and trending, from $0.002 a call."
+canonical: "https://feedmcp.com/apis/tiktok/"
+---
+[Data APIs](../apis.md) / TikTok
+
+
+# TikTok data API
+
+15 TikTok endpoints: posts, comments, accounts, ads, shop products, search and trending, from $0.002 a call. Failures are free. No TikTok account needed.
+
+## The 15 endpoints
+
+### Posts (3)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search videos by keyword, by relevance or most liked, within a time range and region | $0.002 |
+| [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, hashtags, cover, duration, author, and its views, likes, comments, shares and saves | $0.002 |
+| [TikTok account videos](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, page by page | $0.002 |
+
+### Comments (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and reply count, page by page | $0.002 |
+| [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one TikTok comment: text, time, author and likes, page by page | $0.002 |
+
+### Accounts (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [TikTok profile](https://feedmcp.com/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, verification, followers, following, videos and likes received | $0.002 |
+| [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find TikTok accounts by keyword: username, name, bio, avatar, verification, followers, following, videos and likes, 20 a page | $0.002 |
+
+### Ads (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search TikTok's public Ads Library (ads shown in Europe) by keyword or advertiser: advertiser, copy, video, first and last shown, reach range, 12 a page | $0.004 |
+| [TikTok ad](https://feedmcp.com/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the TikTok Ads Library: advertiser, video, cover, countries, first and last shown and reach range | $0.004 |
+
+### Transcripts (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What is said in a TikTok video: full text and timed segments; TikTok captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
+
+### Shop (4)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page | $0.004 |
+| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales | $0.004 |
+| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page | $0.004 |
+| [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page | $0.004 |
+
+### Trending (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [TikTok trending searches](https://feedmcp.com/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Today's trending search terms on TikTok | $0.002 |
+
+## A typical use and its bill
+
+The first 100 comments under one TikTok post: 20 a page, 5 pages, 5 × $0.002 = **$0.01**.
+
+## Use it in your AI
+
+With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) installed (see the [TikTok MCP server guide](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)), you can say:
+
+- "What are people complaining about under this TikTok post? Top 20 by likes."
+- "How did this TikTok account's last 10 posts do?"
+- "What is trending on TikTok right now?"
+
+## Questions
+
+### How much does the TikTok API cost?
+
+From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+
+### Do I need a TikTok account?
+
+No. Only public data is read; no platform account, cookie or authorisation is needed.
+
+### Where do I find the IDs?
+
+A video ID is the number after /video/ in a video link; an account is the username after @ (without the @); a TikTok Shop product is the number after /pdp/, a shop is shop.id in a product.
+
+### How fresh is the data?
+
+Each call reads the platform at that moment; `meta.fetched_at` says when.
+
+### How do I let Claude or Cursor read TikTok?
+
+Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) in your AI and just ask; it picks the endpoint and calls it.
+
+### Can this get my account banned?
+
+No. Calls do not go through your account.
+
+## Related answers & guides
+
+- [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?](https://feedmcp.com/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How can Claude or Cursor read TikTok videos, transcripts, comments, ads and TikTok Shop?](https://feedmcp.com/answers/can-claude-read-tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How do I export TikTok video comments to CSV for product research?](https://feedmcp.com/answers/export-tiktok-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
+---
+
+HTML version: https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis
+
+---
+
+> Live page: [https://feedmcp.com/apis/tiktok/](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

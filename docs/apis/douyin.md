@@ -1,0 +1,129 @@
+---
+title: "Douyin API: 29 endpoints, pay per call | FeedMCP"
+description: "Douyin data API: posts, comments, accounts, search and trending, from $0.002 a call."
+canonical: "https://feedmcp.com/apis/douyin/"
+---
+[Data APIs](../apis.md) / Douyin
+
+
+# Douyin data API
+
+29 Douyin endpoints: posts, comments, accounts, search and trending, from $0.002 a call. Failures are free. No Douyin account needed.
+
+## The 29 endpoints
+
+### Posts (3)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Douyin video](https://feedmcp.com/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, hashtags, cover, length, author, and its plays, likes, comments, shares and saves | $0.002 |
+| [Douyin account videos](https://feedmcp.com/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, page by page | $0.002 |
+| [Douyin video search](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search videos by keyword, ordered by relevance, most liked or newest, within a time range | $0.02 |
+
+### Comments (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and reply count, page by page | $0.002 |
+| [Douyin comment replies](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Douyin comment: text, time, author and likes, page by page | $0.002 |
+
+### Accounts (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Douyin account](https://feedmcp.com/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, handle, bio, avatar, verification, followers, following, videos and likes received | $0.002 |
+| [Douyin account search](https://feedmcp.com/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Douyin accounts by keyword: sec_user_id, name, avatar, followers, likes and videos, 30 a page | $0.002 |
+
+### Creator marketing (Xingtu) (12)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Douyin account to Xingtu ID](https://feedmcp.com/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Look up a Douyin account's Xingtu creator ID by its sec_user_id or profile link; every Xingtu endpoint takes that ID | $0.002 |
+| [Xingtu creator search](https://feedmcp.com/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Xingtu creators by name or content: followers, rates, expected views, interaction and completion rates, CPM and star index, 20 a page, with follower filters | $0.004 |
+| [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account | $0.004 |
+| [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What a creator charges on Xingtu for each kind of work (integrated, custom, short drama, co-creation), with list price and settlement, in CNY | $0.04 |
+| [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Who follows a creator: gender, age, province, city, city tier, device, interests and Douyin's eight consumer groups, with counts and shares | $0.004 |
+| [Xingtu creator viewer profile](https://feedmcp.com/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Who watches a creator's videos: gender, age, region, city tier, device, interests and consumer groups | $0.004 |
+| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE | $0.004 |
+| [Xingtu creator cost estimate](https://feedmcp.com/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Xingtu's estimated views, CPM and CPE for a creator (21-60s and 60s+ videos, CNY) | $0.006 |
+| [Xingtu creator content mix](https://feedmcp.com/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What a creator's recent videos are about: count and share per content type | $0.004 |
+| [Xingtu creator videos](https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator's videos with the views, likes, comments, completion and interaction rates Xingtu shows, 20 a page | $0.004 |
+| [Xingtu similar creators](https://feedmcp.com/apis/douyin/xingtu/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Creators Xingtu recommends as similar in content: followers, expected views, star index and CPM | $0.002 |
+| [Xingtu video report](https://feedmcp.com/apis/douyin/xingtu/videos/report/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Xingtu's figures for one Douyin video: views, likes, comments, shares, saves, completion and interaction rates and length | $0.004 |
+
+### Ocean Engine index (9)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province | $0.006 |
+| [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The words most related to a keyword on Douyin for a week: rank, search index and change in relevance | $0.002 |
+| [Douyin keyword audience](https://feedmcp.com/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Who searches and watches a keyword on Douyin: age, gender, province, city, city tier and interests, with share and TGI | $0.002 |
+| [Douyin live topics](https://feedmcp.com/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Ocean Engine’s live topic board or fastest-rising board, about 30 entries: topic, heat index and category | $0.002 |
+| [Douyin high-index videos](https://feedmcp.com/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | High-index Douyin videos Ocean Engine puts forward for a keyword: caption, author, likes, index and length, optionally only low-follower hits or high completion, follow or like rates | $0.002 |
+| [Douyin creator core figures](https://feedmcp.com/apis/douyin/index/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator’s average daily likes, new followers, shares and comments over 7 and 30 days, with the change on the previous period | $0.002 |
+| [Douyin creator audience (Ocean Engine)](https://feedmcp.com/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator’s followers by gender, age, province, city, city tier, device brand, device price and interest, with share and TGI | $0.002 |
+| [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator’s top videos over up to 30 days, by likes, comments, shares, new followers, index or newest, 12 per ranking | $0.002 |
+| [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Douyin account’s new likes, videos, comments or shares for each recent day | $0.002 |
+
+### Trending (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The Douyin trending list right now: rank, heat and label | $0.002 |
+
+## A typical use and its bill
+
+The first 100 comments under one Douyin post: 20 a page, 5 pages, 5 × $0.002 = **$0.01**.
+
+## Use it in your AI
+
+With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) installed (see the [Douyin MCP server guide](https://feedmcp.com/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)), you can say:
+
+- "What are people complaining about under this Douyin post? Top 20 by likes."
+- "How did this Douyin account's last 10 posts do?"
+- "What is trending on Douyin right now?"
+
+## Questions
+
+### How much does the Douyin API cost?
+
+From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+
+### Do I need a Douyin account?
+
+No. Only public data is read; no platform account, cookie or authorisation is needed.
+
+### Where do I find the IDs?
+
+A video ID is the number after /video/; an account is the sec_user_id after /user/, not the Douyin handle.
+
+### How fresh is the data?
+
+Each call reads the platform at that moment; `meta.fetched_at` says when.
+
+### How do I let Claude or Cursor read Douyin?
+
+Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) in your AI and just ask; it picks the endpoint and calls it.
+
+### Can this get my account banned?
+
+No. Calls do not go through your account.
+
+## Related answers & guides
+
+- [Guide：Python guide: Douyin trending, video comments and Xingtu creator rates](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?](https://feedmcp.com/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How can an AI agent read Douyin videos, comments, trends and Xingtu data?](https://feedmcp.com/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [How can I export Douyin video comments cheaply for feedback analysis?](https://feedmcp.com/answers/export-douyin-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
+---
+
+HTML version: https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis
+
+---
+
+> Live page: [https://feedmcp.com/apis/douyin/](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

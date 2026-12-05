@@ -1,0 +1,223 @@
+---
+title: "X 列表的成员 API：每次 $0.002 | FeedMCP"
+description: "一个列表里收了哪些账号：用户名、名字、简介、粉丝数和发帖数，每页约 20 个。 成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+canonical: "https://feedmcp.com/zh/apis/x/lists/members/list/"
+---
+[数据接口](../../../../apis.md) / [X（Twitter）](../../../x.md)
+
+
+# X 列表的成员 API
+
+一个列表里收了哪些账号：用户名、名字、简介、粉丝数和发帖数，每页约 20 个。
+
+| 项目 | 值 |
+| --- | --- |
+| 地址 | `GET https://api.feedmcp.com/v1/x/lists/members/list` |
+| ID | `x.lists.members.list` |
+| 价格 | **$0.002** / 次 |
+| 返回 | 一页 账号对象列表 |
+| 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
+
+## 参数
+
+| 参数 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `id` | string | 是 | 列表 ID（链接 /lists/ 后面的数字），也可以传列表链接 |
+| `cursor` | string | 否 | 翻页游标。第一页不传；下一页传上一页返回的 page.next_cursor。每一页单独计费 |
+
+## 返回字段
+
+`data.items` 是一组「账号」对象，所有平台字段相同：
+
+| 字段 | 类型 | 说明 |
+| --- | --- | --- |
+| `id` | string | 账号 ID，就是这个平台账号接口要的 id：TikTok、Instagram、X、Threads 是用户名，Telegram 是频道名，Reddit 是版块名，LinkedIn 是主页链接 /in/ 或 /company/ 后面那一串，Facebook 是主页名或数字 ID，YouTube 是 UC 开头的频道 ID，抖音是 sec_user_id，快手是数字用户 ID，视频号是 v2_…@finder，知乎是主页链接里的用户 ID，小红书是用户 ID，B 站和微博是 UID，公众号是原始 ID |
+| `platform` | string | 平台 |
+| `name` | string \| null | 昵称 |
+| `handle` | string \| null | 平台号：用户名、抖音号、小红书号、微信号 |
+| `uid` | string \| null | 抖音数字 uid（只有抖音账号；巨量算数的达人接口要用） |
+| `bio` | string \| null | 简介 |
+| `avatar` | string \| null | 头像地址 |
+| `url` | string \| null | 主页链接 |
+| `verified` | boolean \| null | 是否认证 |
+| `verified_reason` | string \| null | 认证说明或认证主体 |
+| `metrics.followers` | number \| null | 粉丝数 |
+| `metrics.following` | number \| null | 关注数 |
+| `metrics.posts` | number \| null | 作品或文章数 |
+| `metrics.likes` | number \| null | 获赞数 |
+| `metrics.views` | number \| null | 总播放量（只有 YouTube 频道） |
+| `metrics.employees` | number \| null | 员工数（只有 LinkedIn 公司） |
+| `metrics.weekly_active_users` | number \| null | 每周活跃人数（只有 Reddit 版块） |
+| `metrics.articles` | number \| null | 文章数（只有知乎账号搜索） |
+| `private` | boolean \| null | 是否私密账号（只有 Instagram 账号搜索） |
+| `owner` | object \| null | 公众号注册主体：name 公司名、country、registered_at 注册时间、verified_at 认证日期、third_party_services 授权的第三方（只有公众号主体接口） |
+| `metrics.ads` | number \| null | 大约有多少条广告（只有 Google 广告主） |
+| `metrics.instagram_followers` | number \| null | 关联的 Instagram 粉丝数（只有 Meta 广告主） |
+| `location` | string \| null | 地区（LinkedIn、Facebook） |
+| `category` | string \| null | 类别：Facebook 主页类别、LinkedIn 公司行业、微信账号类型（公众号、服务号、视频号、小程序） |
+| `website` | string \| null | 官网（LinkedIn 公司、Facebook 主页） |
+| `experience` | object[] | LinkedIn 个人公开的任职组织：organization、location、start、end |
+| `education` | object[] | LinkedIn 个人公开的学校和组织：school、start、end |
+
+## 什么时候扣费
+
+成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+
+每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
+
+## 调用示例
+
+### cURL
+
+```bash
+curl "https://api.feedmcp.com/v1/x/lists/members/list?id=84839422" \
+  -H "Authorization: Bearer $FEEDMCP_API_KEY"
+```
+
+### Python
+
+```python
+import os, requests
+
+r = requests.get(
+    "https://api.feedmcp.com/v1/x/lists/members/list",
+    params={"id": "84839422"},
+    headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
+    timeout=30,
+)
+print(r.json())
+```
+
+### JavaScript
+
+```js
+const res = await fetch("https://api.feedmcp.com/v1/x/lists/members/list?id=84839422", {
+  headers: { Authorization: `Bearer ${process.env.FEEDMCP_API_KEY}` },
+});
+console.log(await res.json());
+```
+
+### MCP
+
+在装好 FeedMCP 的 AI 里，调用 `call` 工具：
+
+```json
+{
+  "endpoint": "x.lists.members.list",
+  "params": {
+    "id": "84839422"
+  },
+  "max_price": "0.002"
+}
+```
+
+## 返回示例
+
+示例数据是虚构的，格式和真实返回一致。
+
+```json
+{
+  "code": "ok",
+  "request_id": "req_7Qm2kXb9TzLp",
+  "data": {
+    "items": [
+      {
+        "id": "trail_mia",
+        "platform": "x",
+        "name": "Trail Mia",
+        "handle": "trail_mia",
+        "bio": "Camping every weekend",
+        "avatar": "https://pbs.twimg.com/a.jpg",
+        "url": "https://x.com/trail_mia",
+        "verified": true,
+        "metrics": {
+          "followers": 4200,
+          "following": 300,
+          "posts": 900
+        }
+      }
+    ]
+  },
+  "page": {
+    "next_cursor": "eyJjdXJzb3IiOjIwfQ",
+    "has_more": true
+  },
+  "warnings": [],
+  "meta": {
+    "endpoint": "x.lists.members.list",
+    "platform": "x",
+    "fetched_at": "2026-11-19T08:00:00.000Z",
+    "source": "FeedMCP",
+    "catalog_revision": "b955e95d90dcfc12",
+    "billing": {
+      "charged": true,
+      "amount": "0.002",
+      "currency": "USD",
+      "balance": "9.98"
+    }
+  }
+}
+```
+
+出错时的格式见 [错误码](https://feedmcp.com/zh/docs/errors/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：每个错误都写明扣没扣钱（`charged`）和能不能重试（`retry`）。
+
+## X（Twitter）的其他接口
+
+- [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 账号的帖子](https://feedmcp.com/zh/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.009
+- [X 账号的粉丝](https://feedmcp.com/zh/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 账号的关注](https://feedmcp.com/zh/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 帖子的转发者](https://feedmcp.com/zh/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 社区资料](https://feedmcp.com/zh/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 社区成员](https://feedmcp.com/zh/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 社区的帖子](https://feedmcp.com/zh/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 列表的帖子](https://feedmcp.com/zh/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 列表的关注者](https://feedmcp.com/zh/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 帖子的引用](https://feedmcp.com/zh/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0003 per item ($0.0003–0.006 a call)
+- [X 账号被提及](https://feedmcp.com/zh/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0003 per item ($0.0003–0.006 a call)
+- [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0003 per item ($0.0003–0.015 a call)
+- [X 长文](https://feedmcp.com/zh/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [X 账号搜索](https://feedmcp.com/zh/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0004 per item ($0.0004–0.008 a call)
+- [X 视频字幕](https://feedmcp.com/zh/apis/x/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+
+## 常见问题
+
+### X 列表的成员接口多少钱？
+
+成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+
+### 需要平台账号吗？
+
+不需要，只取公开数据。
+
+### ID 或链接怎么找？
+
+帖子 ID 是链接 /status/ 后面的数字；账号用用户名（@ 后面那一串，不带 @）。
+
+### 怎么取更多条？
+
+返回里有 `page.next_cursor` 时，把它作为 `cursor` 参数传回来取下一页。每一页单独计费。
+
+### 怎么在 AI 里用？
+
+装好 [MCP](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 后直接说你要什么，AI 会调用 `x.lists.members.list`。
+
+## 相关问题解答与指南
+
+- [指南：多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [指南：X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？](https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [怎么用 AI 或 API 批量提取短视频和长视频（TikTok、YouTube、Instagram、X、广告视频）的字幕与逐字稿？](https://feedmcp.com/zh/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+
+---
+
+网页版: https://feedmcp.com/zh/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis
+
+---
+
+> 在线文档：[https://feedmcp.com/zh/apis/x/lists/members/list/](https://feedmcp.com/zh/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) · [免费获取 API Key（送 $0.10，免绑卡）](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

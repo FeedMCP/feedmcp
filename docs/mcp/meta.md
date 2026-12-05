@@ -1,0 +1,73 @@
+---
+title: "Meta Ad Library MCP Server: 5 Endpoints for AI Agents | FeedMCP"
+description: "Meta Ad Library remote MCP server for Claude Code, Cursor & Codex: 5 endpoints from $0.004/call, set up with one command."
+canonical: "https://feedmcp.com/mcp/meta/"
+---
+[MCP](../mcp.md) / [Meta Ad Library](../apis/meta.md)
+
+
+# Meta Ad Library MCP Server: Let Claude, Cursor & AI Agents Read Meta Ad Library Data
+
+Connect the **Meta Ad Library MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **5 Meta Ad Library public data endpoints** in plain language. From **$0.004/call**, failed calls free, no Meta Ad Library login or cookies needed.
+
+## 1. Add the MCP server to your AI
+
+### Claude Code
+
+```bash
+claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
+  --header "Authorization: Bearer $FEEDMCP_API_KEY"
+```
+
+### Cursor (`~/.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "feedmcp": {
+      "url": "https://api.feedmcp.com/mcp",
+      "headers": {
+        "Authorization": "Bearer fmk_live_YOUR_KEY"
+      }
+    }
+  }
+}
+```
+
+Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [12 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
+
+## 2. All 5 Meta Ad Library endpoints available via MCP
+
+| Endpoint | ID | What it returns | Price |
+| --- | --- | --- | --- |
+| [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `meta.ads.search` | Search the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keyword: advertiser, copy, images and videos, landing page, run dates and placements, 30 a page | $0.004 |
+| [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `meta.advertisers.ads.list` | An advertiser's (a Facebook page's) ads in the Meta Ad Library: copy, images and videos, landing page, run dates and placements, 30 a page | $0.004 |
+| [Meta ad](https://feedmcp.com/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `meta.ads.get` | One ad in the Meta Ad Library: advertiser, copy, headline, images and videos, landing page, run dates, placements and whether it is still running | $0.004 |
+| [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `meta.advertisers.search` | Find advertisers (Facebook pages) by name: page ID, name, category, likes, verification and linked Instagram, up to 15 | $0.004 |
+| [Meta ad transcript](https://feedmcp.com/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `meta.ads.transcript.get` | What is said in a Meta Ad Library video ad, as one text; captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
+
+## 3. Example prompts to try
+
+- "Use FeedMCP `find` to list all Meta Ad Library endpoints and their prices" (free)
+- "Call `meta.ads.search` and summarize the results in a Markdown table, capping max_price at $0.004"
+- "Check my remaining FeedMCP balance" (calls `account`, free)
+
+## Questions
+
+### How do I add the Meta Ad Library MCP server to Claude Code or Cursor?
+
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.004/call with failed calls free.
+
+### Does the Meta Ad Library MCP server require my own Meta Ad Library login or cookies?
+
+No. FeedMCP is a hosted remote Streamable HTTP MCP server that reads public data only—no personal account login, QR scan or browser cookies required.
+
+### Which AI clients work with the Meta Ad Library MCP server?
+
+Works with Claude Code, Claude Desktop, Cursor, Codex, Windsurf, Cherry Studio, WorkBuddy, DeepSeek, Dify, n8n, OpenClaw and Google Antigravity. See all [client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
+
+Related: [Meta Ad Library HTTP API docs](https://feedmcp.com/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) · [MCP overview](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) · [Full pricing](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) · [Answers](https://feedmcp.com/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp)
+
+---
+
+HTML version: https://feedmcp.com/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp
