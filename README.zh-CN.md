@@ -127,6 +127,25 @@ FeedMCP 原生支持完整的 AI Agent 自动发现协议与纯文本协商：
 
 ---
 
+## 官方生态插件与开源垂直工具矩阵
+
+### 生态插件包
+- **[`@feedmcp/dsh`](./packages/dsh)** — DeepSeek Harness (DSH) 官方 MCP + Skill 插件
+- **[FeedMCP/feedmcp-mcp](https://github.com/FeedMCP/feedmcp-mcp)** — 本地 stdio MCP 桥接服务（`npx -y @feedmcp/mcp`，适配 Claude Desktop / Cursor / Cherry Studio / Cline / Gemini CLI）
+- **[FeedMCP/codex-feedmcp](https://github.com/FeedMCP/codex-feedmcp)** — OpenAI Codex 官方规范插件（含市场清单、MCP 配置与数据技能）
+- **[FeedMCP/langchain-feedmcp](https://github.com/FeedMCP/langchain-feedmcp)** — Python LangChain & LangGraph 工具包（`FeedMCPToolkit`）
+- **[FeedMCP/n8n-nodes-feedmcp](https://github.com/FeedMCP/n8n-nodes-feedmcp)** — n8n 社区节点（覆盖小红书/抖音/微信/海外社媒与全部 193 个接口）
+- **[FeedMCP/dify-plugin-feedmcp](https://github.com/FeedMCP/dify-plugin-feedmcp)** — Dify 1.0 插件（内置 17 个高频工具 + 全部 193 接口通用调用）
+
+### 高频开源工具与 Agent Skills
+- **[FeedMCP/wechat-article-export](https://github.com/FeedMCP/wechat-article-export)** — 微信公众号历史文章批量导出 Markdown / CSV（含阅读/点赞/在看，适配 Obsidian / Notion）
+- **[FeedMCP/xiaohongshu-mcp](https://github.com/FeedMCP/xiaohongshu-mcp)** — 小红书（含蒲公英）免登录 MCP 配置 + 笔记/评论/达人检索 CLI
+- **[FeedMCP/douyin-api](https://github.com/FeedMCP/douyin-api)** — 抖音公开数据 + 星图达人报价 + 巨量算数趋势指数 CLI & 示例
+- **[FeedMCP/wechat-api](https://github.com/FeedMCP/wechat-api)** — 微信公众号 + 微信视频号 + 微信指数公开数据 CLI
+- **[FeedMCP/zimeiti-skills](https://github.com/FeedMCP/zimeiti-skills)** — 6 套自媒体与增长运营 Agent Skills（爆款选题、评论痛点、达人背调、竞品广告、公众号归档、视频字幕拆解）
+
+---
+
 ## 开源协议与联系
 
 MIT License — 见 [LICENSE](./LICENSE)。问题与需求反馈：[support@feedmcp.com](mailto:support@feedmcp.com)。

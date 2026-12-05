@@ -180,6 +180,25 @@ All 700+ English and Chinese documentation pages (21 platform MCP guides, 193 en
 
 ---
 
+## Official Ecosystem Plugins & Vertical Open-Source Tools
+
+### Ecosystem Plugins & SDK Integrations
+- **[`@feedmcp/dsh`](./packages/dsh)** — DeepSeek Harness (DSH) official MCP + Skill plugin
+- **[FeedMCP/feedmcp-mcp](https://github.com/FeedMCP/feedmcp-mcp)** — Local stdio MCP bridge (`npx -y @feedmcp/mcp`) for Claude Desktop, Cursor, Cherry Studio, Cline & Gemini CLI
+- **[FeedMCP/codex-feedmcp](https://github.com/FeedMCP/codex-feedmcp)** — OpenAI Codex plugin (`.codex-plugin` + `.mcp.json` + skill)
+- **[FeedMCP/langchain-feedmcp](https://github.com/FeedMCP/langchain-feedmcp)** — Python LangChain & LangGraph tools (`FeedMCPToolkit`)
+- **[FeedMCP/n8n-nodes-feedmcp](https://github.com/FeedMCP/n8n-nodes-feedmcp)** — n8n community node covering Xiaohongshu, Douyin, WeChat, global platforms & all 193 endpoints
+- **[FeedMCP/dify-plugin-feedmcp](https://github.com/FeedMCP/dify-plugin-feedmcp)** — Dify 1.0 plugin with 17 ready-to-use tools + universal endpoint caller
+
+### Vertical Open-Source Tools & Agent Skills
+- **[FeedMCP/wechat-article-export](https://github.com/FeedMCP/wechat-article-export)** — 微信公众号历史文章批量导出 Markdown / CSV（含阅读/点赞/在看数据）
+- **[FeedMCP/xiaohongshu-mcp](https://github.com/FeedMCP/xiaohongshu-mcp)** — 小红书（含蒲公英）免登录 MCP 配置与笔记/评论/博主检索 CLI
+- **[FeedMCP/douyin-api](https://github.com/FeedMCP/douyin-api)** — 抖音视频/评论/热榜 + 星图达人报价 + 巨量算数趋势指数 CLI & 示例
+- **[FeedMCP/wechat-api](https://github.com/FeedMCP/wechat-api)** — 微信公众号 + 微信视频号 + 微信指数公开数据工具集
+- **[FeedMCP/zimeiti-skills](https://github.com/FeedMCP/zimeiti-skills)** — 6 套自媒体/增长运营 Agent Skills（爆款选题、评论痛点、达人背调、竞品广告、公众号归档、视频字幕拆解）
+
+---
+
 ## License
 
 MIT — see [LICENSE](./LICENSE). Support: [support@feedmcp.com](mailto:support@feedmcp.com).
