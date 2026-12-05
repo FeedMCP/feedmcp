@@ -3,8 +3,8 @@
   "name": "com.feedmcp/mcp",
   "title": "FeedMCP — Social Media Data MCP",
   "description": "Social media data MCP across 21 global & Chinese platforms (193 endpoints). Pay per call.",
-  "version": "0.1.0",
-  "websiteUrl": "https://feedmcp.com",
+  "version": "0.1.1",
+  "websiteUrl": "https://feedmcp.com/mcp/?utm_source=mcp_registry",
   "icons": [
     {
       "src": "https://feedmcp.com/favicon.svg",
@@ -16,6 +16,40 @@
     "url": "https://github.com/FeedMCP/feedmcp",
     "source": "github"
   },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@feedmcp/mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FEEDMCP_API_KEY",
+          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "registryType": "pypi",
+      "identifier": "feedmcp-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FEEDMCP_API_KEY",
+          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
@@ -23,7 +57,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer API key (e.g. Bearer fmk_live_...). Optional for free find/describe discovery; required for call and account.",
+          "description": "Bearer API key (e.g. Bearer fmk_live_...). Optional for free find/describe; required for call and account.",
           "isRequired": false,
           "isSecret": true
         }
