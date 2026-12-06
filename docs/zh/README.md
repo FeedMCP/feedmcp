@@ -94,12 +94,12 @@
 ## 6. 免费实时热搜榜与历史存档
 
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-05 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-05 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-05 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-05 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-11-21 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-05 知乎热榜](./tools/hot-search/zhihu.md)
+- [2026-12-06 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-06 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-06 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-06 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-06 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-06 知乎热榜](./tools/hot-search/zhihu.md)
 
 ## 7. 常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
 
@@ -416,7 +416,7 @@
 - [小红书笔记评论 API：每次 $0.02](./apis/xiaohongshu/notes/comments/list.md)
 - [小红书评论的回复 API：每次 $0.02](./apis/xiaohongshu/notes/comments/replies/list.md)
 - [小红书笔记详情 API：每次 $0.02](./apis/xiaohongshu/notes/get.md)
-- [小红书笔记搜索 API：每次 $0.03](./apis/xiaohongshu/notes/search.md)
+- [小红书笔记搜索 API：每次 $0.04](./apis/xiaohongshu/notes/search.md)
 - [蒲公英博主每日数据 API：每次 $0.04](./apis/xiaohongshu/pgy/creators/costs/history.md)
 - [蒲公英博主粉丝画像 API：每次 $0.04](./apis/xiaohongshu/pgy/creators/followers/get.md)
 - [蒲公英博主粉丝趋势 API：每次 $0.04](./apis/xiaohongshu/pgy/creators/followers/history.md)

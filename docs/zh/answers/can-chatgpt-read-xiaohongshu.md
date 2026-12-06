@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？ | FeedMCP"
-description: "ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。通过 FeedMCP 的公开 OpenAPI 规范（用于 ChatGPT Custom GPT Actions）或 MCP 服务，AI 可以直接搜索笔记（$0.03）、读取正文和翻页获取评论（$0.02），失败不收费，不需要你的"
+description: "ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。通过 FeedMCP 的公开 OpenAPI 规范（用于 ChatGPT Custom GPT Actions）或 MCP 服务，AI 可以直接搜索笔记（$0.04）、读取正文和翻页获取评论（$0.02），失败不收费，不需要你的"
 canonical: "https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/"
 
 # ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？
 
-ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。通过 FeedMCP 的公开 [OpenAPI 规范](https://feedmcp.com/openapi.json)（用于 ChatGPT Custom GPT Actions）或 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)，AI 可以直接搜索笔记（**$0.03**）、读取正文和翻页获取评论（**$0.02**），失败不收费，不需要你的小红书账号。
+ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。通过 FeedMCP 的公开 [OpenAPI 规范](https://feedmcp.com/openapi.json)（用于 ChatGPT Custom GPT Actions）或 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)，AI 可以直接搜索笔记（**$0.04**）、读取正文和翻页获取评论（**$0.02**），失败不收费，不需要你的小红书账号。
 
 ChatGPT Custom GPT 可直接导入 `https://feedmcp.com/openapi.json` 并填入你的 Bearer Key；如果你使用 Claude Code、Cursor、Cherry Studio 或 WorkBuddy，直接配置 `https://api.feedmcp.com/mcp` 即可用自然语言调用小红书搜索、笔记详情、评论、博主和蒲公英达人接口。详见 [ChatGPT 接入指南](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,7 +16,7 @@ ChatGPT Custom GPT 可直接导入 `https://feedmcp.com/openapi.json` 并填入�
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.03 | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04 | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
 | [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02 | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.02 | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
 | [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.users.notes.list` | $0.02 | 一个博主发过的笔记，从新到旧，可翻页 |
@@ -38,7 +38,7 @@ ChatGPT Custom GPT 可直接导入 `https://feedmcp.com/openapi.json` 并填入�
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search?query=camping&sort=likes" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.03"
+  -H "X-Max-Price: 0.04"
 ```
 
 ## 关键规则一览
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search?query=camping&sort=lik
 
 ### ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？
 
-ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。通过 FeedMCP 的公开 [OpenAPI 规范](https://feedmcp.com/openapi.json)（用于 ChatGPT Custom GPT Actions）或 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)，AI 可以直接搜索笔记（**$0.03**）、读取正文和翻页获取评论（**$0.02**），失败不收费，不需要你的小红书账号。
+ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。通过 FeedMCP 的公开 [OpenAPI 规范](https://feedmcp.com/openapi.json)（用于 ChatGPT Custom GPT Actions）或 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)，AI 可以直接搜索笔记（**$0.04**）、读取正文和翻页获取评论（**$0.02**），失败不收费，不需要你的小红书账号。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

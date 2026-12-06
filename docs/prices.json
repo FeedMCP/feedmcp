@@ -1,6 +1,6 @@
 {
-  "revision": "b955e95d90dcfc12",
-  "price_book": 4,
+  "revision": "7f835da10e0c9a12",
+  "price_book": 5,
   "currency": "USD",
   "base_url": "https://api.feedmcp.com",
   "rules": {
@@ -46,8 +46,8 @@
       "id": "xiaohongshu.notes.search",
       "path": "/v1/xiaohongshu/notes/search",
       "unit": "call",
-      "price": "0.03",
-      "charge_when_empty": "0.03",
+      "price": "0.04",
+      "charge_when_empty": "0.04",
       "docs": "https://feedmcp.com/apis/xiaohongshu/notes/search/"
     },
     {

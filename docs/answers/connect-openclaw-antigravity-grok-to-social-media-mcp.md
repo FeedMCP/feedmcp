@@ -17,7 +17,7 @@ Agents that support `SKILL.md` discovery (Claude Code, OpenClaw, Antigravity) ca
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
 | [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.002 | The Douyin trending list right now: rank, heat and label |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.03 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
 | [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.get` | $0.02 | One WeChat article: title, account, author, publish time, cover, digest and body text |
 | [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.trends.list` | $0.009 | Up to 10 current X trends for a country (or worldwide), ordered by rank |
 

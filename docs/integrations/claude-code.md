@@ -43,7 +43,7 @@ Run `claude mcp list` to verify `feedmcp` is connected, then ask "Use FeedMCP fi
 | --- | --- |
 | Use FeedMCP to pull today's trending lists on X and TikTok and compare top topics | 2 calls, $0.011 total |
 | Fetch the transcript and first 3 pages of comments for this YouTube video and write a Markdown summary | 4 calls, $0.012 total |
-| Search Reddit and Xiaohongshu for user complaints about portable monitors | 2 calls, $0.034 total |
+| Search Reddit and Xiaohongshu for user complaints about portable monitors | 2 calls, $0.044 total |
 
 ## Tips & guardrails
 

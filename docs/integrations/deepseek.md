@@ -56,7 +56,7 @@ Test `GET https://api.feedmcp.com/v1/catalog/search?q=tiktok` (free, no key) fir
 | Prompt | Estimated cost |
 | --- | --- |
 | Fetch today's top 10 trends on Douyin, Weibo and Zhihu and write a daily briefing | 3 calls, $0.006 |
-| Search Xiaohongshu for home espresso machine notes and group buyer pain points | 1 call, $0.03 |
+| Search Xiaohongshu for home espresso machine notes and group buyer pain points | 1 call, $0.04 |
 | Pull the last 10 posts from this WeChat Official Account and analyze winning titles | ~$0.22 |
 
 ## Tips & guardrails

@@ -69,6 +69,8 @@ Each answer carries `meta.billing`: what this call cost and the balance left.
 
 ## Request
 
+Want to see a real response first? Sign in and run it in the console [Playground](https://feedmcp.com/console/playground/?endpoint=youtube.videos.search&utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis): same price, failed calls are free.
+
 ### cURL
 
 ```bash
@@ -130,7 +132,7 @@ The data below is made up; the shape is the real one.
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn1",
         "title": "Watch this before you buy camping gear 1",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-03T12:04:54.135Z",
+        "created_at": "2026-12-04T13:09:23.166Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -151,7 +153,7 @@ The data below is made up; the shape is the real one.
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn2",
         "title": "Watch this before you buy camping gear 2",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-03T12:04:54.135Z",
+        "created_at": "2026-12-04T13:09:23.167Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -177,7 +179,7 @@ The data below is made up; the shape is the real one.
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b955e95d90dcfc12",
+    "catalog_revision": "7f835da10e0c9a12",
     "billing": {
       "charged": true,
       "amount": "0.002",

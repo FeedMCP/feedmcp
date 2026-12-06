@@ -1,6 +1,6 @@
 ---
 title: "怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？ | FeedMCP"
-description: "在 Claude Code、Claude Desktop 或 Cursor 中添加 FeedMCP 远程 MCP 服务（https://api.feedmcp.com/mcp，Streamable HTTP 传输），即可直接用自然语言读取小红书 22 个接口，覆盖笔记搜索（$0.03/次）、详情与楼中楼评论（"
+description: "在 Claude Code、Claude Desktop 或 Cursor 中添加 FeedMCP 远程 MCP 服务（https://api.feedmcp.com/mcp，Streamable HTTP 传输），即可直接用自然语言读取小红书 22 个接口，覆盖笔记搜索（$0.04/次）、详情与楼中楼评论（"
 canonical: "https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/"
 
 # 怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？
 
-在 Claude Code、Claude Desktop 或 Cursor 中添加 FeedMCP 远程 MCP 服务（`https://api.feedmcp.com/mcp`，Streamable HTTP 传输），即可直接用自然语言读取小红书 22 个接口，覆盖笔记搜索（**$0.03/次**）、详情与楼中楼评论（**$0.02/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
+在 Claude Code、Claude Desktop 或 Cursor 中添加 FeedMCP 远程 MCP 服务（`https://api.feedmcp.com/mcp`，Streamable HTTP 传输），即可直接用自然语言读取小红书 22 个接口，覆盖笔记搜索（**$0.04/次**）、详情与楼中楼评论（**$0.02/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
 
 一行命令即可安装到 Claude Code：`claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`。装好后先用免费工具 `find` 和 `describe` 查看参数与报价，再由 `call` 执行取数。详见 [Claude Code 接入](https://feedmcp.com/zh/integrations/claude-code/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 和 [Cursor 接入](https://feedmcp.com/zh/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/get?id=67890abcdef1234567890a
 
 ### 怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？
 
-在 Claude Code、Claude Desktop 或 Cursor 中添加 FeedMCP 远程 MCP 服务（`https://api.feedmcp.com/mcp`，Streamable HTTP 传输），即可直接用自然语言读取小红书 22 个接口，覆盖笔记搜索（**$0.03/次**）、详情与楼中楼评论（**$0.02/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
+在 Claude Code、Claude Desktop 或 Cursor 中添加 FeedMCP 远程 MCP 服务（`https://api.feedmcp.com/mcp`，Streamable HTTP 传输），即可直接用自然语言读取小红书 22 个接口，覆盖笔记搜索（**$0.04/次**）、详情与楼中楼评论（**$0.02/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

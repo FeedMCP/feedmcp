@@ -21,6 +21,8 @@ You are responsible for all calls made with your account and must keep your keys
 
 Calls are billed per the [pricing page](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site). Balances do not expire. Top-ups are non-refundable, but charges caused by our errors are credited back. Price increases are announced at least 7 days ahead.
 
+Top-up bonuses and the first top-up bonus follow the [pricing page](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site). They can only be spent on calls and cannot be withdrawn or transferred. If a top-up is refunded or charged back, the bonus it earned is deducted too, which may leave a negative balance. Changes to bonus rules do not affect credit already added.
+
 ## 4. Acceptable use
 
 You must follow the [acceptable use policy](https://feedmcp.com/acceptable-use/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) and the laws that apply to you. We may suspend or close accounts that do not.

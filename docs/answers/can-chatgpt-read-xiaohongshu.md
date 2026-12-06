@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/can-chatgpt-read-xiaohongshu/"
 
 # Can ChatGPT read Xiaohongshu (RedNote) notes and comments?
 
-ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Connecting FeedMCP via its [OpenAPI spec](https://feedmcp.com/openapi.json) (for ChatGPT Actions) or [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) lets AI search notes (**$0.03**), read full posts and paginate comments (**$0.02/call**) with no account required.
+ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Connecting FeedMCP via its [OpenAPI spec](https://feedmcp.com/openapi.json) (for ChatGPT Actions) or [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) lets AI search notes (**$0.04**), read full posts and paginate comments (**$0.02/call**) with no account required.
 
 Import `https://feedmcp.com/openapi.json` into a ChatGPT Custom GPT with your Bearer API key, or connect `https://api.feedmcp.com/mcp` in Claude Code, Cursor or Cherry Studio to query Xiaohongshu search, notes, comments, users and PGY creator metrics. See the [ChatGPT integration guide](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,7 +16,7 @@ Import `https://feedmcp.com/openapi.json` into a ChatGPT Custom GPT with your Be
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.03 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
 | [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
 | [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.02 | Comments under a note: text, time, commenter, likes and reply count, page by page |
 | [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.users.notes.list` | $0.02 | A creator's notes, newest first, page by page |
@@ -38,7 +38,7 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search?query=camping&sort=likes" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.03"
+  -H "X-Max-Price: 0.04"
 ```
 
 ## Key facts at a glance
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search?query=camping&sort=lik
 
 ### Can ChatGPT read Xiaohongshu (RedNote) notes and comments?
 
-ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Connecting FeedMCP via its [OpenAPI spec](https://feedmcp.com/openapi.json) (for ChatGPT Actions) or [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) lets AI search notes (**$0.03**), read full posts and paginate comments (**$0.02/call**) with no account required.
+ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Connecting FeedMCP via its [OpenAPI spec](https://feedmcp.com/openapi.json) (for ChatGPT Actions) or [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) lets AI search notes (**$0.04**), read full posts and paginate comments (**$0.02/call**) with no account required.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

@@ -1,13 +1,15 @@
 ---
 title: "MCP server: let Claude and Cursor read TikTok, YouTube, Instagram, X and Xiaohongshu | FeedMCP"
-description: "Social media data MCP: one line to add it to Claude Code, Cursor, Codex or Cherry Studio, then read TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili."
+description: "FeedMCP connects 21 platforms through one MCP server. Failed calls are free. New users get $0.10 in free trial credit."
 canonical: "https://feedmcp.com/mcp/"
 ---
 # FeedMCP MCP server: let your AI read TikTok, YouTube, Instagram, X and Xiaohongshu
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-Install FeedMCP in Claude, Cursor or Codex, then ask for the data you need; the AI finds the endpoint, checks the price and calls it. 193 endpoints on 21 platforms, billed per call, failures free.
+FeedMCP connects 21 platforms through one MCP server. Failed calls are free. New users get $0.10 in free trial credit.
+
+Connect FeedMCP to Claude, Cursor or Codex and ask for the data you need. The AI finds the right endpoint, checks its price and calls it. All 193 endpoints are billed per call.
 
 | Item | Value |
 | --- | --- |

@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/apis/xiaohongshu/"
 | --- | --- | --- |
 | [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares | $0.02 |
 | [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator's notes, newest first, page by page | $0.02 |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search notes by keyword, ordered by relevance, newest or most liked, within a time range | $0.03 |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search notes by keyword, ordered by relevance, newest or most liked, within a time range | $0.04 |
 
 ### Comments (2)
 

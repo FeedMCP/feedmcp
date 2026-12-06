@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-05)
+## Douyin Hot Search (2026-12-06)
 
-0. 总书记高度重视全面依法治国工作
-1. 老鹰险胜76人 (12.3M)
-2. 福建隧道火灾已致26死 (11.0M)
-3. 中国电力装备提质出海 (10.8M)
-4. 吴宜泽6:2墨菲晋级四强 (9.8M)
-5. 穿搭淡淡的就会顺顺的 (9.1M)
-6. 水母烟花一放过年氛围就来了 (8.7M)
-7. 当我2026年还坚持古早审美 (7.7M)
-8. 原神7.3版本前瞻 (7.7M)
-9. 蔡天凤案3人被判终身监禁 (7.7M)
+0. 人民的苹果映照为民初心
+1. 吴宜泽成首位00后斯诺克世界第一 (11.9M)
+2. 曼联3:1考文垂终结连败 (10.8M)
+3. 我国电力装备提质出海 (10.8M)
+4. 隧道内起火应该怎么办 (10.8M)
+5. 凯尔特人vs活塞 (10.2M)
+6. 看不出化了妆的伪素颜 (10.1M)
+7. 曼城1:1布伦特福德 (8.9M)
+8. 火旺动画开播 (8.9M)
+9. 我不是戏神黄昏社闯入尖叫红毯 (8.9M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-05)
+## Weibo Hot Search (2026-12-06)
 
 0. 良法善治
-1. 宁德福鼎隧道事故致26死 (3.2M)
-2. 华人厨师遭美未成年围殴身亡 (1.1M)
-3. 中国人好好吃饭被全世界看到了 (845.6K)
-4. 马思纯结婚张晚意只出200份子钱
-5. 体坛 (719.4K)
-6. 父母去儿子家像客人 (478.9K)
-7. 宁德福鼎隧道火情已扑灭 (441.5K)
-8. 尖叫之夜出发图
-9. 3岁男童因甲流去世确诊前去过美国 (310.4K)
+1. 省考 (1.2M)
+2. 山东省考 (865.6K)
+3. 中国深空探测新突破 (667.0K)
+4. 张凌赫跑过去和田曦薇合影
+5. 马航MH370今日重启搜寻 (493.3K)
+6. 江苏省考 写不完 (458.4K)
+7. 浙江省考图推 难 (453.5K)
+8. 检察官称遭袭身亡华人厨师是自卫 (446.6K)
+9. 白鹿张凌赫内场擦身而过 (443.6K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-05)
+## Bilibili Hot Search (2026-12-06)
 
-1. 韩立获得庚精 (48.2M)
-2. 徐静雨评詹姆斯28分难挽败局 (2.6M)
-3. 欧美日多国陷入国债危机了吗 (2.5M)
-4. 韩国的国民主权日是什么 (2.4M)
-5. 宁德福鼎隧道事故致26死 (1.4M)
-6. 巴萨晋级VCT启点赛 (1.4M)
-7. 国行特斯拉FSD夜闯纽北首测 (1.3M)
-8. NBA杯老鹰淘汰76人 (1.3M)
-9. 黄渤某幻海洋纪录片开播 (1.2M)
-10. 面临断代的方言该如何抢救 (1.2M)
+1. 珠海航展国产枪支实测 (2.5M)
+2. 秦牧班公措互坑 (2.4M)
+3. 长江存储闪存投片量将反超海力士 (1.4M)
+4. 曼联如何靠变阵打破不胜魔咒 (1.4M)
+5. AI关谷悠悠婚礼创作者对话韦正 (1.4M)
+6. 现场直击珠海航展055大驱 (1.0M)
+7. 1000个大学生坐邮轮海上漂流 (886.8K)
+8. 曼联3-1考文垂终结11轮不胜 (796.1K)
+9. 凡人天南会议藏了多少细节 (793.9K)
+10. 仿妆成厉娜去看许飞演唱会 (775.6K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-05)
+## Zhihu Hot List (2026-12-06)
 
-1. 沈海高速一隧道内发生交通事故，已致 26 人死亡，具体情况如何？隧道内发生事故该如何逃生？ (10.2M)
-2. DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？ (5.7M)
-3. 怎样看待腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分？ (3.5M)
-4. 如何评价“全面实行中小学生每天一节体育课”？ (3.4M)
-5. 如何看待『中国光学工程学会』用「修仙」讲解物理爆火后，官方却突然叫停该项目？ (2.5M)
-6. 如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？ (2.0M)
-7. 路虎卫士倒车能爬上轿车车顶，这种越野能力放在城市道路上，到底是本事还是隐患？ (1.9M)
-8. 闲鱼等二手平台交易数据现身个税APP，平台称报送不等于征税，个人折价卖闲置不缴个税但应申报，如何解读？ (1.9M)
-9. 《西游记》中，真的是大海里是水，但龙宫内是干的吗？如果是的话，各个人物进龙宫时怎么晾干衣服？ (1.9M)
-10. 怎么评价电影《欢迎来龙餐馆》？ (1.9M)
+1. 南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？ (7.2M)
+2. 手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？ (4.9M)
+3. 新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？ (3.1M)
+4. 沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？ (2.7M)
+5. 槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？ (2.2M)
+6. 鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？ (1.4M)
+7. 教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？ (1.4M)
+8. 《家有儿女》主角一家的生活水平在中国社会算什么水平？ (1.3M)
+9. 怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？ (1.3M)
+10. 为什么简化汉字永远消失了“𦰩”这个部件？ (1.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-05)
+## Kuaishou Trending (2026-12-06)
 
-0. 坚定维护宪法权威和尊严
-1. 小林制药毒保健品已致数百人死亡 (10.8M)
-2. 沈海高速隧道事故致26人死亡 (10.8M)
-3. 我国为核电安全新添“国际标尺” (10.8M)
-4. 吴宜泽6比2墨菲晋级英锦赛4强 (10.8M)
-5. 南京零元面馆老板避谈闭店原因 (10.8M)
-6. 铁铁超火播 吃喝日用团购特惠 (0)
-7. 金饰克价连续大涨 (10.6M)
-8. 下下个月的今天就是除夕了 (10.3M)
-9. 24只山羊走失 民警无人机寻回 (10.2M)
+0. 人民的苹果映照为民初心
+1. 马航MH370今日重启搜寻 (11.0M)
+2. 南天门计划一战机可原地垂直起飞 (11.0M)
+3. 我国知识产权产品投资逆势上涨 (11.0M)
+4. 白鹿 王冠反戴女王时代 (11.0M)
+5. 甲亢哥二刷中国已落地上海 (11.0M)
+6. 薛之谦赣州演唱会结束后被曝失聪 (11.0M)
+7. 隧道内起火应该怎么办 (11.0M)
+8. 男子理发后女友表情绝望 (11.0M)
+9. 上海文印店老板回应甲亢哥跳舞 (11.0M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-11-21)
+## X (Twitter) Trends (2026-12-06)
 
-1. Good Saturday
-2. #UFCQatar
-3. Caicedo
-4. Game Day
-5. Chelsea
-6. Colwill
-7. Sinaloa
-8. Fulham
-9. #Caturday
-10. #COYS
+1. Texas
+2. Georgia
+3. Charlie Becker
+4. Asians
+5. Arch
+6. Hoover
+7. #AEWCollision
+8. #iufb
+9. Roscoe
+10. Pistons
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

@@ -1,8 +1,8 @@
 # FeedMCP
 
-> Social media data MCP server and HTTP API: public data from TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. 193 endpoints, billed per call, failed calls are free. One set of parameter names, one envelope and one error structure. $0.10 trial credit on sign-up, no card. (Note: FeedMCP is a social media data MCP/API, not an RSS feed reader.)
+> FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision b955e95d90dcfc12, price book 4. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 7f835da10e0c9a12, price book 5. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -171,7 +171,7 @@ Catalog revision b955e95d90dcfc12, price book 4. 中文：https://feedmcp.com/zh
 - [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/): `xiaohongshu.notes.comments.list`, $0.02. Comments under a note: text, time, commenter, likes and reply count, page by page
 - [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/): `xiaohongshu.users.get`, $0.02. A creator: name, RED ID, bio, avatar, followers, following and likes received
 - [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/): `xiaohongshu.users.notes.list`, $0.02. A creator's notes, newest first, page by page
-- [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/): `xiaohongshu.notes.search`, $0.03. Search notes by keyword, ordered by relevance, newest or most liked, within a time range
+- [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/): `xiaohongshu.notes.search`, $0.04. Search notes by keyword, ordered by relevance, newest or most liked, within a time range
 - [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/): `xiaohongshu.notes.comments.replies.list`, $0.02. Replies under one Xiaohongshu comment: text, time, author and likes, page by page
 - [Xiaohongshu account search](https://feedmcp.com/apis/xiaohongshu/users/search/): `xiaohongshu.users.search`, $0.02. Find Xiaohongshu accounts by keyword: user ID, RED ID, name, bio, avatar, verification and followers, 20 a page
 - [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/): `xiaohongshu.pgy.creators.search`, $0.04. Find Xiaohongshu bloggers on PGY by note content or name: followers, picture and video rates, read and engagement medians, cost per read, video completion and follower growth, 20 a page
@@ -358,7 +358,7 @@ Xiaohongshu creator notes (小红书博主的笔记). A creator's notes, newest 
 Xiaohongshu note search (小红书笔记搜索). Search notes by keyword, ordered by relevance, newest or most liked, within a time range
 
 - `GET https://api.feedmcp.com/v1/xiaohongshu/notes/search`
-- Price: $0.03 per call, also when empty
+- Price: $0.04 per call, also when empty
 - Returns: a page of post objects
 - Parameters: `keyword` (required): Search keyword; `sort` [general|latest|likes]: Order: general, latest or likes; `type` [any|video|image]: Note type: any, video or image; `time` [any|day|week|half_year]: Published within: any, day, week or half_year; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/xiaohongshu/notes/search/

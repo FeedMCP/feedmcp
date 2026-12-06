@@ -1,13 +1,15 @@
 ---
 title: "MCP 服务：让 Claude、Cursor 读 TikTok、YouTube、小红书、抖音 | FeedMCP"
-description: "社媒数据 MCP：一行配置装进 Claude Code、Cursor、Codex、Cherry Studio，让 AI 读 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。"
+description: "FeedMCP 通过一个 MCP 服务统一接入 21 个平台。失败不收费，新用户注册即送 $0.10 免费试用额度。"
 canonical: "https://feedmcp.com/zh/mcp/"
 ---
 # FeedMCP 的 MCP 服务：让 AI 读 TikTok、YouTube、小红书、抖音
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-把 FeedMCP 装进 Claude、Cursor、Codex 这些 AI 之后，直接说你要什么数据，AI 会自己找接口、看价格、调用。193 个接口、21 个平台都能用，按次付费，失败不收费。
+FeedMCP 通过一个 MCP 服务统一接入 21 个平台。失败不收费，新用户注册即送 $0.10 免费试用额度。
+
+把 FeedMCP 装进 Claude、Cursor 或 Codex，直接说你要什么数据，AI 就能找到合适的接口、查看价格并调用。共 193 个接口，按次付费。
 
 | 项目 | 值 |
 | --- | --- |

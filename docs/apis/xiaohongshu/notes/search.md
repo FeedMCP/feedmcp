@@ -1,6 +1,6 @@
 ---
-title: "Xiaohongshu note search API: $0.03 a call | FeedMCP"
-description: "Search notes by keyword, ordered by relevance, newest or most liked, within a time range. $0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "Xiaohongshu note search API: $0.04 a call | FeedMCP"
+description: "Search notes by keyword, ordered by relevance, newest or most liked, within a time range. $0.04 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/xiaohongshu/notes/search/"
 ---
 [Data APIs](../../../apis.md) / [Xiaohongshu (RedNote)](../../xiaohongshu.md)
@@ -14,7 +14,7 @@ Search notes by keyword, ordered by relevance, newest or most liked, within a ti
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/xiaohongshu/notes/search` |
 | ID | `xiaohongshu.notes.search` |
-| Price | **$0.03** / call |
+| Price | **$0.04** / call |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -61,11 +61,13 @@ Search notes by keyword, ordered by relevance, newest or most liked, within a ti
 
 ## When you are charged
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.04 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
 ## Request
+
+Want to see a real response first? Sign in and run it in the console [Playground](https://feedmcp.com/console/playground/?endpoint=xiaohongshu.notes.search&utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis): same price, failed calls are free.
 
 ### cURL
 
@@ -107,7 +109,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "露营"
   },
-  "max_price": "0.03"
+  "max_price": "0.04"
 }
 ```
 
@@ -181,10 +183,10 @@ The data below is made up; the shape is the real one.
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b955e95d90dcfc12",
+    "catalog_revision": "7f835da10e0c9a12",
     "billing": {
       "charged": true,
-      "amount": "0.03",
+      "amount": "0.04",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -222,7 +224,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the Xiaohongshu note search endpoint cost?
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.04 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

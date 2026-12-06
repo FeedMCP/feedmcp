@@ -1,6 +1,6 @@
 ---
 title: "小红书接口报 461 或提示缺少 xsec_token 怎么解决？ | FeedMCP"
-description: "小红书返回 461 通常是触发了风控验证码或签名校验失败，而 xsec_token 是小红书对笔记详情与评论接口新增的时效性校验令牌。使用 FeedMCP 的小红书 API（详情与评论 $0.02/次、笔记搜索 $0.03/次，失败不收费）无需自己逆向签名、管理滑块或维护 Cookie，只需传笔记 ID 或搜"
+description: "小红书返回 461 通常是触发了风控验证码或签名校验失败，而 xsec_token 是小红书对笔记详情与评论接口新增的时效性校验令牌。使用 FeedMCP 的小红书 API（详情与评论 $0.02/次、笔记搜索 $0.04/次，失败不收费）无需自己逆向签名、管理滑块或维护 Cookie，只需传笔记 ID 或搜"
 canonical: "https://feedmcp.com/zh/answers/xiaohongshu-error-461-xsec-token/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/xiaohongshu-error-461-xsec-token/"
 
 # 小红书接口报 461 或提示缺少 xsec_token 怎么解决？
 
-小红书返回 **461** 通常是触发了风控验证码或签名校验失败，而 `xsec_token` 是小红书对笔记详情与评论接口新增的时效性校验令牌。使用 **FeedMCP 的小红书 API**（详情与评论 **$0.02/次**、笔记搜索 **$0.03/次**，失败不收费）无需自己逆向签名、管理滑块或维护 Cookie，只需传笔记 ID 或搜索关键词即可直接取数。
+小红书返回 **461** 通常是触发了风控验证码或签名校验失败，而 `xsec_token` 是小红书对笔记详情与评论接口新增的时效性校验令牌。使用 **FeedMCP 的小红书 API**（详情与评论 **$0.02/次**、笔记搜索 **$0.04/次**，失败不收费）无需自己逆向签名、管理滑块或维护 Cookie，只需传笔记 ID 或搜索关键词即可直接取数。
 
 当上游或平台偶发波动时，FeedMCP 会自动返回标准错误码且 `charged: false`（不扣费），并提示 `retry` 策略，你可以安全重试而不必自己追着平台改版修代码。详见 [小红书 API 页面](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/answers/xiaohongshu-error-461-xsec-token/"
 | --- | --- | --- | --- |
 | [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02 | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.02 | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.03 | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04 | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -54,7 +54,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/get" \
 
 ### 小红书接口报 461 或提示缺少 xsec_token 怎么解决？
 
-小红书返回 **461** 通常是触发了风控验证码或签名校验失败，而 `xsec_token` 是小红书对笔记详情与评论接口新增的时效性校验令牌。使用 **FeedMCP 的小红书 API**（详情与评论 **$0.02/次**、笔记搜索 **$0.03/次**，失败不收费）无需自己逆向签名、管理滑块或维护 Cookie，只需传笔记 ID 或搜索关键词即可直接取数。
+小红书返回 **461** 通常是触发了风控验证码或签名校验失败，而 `xsec_token` 是小红书对笔记详情与评论接口新增的时效性校验令牌。使用 **FeedMCP 的小红书 API**（详情与评论 **$0.02/次**、笔记搜索 **$0.04/次**，失败不收费）无需自己逆向签名、管理滑块或维护 Cookie，只需传笔记 ID 或搜索关键词即可直接取数。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

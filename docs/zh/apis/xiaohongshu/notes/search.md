@@ -1,6 +1,6 @@
 ---
-title: "小红书笔记搜索 API：每次 $0.03 | FeedMCP"
-description: "按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间。 成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
+title: "小红书笔记搜索 API：每次 $0.04 | FeedMCP"
+description: "按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间。 成功调用一次 $0.04，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/search/"
 ---
 [数据接口](../../../apis.md) / [小红书](../../xiaohongshu.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/search/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/xiaohongshu/notes/search` |
 | ID | `xiaohongshu.notes.search` |
-| 价格 | **$0.03** / 次 |
+| 价格 | **$0.04** / 次 |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -61,11 +61,13 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/search/"
 
 ## 什么时候扣费
 
-成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.04，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
 ## 调用示例
+
+想先看看真实返回？登录后在控制台的 [Playground](https://feedmcp.com/zh/console/playground/?endpoint=xiaohongshu.notes.search&utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 填参数直接运行，价格一样，失败不收费。
 
 ### cURL
 
@@ -107,7 +109,7 @@ console.log(await res.json());
   "params": {
     "keyword": "露营"
   },
-  "max_price": "0.03"
+  "max_price": "0.04"
 }
 ```
 
@@ -181,10 +183,10 @@ console.log(await res.json());
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b955e95d90dcfc12",
+    "catalog_revision": "7f835da10e0c9a12",
     "billing": {
       "charged": true,
-      "amount": "0.03",
+      "amount": "0.04",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -222,7 +224,7 @@ console.log(await res.json());
 
 ### 小红书笔记搜索接口多少钱？
 
-成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.04，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

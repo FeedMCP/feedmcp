@@ -68,6 +68,8 @@ canonical: "https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/"
 
 ## 调用示例
 
+想先看看真实返回？登录后在控制台的 [Playground](https://feedmcp.com/zh/console/playground/?endpoint=reddit.subreddits.posts.list&utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 填参数直接运行，价格一样，失败不收费。
+
 ### cURL
 
 ```bash
@@ -180,7 +182,7 @@ console.log(await res.json());
     "platform": "reddit",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b955e95d90dcfc12",
+    "catalog_revision": "7f835da10e0c9a12",
     "billing": {
       "charged": true,
       "amount": "0.004",

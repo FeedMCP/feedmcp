@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 | --- | --- | --- |
 | [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 | $0.02 |
 | [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主发过的笔记，从新到旧，可翻页 | $0.02 |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 | $0.03 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 | $0.04 |
 
 ### 评论（2）
 

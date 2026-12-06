@@ -1,6 +1,6 @@
 ---
 title: "How do I find low-follower viral notes and winning topics on Xiaohongshu with AI? | FeedMCP"
-description: "Combine xiaohongshu.notes.search ($0.03) with xiaohongshu.users.get ($0.02) or xiaohongshu.pgy.notes.trending ($0.04) via FeedMCP so your AI agent computes"
+description: "Combine xiaohongshu.notes.search ($0.04) with xiaohongshu.users.get ($0.02) or xiaohongshu.pgy.notes.trending ($0.04) via FeedMCP so your AI agent computes"
 canonical: "https://feedmcp.com/answers/find-low-follower-viral-notes-xiaohongshu/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/find-low-follower-viral-notes-xiaohongsh
 
 # How do I find low-follower viral notes and winning topics on Xiaohongshu with AI?
 
-Combine `xiaohongshu.notes.search` (**$0.03**) with `xiaohongshu.users.get` (**$0.02**) or `xiaohongshu.pgy.notes.trending` (**$0.04**) via FeedMCP so your AI agent computes engagement-to-follower ratios and dissects viral titles automatically.
+Combine `xiaohongshu.notes.search` (**$0.04**) with `xiaohongshu.users.get` (**$0.02**) or `xiaohongshu.pgy.notes.trending` (**$0.04**) via FeedMCP so your AI agent computes engagement-to-follower ratios and dissects viral titles automatically.
 
 Follow up with `xiaohongshu.notes.comments.list` on winning notes to turn reader questions directly into next week's content brief.
 
@@ -16,7 +16,7 @@ Follow up with `xiaohongshu.notes.comments.list` on winning notes to turn reader
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.03 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
 | [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.notes.trending` | $0.04 | PGY’s content square boards (Xiaohongshu hot, product seeding, e-commerce, PGY collaborations and more), over the last 3–30 days, with reads, likes, saves and comments |
 | [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.users.get` | $0.02 | A creator: name, RED ID, bio, avatar, followers, following and likes received |
 | [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.02 | Comments under a note: text, time, commenter, likes and reply count, page by page |
@@ -38,7 +38,7 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.03"
+  -H "X-Max-Price: 0.04"
 ```
 
 ## Key facts at a glance
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search" \
 
 ### How do I find low-follower viral notes and winning topics on Xiaohongshu with AI?
 
-Combine `xiaohongshu.notes.search` (**$0.03**) with `xiaohongshu.users.get` (**$0.02**) or `xiaohongshu.pgy.notes.trending` (**$0.04**) via FeedMCP so your AI agent computes engagement-to-follower ratios and dissects viral titles automatically.
+Combine `xiaohongshu.notes.search` (**$0.04**) with `xiaohongshu.users.get` (**$0.02**) or `xiaohongshu.pgy.notes.trending` (**$0.04**) via FeedMCP so your AI agent computes engagement-to-follower ratios and dissects viral titles automatically.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

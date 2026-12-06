@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "b955e95d90dcfc12",
+    "version": "7f835da10e0c9a12",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -398,11 +398,11 @@
       "get": {
         "operationId": "xiaohongshu.notes.search",
         "summary": "Xiaohongshu note search",
-        "description": "Search notes by keyword, ordered by relevance, newest or most liked, within a time range\n\n按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间\n\nPrice: $0.03 per call. Docs: https://feedmcp.com/apis/xiaohongshu/notes/search/",
+        "description": "Search notes by keyword, ordered by relevance, newest or most liked, within a time range\n\n按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间\n\nPrice: $0.04 per call. Docs: https://feedmcp.com/apis/xiaohongshu/notes/search/",
         "tags": [
           "xiaohongshu"
         ],
-        "x-price-usd": "0.03",
+        "x-price-usd": "0.04",
         "parameters": [
           {
             "name": "keyword",

@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/guides/xiaohongshu-api-python/"
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/search` | $0.03 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 |
 | [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/get` | $0.02 |
 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.02 |
 | [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/replies/list` | $0.02 |
@@ -27,7 +27,7 @@ canonical: "https://feedmcp.com/zh/guides/xiaohongshu-api-python/"
 
 ### 2. 搜索目标笔记并拿到 note_id
 
-调用 `GET /v1/xiaohongshu/notes/search`（$0.03/次）拿到按互动排序的笔记列表。
+调用 `GET /v1/xiaohongshu/notes/search`（$0.04/次）拿到按互动排序的笔记列表。
 
 ### 3. 按游标翻页抓评论并写入 CSV
 
@@ -41,7 +41,7 @@ import csv, os, uuid, requests
 API = "https://api.feedmcp.com"
 HEADERS = {
     "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
-    "X-Max-Price": "0.03",
+    "X-Max-Price": "0.04",
 }
 
 def search_notes(query: str):

@@ -55,6 +55,8 @@ canonical: "https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/"
 
 ## 调用示例
 
+想先看看真实返回？登录后在控制台的 [Playground](https://feedmcp.com/zh/console/playground/?endpoint=youtube.videos.comments.replies.list&utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 填参数直接运行，价格一样，失败不收费。
+
 ### cURL
 
 ```bash
@@ -111,7 +113,7 @@ console.log(await res.json());
         "id": "Ugyv6rkt-mock1",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 1",
-        "created_at": "2026-12-05T01:04:54.169Z",
+        "created_at": "2026-12-06T02:09:23.205Z",
         "author": {
           "id": "UCmockViewer1",
           "name": "@viewer1"
@@ -124,7 +126,7 @@ console.log(await res.json());
         "id": "Ugyv6rkt-mock2",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 2",
-        "created_at": "2026-12-05T01:04:54.169Z",
+        "created_at": "2026-12-06T02:09:23.205Z",
         "author": {
           "id": "UCmockViewer2",
           "name": "@viewer2"
@@ -145,7 +147,7 @@ console.log(await res.json());
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b955e95d90dcfc12",
+    "catalog_revision": "7f835da10e0c9a12",
     "billing": {
       "charged": true,
       "amount": "0.002",

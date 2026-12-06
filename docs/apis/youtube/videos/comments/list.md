@@ -56,6 +56,8 @@ Each answer carries `meta.billing`: what this call cost and the balance left.
 
 ## Request
 
+Want to see a real response first? Sign in and run it in the console [Playground](https://feedmcp.com/console/playground/?endpoint=youtube.videos.comments.list&utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis): same price, failed calls are free.
+
 ### cURL
 
 ```bash
@@ -114,7 +116,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock1",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 1",
-        "created_at": "2026-12-05T01:04:54.135Z",
+        "created_at": "2026-12-06T02:09:23.167Z",
         "author": {
           "id": "UCmockViewer1",
           "name": "@viewer1"
@@ -127,7 +129,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock2",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 2",
-        "created_at": "2026-12-05T01:04:54.135Z",
+        "created_at": "2026-12-06T02:09:23.167Z",
         "author": {
           "id": "UCmockViewer2",
           "name": "@viewer2"
@@ -148,7 +150,7 @@ The data below is made up; the shape is the real one.
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b955e95d90dcfc12",
+    "catalog_revision": "7f835da10e0c9a12",
     "billing": {
       "charged": true,
       "amount": "0.002",

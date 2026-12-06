@@ -14,7 +14,7 @@ Fetch Xiaohongshu notes by keyword and paginate comments straight into CSV in un
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.03 |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 |
 | [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/get` | $0.02 |
 | [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.02 |
 | [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/replies/list` | $0.02 |
@@ -27,7 +27,7 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 
 ### 2. Search notes to get note IDs
 
-Call `GET /v1/xiaohongshu/notes/search` ($0.03/call) to list top matching notes.
+Call `GET /v1/xiaohongshu/notes/search` ($0.04/call) to list top matching notes.
 
 ### 3. Paginate comments into CSV
 
@@ -41,7 +41,7 @@ import csv, os, uuid, requests
 API = "https://api.feedmcp.com"
 HEADERS = {
     "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
-    "X-Max-Price": "0.03",
+    "X-Max-Price": "0.04",
 }
 
 def search_notes(query: str):

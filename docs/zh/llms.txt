@@ -1,8 +1,8 @@
 # FeedMCP
 
-> 社媒数据 MCP 和 API：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站 的公开数据，193 个接口，按次付费，失败不收费。所有接口共用一套参数名、一种返回格式和一种错误格式。注册送 $0.10 试用额度，不用绑卡。（注意：FeedMCP 是社媒数据 MCP 和 API，不是 RSS 订阅源工具。）
+> FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。193 个公开数据接口按次付费，共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 b955e95d90dcfc12, price book 4. English: https://feedmcp.com/llms.txt
+目录版本 7f835da10e0c9a12, price book 5. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
@@ -171,7 +171,7 @@
 - [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/): `xiaohongshu.notes.comments.list`, $0.02. 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页
 - [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/): `xiaohongshu.users.get`, $0.02. 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数
 - [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/): `xiaohongshu.users.notes.list`, $0.02. 一个博主发过的笔记，从新到旧，可翻页
-- [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/): `xiaohongshu.notes.search`, $0.03. 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间
+- [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/): `xiaohongshu.notes.search`, $0.04. 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间
 - [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/): `xiaohongshu.notes.comments.replies.list`, $0.02. 一条小红书评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页
 - [小红书账号搜索](https://feedmcp.com/zh/apis/xiaohongshu/users/search/): `xiaohongshu.users.search`, $0.02. 按关键词找小红书账号：用户 ID、小红书号、昵称、简介、头像、认证和粉丝数，每页 20 个
 - [蒲公英博主搜索](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/search/): `xiaohongshu.pgy.creators.search`, $0.04. 在蒲公英按笔记内容或昵称找博主：粉丝数、图文和视频报价、阅读和互动中位数、阅读成本、视频完播率、粉丝增长，每页 20 个

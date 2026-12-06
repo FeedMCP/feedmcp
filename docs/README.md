@@ -95,12 +95,12 @@
 ## 6. Free Hot Search Tools
 
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-05 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-05 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-05 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-05 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-11-21 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-05 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-06 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-06 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-06 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-06 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-06 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-06 Zhihu Hot List](./tools/hot-search/zhihu.md)
 
 ## 7. Answers & Troubleshooting
 
@@ -417,7 +417,7 @@
 - [Xiaohongshu note comments API: $0.02 a call](./apis/xiaohongshu/notes/comments/list.md)
 - [Xiaohongshu comment replies API: $0.02 a call](./apis/xiaohongshu/notes/comments/replies/list.md)
 - [Xiaohongshu note API: $0.02 a call](./apis/xiaohongshu/notes/get.md)
-- [Xiaohongshu note search API: $0.03 a call](./apis/xiaohongshu/notes/search.md)
+- [Xiaohongshu note search API: $0.04 a call](./apis/xiaohongshu/notes/search.md)
 - [PGY blogger daily figures API: $0.04 a call](./apis/xiaohongshu/pgy/creators/costs/history.md)
 - [PGY blogger follower profile API: $0.04 a call](./apis/xiaohongshu/pgy/creators/followers/get.md)
 - [PGY blogger follower history API: $0.04 a call](./apis/xiaohongshu/pgy/creators/followers/history.md)

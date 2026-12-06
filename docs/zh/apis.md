@@ -167,7 +167,7 @@ canonical: "https://feedmcp.com/zh/apis/"
 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 | $0.02 |
 | [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数 | $0.02 |
 | [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个博主发过的笔记，从新到旧，可翻页 | $0.02 |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 | $0.03 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 | $0.04 |
 | [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一条小红书评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.02 |
 | [小红书账号搜索](https://feedmcp.com/zh/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词找小红书账号：用户 ID、小红书号、昵称、简介、头像、认证和粉丝数，每页 20 个 | $0.02 |
 | [蒲公英博主搜索](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 在蒲公英按笔记内容或昵称找博主：粉丝数、图文和视频报价、阅读和互动中位数、阅读成本、视频完播率、粉丝增长，每页 20 个 | $0.04 |

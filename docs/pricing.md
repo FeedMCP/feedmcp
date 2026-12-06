@@ -181,7 +181,7 @@ Pay per call, from $0.0003. No subscription, balance never expires, **failed cal
 | [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.comments.list` | $0.02 |
 | [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.get` | $0.02 |
 | [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.notes.list` | $0.02 |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.search` | $0.03 |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.search` | $0.04 |
 | [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.comments.replies.list` | $0.02 |
 | [Xiaohongshu account search](https://feedmcp.com/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.search` | $0.02 |
 | [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.creators.search` | $0.04 |
@@ -327,6 +327,19 @@ Machine-readable: [prices.json](https://feedmcp.com/prices.json), or `GET https:
 
 Instant self-serve top-up is available in the [console](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at $10 (card, Alipay, Apple Pay, Google Pay; credited within seconds). Enterprise top-ups and invoices can also be requested on the same page.
 
+### Top-up bonus
+
+Larger single top-ups get extra credit at the same prices. Your first top-up of $25+ gets another $5. Bonus credit never expires, works on every endpoint, and cannot be withdrawn or transferred.
+
+| Single top-up | Bonus | Example |
+| --- | --- | --- |
+| $10 – $24 | None | $10 → $10 |
+| $25 – $49 | +5% | $25 → $26.25 |
+| $50 – $99 | +8% | $50 → $54 |
+| $100 – $199 | +12% | $100 → $112 |
+| $200 – $499 | +15% | $200 → $230 |
+| $500+ | +20% | $500 → $600 |
+
 ## Questions
 
 ### Is there a free trial?
@@ -343,7 +356,11 @@ No. You pay per call; your balance never expires.
 
 ### How do I top up?
 
-Top up instantly from the [console top-up page](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at $10 (card, Alipay, Apple Pay, Google Pay; credited automatically within seconds; balance never expires). For large enterprise top-ups or invoices, leave a note on the same page or write to support@feedmcp.com.
+Top up instantly from the [console top-up page](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at $10 (card, Alipay, Apple Pay, Google Pay; credited automatically within seconds; balance never expires). Larger top-ups from $25 get 5% extra, up to 20%, and your first top-up of $25+ gets another $5. For large enterprise top-ups or invoices, leave a note on the same page or write to support@feedmcp.com.
+
+### Do larger top-ups get a discount?
+
+Yes, as extra credit at the same prices: top-ups from $25 get 5% extra, up to 20%, and your first top-up of $25+ gets another $5. Bonus credit never expires and works on every endpoint.
 
 ### How do I cap my spend?
 

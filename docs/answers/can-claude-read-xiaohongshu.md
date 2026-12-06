@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/can-claude-read-xiaohongshu/"
 
 # How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?
 
-Add the FeedMCP remote MCP server (`https://api.feedmcp.com/mcp`, Streamable HTTP) to Claude Code, Claude Desktop or Cursor to access 22 Xiaohongshu endpoints covering note search ($0.03/call), details and comment replies ($0.02/call), and PGY creator analytics ($0.04/call), failures free.
+Add the FeedMCP remote MCP server (`https://api.feedmcp.com/mcp`, Streamable HTTP) to Claude Code, Claude Desktop or Cursor to access 22 Xiaohongshu endpoints covering note search ($0.04/call), details and comment replies ($0.02/call), and PGY creator analytics ($0.04/call), failures free.
 
 Install in Claude Code in one command: `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`. Your agent can call `find` and `describe` for free before executing paid calls with `max_price` caps. See [Claude Code](https://feedmcp.com/integrations/claude-code/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) and [Cursor](https://feedmcp.com/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/get?id=67890abcdef1234567890a
 
 ### How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?
 
-Add the FeedMCP remote MCP server (`https://api.feedmcp.com/mcp`, Streamable HTTP) to Claude Code, Claude Desktop or Cursor to access 22 Xiaohongshu endpoints covering note search ($0.03/call), details and comment replies ($0.02/call), and PGY creator analytics ($0.04/call), failures free.
+Add the FeedMCP remote MCP server (`https://api.feedmcp.com/mcp`, Streamable HTTP) to Claude Code, Claude Desktop or Cursor to access 22 Xiaohongshu endpoints covering note search ($0.04/call), details and comment replies ($0.02/call), and PGY creator analytics ($0.04/call), failures free.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

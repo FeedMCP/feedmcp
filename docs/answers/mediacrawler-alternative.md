@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/mediacrawler-alternative/"
 
 # MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?
 
-Open-source browser crawlers like MediaCrawler rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.002–$0.03/call**, failures free.
+Open-source browser crawlers like MediaCrawler rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.002–$0.04/call**, failures free.
 
 For AI agents, analytics pipelines and recurring jobs, pay-per-call APIs eliminate proxy spend and maintenance overhead. Sign up with $0.10 free trial credit and migrate in minutes. See our [Xiaohongshu API comparison](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,7 +16,7 @@ For AI agents, analytics pipelines and recurring jobs, pay-per-call APIs elimina
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.03 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
 | [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
 | [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
 | [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.posts.search` | $0.003 | Search the latest Weibo posts by keyword, page by page |
@@ -39,7 +39,7 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.03"
+  -H "X-Max-Price: 0.04"
 ```
 
 ## Key facts at a glance
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search" \
 
 ### MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?
 
-Open-source browser crawlers like MediaCrawler rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.002–$0.03/call**, failures free.
+Open-source browser crawlers like MediaCrawler rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.002–$0.04/call**, failures free.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

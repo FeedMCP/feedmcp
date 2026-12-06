@@ -181,7 +181,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.comments.list` | $0.02 |
 | [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.get` | $0.02 |
 | [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.notes.list` | $0.02 |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.search` | $0.03 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.search` | $0.04 |
 | [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.comments.replies.list` | $0.02 |
 | [小红书账号搜索](https://feedmcp.com/zh/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.search` | $0.02 |
 | [蒲公英博主搜索](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.search` | $0.04 |
@@ -327,6 +327,19 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)支持在线自助充值（最低 $10 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账）；如需大额充值或发票，也可以在同一页面提交申请。
 
+### 充得多送得多
+
+按单笔金额多送额度，单价不变。第一次单笔充值 $25 以上再送 $5。赠送额度永不过期，所有接口都能用，不能提现或转让。
+
+| 单笔充值 | 多送 | 例子 |
+| --- | --- | --- |
+| $10 – $24 | 不送 | $10 → $10 |
+| $25 – $49 | +5% | $25 → $26.25 |
+| $50 – $99 | +8% | $50 → $54 |
+| $100 – $199 | +12% | $100 → $112 |
+| $200 – $499 | +15% | $200 → $230 |
+| $500 以上 | +20% | $500 → $600 |
+
 ## 常见问题
 
 ### 有免费试用吗？
@@ -343,7 +356,11 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 ### 怎么充值？
 
-在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)可以直接在线自助充值（最低 $10 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账，余额永不过期）。如需大额对公或开票，也可以在同页留言或写信到 support@feedmcp.com。
+在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)可以直接在线自助充值（最低 $10 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账，余额永不过期）。单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。如需大额对公或开票，也可以在同页留言或写信到 support@feedmcp.com。
+
+### 充得多有优惠吗？
+
+有，按单笔金额多送额度，单价不变：单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。赠送额度和余额一样永不过期、所有接口都能用。
 
 ### 怎么防止花超？
 
