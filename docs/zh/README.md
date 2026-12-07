@@ -1,6 +1,6 @@
 # FeedMCP 中文完整文档索引（21 平台 · 193 接口）
 
-> 本目录由 [FeedMCP 官网](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 每日自动镜像同步，包含全部中文 MCP 接入指南、AI 客户端配置、21 平台 193 个 API 接口参考、常见报错问答与竞品对比。
+> 本目录由 [FeedMCP 官网](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 自动镜像同步，包含全部中文 MCP 接入指南、AI 客户端配置、21 平台 193 个 API 接口参考、常见报错问答与竞品对比。
 >
 > **远程 MCP 地址**：`https://api.feedmcp.com/mcp`（Streamable HTTP，`find` / `describe` 免费免 Key）
 > **免费试用**：前往 [FeedMCP 控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 用邮箱注册即送 **$0.10**（免绑卡） · [完整定价表](./pricing.md) · [English Docs](../README.md)
@@ -79,7 +79,7 @@
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](./guides/tiktok-youtube-transcripts-ai.md)
 - [用 Python 自动采集微信公众号历史文章、阅读点赞数与留言](./guides/wechat-mp-articles-python.md)
 - [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](./guides/x-twitter-pay-per-item-guide.md)
-- [用 Python 调用小红书 API：搜索笔记并翻页导出评论到 CSV](./guides/xiaohongshu-api-python.md)
+- [小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论](./guides/xiaohongshu-api-python.md)
 
 ### 方案与价格对比
 - [2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与 TikHub 横向对比](./compare/best-social-media-data-apis.md)
@@ -88,20 +88,30 @@
 - [社媒数据 MCP 服务器怎么选？FeedMCP 与开源爬虫 MCP、浏览器 MCP 对比](./compare/social-media-mcp-servers.md)
 - [TikHub 与 FeedMCP 怎么选？底层原始爬虫接口 vs 面向 AI 的统一 Schema 与远程 MCP](./compare/tikhub-vs-feedmcp.md)
 - [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](./compare/wechat-mp-data-api.md)
-- [X（Twitter）API 定价对比：官方 $200/月 Basic 套餐 vs FeedMCP 按次/按条计费](./compare/x-twitter-data-api.md)
+- [X（Twitter）API 定价详解（2026）：官方月费套餐对比 $0.002 按次方案](./compare/x-twitter-data-api.md)
 - [小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](./compare/xiaohongshu-data-api.md)
+
+### 各平台官方 API 价格、配额与限制（8 大平台）
+- [Instagram 官方 API 收费吗（2026）？Graph API 200 次/小时限额与 30 标签上限详解](./official-api-pricing/instagram.md)
+- [Reddit 官方 API 收费吗（2026）？100 QPM 免费条件、$0.24/千次商业规则与限制解析](./official-api-pricing/reddit.md)
+- [Telegram 官方 API 收费吗（2026）？Bot API、MTProto（api_id）与 Gateway 定价全解析](./official-api-pricing/telegram.md)
+- [TikTok 官方 API 收费吗（2026）？Display、Research 与商业内容 API 门槛全解析](./official-api-pricing/tiktok.md)
+- [微信公众号官方 API 收费吗（2026）？¥300 认证费、频控与外部文章/阅读数限制全解析](./official-api-pricing/wechat.md)
+- [X（Twitter）官方 API 收费标准（2026）：按量单价 $0.005/条与旧套餐变动全解析](./official-api-pricing/x.md)
+- [小红书官方 API 收费吗（2026）？开放平台、聚光与蒲公英准入门槛全解析](./official-api-pricing/xiaohongshu.md)
+- [YouTube 官方 API 收费吗（2026）？10,000 配额、100 次搜索上限与字幕限制全解析](./official-api-pricing/youtube.md)
 
 ## 6. 免费实时热搜榜与历史存档
 
-- [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-06 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-06 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-06 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-06 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-06 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-06 知乎热榜](./tools/hot-search/zhihu.md)
+- [今日全网热搜榜：抖音、微博、B 站、知乎、快手、X](./tools/hot-search.md)
+- [今日B 站热搜榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/bilibili.md)
+- [今日抖音热搜榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/douyin.md)
+- [今日快手热榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/kuaishou.md)
+- [今日微博热搜榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/weibo.md)
+- [今日X (Twitter) 热门趋势（实时榜单 + 90 天每日历史存档）](./tools/hot-search/x.md)
+- [今日知乎热榜（实时榜单 + 90 天每日历史存档）](./tools/hot-search/zhihu.md)
 
-## 7. 常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
+## 7. 56 篇常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
 
 - [调 B 站接口报 -412 或 -352 风控怎么解决？](./answers/bilibili-error-412-and-352.md)
 - [怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？](./answers/can-ai-read-bilibili.md)
@@ -180,8 +190,8 @@
 - [视频号 API：7 个接口，按次付费](./apis/wechat_channels.md)
 - [微信公众号 API：8 个接口，按次付费](./apis/wechat_mp.md)
 - [微博 API：8 个接口，按次付费](./apis/weibo.md)
-- [X（Twitter） API：21 个接口，按次付费](./apis/x.md)
-- [小红书 API：22 个接口，按次付费](./apis/xiaohongshu.md)
+- [X（Twitter）API 接口（2026）：21 个接口，$0.0003/条起免 $200 月费](./apis/x.md)
+- [小红书 API 接口（2026）：22 个接口含蒲公英，免 Cookie 按次付费](./apis/xiaohongshu.md)
 - [YouTube API：8 个接口，按次付费](./apis/youtube.md)
 - [知乎 API：10 个接口，按次付费](./apis/zhihu.md)
 
@@ -385,7 +395,7 @@
 - [微博用户发的微博 API：每次 $0.002](./apis/weibo/users/posts/list.md)
 - [微博账号搜索 API：每次 $0.002](./apis/weibo/users/search.md)
 
-### X（Twitter） API：21 个接口，按次付费（21 个接口）
+### X（Twitter）API 接口（2026）：21 个接口，$0.0003/条起免 $200 月费（21 个接口）
 
 - **[平台总览](./apis/x.md)** · **[MCP 接入](./mcp/x.md)**
 - [X 社区资料 API：每次 $0.002](./apis/x/communities/get.md)
@@ -410,7 +420,7 @@
 - [X 账号的帖子 API：每次 $0.002](./apis/x/users/posts/list.md)
 - [X 账号搜索 API：每条 $0.0004](./apis/x/users/search.md)
 
-### 小红书 API：22 个接口，按次付费（22 个接口）
+### 小红书 API 接口（2026）：22 个接口含蒲公英，免 Cookie 按次付费（22 个接口）
 
 - **[平台总览](./apis/xiaohongshu.md)** · **[MCP 接入](./mcp/xiaohongshu.md)**
 - [小红书笔记评论 API：每次 $0.02](./apis/xiaohongshu/notes/comments/list.md)

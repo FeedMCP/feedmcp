@@ -72,7 +72,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_channels/"
 
 不会。调用不经过你的账号，平台看不到你。
 
-## 相关问题解答与指南
+## 相关问题解答、指南与对比
 
 - [有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？](https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 

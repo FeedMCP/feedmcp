@@ -1,6 +1,6 @@
 ---
-title: "小红书 API：22 个接口，按次付费 | FeedMCP"
-description: "小红书数据接口：内容、评论、账号、搜索和热榜，每次 $0.02 起，失败不收费，不需要小红书账号。"
+title: "小红书 API 接口（2026）：22 个接口含蒲公英，免 Cookie 按次付费 | FeedMCP"
+description: "免登录、免 Cookie、免 461 滑块调用 22 个小红书数据接口：笔记搜索（$0.04）、详情与评论导出（$0.02）及 15 个蒲公英达人/关键词接口，失败不收费，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 ---
 [数据接口](../apis.md) / 小红书
@@ -92,9 +92,11 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 
 不会。调用不经过你的账号，平台看不到你。
 
-## 相关问题解答与指南
+## 相关问题解答、指南与对比
 
-- [指南：用 Python 调用小红书 API：搜索笔记并翻页导出评论到 CSV](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [官方 API 价格与限制：小红书官方 API 收费吗（2026）？开放平台、聚光与蒲公英准入门槛全解析](https://feedmcp.com/zh/official-api-pricing/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [对比：小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [指南：小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [指南：用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？](https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [TikHub 有远程 MCP 服务吗？怎么让 Claude 或 Cursor 用统一格式调用抖音、小红书和 X 接口？](https://feedmcp.com/zh/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

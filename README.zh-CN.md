@@ -1,10 +1,10 @@
-# FeedMCP — 社媒数据 MCP 服务器、REST API 与官方 SDK
+# FeedMCP — 小红书、抖音、微博、公众号、B站、X、YouTube 公开帖子搜索与评论 REST API & MCP
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-[English README](./README.md) · [官网](https://feedmcp.com/zh/?utm_source=github) · [接口与定价](https://feedmcp.com/zh/pricing/?utm_source=github) · [文档](https://feedmcp.com/zh/docs/?utm_source=github) · [AI 客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [中文 `llms.txt`](https://feedmcp.com/zh/llms.txt)
+[English README](./README.md) · [官网](https://feedmcp.com/zh/?utm_source=github) · [接口与定价](https://feedmcp.com/zh/pricing/?utm_source=github) · [官方 API 收费对比](./docs/zh/official-api-pricing.md) · [文档](https://feedmcp.com/zh/docs/?utm_source=github) · [AI 客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [中文 `llms.txt`](https://feedmcp.com/zh/llms.txt)
 
-**一把 API Key、一套统一返回格式，覆盖海内外 21 个社交媒体与广告平台（193 个公开数据接口）。** 纯按次付费（每次 **$0.0003** 起，无月费、余额永不过期），失败、超时和对象不存在的调用**全部免费**。
+**一把 API Key、一套统一返回格式，提供小红书、抖音、微博、微信公众号/视频号、B 站、知乎、快手及 X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、四大广告库等 21 个平台（193 个公开接口）的公开帖子搜索、评论采集、跨平台舆情监控 REST API 与远程 MCP 服务。** 纯按次付费（每次 **$0.0003** 起，无月费、余额永不过期），失败、超时和对象不存在的调用**全部免费**。
 
 > **说明**：FeedMCP（`feedmcp.com`）是托管式**社媒数据 MCP 服务器和 HTTP API**，与 GitHub 上用于解析 RSS 订阅源的开源项目 `feed-mcp` 无关。
 
@@ -13,7 +13,7 @@
 ## 核心特性
 
 - **21 个平台、193 个接口统一 Schema**：海外平台（TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta/Google 广告库、TikTok Shop）与中国平台（小红书 + 蒲公英、抖音 + 星图 + 巨量算数、快手、微信公众号、视频号、微信搜一搜/微信指数、微博、知乎、B 站）全部统一字段格式。
-- **按次付费，失败不收费**：大部分平台接口 **$0.002/次**，小红书与微信 **$0.02/次**，X 引用/提及/对话串按条 **$0.0003/条**。新用户邮箱注册即送 **$0.10 试用额度**（无需绑卡）。
+- **按次付费，失败不收费**：大部分平台基础接口 **$0.002/次**，小红书详情/评论与公众号 **$0.02/次**（小红书搜索含双上游自动兜底 **$0.04/次**），X 引用/提及/对话串按条 **$0.0003/条**。新用户邮箱注册即送 **$0.10 试用额度**（无需绑卡）。
 - **专为 AI Agent 设计的三层预算护栏**：单把 Key 可设总花费上限 + 单次请求 `X-Max-Price`/`max_price` + 24 小时 `Idempotency-Key` 幂等防重扣。
 - **零账号风险**：只提供公开数据，不需要你的平台账号、Cookie 或本地代理池。
 

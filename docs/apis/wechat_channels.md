@@ -72,7 +72,7 @@ Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs
 
 No. Calls do not go through your account.
 
-## Related answers & guides
+## Related guides, comparisons & answers
 
 - [Is there an API or MCP server to read WeChat Channels videos, comments and live replays?](https://feedmcp.com/answers/can-ai-read-wechat-channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 

@@ -1,37 +1,37 @@
 ---
-title: "2026-12-06 B 站热搜榜 | FeedMCP"
-description: "2026-12-06 B 站热搜榜实时热度排名与历史存档（API: bilibili.trends.list，$0.002/次）。"
+title: "今日B 站热搜榜（实时榜单 + 90 天每日历史存档）| FeedMCP"
+description: "今日B 站热搜榜完整排名与热度值，每天自动更新；可回溯近 90 天每日存档，免费导出 JSON/CSV，也可通过 API/MCP 获取。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/bilibili/"
 ---
+# 今日B 站热搜榜
 
-# 2026-12-06 B 站热搜榜 | FeedMCP
+今日B 站热搜榜完整排名与热度值，每天自动更新；可回溯近 90 天每日存档，免费导出 JSON/CSV，也可通过 API/MCP 获取。
 
-抓取时间: 2026-12-06T04:00:27.449Z · API: `bilibili.trends.list` ($0.002/call)
+## 同源接口与文档
 
-| # | 热搜词 | 热度 |
-| --- | --- | --- |
-| 1 | 珠海航展国产枪支实测 | 245.7 万 |
-| 2 | 秦牧班公措互坑 | 235.3 万 |
-| 3 | 长江存储闪存投片量将反超海力士 | 143.2 万 |
-| 4 | 曼联如何靠变阵打破不胜魔咒 | 140.5 万 |
-| 5 | AI关谷悠悠婚礼创作者对话韦正 | 135.3 万 |
-| 6 | 现场直击珠海航展055大驱 | 102.7 万 |
-| 7 | 1000个大学生坐邮轮海上漂流 | 88.7 万 |
-| 8 | 曼联3-1考文垂终结11轮不胜 | 79.6 万 |
-| 9 | 凡人天南会议藏了多少细节 | 79.4 万 |
-| 10 | 仿妆成厉娜去看许飞演唱会 | 77.6 万 |
-| 11 | 如何获得GTA6最佳游戏体验 | 77.6 万 |
-| 12 | 全国首款机器虎来了 | 77.6 万 |
-| 13 | 南方多地打破12月高温纪录 | 77.5 万 |
-| 14 | VOGUE编辑事件为何引起众怒 | 77.4 万 |
-| 15 | 韩立获得庚精 | 76.6 万 |
-| 16 | 黄仁勋听证会荒诞提问目的何在 | 76.1 万 |
-| 17 | 郭京飞新剧演境外顶级间谍 | 75.6 万 |
-| 18 | 神界 下周我们就越狱 | 75.2 万 |
-| 19 | 下一个是谁7幕后记录 | 72.7 万 |
-| 20 | 燕云前瞻破界发布会回顾 | 72.7 万 |
+- 实时快照 JSON: `GET https://api.feedmcp.com/v1/trends/bilibili`
 
-HTML: https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
+- 按需实时接口文档: [bilibili.trends.list](https://feedmcp.com/zh/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)
+
+- 全部热搜聚合页: [今日全网热搜榜](https://feedmcp.com/zh/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)
+
+## 常见问题
+
+### 热搜榜多久更新一次？
+
+系统每天北京时间 12:00 自动抓取一次抖音、微博、B 站、知乎、快手和 X 的公开热榜快照；如需实时数据，可直接通过 FeedMCP API 或 MCP 实时调用对应接口。
+
+### 历史每日热搜存档会保留多久？
+
+每个平台的每日热搜快照保留最近 90 天，每天都有独立的永久存档网址（例如 `/tools/hot-search/douyin/2026-11-21/`），方便复盘热点趋势与选题研究。
+
+### 可以把热搜数据接入 AI Agent、飞书机器人或自动化脚本吗？
+
+可以。点击页面上的「导出 JSON / CSV」可免费下载当前榜单；如需定时拉取或让 Claude / Cursor / Codex 自动分析热点，接入 FeedMCP MCP（`https://api.feedmcp.com/mcp`）或 REST API 即可，按次付费每次 $0.002 起。
+
+---
+
+网页版: https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 
 ---
 

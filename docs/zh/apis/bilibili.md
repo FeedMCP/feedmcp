@@ -78,7 +78,7 @@ canonical: "https://feedmcp.com/zh/apis/bilibili/"
 
 不会。调用不经过你的账号，平台看不到你。
 
-## 相关问题解答与指南
+## 相关问题解答、指南与对比
 
 - [TikHub 有远程 MCP 服务吗？怎么让 Claude 或 Cursor 用统一格式调用抖音、小红书和 X 接口？](https://feedmcp.com/zh/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？](https://feedmcp.com/zh/answers/can-ai-read-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

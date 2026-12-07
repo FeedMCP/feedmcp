@@ -15,10 +15,10 @@ canonical: "https://feedmcp.com/zh/compare/"
 | [小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 全面对比获取小红书笔记、评论和蒲公英达人数据的 4 种方案：门槛、费用、461 风控与 AI 接入能力。 |
 | [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 对比获取微信公众号文章正文、历史列表、阅读点赞数、评论与主体的 4 种方案优缺点。 |
 | [抖音与 TikTok 数据 API 怎么选？官方研究 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 对比获取抖音、TikTok 视频、评论、字幕、星图达人和 TikTok Shop 数据的 3 种主流技术方案。 |
-| [X（Twitter）API 定价对比：官方 $200/月 Basic 套餐 vs FeedMCP 按次/按条计费](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按不同调用规模算一笔明白账：什么时候用 X 官方 API，什么时候用 FeedMCP 按次/按条计费更划算。 |
+| [X（Twitter）API 定价详解（2026）：官方月费套餐对比 $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2026 年 X（Twitter）API 官方 Free、Basic（$200/月）、Pro（$5,000/月）与企业版月费全解析，对比 FeedMCP 无月费按次/按条方案（$0.002/次、每千条低至 $0.30），送 $0.10 试用。 |
 | [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | FeedMCP 同时提供远程 MCP 和标准 REST API，一文讲清探索式 AI 分析与生产级定时流水线各自适合哪种方式。 |
 
-相关页面：[定价](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [问题解答](https://feedmcp.com/zh/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [技术指南](https://feedmcp.com/zh/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+相关页面：[定价](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [官方 API 价格与限制](https://feedmcp.com/zh/official-api-pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [问题解答](https://feedmcp.com/zh/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [技术指南](https://feedmcp.com/zh/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
 ---
 

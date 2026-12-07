@@ -8,13 +8,13 @@ canonical: "https://feedmcp.com/zh/compare/tikhub-vs-feedmcp/"
 
 # TikHub 与 FeedMCP 怎么选？底层原始爬虫接口 vs 面向 AI 的统一 Schema 与远程 MCP
 
-TikHub 是优秀的底层社媒爬虫接口聚合商，但同一平台往往分 Web V1/V2、App V1/V2/V3 等多套接口，返回嵌套高达上百个原始字段，也不含微信指数、公众号主体或 Meta/Google/LinkedIn 广告库；**FeedMCP 在整合 TikHub、ScrapeCreators、TwitterAPI.io 和极致了四家上游的基础上，把 21 个平台洗成 11 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
+TikHub 是优秀的底层社媒爬虫接口聚合商，但同一平台往往分 Web V1/V2、App V1/V2/V3 等多套接口，返回嵌套高达上百个原始字段，也不含微信指数、公众号主体或 Meta/Google/LinkedIn 广告库；**FeedMCP 在整合多家海内外数据源的基础上，把 21 个平台洗成 11 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
 
 ## 核心维度对比
 
 | 维度 | FeedMCP（AI 统一数据层 + 远程 MCP） | TikHub（底层原始爬虫聚合） |
 | --- | --- | --- |
-| 数据源覆盖 | 整合 **4 家上游**：中国社媒 + 微信指数/主体 + 海外社媒 + 四大广告库 + TikTok Shop + 视频字幕 | 单一上游：以抖音/TikTok/小红书/微博等原始接口为主，无微信指数和 Meta/Google 广告库 |
+| 数据源覆盖 | 整合 **多家海内外数据源**：中国社媒 + 微信指数/主体 + 海外社媒 + 四大广告库 + TikTok Shop + 视频字幕 | 单一上游：以抖音/TikTok/小红书/微博等原始接口为主，无微信指数和 Meta/Google 广告库 |
 | 返回 JSON 结构 | **所有平台统一 Schema**（`id, text, likes, author` 等字段一致），极省大模型 Token | 原样返回各平台 App/Web 内部私有 JSON（数百个嵌套字段，AI 极易超上下文） |
 | 接口选型成本 | 每个业务动作精选 **1 个最稳接口**（共 193 个，全部经真实返回核验） | 同一平台有近千个历史版本接口（如抖音 Web/App V1–V3），需逐个试错哪个可用 |
 | MCP 与 AI 接入 | 原生远程 `https://api.feedmcp.com/mcp`（仅 4 个精简元工具，任何客户端一行接入） | 无托管精简元工具 MCP，直接塞入几百个原始接口会撑爆 Agent 工具列表 |
@@ -39,7 +39,7 @@ TikHub 是优秀的底层社媒爬虫接口聚合商，但同一平台往往分 
 
 ### TikHub 与 FeedMCP 怎么选？底层原始爬虫接口 vs 面向 AI 的统一 Schema 与远程 MCP
 
-TikHub 是优秀的底层社媒爬虫接口聚合商，但同一平台往往分 Web V1/V2、App V1/V2/V3 等多套接口，返回嵌套高达上百个原始字段，也不含微信指数、公众号主体或 Meta/Google/LinkedIn 广告库；**FeedMCP 在整合 TikHub、ScrapeCreators、TwitterAPI.io 和极致了四家上游的基础上，把 21 个平台洗成 11 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
+TikHub 是优秀的底层社媒爬虫接口聚合商，但同一平台往往分 Web V1/V2、App V1/V2/V3 等多套接口，返回嵌套高达上百个原始字段，也不含微信指数、公众号主体或 Meta/Google/LinkedIn 广告库；**FeedMCP 在整合多家海内外数据源的基础上，把 21 个平台洗成 11 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
@@ -52,7 +52,7 @@ TikHub 是优秀的底层社媒爬虫接口聚合商，但同一平台往往分 
 - [小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [抖音与 TikTok 数据 API 怎么选？官方研究 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [X（Twitter）API 定价对比：官方 $200/月 Basic 套餐 vs FeedMCP 按次/按条计费](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [X（Twitter）API 定价详解（2026）：官方月费套餐对比 $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 
 ---

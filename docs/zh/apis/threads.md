@@ -70,7 +70,7 @@ canonical: "https://feedmcp.com/zh/apis/threads/"
 
 不会。调用不经过你的账号，平台看不到你。
 
-## 相关问题解答与指南
+## 相关问题解答、指南与对比
 
 - [有能查 Pinterest 图钉/画板和 Threads 公开帖子搜索的统一 API 吗？](https://feedmcp.com/zh/answers/pinterest-and-threads-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 

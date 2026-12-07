@@ -69,7 +69,7 @@ Want to see a real response first? Sign in and run it in the console [Playground
 ### cURL
 
 ```bash
-curl "https://api.feedmcp.com/v1/pinterest/boards/pins/list?url=https%3A%2F%2Fwww.pinterest.com%2FEllis034%2F%25D0%25BE%25D0%25B3%25D0%25BE%25D0%25BD%25D1%258C%2F" \
+curl "https://api.feedmcp.com/v1/pinterest/boards/pins/list?url=https%3A%2F%2Fwww.pinterest.com%2Foutdoorandecoliving%2Fcamping-survival-hacks%2F" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
@@ -80,7 +80,7 @@ import os, requests
 
 r = requests.get(
     "https://api.feedmcp.com/v1/pinterest/boards/pins/list",
-    params={"url": "https://www.pinterest.com/Ellis034/%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C/"},
+    params={"url": "https://www.pinterest.com/outdoorandecoliving/camping-survival-hacks/"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
     timeout=30,
 )
@@ -90,7 +90,7 @@ print(r.json())
 ### JavaScript
 
 ```js
-const res = await fetch("https://api.feedmcp.com/v1/pinterest/boards/pins/list?url=https%3A%2F%2Fwww.pinterest.com%2FEllis034%2F%25D0%25BE%25D0%25B3%25D0%25BE%25D0%25BD%25D1%258C%2F", {
+const res = await fetch("https://api.feedmcp.com/v1/pinterest/boards/pins/list?url=https%3A%2F%2Fwww.pinterest.com%2Foutdoorandecoliving%2Fcamping-survival-hacks%2F", {
   headers: { Authorization: `Bearer ${process.env.FEEDMCP_API_KEY}` },
 });
 console.log(await res.json());
@@ -104,7 +104,7 @@ From an AI with FeedMCP installed, the `call` tool:
 {
   "endpoint": "pinterest.boards.pins.list",
   "params": {
-    "url": "https://www.pinterest.com/Ellis034/%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C/"
+    "url": "https://www.pinterest.com/outdoorandecoliving/camping-survival-hacks/"
   },
   "max_price": "0.004"
 }
@@ -176,7 +176,7 @@ The data below is made up; the shape is the real one.
     "platform": "pinterest",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "7f835da10e0c9a12",
+    "catalog_revision": "a0afc70419fa17b4",
     "billing": {
       "charged": true,
       "amount": "0.004",

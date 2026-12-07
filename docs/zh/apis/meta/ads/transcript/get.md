@@ -123,7 +123,7 @@ console.log(await res.json());
     "platform": "meta",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "7f835da10e0c9a12",
+    "catalog_revision": "a0afc70419fa17b4",
     "billing": {
       "charged": true,
       "amount": "0.006",

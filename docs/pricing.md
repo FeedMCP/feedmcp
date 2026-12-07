@@ -370,6 +370,14 @@ Each API key can have a spend cap, and `X-Max-Price` refuses any single call tha
 
 Price cuts apply at once; increases are announced in the [changelog](https://feedmcp.com/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) at least 7 days ahead.
 
+## Popular cost comparisons
+
+- [Official Social Media API Pricing, Free Quotas & Limits (2026): 8 Platforms Compared](https://feedmcp.com/official-api-pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+- [X (Twitter) API Pricing (2026): Official $200/mo Basic vs FeedMCP $0.002 Pay-Per-Use](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+- [Xiaohongshu (RedNote) API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+- [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+- [Best social media data APIs & MCP servers (2026)](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
 ---
 
 HTML version: https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site

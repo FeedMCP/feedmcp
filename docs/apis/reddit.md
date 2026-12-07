@@ -76,8 +76,9 @@ Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs
 
 No. Calls do not go through your account.
 
-## Related answers & guides
+## Related guides, comparisons & answers
 
+- [Official API Pricing：Is the Reddit API Free? (2026) 100 QPM Limits, $0.24/1k Pricing & Access Rules](https://feedmcp.com/official-api-pricing/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

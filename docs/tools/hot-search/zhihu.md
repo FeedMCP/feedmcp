@@ -1,47 +1,37 @@
 ---
-title: "2026-12-06 Zhihu Hot List | FeedMCP"
-description: "2026-12-06 Zhihu Hot List live rankings and daily archive (API: zhihu.trends.list, $0.002/call)."
+title: "Zhihu Hot List Today — Live List & 90-Day Archive | FeedMCP"
+description: "Today’s full Zhihu Hot List list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API."
 canonical: "https://feedmcp.com/tools/hot-search/zhihu/"
 ---
+# Zhihu Hot List Today
 
-# 2026-12-06 Zhihu Hot List | FeedMCP
+Today’s full Zhihu Hot List list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API.
 
-Fetched at: 2026-12-06T04:00:28.445Z · API: `zhihu.trends.list` ($0.002/call)
+## API & MCP Endpoint
 
-| # | Topic | Heat |
-| --- | --- | --- |
-| 1 | 南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？ | 7.2M |
-| 2 | 手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？ | 4.9M |
-| 3 | 新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？ | 3.1M |
-| 4 | 沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？ | 2.7M |
-| 5 | 槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？ | 2.2M |
-| 6 | 鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？ | 1.4M |
-| 7 | 教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？ | 1.4M |
-| 8 | 《家有儿女》主角一家的生活水平在中国社会算什么水平？ | 1.3M |
-| 9 | 怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？ | 1.3M |
-| 10 | 为什么简化汉字永远消失了“𦰩”这个部件？ | 1.3M |
-| 11 | 英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？ | 1.2M |
-| 12 | 华人厨师梁杰财遭美国未成年围殴致死，检方将申请把17 岁主嫌控罪升级为二级谋杀，目前定罪有哪些难点？ | 1.2M |
-| 13 | 牛魔王只是没借一把扇子而已，为什么佛道两界派重兵围剿它？ | 1.2M |
-| 14 | 刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？ | 1.2M |
-| 15 | 珠海航展迎来创办三十周年，它见证了中国防务体系怎样的跨越？你对珠海航展有哪些记忆？ | 1.2M |
-| 16 | 许飞称厉娜在事业如日中天时遭告密，但厉娜自述的告密事件发生于2011年，已不是事业巅峰期，具体咋回事？ | 1.2M |
-| 17 | 为什么户外圈爆火的纯羊毛速干衣，奥运会上的专业运动员几乎从来不穿？ | 1.2M |
-| 18 | 杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？ | 1.2M |
-| 19 | 比尔盖茨炮轰马斯克，双方互指「不是好人」，如何看待这场公开争执？两人有何恩怨？ | 1.1M |
-| 20 | 怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？ | 1.1M |
-| 21 | 如何评价《仙剑奇侠传四：重制版》售卖198元？这个定价高了低了？ | 980.0K |
-| 22 | 当时诸葛亮舌战群儒，江东群儒怎么才能驳倒诸葛亮？ | 970.0K |
-| 23 | 张雪峰离世后，武亮称压力很大，峰学蔚来或将更多拥抱 AI，公司能摆脱对张雪峰个人 IP 的依赖吗？ | 950.0K |
-| 24 | 比特币跌破 4.1 万美元，71个沉寂十六七年的地址被激活，合计3550枚BTC，哪些信息值得关注？ | 940.0K |
-| 25 | 学术论文中的「填补研究空白」到底是什么意思？学生毕业论文这样写会过于夸张吗？ | 930.0K |
-| 26 | 张雪称将包机酒邀请十名网友参加公司年会，还可获得茅台等价值五千元年货，这波福利会是公司和网友的双赢吗？ | 920.0K |
-| 27 | 为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？ | 900.0K |
-| 28 | 为什么是“一匹马”，却不是“一头马”？ | 830.0K |
-| 29 | CDPR 称《巫师 4》的技术飞跃可媲美《GTA6》，实际落地难度有多大？ | 760.0K |
-| 30 | 如果用现代技术重建古代超级工程和世界著名地标，会比原本更“震撼”吗？ | 750.0K |
+- Free snapshot JSON: `GET https://api.feedmcp.com/v1/trends/zhihu`
 
-HTML: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
+- Live API docs: [zhihu.trends.list](https://feedmcp.com/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
+
+- All trending boards: [Hot Search Today](https://feedmcp.com/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
+
+## FAQ
+
+### How often are the hot search boards updated?
+
+Snapshots are taken automatically once a day at 04:00 UTC across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X. For real-time on-demand queries, call the corresponding FeedMCP API or MCP endpoint directly.
+
+### How long are daily hot search archives kept?
+
+Each platform keeps 90 days of daily archive snapshots with permanent URLs (for example `/tools/hot-search/douyin/2026-11-21/`), useful for trend research and content planning.
+
+### Can I connect this trending data to an AI agent or automated workflow?
+
+Yes. Export JSON or CSV right from this page for free, or connect your agent/script to FeedMCP MCP (`https://api.feedmcp.com/mcp`) or REST API starting at $0.002 per call.
+
+---
+
+HTML version: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 
 ---
 

@@ -1,12 +1,12 @@
-# FeedMCP — 小红书、抖音、公众号、TikTok 等 21 平台社媒数据 MCP & API | Social Media Data MCP Server, REST API & SDKs
+# FeedMCP — 小红书、抖音、微博、公众号、B站、X、YouTube 公开帖子搜索与评论 REST API & MCP | Social Media Data REST API, MCP Server & SDKs
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-> **中文简介**：一把 API Key、一套统一返回格式，让 Claude、Cursor、Codex、DeepSeek Harness (DSH)、WorkBuddy 直接读取**小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、知乎、B 站、快手**及 **TikTok、YouTube、Instagram、X、Reddit、LinkedIn、四大广告库**等 21 个平台（193 个公开接口）。按次付费 **$0.0003 起，失败不收费，注册送 $0.10**。👉 **[中文说明](./README.zh-CN.md)** · **[中文完整文档（700+ 篇）](./docs/zh/README.md)** · **[免费领 Key](https://feedmcp.com/zh/console/keys/?utm_source=github)**
+> **中文简介**：一把 API Key、一套统一返回格式，提供**小红书（含蒲公英）、抖音（含星图与巨量算数）、微博、微信公众号/视频号/搜一搜、B 站、知乎、快手**及 **X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、LinkedIn、四大广告库**等 21 个平台（193 个公开接口）的**公开帖子关键词搜索、定期评论采集、跨平台舆情监控 REST API 与远程 MCP 服务**（支持 Claude、Cursor、Codex、DeepSeek Harness、WorkBuddy 及任意 Python/JS/HTTP 后端）。按次付费 **$0.0003 起，失败不收费，注册送 $0.10**。👉 **[中文说明](./README.zh-CN.md)** · **[中文完整文档（700+ 篇）](./docs/zh/README.md)** · **[8 大平台官方 API 收费对比](./docs/zh/official-api-pricing.md)** · **[免费领 Key](https://feedmcp.com/zh/console/keys/?utm_source=github)**
 
-[中文文档](./README.zh-CN.md) · [Website](https://feedmcp.com/?utm_source=github) · [Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=github) · [Docs](https://feedmcp.com/docs/?utm_source=github) · [Integrations](https://feedmcp.com/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [`llms.txt`](https://feedmcp.com/llms.txt)
+[中文文档](./README.zh-CN.md) · [Website](https://feedmcp.com/?utm_source=github) · [Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=github) · [Official API Pricing](./docs/official-api-pricing.md) · [Docs](https://feedmcp.com/docs/?utm_source=github) · [Integrations](https://feedmcp.com/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [`llms.txt`](https://feedmcp.com/llms.txt)
 
-**One API key and one unified JSON schema for public social media, creator marketing, ad library, and e-commerce data across 21 global and Chinese platforms (193 endpoints).** Pay per call starting at **$0.0003**; failed, timed-out, and missing-object calls are **always free**.
+**One API key and one unified JSON schema for public post search, comment collection, social listening, creator analytics, ad libraries, and e-commerce data across 21 global and Chinese platforms (193 REST API & MCP endpoints)—including Xiaohongshu (RedNote), Douyin, Weibo, WeChat, Bilibili, X (Twitter), YouTube, TikTok, Instagram, and Reddit.** Pay per call starting at **$0.0003**; failed, timed-out, and missing-object calls are **always free**.
 
 > **Note:** FeedMCP (`feedmcp.com`) is a hosted **social media data MCP server and HTTP API**. It is unrelated to open-source `feed-mcp` projects that parse RSS/Atom feeds.
 
@@ -16,7 +16,7 @@
 
 - **21 platforms, 193 endpoints, one schema**: Posts, comments, accounts, trends, transcripts, ads, and products return the same field names across global and Chinese platforms.
 - **Global + China coverage behind one key**: TikTok (+ Ads Library & TikTok Shop), YouTube, Instagram, X (Twitter), Threads, Telegram, Reddit, LinkedIn (+ Ads), Facebook, Pinterest, Meta Ad Library, Google Ads Transparency — alongside Xiaohongshu (RedNote + PGY), Douyin (+ Xingtu & Ocean Engine), Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search & Index, Weibo, Zhihu, and Bilibili.
-- **Pay per call, no subscription**: Starts at **$0.0003** (most global & Douyin/Weibo/Zhihu/Bilibili endpoints are **$0.002/call**; Xiaohongshu & WeChat are **$0.02/call**). Balances never expire. Sign up at [feedmcp.com/console](https://feedmcp.com/console/keys/?utm_source=github) for **$0.10 free trial credit** (no card required).
+- **Pay per call, no subscription**: Starts at **$0.0003** (core Douyin/Weibo/Zhihu/Bilibili/TikTok/YouTube/X/Telegram endpoints from **$0.002/call**; Xiaohongshu details/comments & WeChat at **$0.02/call**, Xiaohongshu search with multi-upstream fallback at **$0.04/call**). Balances never expire. Sign up at [feedmcp.com/console](https://feedmcp.com/console/keys/?utm_source=github) for **$0.10 free trial credit** (no card required).
 - **Agent-safe guardrails built in**: Per-key spend caps, per-request `X-Max-Price` / `max_price`, 24-hour `Idempotency-Key` replay, and explicit `charged` / `retry` fields on every error.
 - **Public data only**: No platform logins, cookies, burner accounts, personal contact details, or video downloads.
 

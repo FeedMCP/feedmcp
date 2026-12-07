@@ -1,6 +1,6 @@
 ---
 title: "TikHub vs FeedMCP: Raw scraper endpoints vs unified AI schema & hosted MCP server | FeedMCP"
-description: "Compare calling raw TikHub scraper endpoints against FeedMCP's normalized 4-upstream data layer and hosted Streamable HTTP MCP server."
+description: "Compare calling raw TikHub scraper endpoints against FeedMCP's normalized multi-source data layer and hosted Streamable HTTP MCP server."
 canonical: "https://feedmcp.com/compare/tikhub-vs-feedmcp/"
 ---
 [Comparisons](../compare.md)
@@ -8,13 +8,13 @@ canonical: "https://feedmcp.com/compare/tikhub-vs-feedmcp/"
 
 # TikHub vs FeedMCP: Raw scraper endpoints vs unified AI schema & hosted MCP server
 
-TikHub is a capable raw scraper aggregator, but exposes multiple overlapping Web/App versions per platform with deeply nested raw JSON, and lacks WeChat Index, Meta/Google/LinkedIn Ad Libraries or a lightweight 4-tool remote MCP. **FeedMCP combines four upstreams (TikHub, ScrapeCreators, TwitterAPI.io and Jizhile) into one normalized JSON schema across 21 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
+TikHub is a capable raw scraper aggregator, but exposes multiple overlapping Web/App versions per platform with deeply nested raw JSON, and lacks WeChat Index, Meta/Google/LinkedIn Ad Libraries or a lightweight 4-tool remote MCP. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 21 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
 
 ## Side-by-side comparison
 
 | Criteria | FeedMCP (Unified AI Data Layer + MCP) | TikHub (Raw Scraper Aggregator) |
 | --- | --- | --- |
-| Upstream coverage | Combines **4 upstreams**: China social + WeChat Index + global social + 4 Ad Libraries + TikTok Shop + transcripts | Single provider: raw social endpoints; no WeChat Index or Meta/Google/LinkedIn Ad Libraries |
+| Upstream coverage | Combines **multiple global & Chinese sources**: China social + WeChat Index + global social + 4 Ad Libraries + TikTok Shop + transcripts | Single provider: raw social endpoints; no WeChat Index or Meta/Google/LinkedIn Ad Libraries |
 | Response JSON shape | **Unified schema across all 21 platforms** (compact, predictable fields; saves >85% LLM tokens) | Raw internal App/Web payloads (hundreds of deeply nested fields that bloat LLM context) |
 | Endpoint curation | **1 canonical, live-verified endpoint per action** (193 total) | Hundreds of overlapping Web/App V1/V2/V3 variants per platform requiring manual trial and error |
 | MCP & Agent UX | Hosted `https://api.feedmcp.com/mcp` with 4 compact tools (`find`, `describe`, `call`, `account`) | Exposing hundreds of raw endpoints directly overwhelms agent tool limits |
@@ -39,7 +39,7 @@ TikHub is a capable raw scraper aggregator, but exposes multiple overlapping Web
 
 ### TikHub vs FeedMCP: Raw scraper endpoints vs unified AI schema & hosted MCP server
 
-TikHub is a capable raw scraper aggregator, but exposes multiple overlapping Web/App versions per platform with deeply nested raw JSON, and lacks WeChat Index, Meta/Google/LinkedIn Ad Libraries or a lightweight 4-tool remote MCP. **FeedMCP combines four upstreams (TikHub, ScrapeCreators, TwitterAPI.io and Jizhile) into one normalized JSON schema across 21 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
+TikHub is a capable raw scraper aggregator, but exposes multiple overlapping Web/App versions per platform with deeply nested raw JSON, and lacks WeChat Index, Meta/Google/LinkedIn Ad Libraries or a lightweight 4-tool remote MCP. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 21 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
 
 ### Can I test FeedMCP data quality before paying?
 
@@ -52,7 +52,7 @@ Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-doc
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](https://feedmcp.com/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [X (Twitter) API pricing compared: Official $200/mo Basic vs FeedMCP pay-per-call](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [X (Twitter) API Pricing (2026): Tiers & $0.002 Pay-Per-Use](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [MCP vs REST API for social media data: which one should you use?](https://feedmcp.com/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
 ---

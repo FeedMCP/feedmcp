@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "7f835da10e0c9a12",
+    "version": "a0afc70419fa17b4",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -42,7 +42,7 @@
             "schema": {
               "type": "string"
             },
-            "example": "6752f0f6000000000700e5b0"
+            "example": "69edd938000000001b0222be"
           },
           {
             "name": "url",
@@ -52,7 +52,7 @@
             "schema": {
               "type": "string"
             },
-            "example": "https://www.xiaohongshu.com/explore/6752f0f6000000000700e5b0"
+            "example": "https://www.xiaohongshu.com/explore/69edd938000000001b0222be"
           },
           {
             "name": "view",
@@ -127,7 +127,7 @@
             "schema": {
               "type": "string"
             },
-            "example": "6752f0f6000000000700e5b0"
+            "example": "69edd938000000001b0222be"
           },
           {
             "name": "url",
@@ -7425,7 +7425,7 @@
             "schema": {
               "type": "string"
             },
-            "example": "https://www.pinterest.com/Ellis034/%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C/"
+            "example": "https://www.pinterest.com/outdoorandecoliving/camping-survival-hacks/"
           },
           {
             "name": "cursor",

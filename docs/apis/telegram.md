@@ -59,8 +59,9 @@ Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs
 
 No. Calls do not go through your account.
 
-## Related answers & guides
+## Related guides, comparisons & answers
 
+- [Official API Pricing：Is the Telegram API Free? (2026) Bot API, MTProto (api_id) & Gateway Pricing](https://feedmcp.com/official-api-pricing/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can I monitor public Telegram channels via REST API without MTProto?](https://feedmcp.com/answers/telegram-public-channel-monitoring-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 
 ---

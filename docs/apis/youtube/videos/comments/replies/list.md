@@ -113,7 +113,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock1",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 1",
-        "created_at": "2026-12-06T02:09:23.170Z",
+        "created_at": "2026-12-07T05:39:40.719Z",
         "author": {
           "id": "UCmockViewer1",
           "name": "@viewer1"
@@ -126,7 +126,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock2",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 2",
-        "created_at": "2026-12-06T02:09:23.170Z",
+        "created_at": "2026-12-07T05:39:40.719Z",
         "author": {
           "id": "UCmockViewer2",
           "name": "@viewer2"
@@ -147,7 +147,7 @@ The data below is made up; the shape is the real one.
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "7f835da10e0c9a12",
+    "catalog_revision": "a0afc70419fa17b4",
     "billing": {
       "charged": true,
       "amount": "0.002",

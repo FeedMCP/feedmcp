@@ -2,11 +2,12 @@
 
 > FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。193 个公开数据接口按次付费，共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 7f835da10e0c9a12, price book 5. English: https://feedmcp.com/llms.txt
+目录版本 a0afc70419fa17b4, price book 5. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
 - Base URL `https://api.feedmcp.com`. Key 放在请求头 `Authorization: Bearer $FEEDMCP_API_KEY`，不要放在网址里。 OAuth 访问令牌（fmo_…）也可以放在同一个请求头里，按同样的价格计费。
+- 免费领取 $0.10 试用 API Key（免绑卡）: https://feedmcp.com/zh/console/keys/?utm_source=llms_txt
 - 接口 ID 把点换成斜杠就是路径: `douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`. 参数放查询字符串，也可以 POST JSON。
 - 一次调用返回一页: `data.item` / `data.items`, `page.next_cursor` (作为 cursor 传回取下一页，每页单独计费), `meta.billing.amount` (USD).
 - 重试时带同一个 `Idempotency-Key`，24 小时内不重复扣费。 `X-Max-Price` 拒绝超过你设定价格的调用。
@@ -302,10 +303,23 @@
 - [常见问题与解答（56 篇）](https://feedmcp.com/zh/answers/)
 - [开发与 AI 实战指南](https://feedmcp.com/zh/guides/)
 - [方案对比与选型](https://feedmcp.com/zh/compare/)
+- [各平台官方 API 价格、配额与限制（8 个平台）](https://feedmcp.com/zh/official-api-pricing/)
 - [计费](https://feedmcp.com/zh/docs/billing/)
 - [错误码](https://feedmcp.com/zh/docs/errors/)
 - [统一对象](https://feedmcp.com/zh/docs/objects/)
 - [定价](https://feedmcp.com/zh/pricing/)
 - 每个页面都有 Markdown 版：网址结尾换成 .md, 例如 https://feedmcp.com/zh/pricing.md
+
+## 各平台官方 API 价格与限制（8 个平台）
+
+- [官方 API 价格、配额与限制总览（8 个主流平台对比）](https://feedmcp.com/zh/official-api-pricing/)
+- [YouTube 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/youtube/): 免费，但默认每天限 10,000 配额单位（约 100 次搜索）；下载他人字幕需编辑权限 (FeedMCP $0.002 起)
+- [TikTok 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/tiktok/): 免费，但 Display API 仅限已登录用户自身数据；Research API 仅限高校非商业研究 (FeedMCP $0.002 起)
+- [Instagram 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/instagram/): 免费，但仅限专业号（Business/Creator）且需过 Meta App Review；每用户每小时 200 次、7 天限查 30 个标签 (FeedMCP $0.002 起)
+- [X（Twitter） 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/x/): 已取消常驻免费档与旧版 $200/$5,000 月费，改为按量买点数：读推文 $0.005/条（$5/千条）、读用户 $0.01/条（$10/千条） (FeedMCP $0.0003 起)
+- [Reddit 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/reddit/): 非商业需预审才免费（100 次/分钟）；商业标价 $0.24/千次但无自助入口、须签企业合同，公开申请已大幅收紧 (FeedMCP $0.004 起)
+- [Telegram 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/telegram/): Bot API 与 MTProto 免费（$0）；仅 Gateway 验证码 $0.01/条及 Bot 超 30 条/秒群发收 0.1 Stars/条 (FeedMCP $0.002 起)
+- [微信公众号 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/wechat/): 接口调用免费（企业微信认证 ¥300/年），但严格仅限管理自有账号，严禁且无法读取他人文章、历史列表或阅读数 (FeedMCP $0.02 起)
+- [小红书 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/xiaohongshu/): 开放平台无调用费，但仅限认证商家/品牌/聚光广告主与蒲公英合作方；官方绝不提供全网公开笔记搜索或他人评论 API (FeedMCP $0.02 起)
 
 联系: support@feedmcp.com

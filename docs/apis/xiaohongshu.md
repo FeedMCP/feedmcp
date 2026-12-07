@@ -1,6 +1,6 @@
 ---
-title: "Xiaohongshu (RedNote) API: 22 endpoints, pay per call | FeedMCP"
-description: "Xiaohongshu (RedNote) data API: posts, comments, accounts, search and trending, from $0.02 a call."
+title: "Xiaohongshu (RedNote) API (2026): 22 Endpoints, No Login | FeedMCP"
+description: "No-cookie Xiaohongshu (RedNote) API with 22 endpoints: note search ($0.04), details, comments ($0.02) & 15 PGY creator analytics endpoints. Failures free; $0.10 trial."
 canonical: "https://feedmcp.com/apis/xiaohongshu/"
 ---
 [Data APIs](../apis.md) / Xiaohongshu (RedNote)
@@ -92,9 +92,11 @@ Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs
 
 No. Calls do not go through your account.
 
-## Related answers & guides
+## Related guides, comparisons & answers
 
-- [Guide：Xiaohongshu API Python Guide: Notes & Comments to CSV](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Official API Pricing：Is There an Official Xiaohongshu (RedNote) API? (2026) Open Platform, PGY & Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Compare：Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?](https://feedmcp.com/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

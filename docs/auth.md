@@ -7,7 +7,7 @@ There are two ways to sign in. Both bill the same FeedMCP balance, per call, and
 | | OAuth 2.1 | API key |
 |---|---|---|
 | Best for | ChatGPT and Claude (web/desktop) connectors, any MCP client with OAuth | Claude Code, Cursor, Codex, Cherry Studio, scripts, Custom GPT Actions |
-| What the user does | Adds `https://api.feedmcp.com/mcp`, signs in to FeedMCP in the browser, clicks Allow | Creates a key in https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=auth and pastes it into the client |
+| What the user does | Adds `https://api.feedmcp.com/mcp`, signs in to FeedMCP in the browser, clicks Allow | Creates a key in https://feedmcp.com/console/keys/?utm_source=auth_md and pastes it into the client |
 | Credential | Access token `fmo_…` (1 hour) + refresh token `fmr_…` (rotated) | `fmk_live_…`, until revoked |
 | Spend control | Revoke in the console at any time | Per-key spend cap, revoke at any time |
 
@@ -37,7 +37,7 @@ WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/
 - Authorization: `GET https://api.feedmcp.com/oauth/authorize` — `response_type=code`, PKCE `code_challenge_method=S256` required, optional `resource=https://api.feedmcp.com/mcp` (RFC 8707). The user signs in with the same email code as the console and sees a consent page.
 - Token: `POST https://api.feedmcp.com/oauth/token` — `authorization_code` (with `code_verifier`) and `refresh_token` grants. Refresh tokens are rotated on every use.
 - Revocation (RFC 7009): `POST https://api.feedmcp.com/oauth/revoke`
-- Each authorization appears on https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=auth as an "OAuth" entry; revoking it stops its tokens immediately.
+- Each authorization appears on https://feedmcp.com/console/keys/?utm_source=auth_md as an "OAuth" entry; revoking it stops its tokens immediately.
 
 Access tokens work on both `https://api.feedmcp.com/mcp` and the `https://api.feedmcp.com/v1/…` data endpoints, exactly like an API key.
 
@@ -55,7 +55,7 @@ Authorization: Bearer fmk_live_…
 
 How a user obtains a key:
 
-1. Visit https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=auth and sign in with an email verification code (new accounts receive $0.10 free trial credit, no card required).
+1. Visit https://feedmcp.com/console/keys/?utm_source=auth_md and sign in with an email verification code (new accounts receive $0.10 free trial credit, no card required).
 2. Create a dedicated API key for this agent and set a **spend cap** (up to 10 keys per account; revocable at any time).
 3. Export it as `FEEDMCP_API_KEY` or configure it as the `Authorization: Bearer fmk_live_…` header in the MCP client.
 
@@ -63,7 +63,7 @@ How a user obtains a key:
 
 - Send `X-Max-Price: <usd>` (HTTP) or `max_price` (MCP) to refuse any call above your threshold (`price_above_max`, never charged).
 - Send `Idempotency-Key` on retries so network retries are never charged twice within 24 hours.
-- On `401 unauthorized`: with OAuth, refresh the token or run the authorization again; with a key, ask the user to configure `FEEDMCP_API_KEY` from https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=auth. `error="invalid_token"` in `WWW-Authenticate` means the credential was sent but is expired or revoked.
+- On `401 unauthorized`: with OAuth, refresh the token or run the authorization again; with a key, ask the user to configure `FEEDMCP_API_KEY` from https://feedmcp.com/console/keys/?utm_source=auth_md. `error="invalid_token"` in `WWW-Authenticate` means the credential was sent but is expired or revoked.
 - On `402 insufficient_balance` or `402 key_spend_cap_reached`, stop immediately (do not loop) and show the user `top_up_url` (https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=auth).
 
 ## References

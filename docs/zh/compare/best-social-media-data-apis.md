@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 
 | 对比维度 | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | TikHub (`tikhub.io`) |
 | --- | --- | --- | --- | --- | --- |
-| 定位与返回格式 | 21 平台 193 接口，**跨平台统一 Schema**（4 家上游真实返回核验） | 21 平台 252 接口，跨平台统一 Schema | 21 平台 165 接口 + 跨网搜索 + 175 数据集 | 120+ LLM 网关 + 37 家上游 6,000+ **原始未归一化接口** | 数千个 Web/App **底层原始爬虫接口**（字段各异） |
+| 定位与返回格式 | 21 平台 193 接口，**跨平台统一 Schema**（多家数据源真实返回核验） | 21 平台 252 接口，跨平台统一 Schema | 21 平台 165 接口 + 跨网搜索 + 175 数据集 | 120+ LLM 网关 + 37 家上游 6,000+ **原始未归一化接口** | 数千个 Web/App **底层原始爬虫接口**（字段各异） |
 | 微信搜一搜 & 微信指数 | ✅ 均支持（含公众号主体与历史文章） | ✅ 均支持 | ❌ 未列出搜一搜与微信指数 | ❌ 未单独封装 | ⭕ 仅有基础搜一搜，无微信指数/主体 |
 | 抖音星图 & 巨量算数 & 蒲公英 | ✅ 三者全覆盖（星图 12 + 算数 9 + 蒲公英 15） | ✅ 三者全覆盖 | ⭕ 有星图与蒲公英，无巨量算数 | ⭕ 透传 TikHub 原始接口，未归一化 | ✅ 原始底层接口 |
 | 跨平台广告库 & 字幕提取 | ✅ Meta/Google/TikTok/LinkedIn 广告库 + 7 平台视频字幕 | ✅ 广告库 + 视频字幕 | ❌ 无海外广告库 | ⭕ 透传第三方接口 | ❌ 无 Meta/Google/LinkedIn 广告库 |
@@ -57,7 +57,7 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 - [小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [抖音与 TikTok 数据 API 怎么选？官方研究 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [X（Twitter）API 定价对比：官方 $200/月 Basic 套餐 vs FeedMCP 按次/按条计费](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [X（Twitter）API 定价详解（2026）：官方月费套餐对比 $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 
 ---

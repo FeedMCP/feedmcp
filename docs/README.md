@@ -1,6 +1,6 @@
 # FeedMCP Full Documentation Mirror (21 Platforms · 193 Endpoints)
 
-> Mirrored daily from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
+> Mirrored from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
 >
 > **Remote MCP endpoint**: `https://api.feedmcp.com/mcp` (Streamable HTTP — `find` and `describe` are free with no key)
 > **Free trial**: Sign up at [FeedMCP Console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) for **$0.10 free credit** (no card) · [Pricing](./pricing.md) · [MCP Setup](./mcp-setup.md) · [Spend Guardrails](./guardrails.md)
@@ -80,7 +80,7 @@
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](./guides/tiktok-youtube-transcripts-ai.md)
 - [Python guide: fetch WeChat Official Account articles, stats and comments](./guides/wechat-mp-articles-python.md)
 - [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](./guides/x-twitter-pay-per-item-guide.md)
-- [Xiaohongshu API Python Guide: Notes & Comments to CSV](./guides/xiaohongshu-api-python.md)
+- [Xiaohongshu (RedNote) API in Python (2026): No Cookies](./guides/xiaohongshu-api-python.md)
 
 ### Comparisons
 - [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI vs Qovia vs AIsa vs TikHub](./compare/best-social-media-data-apis.md)
@@ -89,20 +89,30 @@
 - [Social media MCP servers compared: FeedMCP vs browser MCP vs local scraper MCP](./compare/social-media-mcp-servers.md)
 - [TikHub vs FeedMCP: Raw scraper endpoints vs unified AI schema & hosted MCP server](./compare/tikhub-vs-feedmcp.md)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](./compare/wechat-mp-data-api.md)
-- [X (Twitter) API pricing compared: Official $200/mo Basic vs FeedMCP pay-per-call](./compare/x-twitter-data-api.md)
+- [X (Twitter) API Pricing (2026): Tiers & $0.002 Pay-Per-Use](./compare/x-twitter-data-api.md)
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](./compare/xiaohongshu-data-api.md)
+
+### Official API Pricing, Quotas & Limits (8 Platforms)
+- [Is the Instagram Graph API Free? (2026) Rate Limits, 30-Hashtag Cap & Pricing](./official-api-pricing/instagram.md)
+- [Is the Reddit API Free? (2026) 100 QPM Limits, $0.24/1k Pricing & Access Rules](./official-api-pricing/reddit.md)
+- [Is the Telegram API Free? (2026) Bot API, MTProto (api_id) & Gateway Pricing](./official-api-pricing/telegram.md)
+- [Is the TikTok API Free? (2026) Display, Research & Commercial API Limits](./official-api-pricing/tiktok.md)
+- [Is the WeChat Official Account API Free? (2026) ¥300 Verification, Quotas & Read-Count Limits](./official-api-pricing/wechat.md)
+- [X (Twitter) Official API Pricing (2026): Pay-Per-Use Rates ($0.005/Post) vs FeedMCP](./official-api-pricing/x.md)
+- [Is There an Official Xiaohongshu (RedNote) API? (2026) Open Platform, PGY & Pricing](./official-api-pricing/xiaohongshu.md)
+- [Is the YouTube Data API Free? (2026) Quota Costs, 100-Search Limit & Pricing](./official-api-pricing/youtube.md)
 
 ## 6. Free Hot Search Tools
 
-- [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-06 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-06 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-06 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-06 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-06 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-06 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [Hot Search Today: Douyin, Weibo, Bilibili, Zhihu & X](./tools/hot-search.md)
+- [Bilibili Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/bilibili.md)
+- [Douyin Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/douyin.md)
+- [Kuaishou Trending Today — Live List & 90-Day Archive](./tools/hot-search/kuaishou.md)
+- [Weibo Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/weibo.md)
+- [X (Twitter) Trends Today — Live List & 90-Day Archive](./tools/hot-search/x.md)
+- [Zhihu Hot List Today — Live List & 90-Day Archive](./tools/hot-search/zhihu.md)
 
-## 7. Answers & Troubleshooting
+## 7. Answers & Troubleshooting (56 Guides)
 
 - [How do I fix Bilibili API error -412 or -352 anti-bot blocks?](./answers/bilibili-error-412-and-352.md)
 - [How can AI read Bilibili videos, comments, creator uploads and trending charts?](./answers/can-ai-read-bilibili.md)
@@ -181,8 +191,8 @@
 - [WeChat Channels API: 7 endpoints, pay per call](./apis/wechat_channels.md)
 - [WeChat Official Accounts API: 8 endpoints, pay per call](./apis/wechat_mp.md)
 - [Weibo API: 8 endpoints, pay per call](./apis/weibo.md)
-- [X (Twitter) API: 21 endpoints, pay per call](./apis/x.md)
-- [Xiaohongshu (RedNote) API: 22 endpoints, pay per call](./apis/xiaohongshu.md)
+- [X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003](./apis/x.md)
+- [Xiaohongshu (RedNote) API (2026): 22 Endpoints, No Login](./apis/xiaohongshu.md)
 - [YouTube API: 8 endpoints, pay per call](./apis/youtube.md)
 - [Zhihu API: 10 endpoints, pay per call](./apis/zhihu.md)
 
@@ -386,7 +396,7 @@
 - [Weibo user posts API: $0.002 a call](./apis/weibo/users/posts/list.md)
 - [Weibo account search API: $0.002 a call](./apis/weibo/users/search.md)
 
-### X (Twitter) API: 21 endpoints, pay per call (21 endpoints)
+### X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003 (21 endpoints)
 
 - **[Platform overview](./apis/x.md)** · **[MCP guide](./mcp/x.md)**
 - [X community API: $0.002 a call](./apis/x/communities/get.md)
@@ -411,7 +421,7 @@
 - [X account posts API: $0.002 a call](./apis/x/users/posts/list.md)
 - [X account search API: $0.0004 per item](./apis/x/users/search.md)
 
-### Xiaohongshu (RedNote) API: 22 endpoints, pay per call (22 endpoints)
+### Xiaohongshu (RedNote) API (2026): 22 Endpoints, No Login (22 endpoints)
 
 - **[Platform overview](./apis/xiaohongshu.md)** · **[MCP guide](./mcp/xiaohongshu.md)**
 - [Xiaohongshu note comments API: $0.02 a call](./apis/xiaohongshu/notes/comments/list.md)

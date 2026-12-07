@@ -7,7 +7,7 @@ FeedMCP (social media data MCP & API, not an RSS tool) gives public data from Ti
 There are two ways. Both bill the same account, per call.
 
 - **OAuth (no key)**: if this agent's MCP client supports OAuth for remote servers (ChatGPT and Claude connectors, Claude Code, MCP Inspector, `mcp-remote`), just add the URL below. On the first request the server answers 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`; the client registers itself, opens the browser, the user signs in to FeedMCP (email code, $0.10 free trial, no card) and clicks Allow. Nothing to copy or store.
-- **API key**: ask the user to sign up at https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents and create a key **for this agent with a spend cap**. The key starts with `fmk_live_`. Have the user put it in the environment as `FEEDMCP_API_KEY`. Never print it or put it in a URL.
+- **API key**: ask the user to sign up at https://feedmcp.com/console/keys/?utm_source=agents_md and create a key **for this agent with a spend cap**. The key starts with `fmk_live_`. Have the user put it in the environment as `FEEDMCP_API_KEY`. Never print it or put it in a URL.
 
 ## 2. Connect
 
@@ -45,4 +45,4 @@ Try:
 - On `not_found` do not retry. On `retry: once` retry once after a short wait.
 - Cite results as "Data source: FeedMCP, fetched at <meta.fetched_at>".
 
-More: https://feedmcp.com/llms.txt · https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents · https://feedmcp.com/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents · https://feedmcp.com/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents · https://feedmcp.com/openapi.json · https://feedmcp.com/docs/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents
+More: https://feedmcp.com/llms.txt · https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents · https://feedmcp.com/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents · https://feedmcp.com/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents · https://feedmcp.com/official-api-pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents · https://feedmcp.com/openapi.json · https://feedmcp.com/docs/?utm_source=github-docs&utm_medium=docs&utm_campaign=agents

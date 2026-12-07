@@ -59,8 +59,9 @@ canonical: "https://feedmcp.com/zh/apis/telegram/"
 
 不会。调用不经过你的账号，平台看不到你。
 
-## 相关问题解答与指南
+## 相关问题解答、指南与对比
 
+- [官方 API 价格与限制：Telegram 官方 API 收费吗（2026）？Bot API、MTProto（api_id）与 Gateway 定价全解析](https://feedmcp.com/zh/official-api-pricing/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么不用写 Telegram Bot / MTProto 客户端，直接用 API 监控公开频道消息？](https://feedmcp.com/zh/answers/telegram-public-channel-monitoring-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 
 ---

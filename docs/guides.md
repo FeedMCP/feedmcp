@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/guides/"
 
 | Guide | What you will build |
 | --- | --- |
-| [Xiaohongshu API Python Guide: Notes & Comments to CSV](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Complete Python script to search Xiaohongshu notes and paginate comments to CSV using FeedMCP without cookies or 461 blocks. |
+| [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Working Python code for the Xiaohongshu (RedNote) API—no cookies, login or 461 blocks. Search notes ($0.04) and export comments ($0.02); $0.10 free trial. |
 | [Python guide: Douyin trending, video comments and Xingtu creator rates](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Query Douyin trending topics, video comments and Xingtu creator rates in Python without a_bogus signing. |
 | [Python guide: fetch WeChat Official Account articles, stats and comments](https://feedmcp.com/guides/wechat-mp-articles-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Monitor WeChat Official Accounts in Python—fetch article history, full text, read/like counts and comments without WeChat login. |
 | [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One $0.006 transcript schema across 7 platforms—ready for LLM summarization and RAG without cloud-IP blocking. |

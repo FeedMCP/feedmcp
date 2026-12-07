@@ -1,6 +1,6 @@
 ---
-title: "X (Twitter) API: 21 endpoints, pay per call | FeedMCP"
-description: "X (Twitter) data API: posts, comments, accounts, search and trending, from $0.0003 a call."
+title: "X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003 | FeedMCP"
+description: "Pay-per-use X (Twitter) API with 21 read-only endpoints—search, threads, X Articles, transcripts, quotes & trends from $0.002/call ($0.0003/item). No $200/mo plan."
 canonical: "https://feedmcp.com/apis/x/"
 ---
 [Data APIs](../apis.md) / X (Twitter)
@@ -96,8 +96,10 @@ Install the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs
 
 No. Calls do not go through your account.
 
-## Related answers & guides
+## Related guides, comparisons & answers
 
+- [Official API Pricing：X (Twitter) Official API Pricing (2026): Pay-Per-Use Rates ($0.005/Post) vs FeedMCP](https://feedmcp.com/official-api-pricing/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Compare：X (Twitter) API Pricing (2026): Tiers & $0.002 Pay-Per-Use](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

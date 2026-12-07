@@ -1,6 +1,6 @@
 ---
-title: "X（Twitter） API：21 个接口，按次付费 | FeedMCP"
-description: "X（Twitter）数据接口：内容、评论、账号、搜索和热榜，每次 $0.0003 起，失败不收费，不需要 X（Twitter）账号。"
+title: "X（Twitter）API 接口（2026）：21 个接口，$0.0003/条起免 $200 月费 | FeedMCP"
+description: "免 $200/月订阅的 X（Twitter）公开数据接口：21 个端点覆盖推文搜索、对话串、长文、视频字幕、引用提及与趋势，$0.002/次（按条 $0.0003），失败不收费，送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/x/"
 ---
 [数据接口](../apis.md) / X（Twitter）
@@ -96,8 +96,10 @@ canonical: "https://feedmcp.com/zh/apis/x/"
 
 不会。调用不经过你的账号，平台看不到你。
 
-## 相关问题解答与指南
+## 相关问题解答、指南与对比
 
+- [官方 API 价格与限制：X（Twitter）官方 API 收费标准（2026）：按量单价 $0.005/条与旧套餐变动全解析](https://feedmcp.com/zh/official-api-pricing/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [对比：X（Twitter）API 定价详解（2026）：官方月费套餐对比 $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [指南：多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [指南：X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？](https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

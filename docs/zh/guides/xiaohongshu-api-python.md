@@ -1,14 +1,14 @@
 ---
-title: "用 Python 调用小红书 API：搜索笔记并翻页导出评论到 CSV | FeedMCP"
-description: "完整 Python 示例：免 Cookie、免 461 滑块调用 FeedMCP 小红书接口，按游标翻页导出笔记评论到 CSV。"
+title: "小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论 | FeedMCP"
+description: "可直接运行的 Python 小红书 API 接口示例：免登录、免滑块、免 xsec_token，支持搜笔记（$0.04/次）、抓详情与翻页导出评论 CSV（$0.02/次），失败不收费，注册送 $0.10 试用。"
 canonical: "https://feedmcp.com/zh/guides/xiaohongshu-api-python/"
 ---
 [技术指南](../guides.md)
 
 
-# 用 Python 调用小红书 API：搜索笔记并翻页导出评论到 CSV
+# 小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论
 
-本指南演示如何用不到 40 行 Python 代码调用 FeedMCP 小红书接口：先按关键词搜笔记，再按 `page.next_cursor` 翻页抓取评论并导出为 CSV，全程带 `X-Max-Price` 控价和失败不扣费保障。
+不需要小红书账号、住宅代理或逆向 `xsec_token`：本指南用不到 40 行 Python 直接调用 FeedMCP 小红书（RedNote）API，完成关键词搜笔记（$0.04/次）、读取笔记详情（$0.02/次）并按 `page.next_cursor` 翻页导出评论到 CSV，自带 `X-Max-Price` 限价与失败不收费保障。查看[全部 22 个小红书与蒲公英接口](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
@@ -76,13 +76,36 @@ if __name__ == "__main__":
 
 ## 费用估算
 
-上述脚本运行一次（1 次搜索 + 3 页评论）共 4 次调用，总计 **$0.08**，使用新用户免费送的 $0.10 额度即可完整跑通。
+上述脚本运行一次（1 次笔记搜索 $0.04 + 3 页评论 $0.06）共 4 次调用，总计 **$0.10**，使用新用户免绑卡送的 $0.10 试用额度即可完整跑通；如仅抓单篇笔记的 5 页评论（不搜索）只需 **$0.10**。
+
+## 常见采集规模与预算估算
+
+| 任务 | 涉及接口 | 预估调用数 | 预估费用 |
+| --- | --- | --- | --- |
+| 关键词搜 1 批笔记 + 导出首篇 3 页评论 | `notes.search` + `notes.comments.list` | 4 次 | **$0.10**（免费额度可跑） |
+| 单篇爆文导出约 100 条一级评论 | `notes.comments.list`（$0.02/页） | 5–10 页 | **$0.10 – $0.20** |
+| 批量查询 10 个竞品博主最近笔记列表 | `users.notes.list`（$0.02/次） | 10 次 | **$0.20** |
+| 蒲公英达人核心指标 + 关键词热度验号 | `pgy.creators.metrics` + `pgy.keywords.metrics` | 2 次 | **$0.08** |
+
+遇到自建爬虫报错？查看 [小红书 461 / xsec_token 解决方案](https://feedmcp.com/zh/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) 与 [小红书方案横向对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 常见问题
 
 ### 跑完这份教程大概要花多少钱？
 
-上述脚本运行一次（1 次搜索 + 3 页评论）共 4 次调用，总计 **$0.08**，使用新用户免费送的 $0.10 额度即可完整跑通。
+上述脚本运行一次（1 次笔记搜索 $0.04 + 3 页评论 $0.06）共 4 次调用，总计 **$0.10**，使用新用户免绑卡送的 $0.10 试用额度即可完整跑通；如仅抓单篇笔记的 5 页评论（不搜索）只需 **$0.10**。
+
+### 小红书有面向普通开发者的官方公开 API 吗？
+
+没有。小红书开放平台主要面向已入驻商家与商业投放账号，不开放公开笔记搜索与全站评论接口。通过 FeedMCP 可以按次调用 22 个免登录公开接口（含 15 个蒲公英商业数据接口）。
+
+### Python 调小红书接口怎么避免 461 滑块和 xsec_token 报错？
+
+FeedMCP 在服务端处理了签名、风控与令牌校验，你的 Python 脚本只需要传 `Authorization: Bearer <API_KEY>` 和普通参数（`query` / `id` / `cursor`），无需维护 Cookie；如果偶发上游波动会返回 `charged: false`（不扣费）。
+
+### 除了笔记和评论，这套 Python 写法能查小红书蒲公英（PGY）数据吗？
+
+可以。用同一把 API Key 即可调用全部 15 个蒲公英接口（达人报价/粉丝画像/笔记表现/关键词热度，均 $0.04/次），完整路径见 [小红书 22 个接口列表](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ### 没有代码基础，能在 AI 里直接完成同样的事吗？
 

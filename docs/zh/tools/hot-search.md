@@ -1,102 +1,44 @@
 ---
-title: "今日全网热搜榜与每日存档 | FeedMCP"
-description: "抖音、微博、B 站、知乎、快手与 X（Twitter）热搜每日快照（每天北京时间 12:00 自动更新，保留 90 天历史存档）。"
+title: "今日全网热搜榜：抖音、微博、B 站、知乎、快手、X | FeedMCP"
+description: "免费看今日抖音、微博、B 站、知乎、快手与 X 热搜实时榜单，每天自动更新，可回溯近 90 天存档并导出 JSON/CSV。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/"
 ---
+# 今日全网热搜榜与每日存档
 
-# 今日全网热搜榜与每日存档 | FeedMCP
+免费看今日抖音、微博、B 站、知乎、快手与 X 热搜实时榜单，每天自动更新，可回溯近 90 天存档并导出 JSON/CSV。
 
-抖音、微博、B 站、知乎、快手与 X（Twitter）热搜每日快照（每天北京时间 12:00 自动更新，保留 90 天历史存档）。
+## 涵盖 6 大平台实时热榜
 
-## 抖音热搜榜 (2026-12-06)
+- [抖音热搜榜](https://feedmcp.com/zh/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 抖音实时热点词、热度值、标签（新/热/沸）与每日历史存档。 (`douyin.trends.list`)
+- [微博热搜榜](https://feedmcp.com/zh/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 微博实时热搜词、热度指数与每日完整榜单回溯。 (`weibo.trends.list`)
+- [B 站热搜榜](https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 哔哩哔哩（B站）实时热门搜索词、热度与每日快照。 (`bilibili.trends.list`)
+- [知乎热榜](https://feedmcp.com/zh/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 知乎实时高热度讨论问题与每日热榜存档。 (`zhihu.trends.list`)
+- [快手热榜](https://feedmcp.com/zh/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 快手实时热点词、热度值与每日历史榜单。 (`kuaishou.trends.list`)
+- [X (Twitter) 热门趋势](https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — X（原 Twitter）美国区实时热门趋势话题与每日存档。 (`x.trends.list`)
 
-0. 人民的苹果映照为民初心
-1. 吴宜泽成首位00后斯诺克世界第一 (1186.6 万)
-2. 曼联3:1考文垂终结连败 (1084.1 万)
-3. 我国电力装备提质出海 (1080.6 万)
-4. 隧道内起火应该怎么办 (1080.6 万)
-5. 凯尔特人vs活塞 (1023.4 万)
-6. 看不出化了妆的伪素颜 (1007.1 万)
-7. 曼城1:1布伦特福德 (892.9 万)
-8. 火旺动画开播 (892.8 万)
-9. 我不是戏神黄昏社闯入尖叫红毯 (890.6 万)
+## 用 API / MCP 自动拉取
 
-完整榜单: https://feedmcp.com/zh/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `douyin.trends.list`
+- 免费实时快照接口：`GET https://api.feedmcp.com/v1/trends` 或 `GET https://api.feedmcp.com/v1/trends/douyin`
+- 实时按需接口：`douyin.trends.list`、`weibo.trends.list`、`bilibili.trends.list`、`zhihu.trends.list`、`kuaishou.trends.list`、`x.trends.list`（X 每次 $0.009，其他榜单每次 $0.002，失败不收费）
+- MCP 地址：`https://api.feedmcp.com/mcp`
 
-## 微博热搜榜 (2026-12-06)
+## 常见问题
 
-0. 良法善治
-1. 省考 (124.2 万)
-2. 山东省考 (86.6 万)
-3. 中国深空探测新突破 (66.7 万)
-4. 张凌赫跑过去和田曦薇合影
-5. 马航MH370今日重启搜寻 (49.3 万)
-6. 江苏省考 写不完 (45.8 万)
-7. 浙江省考图推 难 (45.4 万)
-8. 检察官称遭袭身亡华人厨师是自卫 (44.7 万)
-9. 白鹿张凌赫内场擦身而过 (44.4 万)
+### 热搜榜多久更新一次？
 
-完整榜单: https://feedmcp.com/zh/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `weibo.trends.list`
+系统每天北京时间 12:00 自动抓取一次抖音、微博、B 站、知乎、快手和 X 的公开热榜快照；如需实时数据，可直接通过 FeedMCP API 或 MCP 实时调用对应接口。
 
-## B 站热搜榜 (2026-12-06)
+### 历史每日热搜存档会保留多久？
 
-1. 珠海航展国产枪支实测 (245.7 万)
-2. 秦牧班公措互坑 (235.3 万)
-3. 长江存储闪存投片量将反超海力士 (143.2 万)
-4. 曼联如何靠变阵打破不胜魔咒 (140.5 万)
-5. AI关谷悠悠婚礼创作者对话韦正 (135.3 万)
-6. 现场直击珠海航展055大驱 (102.7 万)
-7. 1000个大学生坐邮轮海上漂流 (88.7 万)
-8. 曼联3-1考文垂终结11轮不胜 (79.6 万)
-9. 凡人天南会议藏了多少细节 (79.4 万)
-10. 仿妆成厉娜去看许飞演唱会 (77.6 万)
+每个平台的每日热搜快照保留最近 90 天，每天都有独立的永久存档网址（例如 `/tools/hot-search/douyin/2026-11-21/`），方便复盘热点趋势与选题研究。
 
-完整榜单: https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `bilibili.trends.list`
+### 可以把热搜数据接入 AI Agent、飞书机器人或自动化脚本吗？
 
-## 知乎热榜 (2026-12-06)
+可以。点击页面上的「导出 JSON / CSV」可免费下载当前榜单；如需定时拉取或让 Claude / Cursor / Codex 自动分析热点，接入 FeedMCP MCP（`https://api.feedmcp.com/mcp`）或 REST API 即可，按次付费每次 $0.002 起。
 
-1. 南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？ (722.0 万)
-2. 手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？ (489.0 万)
-3. 新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？ (314.0 万)
-4. 沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？ (267.0 万)
-5. 槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？ (219.0 万)
-6. 鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？ (138.0 万)
-7. 教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？ (137.0 万)
-8. 《家有儿女》主角一家的生活水平在中国社会算什么水平？ (130.0 万)
-9. 怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？ (129.0 万)
-10. 为什么简化汉字永远消失了“𦰩”这个部件？ (125.0 万)
+---
 
-完整榜单: https://feedmcp.com/zh/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `zhihu.trends.list`
-
-## 快手热榜 (2026-12-06)
-
-0. 人民的苹果映照为民初心
-1. 马航MH370今日重启搜寻 (1100.1 万)
-2. 南天门计划一战机可原地垂直起飞 (1099.6 万)
-3. 我国知识产权产品投资逆势上涨 (1099.3 万)
-4. 白鹿 王冠反戴女王时代 (1099.2 万)
-5. 甲亢哥二刷中国已落地上海 (1099.1 万)
-6. 薛之谦赣州演唱会结束后被曝失聪 (1099.1 万)
-7. 隧道内起火应该怎么办 (1099.1 万)
-8. 男子理发后女友表情绝望 (1099.1 万)
-9. 上海文印店老板回应甲亢哥跳舞 (1099.1 万)
-
-完整榜单: https://feedmcp.com/zh/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `kuaishou.trends.list`
-
-## X (Twitter) 热门趋势 (2026-12-06)
-
-1. Texas
-2. Georgia
-3. Charlie Becker
-4. Asians
-5. Arch
-6. Hoover
-7. #AEWCollision
-8. #iufb
-9. Roscoe
-10. Pistons
-
-完整榜单: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `x.trends.list`
+网页版: https://feedmcp.com/zh/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 
 ---
 

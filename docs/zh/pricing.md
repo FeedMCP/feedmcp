@@ -370,6 +370,14 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 降价立即生效；涨价至少提前 7 天在[更新日志](https://feedmcp.com/zh/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)里公告。
 
+## 热门成本对比
+
+- [2026 主流社媒官方 API 收费标准、免费配额与限制总览（8 大平台对比）](https://feedmcp.com/zh/official-api-pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+- [X（Twitter）API 定价详解：官方 $200/月 Basic 套餐 vs FeedMCP $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+- [小红书 API 方案对比：官方、爬虫、SaaS 与 FeedMCP](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+- [小红书 API Python 实战教程（免 Cookie 导出评论 CSV）](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+- [2026 社媒数据 API 与 MCP 横向对比](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
 ---
 
 网页版: https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site

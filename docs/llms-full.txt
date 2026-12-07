@@ -2,11 +2,12 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 7f835da10e0c9a12, price book 5. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision a0afc70419fa17b4, price book 5. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
 - Base URL `https://api.feedmcp.com`. The key goes in `Authorization: Bearer $FEEDMCP_API_KEY`, never in the URL. An OAuth access token (fmo_…) works in the same header and is billed the same way.
+- Get a free $0.10 trial API key (no card): https://feedmcp.com/console/keys/?utm_source=llms_txt
 - An endpoint ID with dots as slashes is its path: `douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`. Parameters in the query string, or POST JSON.
 - One call returns one page: `data.item` / `data.items`, `page.next_cursor` (pass it back as cursor; each page is billed), `meta.billing.amount` (USD).
 - Retry with the same `Idempotency-Key`: never charged twice within 24 hours. `X-Max-Price` refuses calls that cost more than you say.
@@ -302,11 +303,24 @@ Catalog revision 7f835da10e0c9a12, price book 5. 中文：https://feedmcp.com/zh
 - [Answers (56 Q&As)](https://feedmcp.com/answers/)
 - [Guides & Tutorials](https://feedmcp.com/guides/)
 - [Comparisons & Alternatives](https://feedmcp.com/compare/)
+- [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
 - [Billing](https://feedmcp.com/docs/billing/)
 - [Errors](https://feedmcp.com/docs/errors/)
 - [Objects](https://feedmcp.com/docs/objects/)
 - [Pricing](https://feedmcp.com/pricing/)
 - Every page has a Markdown version: replace the trailing slash with .md, e.g. https://feedmcp.com/pricing.md
+
+## Official API Pricing & Limits (8 platforms)
+
+- [Official API Pricing, Quotas & Limits Hub (8 platforms)](https://feedmcp.com/official-api-pricing/)
+- [YouTube Official API Pricing](https://feedmcp.com/official-api-pricing/youtube/): Free, capped at 10,000 quota units/day (~100 searches); captions download requires edit rights (FeedMCP from $0.002)
+- [TikTok Official API Pricing](https://feedmcp.com/official-api-pricing/tiktok/): Free, but Display API is own-user only and Research API is strictly academic/non-commercial (FeedMCP from $0.002)
+- [Instagram Official API Pricing](https://feedmcp.com/official-api-pricing/instagram/): Free, but Business/Creator accounts only + Meta App Review; 200 calls/user/hr & 30 unique hashtags per 7 days (FeedMCP from $0.002)
+- [X (Twitter) Official API Pricing](https://feedmcp.com/official-api-pricing/x/): No permanent free tier (legacy $200/$5,000 plans phased out); pay-per-use credits charge $0.005/post ($5/1k) & $0.010/user ($10/1k) (FeedMCP from $0.0003)
+- [Reddit Official API Pricing](https://feedmcp.com/official-api-pricing/reddit/): Free (100 QPM) only for pre-approved non-commercial apps; commercial ($0.24/1k framework) requires custom contract (FeedMCP from $0.004)
+- [Telegram Official API Pricing](https://feedmcp.com/official-api-pricing/telegram/): Bot API & MTProto are $0; only Gateway verification ($0.01/code) and paid bot broadcasts (>30 msg/s, 0.1 Stars) cost money (FeedMCP from $0.002)
+- [WeChat Official Accounts Official API Pricing](https://feedmcp.com/official-api-pricing/wechat/): API calls are $0 (¥300/yr verification for businesses), strictly limited to your own account—cannot read external articles or read counts (FeedMCP from $0.02)
+- [Xiaohongshu (RedNote) Official API Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/): No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API (FeedMCP from $0.02)
 
 Contact: support@feedmcp.com
 

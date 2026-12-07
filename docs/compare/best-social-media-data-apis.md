@@ -14,7 +14,7 @@ If you want **AI agents (Claude, Cursor, Codex, Windsurf) or backend code to que
 
 | Criteria | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | TikHub (`tikhub.io`) |
 | --- | --- | --- | --- | --- | --- |
-| Focus & schema | 21 platforms, 193 endpoints, **unified JSON schema** (4 upstreams verified) | 21 platforms, 252 endpoints, unified schema | 21 platforms, 165 endpoints + search + 175 datasets | 120+ LLMs + 37 providers (6,000+ **unnormalized raw endpoints**) | Hundreds of **raw Web/App scraper endpoints** (no unified schema) |
+| Focus & schema | 21 platforms, 193 endpoints, **unified JSON schema** (multi-source live-verified) | 21 platforms, 252 endpoints, unified schema | 21 platforms, 165 endpoints + search + 175 datasets | 120+ LLMs + 37 providers (6,000+ **unnormalized raw endpoints**) | Hundreds of **raw Web/App scraper endpoints** (no unified schema) |
 | WeChat Search & WeChat Index | ✅ Both supported (+ verified owner & article stats) | ✅ Both supported | ❌ Not listed | ❌ Not normalized | ⭕ Basic search only; no WeChat Index/owner |
 | Douyin Xingtu, Ocean Engine & XHS PGY | ✅ All three covered (12 Xingtu + 9 Index + 15 PGY) | ✅ All three covered | ⭕ Xingtu & PGY; no Ocean Engine Index | ⭕ Raw pass-through only | ✅ Raw upstream endpoints |
 | Ad Libraries & Video Transcripts | ✅ Meta/Google/TikTok/LinkedIn Ads + 7-platform transcripts | ✅ Ad libraries + transcripts | ❌ No global ad libraries | ⭕ Third-party pass-through | ❌ No Meta/Google/LinkedIn ad libraries |
@@ -57,7 +57,7 @@ Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-doc
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](https://feedmcp.com/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [X (Twitter) API pricing compared: Official $200/mo Basic vs FeedMCP pay-per-call](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [X (Twitter) API Pricing (2026): Tiers & $0.002 Pay-Per-Use](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [MCP vs REST API for social media data: which one should you use?](https://feedmcp.com/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
 ---

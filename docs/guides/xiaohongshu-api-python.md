@@ -1,14 +1,14 @@
 ---
-title: "Xiaohongshu API Python Guide: Notes & Comments to CSV | FeedMCP"
-description: "Complete Python script to search Xiaohongshu notes and paginate comments to CSV using FeedMCP without cookies or 461 blocks."
+title: "Xiaohongshu (RedNote) API in Python (2026): No Cookies | FeedMCP"
+description: "Working Python code for the Xiaohongshu (RedNote) API—no cookies, login or 461 blocks. Search notes ($0.04) and export comments ($0.02); $0.10 free trial."
 canonical: "https://feedmcp.com/guides/xiaohongshu-api-python/"
 ---
 [Guides](../guides.md)
 
 
-# Xiaohongshu API Python Guide: Notes & Comments to CSV
+# Xiaohongshu (RedNote) API in Python (2026): No Cookies
 
-Fetch Xiaohongshu notes by keyword and paginate comments straight into CSV in under 40 lines of Python—using `X-Max-Price` guardrails and paying only on successful calls.
+Call the Xiaohongshu (RedNote) API in under 40 lines of Python—no account login, no residential proxies, no `xsec_token` or 461 captcha handling. Search notes ($0.04/call), read post details ($0.02/call) and paginate comments to CSV with `X-Max-Price` guardrails and zero charge on failed calls. Browse all [22 Xiaohongshu & PGY endpoints](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
@@ -76,13 +76,36 @@ if __name__ == "__main__":
 
 ## Cost estimate
 
-One full run (1 search + 3 comment pages = 4 calls) costs **$0.08**, covered by the $0.10 free sign-up credit.
+One full run (1 note search at $0.04 + 3 comment pages at $0.06 = 4 calls) costs **$0.10**, fully covered by the $0.10 free sign-up credit (no card required). Fetching 100 comments on a known note ID takes ~5–10 pages (**$0.10–$0.20**).
+
+## Real-world budget examples (Xiaohongshu / RedNote)
+
+| Workload | Endpoints | Estimated calls | Estimated cost |
+| --- | --- | --- | --- |
+| 1 keyword search + 3 pages of comments | `notes.search` + `notes.comments.list` | 4 calls | **$0.10** (covered by free trial) |
+| Export ~100 top-level comments on one note | `notes.comments.list` ($0.02/page) | 5–10 pages | **$0.10 – $0.20** |
+| Pull recent notes from 10 creator profiles | `users.notes.list` ($0.02/call) | 10 calls | **$0.20** |
+| PGY creator metrics + keyword trend check | `pgy.creators.metrics` + `pgy.keywords.metrics` | 2 calls | **$0.08** |
+
+Migrating from Playwright or MediaCrawler? Read [Fixing Xiaohongshu 461 & xsec_token errors](https://feedmcp.com/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and our [Xiaohongshu API comparison](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-One full run (1 search + 3 comment pages = 4 calls) costs **$0.08**, covered by the $0.10 free sign-up credit.
+One full run (1 note search at $0.04 + 3 comment pages at $0.06 = 4 calls) costs **$0.10**, fully covered by the $0.10 free sign-up credit (no card required). Fetching 100 comments on a known note ID takes ~5–10 pages (**$0.10–$0.20**).
+
+### Does Xiaohongshu (RedNote) have an official public API?
+
+No. Xiaohongshu does not offer a public read API for general developers to search notes or export comments. FeedMCP provides 22 pay-per-call read-only endpoints (notes, comments, users and 15 PGY creator analytics endpoints) with no Xiaohongshu account required.
+
+### How do I avoid 461 blocks and xsec_token errors in Python?
+
+FeedMCP handles signing, tokens and anti-bot rotation server-side. Your Python script sends standard HTTPS requests with your API key and query parameters—no cookies or Playwright browsers to maintain—and any transient failure returns `charged: false`.
+
+### Can I also fetch Xiaohongshu PGY creator metrics and trending notes with the same key?
+
+Yes. The same API key unlocks all 15 PGY endpoints ($0.04/call) for creator engagement metrics, audience demographics, trending notes and keyword history. See [all 22 Xiaohongshu endpoints](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ### Can I do this without writing code?
 

@@ -1,6 +1,6 @@
 ---
 title: "How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server? | FeedMCP"
-description: "Loading hundreds of raw Web/App scraper endpoints directly into an LLM bloats the context window with deeply nested raw JSON. FeedMCP combines four upstrea"
+description: "Loading hundreds of raw Web/App scraper endpoints directly into an LLM bloats the context window with deeply nested raw JSON. FeedMCP combines multiple glo"
 canonical: "https://feedmcp.com/answers/tikhub-mcp-server-and-unified-api/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/tikhub-mcp-server-and-unified-api/"
 
 # How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?
 
-Loading hundreds of raw Web/App scraper endpoints directly into an LLM bloats the context window with deeply nested raw JSON. **FeedMCP combines four upstreams (TikHub, ScrapeCreators, TwitterAPI.io and Jizhile) into one normalized JSON schema across 21 platforms behind a hosted 4-tool MCP server (`https://api.feedmcp.com/mcp`)**, priced from $0.0003–$0.04/call with failed calls free.
+Loading hundreds of raw Web/App scraper endpoints directly into an LLM bloats the context window with deeply nested raw JSON. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 21 platforms behind a hosted 4-tool MCP server (`https://api.feedmcp.com/mcp`)**, priced from $0.0003–$0.04/call with failed calls free.
 
 Alongside Douyin, Xiaohongshu and TikTok, FeedMCP includes WeChat Index, verified WeChat account owners, Meta/Google/LinkedIn Ad Libraries and $0.0003/item X endpoints under the same key. Pass `view=full` on supported endpoints when you also need reviewed platform business fields. See [TikHub vs FeedMCP](https://feedmcp.com/compare/tikhub-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/douyin/videos/get?id=7372484719365098803" \
 
 ### How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?
 
-Loading hundreds of raw Web/App scraper endpoints directly into an LLM bloats the context window with deeply nested raw JSON. **FeedMCP combines four upstreams (TikHub, ScrapeCreators, TwitterAPI.io and Jizhile) into one normalized JSON schema across 21 platforms behind a hosted 4-tool MCP server (`https://api.feedmcp.com/mcp`)**, priced from $0.0003–$0.04/call with failed calls free.
+Loading hundreds of raw Web/App scraper endpoints directly into an LLM bloats the context window with deeply nested raw JSON. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 21 platforms behind a hosted 4-tool MCP server (`https://api.feedmcp.com/mcp`)**, priced from $0.0003–$0.04/call with failed calls free.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

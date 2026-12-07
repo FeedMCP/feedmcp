@@ -22,7 +22,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
   --header "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
-Get a free `$0.10` trial key (no card) at `https://feedmcp.com/console/keys/` and set a per-key spend cap.
+Get a free `$0.10` trial key (no card) at `https://feedmcp.com/console/keys/?utm_source=skill_md` and set a per-key spend cap.
 
 ## 2. Or Call via HTTP / CLI
 

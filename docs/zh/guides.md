@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/zh/guides/"
 
 | 指南 | 内容简介 |
 | --- | --- |
-| [用 Python 调用小红书 API：搜索笔记并翻页导出评论到 CSV](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 完整 Python 示例：免 Cookie、免 461 滑块调用 FeedMCP 小红书接口，按游标翻页导出笔记评论到 CSV。 |
+| [小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 可直接运行的 Python 小红书 API 接口示例：免登录、免滑块、免 xsec_token，支持搜笔记（$0.04/次）、抓详情与翻页导出评论 CSV（$0.02/次），失败不收费，注册送 $0.10 试用。 |
 | [用 Python 调用抖音 API：拉热榜、抓评论与查星图达人报价](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 无需 a_bogus 签名：用 Python 一次跑通抖音热榜、视频评论和星图达人报价查询。 |
 | [用 Python 自动采集微信公众号历史文章、阅读点赞数与留言](https://feedmcp.com/zh/guides/wechat-mp-articles-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 免微信登录、免抓包：用 Python 自动监控竞品微信公众号更新并获取阅读数、点赞和精选留言。 |
 | [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 7 个平台统一同一种字幕格式，全部 $0.006/次，无字幕不扣费，解决云端 IP 抓字幕被封问题。 |
