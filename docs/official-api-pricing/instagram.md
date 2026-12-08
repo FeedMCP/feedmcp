@@ -1,6 +1,6 @@
 ---
 title: "Is the Instagram Graph API Free? (2026) Rate Limits, 30-Hashtag Cap & Pricing | FeedMCP"
-description: "Meta charges $0 for the Instagram Graph API, but enforces Professional accounts, App Review, 200 calls/user/hour and a strict 30 unique hashtags per 7-day cap. Compare with FeedMCP from $0.002/call."
+description: "Meta charges $0 for the Instagram Graph API, but enforces Professional accounts, App Review, application-level rate limits and a strict 30 unique hashtags per 7-day cap. Compare with FeedMCP from $0.002/call."
 canonical: "https://feedmcp.com/official-api-pricing/instagram/"
 ---
 [Official API Pricing](../official-api-pricing.md) / Instagram
@@ -74,7 +74,7 @@ curl "https://api.feedmcp.com/v1/instagram/hashtags/posts/list?keyword=camping" 
 
 ### Is the Instagram Graph API free in 2026?
 
-Yes—Meta charges $0 per call. The real hurdles are Professional-account requirements, Meta App Review, 200 calls/user/hour platform rate limits and the 30 unique hashtags per 7-day rolling cap.
+Yes—Meta charges $0 per call. The real hurdles are Professional-account requirements, Meta App Review, application-level Platform Rate Limits and the 30 unique hashtags per 7-day rolling cap.
 
 ### Can the official Instagram API read comments on another account's public post?
 

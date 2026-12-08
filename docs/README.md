@@ -1,6 +1,8 @@
 # FeedMCP Full Documentation Mirror (21 Platforms · 193 Endpoints)
 
-> Mirrored from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
+> Mirrored daily from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) (English & Simplified Chinese are mirrored in this repo; all 14 localized versions are live on feedmcp.com). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
+>
+> **Official site in 14 languages**: [English](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [简体中文](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [日本語](https://feedmcp.com/ja/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [한국어](https://feedmcp.com/ko/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Español](https://feedmcp.com/es/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Português](https://feedmcp.com/pt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Français](https://feedmcp.com/fr/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Deutsch](https://feedmcp.com/de/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Русский](https://feedmcp.com/ru/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Bahasa Indonesia](https://feedmcp.com/id/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Tiếng Việt](https://feedmcp.com/vi/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Türkçe](https://feedmcp.com/tr/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Italiano](https://feedmcp.com/it/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index)
 >
 > **Remote MCP endpoint**: `https://api.feedmcp.com/mcp` (Streamable HTTP — `find` and `describe` are free with no key)
 > **Free trial**: Sign up at [FeedMCP Console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) for **$0.10 free credit** (no card) · [Pricing](./pricing.md) · [MCP Setup](./mcp-setup.md) · [Spend Guardrails](./guardrails.md)
@@ -83,36 +85,26 @@
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](./guides/xiaohongshu-api-python.md)
 
 ### Comparisons
-- [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI vs Qovia vs AIsa vs TikHub](./compare/best-social-media-data-apis.md)
+- [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators](./compare/best-social-media-data-apis.md)
 - [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](./compare/douyin-and-tiktok-data-api.md)
 - [MCP vs REST API for social media data: which one should you use?](./compare/mcp-vs-rest-api-for-social-data.md)
+- [Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls](./compare/raw-social-apis-vs-feedmcp.md)
 - [Social media MCP servers compared: FeedMCP vs browser MCP vs local scraper MCP](./compare/social-media-mcp-servers.md)
-- [TikHub vs FeedMCP: Raw scraper endpoints vs unified AI schema & hosted MCP server](./compare/tikhub-vs-feedmcp.md)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](./compare/wechat-mp-data-api.md)
-- [X (Twitter) API Pricing (2026): Tiers & $0.002 Pay-Per-Use](./compare/x-twitter-data-api.md)
+- [X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](./compare/x-twitter-data-api.md)
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](./compare/xiaohongshu-data-api.md)
-
-### Official API Pricing, Quotas & Limits (8 Platforms)
-- [Is the Instagram Graph API Free? (2026) Rate Limits, 30-Hashtag Cap & Pricing](./official-api-pricing/instagram.md)
-- [Is the Reddit API Free? (2026) 100 QPM Limits, $0.24/1k Pricing & Access Rules](./official-api-pricing/reddit.md)
-- [Is the Telegram API Free? (2026) Bot API, MTProto (api_id) & Gateway Pricing](./official-api-pricing/telegram.md)
-- [Is the TikTok API Free? (2026) Display, Research & Commercial API Limits](./official-api-pricing/tiktok.md)
-- [Is the WeChat Official Account API Free? (2026) ¥300 Verification, Quotas & Read-Count Limits](./official-api-pricing/wechat.md)
-- [X (Twitter) Official API Pricing (2026): Pay-Per-Use Rates ($0.005/Post) vs FeedMCP](./official-api-pricing/x.md)
-- [Is There an Official Xiaohongshu (RedNote) API? (2026) Open Platform, PGY & Pricing](./official-api-pricing/xiaohongshu.md)
-- [Is the YouTube Data API Free? (2026) Quota Costs, 100-Search Limit & Pricing](./official-api-pricing/youtube.md)
 
 ## 6. Free Hot Search Tools
 
-- [Hot Search Today: Douyin, Weibo, Bilibili, Zhihu & X](./tools/hot-search.md)
-- [Bilibili Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/bilibili.md)
-- [Douyin Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/douyin.md)
-- [Kuaishou Trending Today — Live List & 90-Day Archive](./tools/hot-search/kuaishou.md)
-- [Weibo Hot Search Today — Live List & 90-Day Archive](./tools/hot-search/weibo.md)
-- [X (Twitter) Trends Today — Live List & 90-Day Archive](./tools/hot-search/x.md)
-- [Zhihu Hot List Today — Live List & 90-Day Archive](./tools/hot-search/zhihu.md)
+- [Hot Search Today & Daily Archives](./tools/hot-search.md)
+- [2026-12-07 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-07 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-07 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-07 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-07 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-07 Zhihu Hot List](./tools/hot-search/zhihu.md)
 
-## 7. Answers & Troubleshooting (56 Guides)
+## 7. Answers & Troubleshooting
 
 - [How do I fix Bilibili API error -412 or -352 anti-bot blocks?](./answers/bilibili-error-412-and-352.md)
 - [How can AI read Bilibili videos, comments, creator uploads and trending charts?](./answers/can-ai-read-bilibili.md)
@@ -153,10 +145,10 @@
 - [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](./answers/mediacrawler-alternative.md)
 - [How can I query Douyin Ocean Engine (Juliang Suanshu) keyword index & audience data via API?](./answers/ocean-engine-douyin-index-api.md)
 - [Is there a unified API for Pinterest pins/boards and Threads public posts?](./answers/pinterest-and-threads-data-api.md)
+- [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](./answers/raw-social-apis-with-mcp.md)
 - [Looking for a pay-per-call Reddit API or GummySearch alternative for pain-point research?](./answers/reddit-api-gummysearch-alternative.md)
 - [How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?](./answers/social-media-sentiment-analysis-ai.md)
 - [How can I monitor public Telegram channels via REST API without MTProto?](./answers/telegram-public-channel-monitoring-api.md)
-- [How to use TikHub-style Douyin, Xiaohongshu and TikTok endpoints in Claude or Cursor via a hosted MCP server?](./answers/tikhub-mcp-server-and-unified-api.md)
 - [TikTok scraper blocked or returning empty responses—what pay-per-call API works?](./answers/tiktok-scraper-blocked-alternative.md)
 - [How can I use an API for TikTok Shop product research, store tracking and review mining?](./answers/tiktok-shop-competitor-research-api.md)
 - [How do I track competitor ads across Meta, Google, TikTok and LinkedIn with one API?](./answers/track-competitor-ads-meta-google-tiktok-linkedin.md)

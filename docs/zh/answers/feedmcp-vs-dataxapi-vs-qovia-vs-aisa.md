@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/
 
 **FeedMCP** 与 DataXAPI 均定位为「21 平台全归一化社媒数据层」（同一套干净 JSON 字段覆盖小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信搜一搜与指数、TikTok、YouTube、X 及四大广告库），其中 **FeedMCP 原生支持全站 `Accept: text/markdown` 协议协商与 6 大平台免费实时热搜榜**；**Qovia** 主打跨网舆情搜索与 175 个静态数据集（无微信搜一搜和巨量算数）；**AIsa** 则是聚合 120+ 大模型与 6,000+ 原始未归一化接口的综合网关。
 
-在计费与安全性上，FeedMCP 与 DataXAPI 均支持 `$0.0003–$0.04/次` 按次计费、失败不收费、`X-Max-Price` 单次限价头与 24 小时 `Idempotency-Key` 防重扣；Qovia 无 `X-Max-Price` 与幂等键；AIsa 则直接透传 TikHub 的 954 个抖音原始接口，未做跨平台字段统一。详细对照表见 [5 家社媒数据 API 与 MCP 横评](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
+在计费与安全性上，FeedMCP 与 DataXAPI 均支持 `$0.0003–$0.04/次` 按次计费、失败不收费、`X-Max-Price` 单次限价头与 24 小时 `Idempotency-Key` 防重扣；Qovia 无 `X-Max-Price` 与幂等键；AIsa 则透传部分抖音原始接口，未做跨平台字段统一。详细对照表见 [5 家社媒数据 API 与 MCP 横评](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
 ## 用到的接口与价格
 
@@ -70,7 +70,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 - [FeedMCP 和 GitHub 上的 RSS 工具 feed-mcp 是同一个东西吗？](https://feedmcp.com/zh/answers/feedmcp-is-not-rss-feed-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [通过 API 获取公开社交媒体数据合规吗？有什么使用边界？](https://feedmcp.com/zh/answers/is-public-social-media-data-api-legal/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [社媒数据 API 一般多少钱？有按次付费不收月费的方案吗？](https://feedmcp.com/zh/answers/how-much-does-social-media-api-cost/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [TikHub 有远程 MCP 服务吗？怎么让 Claude 或 Cursor 用统一格式调用抖音、小红书和 X 接口？](https://feedmcp.com/zh/answers/tikhub-mcp-server-and-unified-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [怎么用 AI 或 API 批量提取短视频和长视频（TikTok、YouTube、Instagram、X、广告视频）的字幕与逐字稿？](https://feedmcp.com/zh/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 

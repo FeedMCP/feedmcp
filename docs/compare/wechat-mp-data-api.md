@@ -48,12 +48,12 @@ Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-doc
 
 ## More comparisons
 
-- [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI vs Qovia vs AIsa vs TikHub](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [TikHub vs FeedMCP: Raw scraper endpoints vs unified AI schema & hosted MCP server](https://feedmcp.com/compare/tikhub-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls](https://feedmcp.com/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Social media MCP servers compared: FeedMCP vs browser MCP vs local scraper MCP](https://feedmcp.com/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [X (Twitter) API Pricing (2026): Tiers & $0.002 Pay-Per-Use](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [MCP vs REST API for social media data: which one should you use?](https://feedmcp.com/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
 ---

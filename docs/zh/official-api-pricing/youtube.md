@@ -1,6 +1,6 @@
 ---
 title: "YouTube 官方 API 收费吗（2026）？10,000 配额、100 次搜索上限与字幕限制全解析 | FeedMCP"
-description: "2026 年 YouTube Data API v3 配额费用详解：免费但每天仅 10,000 单位（search.list 每次耗 100 单位、captions.download 仅限有编辑权限视频），对比 FeedMCP 按次付费（$0.002 起、字幕 $0.006）。"
+description: "2026 年 YouTube Data API v3 配额费用详解：免费，搜索和上传各有默认 100 次/天的独立配额，其他接口共享 10,000 单位，下载字幕要求有编辑权限，对比 FeedMCP 按次付费（$0.002 起、字幕 $0.006）。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/youtube/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / YouTube
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/youtube/"
 
 # YouTube 官方 API 收费吗（2026）？10,000 配额、100 次搜索上限与字幕限制全解析
 
-**YouTube Data API v3 不收调用费（$0），但每个 Google Cloud 项目默认每天只有 10,000 配额单位**——按太平洋时间午夜重置，其中 `search.list` 每次消耗 100 单位（每天最多 100 页搜索），而 `captions.download` 消耗 200 单位且只允许下载你有编辑权限的视频字幕，扩容必须提交 Google 合规审核。使用 **FeedMCP** 无需 Google Cloud 项目或配额申请：YouTube 搜索、视频详情、频道列表和评论均为 **$0.002/次**，公开视频字幕/逐字稿为 **$0.006/次**；注册送 $0.10 试用额度（可调 50 次搜索），失败、超时和对象不存在全部不收费。
+**YouTube Data API v3 不收调用费（$0）**。每个项目默认每天有 100 次 `search.list`、100 次 `videos.insert`，其他接口合计共享 10,000 配额单位，按太平洋时间午夜重置。字幕下载耗 200 单位并要求对视频有编辑权限，扩容需经 Google 合规审核。使用 **FeedMCP** 无需 Google Cloud 项目或配额申请：YouTube 搜索、视频详情、频道列表和评论均为 **$0.002/次**，公开视频字幕/逐字稿为 **$0.006/次**；注册送 $0.10 试用额度（可调 50 次搜索），失败、超时和对象不存在全部不收费。
 
 核对日期：2026-12-07 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## YouTube官方 API 怎么收费？配额与门槛一览
 
-Google 不对 YouTube Data API v3 按美元收费，而是用「配额单位（Quota Units）」限流。每次请求（包含部分无效请求和每一页翻页）都会扣除单位：
+YouTube 的搜索与上传各有独立配额，其他方法合用配额。每次翻页都计为一次新请求：
 
-| 官方方法 | 用途 | 单次配额消耗 | 默认 10,000 单位/天上限 |
+| 官方方法 | 用途 | 单次配额消耗 | 默认每日配额 |
 | --- | --- | --- | --- |
-| `search.list` | 按关键词搜索视频、频道或播放列表 | **100 单位** | 最多 **100 页搜索/天**（不留余额给其他接口） |
+| `search.list` | 按关键词搜索视频、频道或播放列表 | 1 次搜索配额 | 独立配额 **100 次/天** |
 | `videos.list` | 按视频 ID 查标题、播放量、点赞与详情 | 1 单位 | 与其他接口共享 10,000 单位 |
 | `commentThreads.list` | 按视频 ID 查顶层评论（每次最多 100 条） | 1 单位 | 与其他接口共享 10,000 单位 |
 | `channels.list` / `playlistItems.list` | 查频道信息及其上传视频列表 | 1 单位 | 与其他接口共享 10,000 单位 |
@@ -32,7 +32,7 @@ Google 不对 YouTube Data API v3 按美元收费，而是用「配额单位（Q
 
 ## 官方 API 在哪里会卡住或够不着
 
-- **关键词搜索很快撞墙**：`search.list` 每次 100 单位，监控 30 个关键词、每个翻 3 页就要 9,000 单位，几乎占满整天默认配额。
+- **关键词搜索很快撞墙**：`search.list` 按请求计数。监控 30 个关键词、每个翻 3 页，总共用掉 100 次默认搜索配额中的 90 次。
 - **无法提取任意公开视频字幕**：官方 `captions.download` 要求你对目标视频具备字幕编辑权限，无法给 AI Agent 或竞品分析用来读取外部创作者的公开视频逐字稿。
 - **配额扩容要走合规审计**：申请超过 10,000 单位/天必须填写 Audit and Quota Extension Form 并说明数据存储、展示与合规细节，审批周期不可控。
 
@@ -76,7 +76,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=Hz033eUq6Qw" \
 
 ### 2026 年 YouTube Data API v3 收费吗？
 
-不收调用费，但每个 Google Cloud 项目默认每天限 10,000 配额单位。`videos.list` 等读取接口耗 1 单位，但 `search.list` 耗 100 单位（每天最多 100 页搜索），扩容需要通过 Google 合规审核。
+不收调用费。搜索与上传各有默认 100 次/天的独立配额，其他接口合计共享 10,000 单位/天。放宽配额需要通过 Google 合规审核。
 
 ### 用 YouTube 官方 API 能下载别人的公开视频字幕吗？
 

@@ -1,6 +1,6 @@
 ---
 title: "Is the YouTube Data API Free? (2026) Quota Costs, 100-Search Limit & Pricing | FeedMCP"
-description: "YouTube Data API v3 costs $0, but defaults to 10,000 quota units/day (100 units per search, captions.download requires edit rights). Compare with FeedMCP pay-per-call from $0.002."
+description: "YouTube Data API v3 costs $0, but defaults to 100 searches, 100 uploads and 10,000 units for other methods per day, with edit rights required for caption downloads. Compare with FeedMCP pay-per-call from $0.002."
 canonical: "https://feedmcp.com/official-api-pricing/youtube/"
 ---
 [Official API Pricing](../official-api-pricing.md) / YouTube
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/official-api-pricing/youtube/"
 
 # Is the YouTube Data API Free? (2026) Quota Costs, 100-Search Limit & Pricing
 
-**The YouTube Data API v3 is free ($0), but every Google Cloud project defaults to 10,000 quota units per day** (reset at midnight Pacific Time): `search.list` costs 100 units per call (at most 100 search pages/day), `captions.download` costs 200 units and requires edit permission on the video, and raising quota requires passing Google's compliance audit. With **FeedMCP**, YouTube search, video details, channel lists and comments cost **$0.002/call**, and public video transcripts cost **$0.006/call** with no daily quota and no Google Cloud setup—new accounts get $0.10 free trial credit (up to 50 calls) and failed calls are free.
+**The YouTube Data API v3 is free ($0)**. Each project defaults to 100 `search.list` calls, 100 `videos.insert` calls and 10,000 shared units for other methods daily, resetting at midnight Pacific Time. Caption downloads cost 200 units and require edit access. Extra quota requires a compliance audit. With **FeedMCP**, YouTube search, video details, channel lists and comments cost **$0.002/call**, and public video transcripts cost **$0.006/call** with no daily quota and no Google Cloud setup—new accounts get $0.10 free trial credit (up to 50 calls) and failed calls are free.
 
 Verified 2026-12-07 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official YouTube API cost? Quotas & access rules
 
-Google meters the YouTube Data API v3 by daily quota units instead of dollars. Every request—including pagination pages—deducts units from the project pool:
+Search and uploads have separate quota buckets. Other methods share a pool. Each pagination request counts separately:
 
-| Official method | What it reads | Quota cost / call | Default daily ceiling (10,000 units) |
+| Official method | What it reads | Quota cost / call | Default daily quota |
 | --- | --- | --- | --- |
-| `search.list` | Search videos, channels or playlists by keyword | **100 units** | At most **100 search pages/day** (spending the entire pool) |
+| `search.list` | Search videos, channels or playlists by keyword | 1 search quota unit | Separate limit of **100 calls/day** |
 | `videos.list` | Video title, view/like counts and metadata by ID | 1 unit | Shared across the 10,000-unit pool |
 | `commentThreads.list` | Top-level comments for a video (up to 100/call) | 1 unit | Shared across the 10,000-unit pool |
 | `channels.list` / `playlistItems.list` | Channel metadata and uploads playlist videos | 1 unit | Shared across the 10,000-unit pool |
@@ -32,7 +32,7 @@ Google meters the YouTube Data API v3 by daily quota units instead of dollars. E
 
 ## Where the official API runs out or blocks you
 
-- **Keyword search exhausts quota immediately:** At 100 units per `search.list` call, monitoring 30 keywords across 3 pages burns 9,000 of your 10,000 daily units.
+- **Keyword search exhausts quota immediately:** Monitoring 30 keywords across three pages uses 90 of the 100 default daily search calls.
 - **No public video transcripts:** `captions.download` requires caption edit permissions on the target video, so it cannot fetch transcripts from arbitrary public YouTube videos for AI summarization.
 - **Quota extensions require a compliance audit:** Getting above 10,000 units/day requires submitting Google's Audit and Quota Extension Form and passing policy review.
 
@@ -76,7 +76,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=Hz033eUq6Qw" \
 
 ### Is the YouTube Data API v3 free in 2026?
 
-Yes—Google charges $0, but defaults every project to 10,000 quota units/day. Basic reads like `videos.list` cost 1 unit, while `search.list` costs 100 units (capped at 100 search pages/day unless you pass a quota audit).
+Yes. Search and uploads each default to 100 calls per day. Other methods share 10,000 units per day. Raising quota requires a Google compliance audit.
 
 ### Can the official YouTube API download transcripts from any public video?
 

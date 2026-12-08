@@ -313,13 +313,13 @@
 ## 各平台官方 API 价格与限制（8 个平台）
 
 - [官方 API 价格、配额与限制总览（8 个主流平台对比）](https://feedmcp.com/zh/official-api-pricing/)
-- [YouTube 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/youtube/): 免费，但默认每天限 10,000 配额单位（约 100 次搜索）；下载他人字幕需编辑权限 (FeedMCP $0.002 起)
-- [TikTok 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/tiktok/): 免费，但 Display API 仅限已登录用户自身数据；Research API 仅限高校非商业研究 (FeedMCP $0.002 起)
-- [Instagram 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/instagram/): 免费，但仅限专业号（Business/Creator）且需过 Meta App Review；每用户每小时 200 次、7 天限查 30 个标签 (FeedMCP $0.002 起)
+- [YouTube 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/youtube/): 免费。每天默认可搜索 100 次、上传 100 次，其他接口共享 10,000 配额单位；下载字幕需编辑权限 (FeedMCP $0.002 起)
+- [TikTok 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/tiktok/): 免费，但 Display API 仅限已登录用户自身数据；Research API 仅对符合条件并获批的非商业研究开放 (FeedMCP $0.002 起)
+- [Instagram 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/instagram/): 免费，但仅限专业号（Business/Creator）且需过 Meta App Review；适用应用级限流；每个专业账号 7 天限查 30 个标签 (FeedMCP $0.002 起)
 - [X（Twitter） 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/x/): 已取消常驻免费档与旧版 $200/$5,000 月费，改为按量买点数：读推文 $0.005/条（$5/千条）、读用户 $0.01/条（$10/千条） (FeedMCP $0.0003 起)
-- [Reddit 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/reddit/): 非商业需预审才免费（100 次/分钟）；商业标价 $0.24/千次但无自助入口、须签企业合同，公开申请已大幅收紧 (FeedMCP $0.004 起)
+- [Reddit 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/reddit/): 非商业需预审才免费（100 次/分钟）；商业历史参考价 $0.24/千次但无自助入口、须签企业合同，公开申请已大幅收紧 (FeedMCP $0.004 起)
 - [Telegram 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/telegram/): Bot API 与 MTProto 免费（$0）；仅 Gateway 验证码 $0.01/条及 Bot 超 30 条/秒群发收 0.1 Stars/条 (FeedMCP $0.002 起)
-- [微信公众号 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/wechat/): 接口调用免费（企业微信认证 ¥300/年），但严格仅限管理自有账号，严禁且无法读取他人文章、历史列表或阅读数 (FeedMCP $0.02 起)
+- [微信公众号 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/wechat/): 接口调用免费（部分主体需支付公众号认证费），但严格仅限管理自有账号，严禁且无法读取他人文章、历史列表或阅读数 (FeedMCP $0.02 起)
 - [小红书 官方 API 收费与限制](https://feedmcp.com/zh/official-api-pricing/xiaohongshu/): 开放平台无调用费，但仅限认证商家/品牌/聚光广告主与蒲公英合作方；官方绝不提供全网公开笔记搜索或他人评论 API (FeedMCP $0.02 起)
 
 联系: support@feedmcp.com

@@ -1,18 +1,18 @@
 ---
-title: "Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI vs Qovia vs AIsa vs TikHub | FeedMCP"
-description: "Compare FeedMCP, DataXAPI, Qovia, AIsa and TikHub across platform coverage, schema normalization, MCP support, spend caps and per-call pricing."
+title: "Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators | FeedMCP"
+description: "Compare FeedMCP, DataXAPI, Qovia, AIsa and raw API aggregators across platform coverage, schema normalization, MCP support, spend caps and per-call pricing."
 canonical: "https://feedmcp.com/compare/best-social-media-data-apis/"
 ---
 [Comparisons](../compare.md)
 
 
-# Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI vs Qovia vs AIsa vs TikHub
+# Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators
 
-If you want **AI agents (Claude, Cursor, Codex, Windsurf) or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP** and DataXAPI provide a clean, unified data layer (including WeChat Search, Ocean Engine Index, Xingtu and PGY, with FeedMCP adding native HTTP `Accept: text/markdown` negotiation and 6 free live trending boards). **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **TikHub** provides raw, unnormalized scraper endpoints for DIY engineers.
+If you want **AI agents (Claude, Cursor, Codex, Windsurf) or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP** and DataXAPI provide a clean, unified data layer (including WeChat Search, Ocean Engine Index, Xingtu and PGY, with FeedMCP adding native HTTP `Accept: text/markdown` negotiation and 6 free live trending boards). **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
 
 ## Side-by-side comparison
 
-| Criteria | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | TikHub (`tikhub.io`) |
+| Criteria | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | Raw API aggregators |
 | --- | --- | --- | --- | --- | --- |
 | Focus & schema | 21 platforms, 193 endpoints, **unified JSON schema** (multi-source live-verified) | 21 platforms, 252 endpoints, unified schema | 21 platforms, 165 endpoints + search + 175 datasets | 120+ LLMs + 37 providers (6,000+ **unnormalized raw endpoints**) | Hundreds of **raw Web/App scraper endpoints** (no unified schema) |
 | WeChat Search & WeChat Index | ✅ Both supported (+ verified owner & article stats) | ✅ Both supported | ❌ Not listed | ❌ Not normalized | ⭕ Basic search only; no WeChat Index/owner |
@@ -32,7 +32,7 @@ If you want **AI agents (Claude, Cursor, Codex, Windsurf) or backend code to que
 
 - You want an all-in-one LLM router (120+ models) combined with flights, stocks and B2B email databases → consider AIsa
 - You specifically need static PDF/image datasets or Taobao/JD e-commerce reviews → consider Qovia
-- You are building custom scrapers and prefer raw, unnormalized Web/App JSON payloads → use TikHub directly
+- You are building custom scrapers and prefer raw, unnormalized Web/App JSON payloads → consider raw platform endpoints
 
 ## Next steps
 
@@ -42,9 +42,9 @@ If you want **AI agents (Claude, Cursor, Codex, Windsurf) or backend code to que
 
 ## Questions
 
-### Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI vs Qovia vs AIsa vs TikHub
+### Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators
 
-If you want **AI agents (Claude, Cursor, Codex, Windsurf) or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP** and DataXAPI provide a clean, unified data layer (including WeChat Search, Ocean Engine Index, Xingtu and PGY, with FeedMCP adding native HTTP `Accept: text/markdown` negotiation and 6 free live trending boards). **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **TikHub** provides raw, unnormalized scraper endpoints for DIY engineers.
+If you want **AI agents (Claude, Cursor, Codex, Windsurf) or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP** and DataXAPI provide a clean, unified data layer (including WeChat Search, Ocean Engine Index, Xingtu and PGY, with FeedMCP adding native HTTP `Accept: text/markdown` negotiation and 6 free live trending boards). **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
 
 ### Can I test FeedMCP data quality before paying?
 
@@ -52,12 +52,12 @@ Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-doc
 
 ## More comparisons
 
-- [TikHub vs FeedMCP: Raw scraper endpoints vs unified AI schema & hosted MCP server](https://feedmcp.com/compare/tikhub-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls](https://feedmcp.com/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Social media MCP servers compared: FeedMCP vs browser MCP vs local scraper MCP](https://feedmcp.com/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](https://feedmcp.com/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [X (Twitter) API Pricing (2026): Tiers & $0.002 Pay-Per-Use](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [MCP vs REST API for social media data: which one should you use?](https://feedmcp.com/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
 ---

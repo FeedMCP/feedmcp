@@ -1,37 +1,27 @@
 ---
-title: "今日X (Twitter) 热门趋势（实时榜单 + 90 天每日历史存档）| FeedMCP"
-description: "今日X (Twitter) 热门趋势完整排名与热度值，每天自动更新；可回溯近 90 天每日存档，免费导出 JSON/CSV，也可通过 API/MCP 获取。"
+title: "2026-12-07 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-07 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
-# 今日X (Twitter) 热门趋势
 
-今日X (Twitter) 热门趋势完整排名与热度值，每天自动更新；可回溯近 90 天每日存档，免费导出 JSON/CSV，也可通过 API/MCP 获取。
+# 2026-12-07 X (Twitter) 热门趋势 | FeedMCP
 
-## 同源接口与文档
+抓取时间: 2026-12-07T04:00:31.687Z · API: `x.trends.list` ($0.002/call)
 
-- 实时快照 JSON: `GET https://api.feedmcp.com/v1/trends/x`
+| # | 热搜词 | 热度 |
+| --- | --- | --- |
+| 1 | Mason Rudolph | — |
+| 2 | Texans | — |
+| 3 | Bills | — |
+| 4 | #Steelers | — |
+| 5 | #HereWeGo | — |
+| 6 | Josh Allen | — |
+| 7 | Caruso | — |
+| 8 | Stroud | — |
+| 9 | #TheGildedAge | — |
+| 10 | TJ Watt | — |
 
-- 按需实时接口文档: [x.trends.list](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)
-
-- 全部热搜聚合页: [今日全网热搜榜](https://feedmcp.com/zh/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)
-
-## 常见问题
-
-### 热搜榜多久更新一次？
-
-系统每天北京时间 12:00 自动抓取一次抖音、微博、B 站、知乎、快手和 X 的公开热榜快照；如需实时数据，可直接通过 FeedMCP API 或 MCP 实时调用对应接口。
-
-### 历史每日热搜存档会保留多久？
-
-每个平台的每日热搜快照保留最近 90 天，每天都有独立的永久存档网址（例如 `/tools/hot-search/douyin/2026-11-21/`），方便复盘热点趋势与选题研究。
-
-### 可以把热搜数据接入 AI Agent、飞书机器人或自动化脚本吗？
-
-可以。点击页面上的「导出 JSON / CSV」可免费下载当前榜单；如需定时拉取或让 Claude / Cursor / Codex 自动分析热点，接入 FeedMCP MCP（`https://api.feedmcp.com/mcp`）或 REST API 即可，按次付费每次 $0.002 起。
-
----
-
-网页版: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
+HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 
 ---
 

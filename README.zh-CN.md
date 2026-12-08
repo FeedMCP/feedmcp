@@ -4,6 +4,8 @@
 
 [English README](./README.md) · [官网](https://feedmcp.com/zh/?utm_source=github) · [接口与定价](https://feedmcp.com/zh/pricing/?utm_source=github) · [官方 API 收费对比](./docs/zh/official-api-pricing.md) · [文档](https://feedmcp.com/zh/docs/?utm_source=github) · [AI 客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [中文 `llms.txt`](https://feedmcp.com/zh/llms.txt)
 
+**官网 14 语种直达**：[简体中文](https://feedmcp.com/zh/?utm_source=github) · [English](https://feedmcp.com/?utm_source=github) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github) · [日本語](https://feedmcp.com/ja/?utm_source=github) · [한국어](https://feedmcp.com/ko/?utm_source=github) · [Español](https://feedmcp.com/es/?utm_source=github) · [Português](https://feedmcp.com/pt/?utm_source=github) · [Français](https://feedmcp.com/fr/?utm_source=github) · [Deutsch](https://feedmcp.com/de/?utm_source=github) · [Русский](https://feedmcp.com/ru/?utm_source=github) · [Bahasa Indonesia](https://feedmcp.com/id/?utm_source=github) · [Tiếng Việt](https://feedmcp.com/vi/?utm_source=github) · [Türkçe](https://feedmcp.com/tr/?utm_source=github) · [Italiano](https://feedmcp.com/it/?utm_source=github)
+
 **一把 API Key、一套统一返回格式，提供小红书、抖音、微博、微信公众号/视频号、B 站、知乎、快手及 X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、四大广告库等 21 个平台（193 个公开接口）的公开帖子搜索、评论采集、跨平台舆情监控 REST API 与远程 MCP 服务。** 纯按次付费（每次 **$0.0003** 起，无月费、余额永不过期），失败、超时和对象不存在的调用**全部免费**。
 
 > **说明**：FeedMCP（`feedmcp.com`）是托管式**社媒数据 MCP 服务器和 HTTP API**，与 GitHub 上用于解析 RSS 订阅源的开源项目 `feed-mcp` 无关。

@@ -1,14 +1,14 @@
 ---
-title: "Instagram 官方 API 收费吗（2026）？Graph API 200 次/小时限额与 30 标签上限详解 | FeedMCP"
-description: "2026 年 Instagram Graph API 费用与限流规则：Meta 不收费（$0），但强制专业号 + App Review，平台限额 200 次/用户/小时、7 天内最多查 30 个独立话题标签，对比 FeedMCP 免登录 $0.002–$0.003/次方案。"
+title: "Instagram 官方 API 收费吗（2026）？Graph API 限流与 30 标签上限详解 | FeedMCP"
+description: "2026 年 Instagram Graph API 费用与限流规则：Meta 不收费（$0），但强制专业号 + App Review，应用级限流随活跃用户数变化、7 天内最多查 30 个独立话题标签，对比 FeedMCP 免登录 $0.002–$0.003/次方案。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/instagram/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / Instagram
 
 
-# Instagram 官方 API 收费吗（2026）？Graph API 200 次/小时限额与 30 标签上限详解
+# Instagram 官方 API 收费吗（2026）？Graph API 限流与 30 标签上限详解
 
-**Instagram Graph API 本身免费（$0），Meta 不按次收钱，但访问门槛和限流非常严**：只面向 Instagram 专业号（Business / Creator），对外服务需通过 Meta App Review 与企业验证；Hashtag Search 和 Business Discovery 受平台级限流（通常每活跃用户每小时 200 次），**7 天滚动窗口内最多查询 30 个独立话题标签**，且无法读取非专业号的公开主页或外部帖子的完整评论。使用 **FeedMCP** 无需 Meta 开发者应用、Facebook Page 绑定或审核：Instagram 账号资料 **$0.002/次**，帖子、评论、Reels 搜索与话题标签帖子均为 **$0.003/次**，视频逐字稿 **$0.006/次**；注册送 $0.10 试用额度，失败不收费。
+**Instagram Graph API 本身免费（$0），Meta 不按次收钱，但访问门槛和限流非常严**：只面向 Instagram 专业号（Business / Creator），对外服务需通过 Meta App Review 与企业验证；Hashtag Search 和 Business Discovery 受平台级限流（按应用合计，额度随活跃用户数变化），**7 天滚动窗口内最多查询 30 个独立话题标签**，且无法读取非专业号的公开主页或外部帖子的完整评论。使用 **FeedMCP** 无需 Meta 开发者应用、Facebook Page 绑定或审核：Instagram 账号资料 **$0.002/次**，帖子、评论、Reels 搜索与话题标签帖子均为 **$0.003/次**，视频逐字稿 **$0.006/次**；注册送 $0.10 试用额度，失败不收费。
 
 核对日期：2026-12-07 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
@@ -74,7 +74,7 @@ curl "https://api.feedmcp.com/v1/instagram/hashtags/posts/list?keyword=camping" 
 
 ### 2026 年 Instagram Graph API 收费吗？
 
-Meta 对 Instagram Graph API 不收调用费（$0）。真正限制开发者的不是钱，而是必须使用专业号、通过 Meta App Review、受每小时 200 次/用户限流以及 7 天 30 个独立话题标签上限。
+Meta 对 Instagram Graph API 不收调用费（$0）。真正限制开发者的不是钱，而是必须使用专业号、通过 Meta App Review、受按活跃用户数计算的应用级限流以及 7 天 30 个独立话题标签上限。
 
 ### 官方 Instagram API 能获取竞品帖子下面的评论吗？
 

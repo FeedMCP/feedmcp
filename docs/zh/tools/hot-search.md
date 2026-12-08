@@ -1,44 +1,102 @@
 ---
-title: "今日全网热搜榜：抖音、微博、B 站、知乎、快手、X | FeedMCP"
-description: "免费看今日抖音、微博、B 站、知乎、快手与 X 热搜实时榜单，每天自动更新，可回溯近 90 天存档并导出 JSON/CSV。"
+title: "今日全网热搜榜与每日存档 | FeedMCP"
+description: "抖音、微博、B 站、知乎、快手与 X（Twitter）热搜每日快照（每天北京时间 12:00 自动更新，保留 90 天历史存档）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/"
 ---
-# 今日全网热搜榜与每日存档
 
-免费看今日抖音、微博、B 站、知乎、快手与 X 热搜实时榜单，每天自动更新，可回溯近 90 天存档并导出 JSON/CSV。
+# 今日全网热搜榜与每日存档 | FeedMCP
 
-## 涵盖 6 大平台实时热榜
+抖音、微博、B 站、知乎、快手与 X（Twitter）热搜每日快照（每天北京时间 12:00 自动更新，保留 90 天历史存档）。
 
-- [抖音热搜榜](https://feedmcp.com/zh/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 抖音实时热点词、热度值、标签（新/热/沸）与每日历史存档。 (`douyin.trends.list`)
-- [微博热搜榜](https://feedmcp.com/zh/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 微博实时热搜词、热度指数与每日完整榜单回溯。 (`weibo.trends.list`)
-- [B 站热搜榜](https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 哔哩哔哩（B站）实时热门搜索词、热度与每日快照。 (`bilibili.trends.list`)
-- [知乎热榜](https://feedmcp.com/zh/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 知乎实时高热度讨论问题与每日热榜存档。 (`zhihu.trends.list`)
-- [快手热榜](https://feedmcp.com/zh/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — 快手实时热点词、热度值与每日历史榜单。 (`kuaishou.trends.list`)
-- [X (Twitter) 热门趋势](https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools) — X（原 Twitter）美国区实时热门趋势话题与每日存档。 (`x.trends.list`)
+## 抖音热搜榜 (2026-12-07)
 
-## 用 API / MCP 自动拉取
+0. 让文艺的百花园永远为人民绽放
+1. 美股12月7日启动23小时交易 (1210.7 万)
+2. 今日大雪 (1207.9 万)
+3. 多款国产新装备在航展首秀 (1117.5 万)
+4. AG卫冕2026CFS冠军 (1104.7 万)
+5. 第十六届中国航展 (1042.9 万)
+6. 大同古城落雪氛围感拉满 (1040.4 万)
+7. 王楚钦2:1战胜张本智和 (928.6 万)
+8. 上海男篮裁掉拉塞尔 (928.3 万)
+9. 吴宜泽获斯诺克英锦赛亚军 (924.0 万)
 
-- 免费实时快照接口：`GET https://api.feedmcp.com/v1/trends` 或 `GET https://api.feedmcp.com/v1/trends/douyin`
-- 实时按需接口：`douyin.trends.list`、`weibo.trends.list`、`bilibili.trends.list`、`zhihu.trends.list`、`kuaishou.trends.list`、`x.trends.list`（X 每次 $0.009，其他榜单每次 $0.002，失败不收费）
-- MCP 地址：`https://api.feedmcp.com/mcp`
+完整榜单: https://feedmcp.com/zh/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `douyin.trends.list`
 
-## 常见问题
+## 微博热搜榜 (2026-12-07)
 
-### 热搜榜多久更新一次？
+0. 那年冬天总书记送了他一件棉大衣
+1. 女子辞职后发现怀孕仲裁复职被驳 (130.8 万)
+2. 特朗普回应华人厨师被殴打后身亡 (128.0 万)
+3. 大雪节气氛围感拉满 (115.8 万)
+4. 丞磊只发和王楚然合照引粉丝不满
+5. 比特币 (110.7 万)
+6. 大雪 (85.5 万)
+7. 大G一年跌5到80万 (73.4 万)
+8. 试飞员牺牲前的录音让人心碎 (52.8 万)
+9. 江西萍乡一烟花爆竹厂发生爆炸 (42.4 万)
 
-系统每天北京时间 12:00 自动抓取一次抖音、微博、B 站、知乎、快手和 X 的公开热榜快照；如需实时数据，可直接通过 FeedMCP API 或 MCP 实时调用对应接口。
+完整榜单: https://feedmcp.com/zh/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `weibo.trends.list`
 
-### 历史每日热搜存档会保留多久？
+## B 站热搜榜 (2026-12-07)
 
-每个平台的每日热搜快照保留最近 90 天，每天都有独立的永久存档网址（例如 `/tools/hot-search/douyin/2026-11-21/`），方便复盘热点趋势与选题研究。
+1. 网红脆皮红薯捏捏是什么味 (159.7 万)
+2. 异环妮夏实机PV (153.2 万)
+3. AI研究数学的上限究竟在哪 (124.9 万)
+4. 无限速首曝PV (116.6 万)
+5. 第16届珠海航展飞行表演 (108.2 万)
+6. 中国航展精彩亮点抢先看 (103.7 万)
+7. 猎鹰下放京介传闻可信吗 (72.8 万)
+8. 歼-35A首次真机进馆展出 (72.1 万)
+9. Mythos5.2十项全能实测 (72.0 万)
+10. 非遗潮州菜巨型响螺 (67.3 万)
 
-### 可以把热搜数据接入 AI Agent、飞书机器人或自动化脚本吗？
+完整榜单: https://feedmcp.com/zh/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `bilibili.trends.list`
 
-可以。点击页面上的「导出 JSON / CSV」可免费下载当前榜单；如需定时拉取或让 Claude / Cursor / Codex 自动分析热点，接入 FeedMCP MCP（`https://api.feedmcp.com/mcp`）或 REST API 即可，按次付费每次 $0.002 起。
+## 知乎热榜 (2026-12-07)
 
----
+1. 「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？ (410.0 万)
+2. 3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？ (299.0 万)
+3. 巩俐 20 年前曾称电视剧制作比较粗糙，如今却官宣主演个人首部剧集，是什么促使她改变选择？ (293.0 万)
+4. 2026珠海航展开幕，一展三区、海上首展、无人装备成体系铺开，哪些看点值得关注？你被哪些装备惊艳？ (210.0 万)
+5. 一个跟你关系不好的同事对你说「你是垃圾袋吗？这么能装」，该怎么回怼她？ (196.0 万)
+6. 四川舰即将加入人民海军战斗序列，这对中国海军装备建设意味着什么？入列后还需要经历哪些阶段？ (181.0 万)
+7. 如何看待食贫道新上线的纪录片《何以当归2》？从片中我们能窥见台湾青年怎样的精神状态？ (176.0 万)
+8. 姚安娜有什么品牌号召力，为什么那么多企业找她代言？ (174.0 万)
+9. 量子纠缠现象太神奇了，两个粒子能瞬间相互影响，哪怕离得超级远，这背后的原理是什么呢？ (172.0 万)
+10. 为什么一年级的小朋友在课堂上有很多问题，长大了之后反而不会在课堂上提问了？ (171.0 万)
 
-网页版: https://feedmcp.com/zh/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
+完整榜单: https://feedmcp.com/zh/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `zhihu.trends.list`
+
+## 快手热榜 (2026-12-07)
+
+0. 人民是文艺创作的源头活水
+1. 江西萍乡一烟花爆竹厂发生爆炸 (1228.6 万)
+2. 珠海第十六届中国航展 (1228.1 万)
+3. 今日大雪 (1227.8 万)
+4. 首位歼10女飞行员余旭牺牲十周年 (1227.6 万)
+5. 美国华人愤怒了 (1176.5 万)
+6. 本地生活商家怎么在快手获客 (0)
+7. 江西萍乡烟花爆竹厂爆炸已致2伤 (1135.6 万)
+8. 甲亢哥将在上海开启首站直播 (1114.1 万)
+9. 纽约华人遭围殴致死万人抗议 (1093.2 万)
+
+完整榜单: https://feedmcp.com/zh/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `kuaishou.trends.list`
+
+## X (Twitter) 热门趋势 (2026-12-07)
+
+1. Mason Rudolph
+2. Texans
+3. Bills
+4. #Steelers
+5. #HereWeGo
+6. Josh Allen
+7. Caruso
+8. Stroud
+9. #TheGildedAge
+10. TJ Watt
+
+完整榜单: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools · API: `x.trends.list`
 
 ---
 

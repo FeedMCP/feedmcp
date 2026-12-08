@@ -19,7 +19,7 @@ Following Reddit's Data API policy overhaul and ongoing public-access restrictio
 | Official tier / program | Price | Rate limits & caps | Eligibility & key constraints |
 | --- | --- | --- | --- |
 | Non-commercial Data API | $0 (Free) | **100 QPM per OAuth client** (10-min rolling avg) | Pre-approval required; strictly non-commercial (no SaaS, paid products or unauthorized AI ingestion) |
-| Commercial Data API / Enterprise | **$0.24 / 1,000 calls** framework (enterprise minimums) | Per custom contract | **No self-serve sign-up**; requires manual commercial review and enterprise licensing agreement |
+| Commercial Data API / Enterprise | Historical reference: **$0.24 / 1,000 calls**; current price by contract | Per custom contract | **No self-serve sign-up**; requires manual commercial review and enterprise licensing agreement |
 | Developer Platform (Devvit) | $0 (on-platform apps) | Hosted inside Reddit | Built for in-subreddit apps and moderation tools, not external analytics pipelines or external AI agents |
 
 ## When the official API is enough

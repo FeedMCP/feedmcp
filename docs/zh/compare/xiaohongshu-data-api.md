@@ -48,12 +48,12 @@ canonical: "https://feedmcp.com/zh/compare/xiaohongshu-data-api/"
 
 ## 更多对比
 
-- [2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与 TikHub 横向对比](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [TikHub 与 FeedMCP 怎么选？底层原始爬虫接口 vs 面向 AI 的统一 Schema 与远程 MCP](https://feedmcp.com/zh/compare/tikhub-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [原始社媒 API 与 FeedMCP 怎么选？统一返回格式、MCP 与费用控制](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [社媒数据 MCP 服务器怎么选？FeedMCP 与开源爬虫 MCP、浏览器 MCP 对比](https://feedmcp.com/zh/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [抖音与 TikTok 数据 API 怎么选？官方研究 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [X（Twitter）API 定价详解（2026）：官方月费套餐对比 $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [X（Twitter）官方 API 价格对比（2026）：官方按资源计费与 FeedMCP 按次计费](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 
 ---

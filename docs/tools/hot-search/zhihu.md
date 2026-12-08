@@ -1,37 +1,47 @@
 ---
-title: "Zhihu Hot List Today — Live List & 90-Day Archive | FeedMCP"
-description: "Today’s full Zhihu Hot List list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API."
+title: "2026-12-07 Zhihu Hot List | FeedMCP"
+description: "2026-12-07 Zhihu Hot List live rankings and daily archive (API: zhihu.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/zhihu/"
 ---
-# Zhihu Hot List Today
 
-Today’s full Zhihu Hot List list with heat scores, updated daily. Browse 90 days of daily archives and export JSON/CSV free, or pull it via API.
+# 2026-12-07 Zhihu Hot List | FeedMCP
 
-## API & MCP Endpoint
+Fetched at: 2026-12-07T04:00:28.886Z · API: `zhihu.trends.list` ($0.002/call)
 
-- Free snapshot JSON: `GET https://api.feedmcp.com/v1/trends/zhihu`
+| # | Topic | Heat |
+| --- | --- | --- |
+| 1 | 「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？ | 4.1M |
+| 2 | 3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？ | 3.0M |
+| 3 | 巩俐 20 年前曾称电视剧制作比较粗糙，如今却官宣主演个人首部剧集，是什么促使她改变选择？ | 2.9M |
+| 4 | 2026珠海航展开幕，一展三区、海上首展、无人装备成体系铺开，哪些看点值得关注？你被哪些装备惊艳？ | 2.1M |
+| 5 | 一个跟你关系不好的同事对你说「你是垃圾袋吗？这么能装」，该怎么回怼她？ | 2.0M |
+| 6 | 四川舰即将加入人民海军战斗序列，这对中国海军装备建设意味着什么？入列后还需要经历哪些阶段？ | 1.8M |
+| 7 | 如何看待食贫道新上线的纪录片《何以当归2》？从片中我们能窥见台湾青年怎样的精神状态？ | 1.8M |
+| 8 | 姚安娜有什么品牌号召力，为什么那么多企业找她代言？ | 1.7M |
+| 9 | 量子纠缠现象太神奇了，两个粒子能瞬间相互影响，哪怕离得超级远，这背后的原理是什么呢？ | 1.7M |
+| 10 | 为什么一年级的小朋友在课堂上有很多问题，长大了之后反而不会在课堂上提问了？ | 1.7M |
+| 11 | 内塔尼亚胡将下台，对手已成功组阁，意味着什么？以色列政局将发生哪些变化？ | 1.7M |
+| 12 | 如何评价大型运投无人机「长鹰-8」？应用上有哪些想象空间？ | 1.6M |
+| 13 | 工行 2025 年总资产达 53.48 万亿，成全球首家突破 50 万亿的银行，怎样解读这一业绩？ | 1.4M |
+| 14 | 顺丰回应子公司被暂停军采资格，已成立专项工作组，如实配合核查，此事对顺丰影响有多大？ | 1.3M |
+| 15 | 今年珠海航展将会有什么样的惊喜？ | 1.2M |
+| 16 | 娃哈哈下沙基地被曝多产线停摆，员工待岗收入锐减，部分或按0.6N签离职，大桶水出现缺货，具体情况如何？ | 1.2M |
+| 17 | 如何向孩子解释住在雪屋里的人冷不冷？生火的话冰屋会融化吗？ | 1.2M |
+| 18 | 吴彦祖自曝因没有专业学过表演自卑，患「冒充者综合征」，什么是冒充者综合征？会有哪些表现？ | 1.2M |
+| 19 | 为什么Kimi K3总是用英语思考？ | 1.0M |
+| 20 | 樊振东将在 12 月 19 日 02:00 迎来新赛季欧冠首秀，你看好他的赛场表现吗？ | 960.0K |
+| 21 | 2026年F1阿布扎比大奖赛，维斯塔潘夺冠，皮亚斯特里亚军，安东内利季军，如何评价本场比赛？ | 940.0K |
+| 22 | 以后「帮人清理 AI 烂摊子」会成为一门生意吗？ | 930.0K |
+| 23 | 军事专家傅前哨称出口型歼 35 性能超过 F35，这一说法有哪些依据？ | 910.0K |
+| 24 | 福特全球召回近 80 万辆车，催化器裂纹或致废气入舱，已有死亡案例，风险有多严重？ | 870.0K |
+| 25 | 无印良品推行顾客满意度检查，店员称不反复问候会被扣钱甚至辞退，合理吗？服务考核为何会演变成机械式问候？ | 840.0K |
+| 26 | 赵松源在世少赛表现亮眼获欧洲球队关注，选择哪条留洋路径更利于他发展？ | 820.0K |
+| 27 | 为什么现在的学术论文和科研报告基本上不说人话，明明可以写的让大众都看懂，却写的专业人士都得绕几圈？ | 810.0K |
+| 28 | 写网络小说，如何能让读者觉得好看的同时，又能讲一些道理、带来一些思考？ | 780.0K |
+| 29 | 短视频盛行的时代，你为什么还坚持阅读？ | 720.0K |
+| 30 | 2026赛季F1阿布扎比大奖赛，维斯塔潘夺冠，红牛艰难夺得车队季军，如何评价本场比赛？ | 710.0K |
 
-- Live API docs: [zhihu.trends.list](https://feedmcp.com/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
-
-- All trending boards: [Hot Search Today](https://feedmcp.com/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
-
-## FAQ
-
-### How often are the hot search boards updated?
-
-Snapshots are taken automatically once a day at 04:00 UTC across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X. For real-time on-demand queries, call the corresponding FeedMCP API or MCP endpoint directly.
-
-### How long are daily hot search archives kept?
-
-Each platform keeps 90 days of daily archive snapshots with permanent URLs (for example `/tools/hot-search/douyin/2026-11-21/`), useful for trend research and content planning.
-
-### Can I connect this trending data to an AI agent or automated workflow?
-
-Yes. Export JSON or CSV right from this page for free, or connect your agent/script to FeedMCP MCP (`https://api.feedmcp.com/mcp`) or REST API starting at $0.002 per call.
-
----
-
-HTML version: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
+HTML: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 
 ---
 

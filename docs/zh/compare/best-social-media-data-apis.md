@@ -1,22 +1,22 @@
 ---
-title: "2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与 TikHub 横向对比 | FeedMCP"
-description: "从平台覆盖、微信搜一搜与巨量算数支持、统一返回格式、Accept: text/markdown 协议、控价护栏和单次价格全面对比 5 家主流社媒数据服务。"
+title: "2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比 | FeedMCP"
+description: "从平台覆盖、微信搜一搜与巨量算数支持、统一返回格式、Accept: text/markdown 协议、控价护栏和单次价格对比五种社媒数据方案。"
 canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 ---
 [方案对比](../compare.md)
 
 
-# 2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与 TikHub 横向对比
+# 2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比
 
-如果你的目标是**让 AI Agent（Claude、Cursor、Codex、WorkBuddy、DeepSeek）或业务代码用同一套干净字段读取海内外 21 个社媒与广告平台**，**FeedMCP** 与 DataXAPI 属于「跨平台全归一化精炼层」（均覆盖微信搜一搜、巨量算数、星图、蒲公英，且 FeedMCP 额外提供全站原生 `Accept: text/markdown` 协议协商与 6 大免费实时热搜榜）；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**TikHub** 则是面向传统爬虫开发者的底层原始接口聚合商。
+如果你的目标是**让 AI Agent（Claude、Cursor、Codex、WorkBuddy、DeepSeek）或业务代码用同一套干净字段读取海内外 21 个社媒与广告平台**，**FeedMCP** 与 DataXAPI 属于「跨平台全归一化精炼层」（均覆盖微信搜一搜、巨量算数、星图、蒲公英，且 FeedMCP 额外提供全站原生 `Accept: text/markdown` 协议协商与 6 大免费实时热搜榜）；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**原始接口聚合服务**则面向希望自己处理各平台返回格式的开发者。
 
 ## 核心维度对比
 
-| 对比维度 | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | TikHub (`tikhub.io`) |
+| 对比维度 | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | 原始接口聚合服务 |
 | --- | --- | --- | --- | --- | --- |
 | 定位与返回格式 | 21 平台 193 接口，**跨平台统一 Schema**（多家数据源真实返回核验） | 21 平台 252 接口，跨平台统一 Schema | 21 平台 165 接口 + 跨网搜索 + 175 数据集 | 120+ LLM 网关 + 37 家上游 6,000+ **原始未归一化接口** | 数千个 Web/App **底层原始爬虫接口**（字段各异） |
 | 微信搜一搜 & 微信指数 | ✅ 均支持（含公众号主体与历史文章） | ✅ 均支持 | ❌ 未列出搜一搜与微信指数 | ❌ 未单独封装 | ⭕ 仅有基础搜一搜，无微信指数/主体 |
-| 抖音星图 & 巨量算数 & 蒲公英 | ✅ 三者全覆盖（星图 12 + 算数 9 + 蒲公英 15） | ✅ 三者全覆盖 | ⭕ 有星图与蒲公英，无巨量算数 | ⭕ 透传 TikHub 原始接口，未归一化 | ✅ 原始底层接口 |
+| 抖音星图 & 巨量算数 & 蒲公英 | ✅ 三者全覆盖（星图 12 + 算数 9 + 蒲公英 15） | ✅ 三者全覆盖 | ⭕ 有星图与蒲公英，无巨量算数 | ⭕ 透传第三方原始接口，未归一化 | ✅ 原始底层接口 |
 | 跨平台广告库 & 字幕提取 | ✅ Meta/Google/TikTok/LinkedIn 广告库 + 7 平台视频字幕 | ✅ 广告库 + 视频字幕 | ❌ 无海外广告库 | ⭕ 透传第三方接口 | ❌ 无 Meta/Google/LinkedIn 广告库 |
 | 远程 MCP 与免 Key 发现 | ✅ `api.feedmcp.com/mcp`（`find`/`describe` 免费，支持 OAuth 登录） | ✅ `api.dataxapi.com/mcp` | ✅ `api.qovia.ai/mcp` | ✅ `mcp.aisa.one/mcp`（7 个元工具） | ❌ 需本地配置或自行封装 |
 | AI 协议与 Markdown 协商 | ✅ **全站支持 `Accept: text/markdown`** + `.md` + `Content-Signal` + `ard.json` | ⭕ 支持子页 `.md`，不支持 `Accept: text/markdown` 协商 | ❌ 无单页 `.md`，不支持 Markdown 协商 | ⭕ 主站与文档支持，但 `/catalog/*` 目录页不支持 | ❌ 传统 Swagger 文档 |
@@ -32,7 +32,7 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 
 - 除了社媒数据，还需要用同一个网关路由 120+ 个大模型或查询机票/金融行情 → 可选 AIsa
 - 需要下载静态专利/图文训练数据集或查询淘宝/京东商品评论 → 可结合 Qovia
-- 你是传统爬虫工程师，习惯自己处理每个平台不同的 App/Web 原始嵌套 JSON → 可直接调底层 TikHub
+- 你是传统爬虫工程师，习惯自己处理每个平台不同的 App/Web 原始嵌套 JSON → 可按需选用原始接口
 
 ## 进一步了解
 
@@ -42,9 +42,9 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 
 ## 常见问题
 
-### 2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与 TikHub 横向对比
+### 2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比
 
-如果你的目标是**让 AI Agent（Claude、Cursor、Codex、WorkBuddy、DeepSeek）或业务代码用同一套干净字段读取海内外 21 个社媒与广告平台**，**FeedMCP** 与 DataXAPI 属于「跨平台全归一化精炼层」（均覆盖微信搜一搜、巨量算数、星图、蒲公英，且 FeedMCP 额外提供全站原生 `Accept: text/markdown` 协议协商与 6 大免费实时热搜榜）；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**TikHub** 则是面向传统爬虫开发者的底层原始接口聚合商。
+如果你的目标是**让 AI Agent（Claude、Cursor、Codex、WorkBuddy、DeepSeek）或业务代码用同一套干净字段读取海内外 21 个社媒与广告平台**，**FeedMCP** 与 DataXAPI 属于「跨平台全归一化精炼层」（均覆盖微信搜一搜、巨量算数、星图、蒲公英，且 FeedMCP 额外提供全站原生 `Accept: text/markdown` 协议协商与 6 大免费实时热搜榜）；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**原始接口聚合服务**则面向希望自己处理各平台返回格式的开发者。
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
@@ -52,12 +52,12 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 
 ## 更多对比
 
-- [TikHub 与 FeedMCP 怎么选？底层原始爬虫接口 vs 面向 AI 的统一 Schema 与远程 MCP](https://feedmcp.com/zh/compare/tikhub-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [原始社媒 API 与 FeedMCP 怎么选？统一返回格式、MCP 与费用控制](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [社媒数据 MCP 服务器怎么选？FeedMCP 与开源爬虫 MCP、浏览器 MCP 对比](https://feedmcp.com/zh/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [抖音与 TikTok 数据 API 怎么选？官方研究 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [X（Twitter）API 定价详解（2026）：官方月费套餐对比 $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [X（Twitter）官方 API 价格对比（2026）：官方按资源计费与 FeedMCP 按次计费](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 
 ---
