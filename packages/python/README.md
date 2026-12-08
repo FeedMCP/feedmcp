@@ -16,7 +16,7 @@ FeedMCP 官方 Python SDK。用一个 API Key 就能查询 **21 个国内外社�
 ### 安装
 
 ```bash
-pip install feedmcp
+pip install feedmcp-sdk
 ```
 
 不依赖任何第三方库，支持 Python 3.9 及以上版本。
@@ -121,7 +121,7 @@ feedmcp account
 Official zero-dependency Python client and CLI for [FeedMCP](https://feedmcp.com/?utm_source=pypi). One API key gives you public data from 21 Chinese and global social and ad platforms (193 endpoints). It also offers **cross-platform keyword search**: one request can search up to 16 platforms.
 
 ```bash
-pip install feedmcp
+pip install feedmcp-sdk
 ```
 
 ```python

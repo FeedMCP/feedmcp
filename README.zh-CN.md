@@ -58,7 +58,7 @@ dsh plugin --profile desktop add @feedmcp/dsh
 ## Python SDK 与 CLI（零依赖）
 
 ```bash
-pip install feedmcp
+pip install feedmcp-sdk
 ```
 
 ```python
