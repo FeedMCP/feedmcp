@@ -74,7 +74,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.search` | $0.002 |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.search` | $0.03 |
 | [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.get` | $0.002 |
 | [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.replies.list` | $0.002 |
 | [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.get` | $0.002 |
@@ -368,7 +368,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 ### 价格会变吗？
 
-降价立即生效；涨价至少提前 7 天在[更新日志](https://feedmcp.com/zh/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)里公告。
+调用前可以在本页或接口目录查看当前价格，并设置单次最高价。
 
 ## 热门成本对比
 

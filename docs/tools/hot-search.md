@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-07)
+## Douyin Hot Search (2026-12-08)
 
-0. 让文艺的百花园永远为人民绽放
-1. 美股12月7日启动23小时交易 (12.1M)
-2. 今日大雪 (12.1M)
-3. 多款国产新装备在航展首秀 (11.2M)
-4. AG卫冕2026CFS冠军 (11.0M)
-5. 第十六届中国航展 (10.4M)
-6. 大同古城落雪氛围感拉满 (10.4M)
-7. 王楚钦2:1战胜张本智和 (9.3M)
-8. 上海男篮裁掉拉塞尔 (9.3M)
-9. 吴宜泽获斯诺克英锦赛亚军 (9.2M)
+0. 人民是创作的源头活水
+1. 外交部强烈谴责巴基斯坦恐袭事件 (12.1M)
+2. 第十六届中国航展 (11.4M)
+3. 中国航展30年有何变化 (11.3M)
+4. 勇士120:119险胜鹈鹕 (11.2M)
+5. 多家车企智驾要收费了 (10.5M)
+6. 2026我的旅途之最 (10.5M)
+7. 许昕现身甲亢哥直播间互动 (9.3M)
+8. 请选择你的冬日本命旅行 (9.3M)
+9. 英媒称曼城将被扣207分 (9.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-07)
+## Weibo Hot Search (2026-12-08)
 
-0. 那年冬天总书记送了他一件棉大衣
-1. 女子辞职后发现怀孕仲裁复职被驳 (1.3M)
-2. 特朗普回应华人厨师被殴打后身亡 (1.3M)
-3. 大雪节气氛围感拉满 (1.2M)
-4. 丞磊只发和王楚然合照引粉丝不满
-5. 比特币 (1.1M)
-6. 大雪 (855.1K)
-7. 大G一年跌5到80万 (733.7K)
-8. 试飞员牺牲前的录音让人心碎 (528.4K)
-9. 江西萍乡一烟花爆竹厂发生爆炸 (423.5K)
+0. 总书记勉励文艺工作者扎根人民
+1. 哥哥聊天只打字妹妹报警确认其遇害 (1.2M)
+2. 人民日报谈赵丽颖等人担任体制内职务 (953.2K)
+3. 珠海抬头就是航展名场面 (661.9K)
+4. 没有成本全是利润 (634.4K)
+5. 桂D7B755隧道教科书式救援 (453.0K)
+6. 白小纯8个密友 青稚
+7. 曝Zika加入iG (424.8K)
+8. 库里复出 (416.4K)
+9. 小鹏智驾2027年二季度收费 (390.3K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-07)
+## Bilibili Hot Search (2026-12-08)
 
-1. 网红脆皮红薯捏捏是什么味 (1.6M)
-2. 异环妮夏实机PV (1.5M)
-3. AI研究数学的上限究竟在哪 (1.2M)
-4. 无限速首曝PV (1.2M)
-5. 第16届珠海航展飞行表演 (1.1M)
-6. 中国航展精彩亮点抢先看 (1.0M)
-7. 猎鹰下放京介传闻可信吗 (727.6K)
-8. 歼-35A首次真机进馆展出 (720.6K)
-9. Mythos5.2十项全能实测 (720.2K)
-10. 非遗潮州菜巨型响螺 (672.7K)
+1. 数学家宣称AI创造出新定义 (7.6M)
+2. 无限大8分钟实机视频 (7.1M)
+3. 一页纸速通考研政治 (3.6M)
+4. 归环全新招募实机PV (3.4M)
+5. AI攻克ABC猜想突破有多大 (1.2M)
+6. 袭击华人厨师两嫌疑人被控谋杀罪 (939.0K)
+7. 库里复出对阵鹈鹕 (916.0K)
+8. 提线木偶还能写毛笔字 (914.4K)
+9. TGA玩家之声奖第三轮提名名单 (902.4K)
+10. 空军33型主战装备亮相航展 (882.5K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-07)
+## Zhihu Hot List (2026-12-08)
 
-1. 「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？ (4.1M)
-2. 3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？ (3.0M)
-3. 巩俐 20 年前曾称电视剧制作比较粗糙，如今却官宣主演个人首部剧集，是什么促使她改变选择？ (2.9M)
-4. 2026珠海航展开幕，一展三区、海上首展、无人装备成体系铺开，哪些看点值得关注？你被哪些装备惊艳？ (2.1M)
-5. 一个跟你关系不好的同事对你说「你是垃圾袋吗？这么能装」，该怎么回怼她？ (2.0M)
-6. 四川舰即将加入人民海军战斗序列，这对中国海军装备建设意味着什么？入列后还需要经历哪些阶段？ (1.8M)
-7. 如何看待食贫道新上线的纪录片《何以当归2》？从片中我们能窥见台湾青年怎样的精神状态？ (1.8M)
-8. 姚安娜有什么品牌号召力，为什么那么多企业找她代言？ (1.7M)
-9. 量子纠缠现象太神奇了，两个粒子能瞬间相互影响，哪怕离得超级远，这背后的原理是什么呢？ (1.7M)
-10. 为什么一年级的小朋友在课堂上有很多问题，长大了之后反而不会在课堂上提问了？ (1.7M)
+1. 中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？ (12.5M)
+2. 广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？ (5.4M)
+3. 女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？ (4.5M)
+4. 如何评价 Levent Alpöge 宣称得到了包括 ABC 猜想在内的多个成果？ (3.1M)
+5. 媒体称长城魏牌CEO赵永坡疑似离职，是真的吗？魏牌九年更换八位 CEO，频繁换帅对品牌发展意味着什么？ (2.5M)
+6. 一男子在纽约地铁站遇刺后不治身亡，短期内纽约地铁发生多起命案，病根在哪？作为在美普通人该如何防范？ (2.4M)
+7. 政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？ (2.0M)
+8. 华人厨师在美遇袭身亡案中两名嫌疑人面临的指控升级为谋杀罪，哪些信息值得关注？ (1.8M)
+9. 既然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？ (1.7M)
+10. 「波波攒」的游戏是谁发明的？学名叫什么？ (1.6M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-07)
+## Kuaishou Trending (2026-12-08)
 
-0. 人民是文艺创作的源头活水
-1. 江西萍乡一烟花爆竹厂发生爆炸 (12.3M)
-2. 珠海第十六届中国航展 (12.3M)
-3. 今日大雪 (12.3M)
-4. 首位歼10女飞行员余旭牺牲十周年 (12.3M)
-5. 美国华人愤怒了 (11.8M)
-6. 本地生活商家怎么在快手获客 (0)
-7. 江西萍乡烟花爆竹厂爆炸已致2伤 (11.4M)
-8. 甲亢哥将在上海开启首站直播 (11.1M)
-9. 纽约华人遭围殴致死万人抗议 (10.9M)
+0. 首善答卷 展翼十年
+1. 中央气象台发布暴雪寒潮双预警 (13.3M)
+2. 袭击华人厨师两嫌疑人被控谋杀罪 (13.3M)
+3. 我国海上风电装机突破5000万千瓦 (13.3M)
+4. 重度抑郁女孩住院期间遭猥亵 (13.3M)
+5. 贵州人已经过年了 (12.0M)
+6. 新海航答题赢48888元 (0)
+7. 美国将军举手机拍中国装备 (11.7M)
+8. 女子700克黄金被男友调包变卖 (11.5M)
+9. 吴彦祖：不能再一味埋头隐忍 (11.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-07)
+## X (Twitter) Trends (2026-12-08)
 
-1. Mason Rudolph
-2. Texans
-3. Bills
-4. #Steelers
-5. #HereWeGo
-6. Josh Allen
-7. Caruso
-8. Stroud
-9. #TheGildedAge
-10. TJ Watt
+1. Cowboys
+2. Jerry
+3. #WWERaw
+4. Seahawks
+5. Scottie Barnes
+6. Dak Prescott
+7. #DALvsSEA
+8. Schotty
+9. CeeDee
+10. Grubb
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

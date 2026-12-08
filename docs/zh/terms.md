@@ -19,7 +19,7 @@ canonical: "https://feedmcp.com/zh/terms/"
 
 ## 3. 计费
 
-按[定价页](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)写明的价格和规则按次计费。余额不过期。充值后不予退款，但因我们的原因导致的错误扣费会退回余额。价格上调至少提前 7 天公告。
+按[定价页](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)写明的价格和规则按次计费。余额不过期。充值后不予退款，但因我们的原因导致的错误扣费会退回余额。
 
 充值赠送和首充奖励按[定价页](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)的规则发放，只能用于调用接口，不能提现或转让。一笔充值被退款或拒付时，这笔充值送出的额度一并扣回，余额可能因此变成负数。赠送规则调整时，已经到账的额度不受影响。
 

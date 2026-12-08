@@ -1,6 +1,6 @@
 ---
 title: "X（Twitter）官方 API 收费标准（2026）：按量单价 $0.005/条与旧套餐变动全解析 | FeedMCP"
-description: "2026 年 X（Twitter）官方 API 最新收费：旧 Free、Basic（$200/月）与 Pro（$5,000/月）已下线，全面转为预购点数按条收费（读推文 $0.005/条=$5/千条、读用户 $0.01/条=$10/千条），对比 FeedMCP $0.002/页（约 $0.10/千条）与 $0.0003/条方案。"
+description: "2026 年 X（Twitter）官方 API 最新收费：旧 Free、Basic（$200/月）与 Pro（$5,000/月）已下线，全面转为预购点数按条收费（读推文 $0.005/条=$5/千条、读用户 $0.01/条=$10/千条），对比 FeedMCP 搜索 $0.03/页（约 $1.50/千条）与 $0.0003/条方案。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/x/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / X（Twitter）
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/x/"
 
 # X（Twitter）官方 API 收费标准（2026）：按量单价 $0.005/条与旧套餐变动全解析
 
-**2026 年 X（Twitter）官方 API 没有常驻免费读数据档位**：X 已逐步下线旧版 Free、Basic（$200/月）和 Pro（$5,000/月）固定套餐，全面转向开发者控制台预购点数的按量计费——**每读取 1 条推文收 $0.005（每千条 $5.00），每读取 1 个用户资料/关注列表成员收 $0.010（每千人 $10.00），普通发帖 $0.015/次（带链接发帖 $0.20/次）**，且月读超过 300 万条仍需签企业合同。对于只读公开数据的脚本和 AI Agent，**FeedMCP** 的 X 搜索、帖子、回复与 X 长文均仅 **$0.002/页**（约 **$0.10/千条搜索推文**，比官方低约 98%），引用、提及与完整对话串按条仅 **$0.0003/条**（**$0.30/千条**，比官方低 94%）；注册送 $0.10 试用额度，失败不收费。
+**2026 年 X（Twitter）官方 API 没有常驻免费读数据档位**：X 已逐步下线旧版 Free、Basic（$200/月）和 Pro（$5,000/月）固定套餐，全面转向开发者控制台预购点数的按量计费——**每读取 1 条推文收 $0.005（每千条 $5.00），每读取 1 个用户资料/关注列表成员收 $0.010（每千人 $10.00），普通发帖 $0.015/次（带链接发帖 $0.20/次）**，且月读超过 300 万条仍需签企业合同。对于只读公开数据的脚本和 AI Agent，**FeedMCP** 的 X 关键词搜索为 **$0.03/页**（按约 20 条/页估算，约 **$1.50/千条搜索推文**），帖子详情、回复和 X 长文为 **$0.002/次**，引用、提及与完整对话串按条仅 **$0.0003/条**（**$0.30/千条**，比官方低 94%）；注册送 $0.10 试用额度，失败不收费。
 
-核对日期：2026-12-07 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-08 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## X（Twitter）官方 API 怎么收费？配额与门槛一览
 
@@ -31,7 +31,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/x/"
 
 ## 官方 API 在哪里会卡住或够不着
 
-- **读 1,000 条推文就要 $5、读 1,000 个粉丝要 $10**：给 AI Agent 跑一次竞品监测或舆情检索，拉 20 页搜索（约 400 条推文）在 X 官方要 $2.00，在 FeedMCP 只要 $0.04。
+- **读 1,000 条推文就要 $5、读 1,000 个粉丝要 $10**：给 AI Agent 跑一次竞品监测或舆情检索，拉 20 页搜索（约 400 条推文）在 X 官方要 $2.00，在 FeedMCP 约 $0.60。
 - **没有 X 长文完整提取与视频逐字稿**：除了纯推文，AI 常用的 X Articles 长文全文和 X 视频字幕逐字稿都需要额外拼装或自行转写。
 - **企业门槛高、缺少跨平台统一 Schema**：如果你同时还要查 Reddit、YouTube、TikTok 或小红书，X 官方只能单独维护一套认证和数据结构。
 
@@ -41,7 +41,7 @@ FeedMCP 提供 21 个只读 X（Twitter）公开数据接口，按页或按极�
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 按关键词搜索推文（每页约 20 条） | [`x.posts.search`](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ **$0.10**（官方 $5.00） | 失败/超时免费；空搜索计 1 次 |
+| 按关键词搜索推文（每页约 20 条） | [`x.posts.search`](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03** | 约 50 页 ≈ **$1.50**（官方 $5.00） | 失败/超时免费；空搜索计 1 次 |
 | 拉取公开账号推文时间线（每页约 20 条） | [`x.users.posts.list`](https://feedmcp.com/zh/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ **$0.10**（官方 $5.00） | 失败/超时/404 全部免费 |
 | 分页获取账号粉丝列表 | [`x.users.followers.list`](https://feedmcp.com/zh/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ **$0.10**（官方 $10.00） | 失败/超时/404 全部免费 |
 | 读取完整对话串（按实际返回条数计费） | [`x.posts.thread.list`](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.0003/条（每次 $0.0003–0.015）** | 1,000 条 = **$0.30**（官方 $5.00） | 失败/超时/404 全部免费 |
@@ -58,7 +58,7 @@ FeedMCP 提供 21 个只读 X（Twitter）公开数据接口，按页或按极�
 ```bash
 curl "https://api.feedmcp.com/v1/x/posts/search?keyword=camping" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.03"
 ```
 
 ### 在 AI（MCP）里直接问
@@ -80,7 +80,7 @@ curl "https://api.feedmcp.com/v1/x/posts/search?keyword=camping" \
 
 ### 读 1,000 条 X 推文，官方 API 和 FeedMCP 分别花多少钱？
 
-X 官方按 $0.005/条收 **$5.00**；FeedMCP 按页调用 `x.posts.search`（$0.002/页，每页约 20 条）拉 1,000 条约 **$0.10**，按条接口（引用/提及/对话串）为 $0.0003/条，1,000 条明确为 **$0.30**。
+X 官方按 $0.005/条收 **$5.00**；FeedMCP 按页调用 `x.posts.search`（$0.03/页，每页约 20 条）拉 1,000 条约 **$1.50**，按条接口（引用/提及/对话串）为 $0.0003/条，1,000 条明确为 **$0.30**。
 
 ### FeedMCP 的 X 接口支持按条计费是什么意思？
 
@@ -92,7 +92,7 @@ X 官方按 $0.005/条收 **$5.00**；FeedMCP 按页调用 `x.posts.search`（$0
 
 ## 官方参考来源
 
-本页关于X（Twitter）官方规则的说明核对于 2026-12-07，原始文档见：
+本页关于X（Twitter）官方规则的说明核对于 2026-12-08，原始文档见：
 
 - [X 官方 API 定价文档](https://docs.x.com/x-api/getting-started/pricing)
 - [X 官方 API 速率限制说明](https://docs.x.com/x-api/fundamentals/rate-limits)

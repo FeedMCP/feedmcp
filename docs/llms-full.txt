@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision a0afc70419fa17b4, price book 5. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 3ead3b299b6e8fb7, price book 7. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -83,7 +83,7 @@ Catalog revision a0afc70419fa17b4, price book 5. 中文：https://feedmcp.com/zh
 
 ### X (Twitter)
 
-- [X post search](https://feedmcp.com/apis/x/posts/search/): `x.posts.search`, $0.002. Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks
+- [X post search](https://feedmcp.com/apis/x/posts/search/): `x.posts.search`, $0.03. Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks
 - [X post](https://feedmcp.com/apis/x/posts/get/): `x.posts.get`, $0.002. One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks
 - [X post replies](https://feedmcp.com/apis/x/posts/replies/list/): `x.posts.replies.list`, $0.002. Replies under a post: text, time, author, likes and reply count
 - [X profile](https://feedmcp.com/apis/x/users/get/): `x.users.get`, $0.002. An account: name, username, bio, avatar, website, verification, followers, following and post count
@@ -302,6 +302,7 @@ Catalog revision a0afc70419fa17b4, price book 5. 中文：https://feedmcp.com/zh
 - [AI client integrations (Claude, Cursor, Codex, ChatGPT, DeepSeek, WorkBuddy, Dify, n8n)](https://feedmcp.com/integrations/)
 - [Answers (56 Q&As)](https://feedmcp.com/answers/)
 - [Guides & Tutorials](https://feedmcp.com/guides/)
+- [Social Listening API: search, comments and replies by platform](https://feedmcp.com/social-listening-api/)
 - [Comparisons & Alternatives](https://feedmcp.com/compare/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
 - [Billing](https://feedmcp.com/docs/billing/)
@@ -512,7 +513,7 @@ Weibo post (单条微博). One Weibo post: full text, time, author, reposts, com
 Weibo post comments (微博评论). Comments under a Weibo post: text, time, commenter and likes, page by page
 
 - `GET https://api.feedmcp.com/v1/weibo/posts/comments/list`
-- Price: $0.002 per call; nothing when nothing is found
+- Price: $0.002 per call, also when empty
 - Returns: a page of comment objects
 - Parameters: `id` (required): Post ID; `limit`: Items per page, default 20, at most 50; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/weibo/posts/comments/list/
@@ -842,7 +843,7 @@ Instagram reels search (Instagram Reels 搜索). Search reels by keyword, with p
 X post search (X 帖子搜索). Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks
 
 - `GET https://api.feedmcp.com/v1/x/posts/search`
-- Price: $0.002 per call, also when empty
+- Price: $0.03 per call, also when empty
 - Returns: a page of post objects
 - Parameters: `keyword` (required): Search query; X advanced search works, such as from:NASA or "exact phrase"; `sort` [top|latest]: Order: top or latest; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/x/posts/search/
@@ -2463,7 +2464,7 @@ Meta ad transcript (Meta 广告视频字幕). What is said in a Meta Ad Library 
 - `price_above_max` (HTTP 400, retry after_fix): The price of this call is above your X-Max-Price. Never charged.
 - `unauthorized` (HTTP 401, retry after_fix): Missing or invalid API key or access token. Never charged.
 - `insufficient_balance` (HTTP 402, retry no): Insufficient balance. Never charged.
-- `key_spend_cap_reached` (HTTP 402, retry no): This key has reached its spend cap. Never charged.
+- `key_spend_cap_reached` (HTTP 402, retry no): This key has reached the spend cap you set on it. The cap belongs to this key, not to your account balance, and topping up does not raise it: raise or remove the key's cap in the console. Never charged.
 - `forbidden` (HTTP 403, retry no): Not allowed. Never charged.
 - `not_found` (HTTP 404, retry no): The object does not exist, was deleted or is not visible. Never charged.
 - `video_too_long` (HTTP 422, retry no): The video is longer than two minutes; on this platform only videos up to two minutes can be transcribed. Never charged.

@@ -1,6 +1,6 @@
 ---
 title: "微博评论 API：每次 $0.002 | FeedMCP"
-description: "一条微博下的评论：内容、时间、评论者、点赞数，可翻页。 成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+description: "一条微博下的评论：内容、时间、评论者、点赞数，可翻页。 成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/weibo/posts/comments/list/"
 ---
 [数据接口](../../../../apis.md) / [微博](../../../weibo.md)
@@ -48,7 +48,7 @@ canonical: "https://feedmcp.com/zh/apis/weibo/posts/comments/list/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -146,7 +146,7 @@ console.log(await res.json());
     "platform": "weibo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "a0afc70419fa17b4",
+    "catalog_revision": "3ead3b299b6e8fb7",
     "billing": {
       "charged": true,
       "amount": "0.002",
@@ -173,7 +173,7 @@ console.log(await res.json());
 
 ### 微博评论接口多少钱？
 
-成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

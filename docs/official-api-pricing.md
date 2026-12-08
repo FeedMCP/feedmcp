@@ -7,7 +7,7 @@ canonical: "https://feedmcp.com/official-api-pricing/"
 
 Most social platforms advertise "free" official APIs that still block public research behind daily search caps, academic-only rules, App Reviews or own-account-only walls—while X and Reddit require steep per-resource credits or custom commercial contracts. This hub breaks down **2026 official API pricing, free quotas and hard limits across 8 major platforms** alongside live FeedMCP pay-per-call rates.
 
-Verified 2026-12-07 · All FeedMCP rates are synced live with [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-08 · All FeedMCP rates are synced live with [prices.json](https://feedmcp.com/prices.json)
 
 ## 2026 Official API pricing & limits at a glance (8 platforms)
 

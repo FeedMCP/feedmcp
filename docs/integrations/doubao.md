@@ -1,63 +1,56 @@
 ---
-title: "Connect FeedMCP to Doubao & Coze (Social Media Data MCP & API) | FeedMCP"
-description: "Import FeedMCP's `/openapi.json` or HTTP endpoints as a custom plugin in Coze so Doubao bots and workflows can query live data from all 21 platforms."
+title: "Connect FeedMCP to Doubao Work (Social Media Data MCP & API) | FeedMCP"
+description: "Add FeedMCP as a custom connector in the Doubao Work desktop app, then sign in through your browser to query public social media data in a work task."
 canonical: "https://feedmcp.com/integrations/doubao/"
 ---
-[Integrations](../integrations.md) / Doubao & Coze
+[Integrations](../integrations.md) / Doubao Work
 
 
-# Connect FeedMCP to Doubao & Coze (Social Media Data MCP & API)
+# Connect FeedMCP to Doubao Work (Social Media Data MCP & API)
 
-Import FeedMCP's `/openapi.json` or HTTP endpoints as a custom plugin in Coze so Doubao bots and workflows can query live data from all 21 platforms.
+Add FeedMCP as a custom connector in the Doubao Work desktop app, then sign in through your browser to query public social media data in a work task.
 
 | Item | Value |
 | --- | --- |
-| Method | Coze plugin / OpenAPI import + MCP |
+| Method | Desktop custom connector (HTTP / OAuth) |
 | MCP URL | `https://api.feedmcp.com/mcp` |
-| OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
 | Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit |
 
 ## Setup steps
 
-### 1. Create a spend-capped API key
+### 1. Configure FeedMCP in Doubao Work
 
-Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations) ($0.10 free trial credit, no card) and create a dedicated API key (`fmk_live_…`) for Doubao & Coze with a spend cap.
+1. Open Doubao Work on desktop. In Plugins or Connectors, choose **Add → New custom connector**.
+2. Name it `FeedMCP`, choose `HTTP`, and enter `https://api.feedmcp.com/mcp` as the server URL. Leave custom headers blank and save.
+3. Choose **Authorize**, sign in to FeedMCP and approve access in your browser, then enable the connector in Doubao Work.
 
-### 2. Configure FeedMCP in Doubao & Coze
+### 2. Verify the connection
 
-1. In Coze, go to **Library → Plugins → Create Plugin (from OpenAPI / existing service)**.
-2. Set Base URL to `https://api.feedmcp.com`, Auth to **Header**, key `Authorization`, value `Bearer fmk_live_YOUR_KEY`.
-3. Import `https://feedmcp.com/openapi.json` (or select only the specific endpoints your bot needs).
-4. Test, publish and attach the plugin to your bot or workflow.
-
-### 3. Verify the connection
-
-Run `GET /v1/douyin/trends/list` ($0.002) in Coze's plugin tester and confirm `code: "ok"`.
+Start a work task in Local Computer mode, enable FeedMCP and use free tool discovery to look up Douyin trends. Check that it returns the endpoint and price.
 
 ## First prompts to try
 
 | Prompt | Estimated cost |
 | --- | --- |
-| Run a daily workflow that pulls Douyin, Weibo and TikTok trends into a team digest | Automated workflow |
-| Take any WeChat article URL and generate a summary card with read/like stats | 2 calls, $0.04 |
-| Take any Douyin video URL and cluster the top 3 pages of comments | 3 calls, $0.006 |
+| Use FeedMCP to get today’s Douyin trends and suggest three content topics | 1 call, $0.002 |
+| Use FeedMCP to read this WeChat article and summarize the main points (paste its URL) | 1 call, $0.02 |
 
 ## Tips & guardrails
 
-Pass `X-Max-Price` in Coze workflow nodes to guard loops against unexpected spend.
+Use the custom connector in Local Computer mode in the desktop app. See the [Doubao Work help center](https://www.doubao.com/work/docs/zh-cn/articles/705018132598-plugins) for connector management.
 
 ## Questions
 
-### How much does FeedMCP cost in Doubao & Coze?
+### How much does FeedMCP cost in Doubao Work?
 
 Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
-### How do I prevent Doubao & Coze from overspending?
+### How do I prevent Doubao Work from overspending?
 
-Set a total spend cap on the API key in the console, and use `X-Max-Price` / `max_price` to cap individual calls.
+Ask the assistant to check the price with free tool discovery before approving a paid call. Use `max_price` to set a per-call limit.
 
-### Which platforms can Doubao & Coze read through FeedMCP?
+### Which platforms can Doubao Work read through FeedMCP?
 
 All 21 platforms and 193 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
 
@@ -78,3 +71,7 @@ All 21 platforms and 193 endpoints: TikTok, YouTube, Instagram, X, Threads, Tele
 ---
 
 HTML version: https://feedmcp.com/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations
+
+---
+
+> Live page: [https://feedmcp.com/integrations/doubao/](https://feedmcp.com/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)

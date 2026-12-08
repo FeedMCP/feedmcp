@@ -1,6 +1,6 @@
 ---
 title: "Weibo post comments API: $0.002 a call | FeedMCP"
-description: "Comments under a Weibo post: text, time, commenter and likes, page by page. $0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+description: "Comments under a Weibo post: text, time, commenter and likes, page by page. $0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/weibo/posts/comments/list/"
 ---
 [Data APIs](../../../../apis.md) / [Weibo](../../../weibo.md)
@@ -48,7 +48,7 @@ Comments under a Weibo post: text, time, commenter and likes, page by page.
 
 ## When you are charged
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -146,7 +146,7 @@ The data below is made up; the shape is the real one.
     "platform": "weibo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "a0afc70419fa17b4",
+    "catalog_revision": "3ead3b299b6e8fb7",
     "billing": {
       "charged": true,
       "amount": "0.002",
@@ -173,7 +173,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the Weibo post comments endpoint cost?
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

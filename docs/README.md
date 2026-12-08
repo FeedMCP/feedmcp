@@ -47,7 +47,7 @@
 - [Connect FeedMCP to Cursor (Social Media Data MCP & API)](./integrations/cursor.md)
 - [Connect FeedMCP to DeepSeek (Social Media Data MCP & API)](./integrations/deepseek.md)
 - [Connect FeedMCP to Dify & n8n Workflows (Social Media Data MCP & API)](./integrations/dify-n8n.md)
-- [Connect FeedMCP to Doubao & Coze (Social Media Data MCP & API)](./integrations/doubao.md)
+- [Connect FeedMCP to Doubao Work (Social Media Data MCP & API)](./integrations/doubao.md)
 - [Connect FeedMCP to Qwen (Tongyi / Model Studio) (Social Media Data MCP & API)](./integrations/qwen.md)
 - [Connect FeedMCP to Windsurf (Social Media Data MCP & API)](./integrations/windsurf.md)
 - [Connect FeedMCP to WorkBuddy (Social Media Data MCP & API)](./integrations/workbuddy.md)
@@ -87,6 +87,8 @@
 ### Comparisons
 - [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators](./compare/best-social-media-data-apis.md)
 - [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](./compare/douyin-and-tiktok-data-api.md)
+- [FeedMCP vs JustOneAPI: social media and e-commerce data APIs compared on platforms, pricing and cross-platform search](./compare/feedmcp-vs-justoneapi.md)
+- [FeedMCP vs TikHub: multi-platform social media data API compared on price, platforms, MCP and cross-platform search](./compare/feedmcp-vs-tikhub.md)
 - [MCP vs REST API for social media data: which one should you use?](./compare/mcp-vs-rest-api-for-social-data.md)
 - [Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls](./compare/raw-social-apis-vs-feedmcp.md)
 - [Social media MCP servers compared: FeedMCP vs browser MCP vs local scraper MCP](./compare/social-media-mcp-servers.md)
@@ -97,12 +99,12 @@
 ## 6. Free Hot Search Tools
 
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-07 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-07 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-07 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-07 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-07 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-07 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-08 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-08 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-08 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-08 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-08 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-08 Zhihu Hot List](./tools/hot-search/zhihu.md)
 
 ## 7. Answers & Troubleshooting
 
@@ -402,7 +404,7 @@
 - [X post quotes API: $0.0003 per item](./apis/x/posts/quotes/list.md)
 - [X post replies API: $0.002 a call](./apis/x/posts/replies/list.md)
 - [X post retweeters API: $0.002 a call](./apis/x/posts/retweeters/list.md)
-- [X post search API: $0.002 a call](./apis/x/posts/search.md)
+- [X post search API: $0.03 a call](./apis/x/posts/search.md)
 - [X thread API: $0.0003 per item](./apis/x/posts/thread/list.md)
 - [X video transcript API: $0.006 a call](./apis/x/posts/transcript/get.md)
 - [X trends API: $0.009 a call](./apis/x/trends/list.md)

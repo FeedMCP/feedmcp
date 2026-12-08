@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/instagram/"
 
 **Instagram Graph API 本身免费（$0），Meta 不按次收钱，但访问门槛和限流非常严**：只面向 Instagram 专业号（Business / Creator），对外服务需通过 Meta App Review 与企业验证；Hashtag Search 和 Business Discovery 受平台级限流（按应用合计，额度随活跃用户数变化），**7 天滚动窗口内最多查询 30 个独立话题标签**，且无法读取非专业号的公开主页或外部帖子的完整评论。使用 **FeedMCP** 无需 Meta 开发者应用、Facebook Page 绑定或审核：Instagram 账号资料 **$0.002/次**，帖子、评论、Reels 搜索与话题标签帖子均为 **$0.003/次**，视频逐字稿 **$0.006/次**；注册送 $0.10 试用额度，失败不收费。
 
-核对日期：2026-12-07 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-08 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## Instagram官方 API 怎么收费？配额与门槛一览
 
@@ -90,7 +90,7 @@ FeedMCP 的 `instagram.hashtags.posts.list`（$0.003/页）和 `instagram.reels.
 
 ## 官方参考来源
 
-本页关于Instagram官方规则的说明核对于 2026-12-07，原始文档见：
+本页关于Instagram官方规则的说明核对于 2026-12-08，原始文档见：
 
 - [Meta：Instagram Platform 官方文档](https://developers.facebook.com/docs/instagram-platform/)
 - [Meta：Business Discovery 接口文档](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/business_discovery)

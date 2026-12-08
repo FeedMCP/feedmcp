@@ -25,7 +25,7 @@ FeedMCP 通过一个 MCP 服务统一接入 21 个平台。失败不收费，新
 
 ## 第二步：装进你的 AI
 
-以下是常用客户端的极简配置；如果你在用 **ChatGPT、DeepSeek、WorkBuddy、豆包/扣子、通义千问、Windsurf、Dify 或 n8n**，请直接看 [12 个客户端详细接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
+以下是常用客户端的极简配置；如果你在用 **ChatGPT、DeepSeek、WorkBuddy、豆包工作、通义千问、Windsurf、Dify 或 n8n**，请直接看 [12 个客户端详细接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
 ### ChatGPT、Claude（网页版 / 桌面版）连接器
 

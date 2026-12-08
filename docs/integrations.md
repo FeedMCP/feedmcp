@@ -18,7 +18,7 @@ Connect FeedMCP's remote MCP server (`https://api.feedmcp.com/mcp`) or OpenAPI s
 | ChatGPT (connectors / Custom GPT Actions) | Remote MCP connector (OAuth sign-in), or Custom GPT Actions (`/openapi.json`) | [Read guide →](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | DeepSeek | MCP client (Cherry Studio / Cline) or Function Calling | [Read guide →](https://feedmcp.com/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | WorkBuddy | Remote MCP (Streamable HTTP) or `agents.md` setup | [Read guide →](https://feedmcp.com/integrations/workbuddy/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| Doubao & Coze | Coze plugin / OpenAPI import + MCP | [Read guide →](https://feedmcp.com/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| Doubao Work | Desktop custom connector (HTTP / OAuth) | [Read guide →](https://feedmcp.com/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | Qwen (Tongyi / Model Studio) | Remote MCP (Streamable HTTP) or HTTP tool calling | [Read guide →](https://feedmcp.com/integrations/qwen/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | Dify & n8n Workflows | OpenAPI import / HTTP Request node / MCP node | [Read guide →](https://feedmcp.com/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 

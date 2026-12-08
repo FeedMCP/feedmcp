@@ -1,6 +1,6 @@
 ---
 title: "怎么让 AI 读取 X（Twitter）推文、完整对话串、X 长文和趋势热搜？ | FeedMCP"
-description: "FeedMCP 提供 21 个 X（Twitter）接口。推文搜索、单条推文、回复、粉丝/关注、社区、列表和 X 长文全文每次 $0.002，趋势热搜每次 $0.009。引用、提及、完整对话串和账号搜索按返回条数计费，每条 $0.0003–$0.0004。"
+description: "FeedMCP 提供 21 个 X（Twitter）接口。关键词搜索每页 $0.03。单条推文、回复、粉丝/关注、社区、列表和 X 长文全文每次 $0.002，趋势热搜每次 $0.009。引用、提及、完整对话串和账号搜索按返回条数计费，每条 $0.0003–$0.0004。"
 canonical: "https://feedmcp.com/zh/answers/can-ai-read-x-twitter/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-x-twitter/"
 
 # 怎么让 AI 读取 X（Twitter）推文、完整对话串、X 长文和趋势热搜？
 
-FeedMCP 提供 **21 个 X（Twitter）接口**。推文搜索、单条推文、回复、粉丝/关注、社区、列表和 **X 长文全文**每次 **$0.002**，趋势热搜每次 **$0.009**。引用、提及、完整对话串和账号搜索按返回条数计费，每条 **$0.0003–$0.0004**。
+FeedMCP 提供 **21 个 X（Twitter）接口**。关键词搜索每页 **$0.03**。单条推文、回复、粉丝/关注、社区、列表和 **X 长文全文**每次 **$0.002**，趋势热搜每次 **$0.009**。引用、提及、完整对话串和账号搜索按返回条数计费，每条 **$0.0003–$0.0004**。
 
 按条计费接口只按实际返回条数结算（带单次下限和上限），结果少时极省钱。配合 MCP 装入 Claude 或 Cursor，直接把推文链接丢给 AI 即可拉取整条 Thread 和长文做研究。详见 [X API 页面](https://feedmcp.com/zh/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,7 +16,7 @@ FeedMCP 提供 **21 个 X（Twitter）接口**。推文搜索、单条推文、�
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.search` | $0.002 | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.search` | $0.03 | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 |
 | [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.thread.list` | $0.0003/条（每次 $0.0003–0.015） | 一条帖子所在的整个对话：它回复的上文和下面的回复，每页条数由 X 决定（常见 20–40 条，最多 50 条） |
 | [X 长文](https://feedmcp.com/zh/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.article.get` | $0.002 | 一条帖子附带的 X 长文（Article）：标题、全文、封面、作者，以及浏览、点赞、回复和引用数 |
 | [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.trends.list` | $0.009 | 一个国家（或全球）此刻的 X 热门趋势，按排名返回最多 10 条 |
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/x/trends/list" \
 
 ### 怎么让 AI 读取 X（Twitter）推文、完整对话串、X 长文和趋势热搜？
 
-FeedMCP 提供 **21 个 X（Twitter）接口**。推文搜索、单条推文、回复、粉丝/关注、社区、列表和 **X 长文全文**每次 **$0.002**，趋势热搜每次 **$0.009**。引用、提及、完整对话串和账号搜索按返回条数计费，每条 **$0.0003–$0.0004**。
+FeedMCP 提供 **21 个 X（Twitter）接口**。关键词搜索每页 **$0.03**。单条推文、回复、粉丝/关注、社区、列表和 **X 长文全文**每次 **$0.002**，趋势热搜每次 **$0.009**。引用、提及、完整对话串和账号搜索按返回条数计费，每条 **$0.0003–$0.0004**。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

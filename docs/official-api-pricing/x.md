@@ -1,6 +1,6 @@
 ---
 title: "X (Twitter) Official API Pricing (2026): Pay-Per-Use Rates ($0.005/Post) vs FeedMCP | FeedMCP"
-description: "In 2026, X replaced legacy Free/Basic ($200/mo)/Pro ($5,000/mo) plans with pay-per-use credits: $0.005 per post read ($5/1k) and $0.010 per user read ($10/1k). Compare with FeedMCP ($0.002/page ≈ $0.10/1k, $0.0003/item)."
+description: "In 2026, X replaced legacy Free/Basic ($200/mo)/Pro ($5,000/mo) plans with pay-per-use credits: $0.005 per post read ($5/1k) and $0.010 per user read ($10/1k). Compare with FeedMCP search ($0.03/page ≈ $1.50/1k) and $0.0003/item routes."
 canonical: "https://feedmcp.com/official-api-pricing/x/"
 ---
 [Official API Pricing](../official-api-pricing.md) / X (Twitter)
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/official-api-pricing/x/"
 
 # X (Twitter) Official API Pricing (2026): Pay-Per-Use Rates ($0.005/Post) vs FeedMCP
 
-**In 2026, the official X (Twitter) API has no permanent free tier for reading public data**: X phased out its legacy Free, Basic ($200/mo) and Pro ($5,000/mo) subscriptions in favor of prepaid pay-per-use credits—charging **$0.005 per post read ($5.00 per 1,000 posts)**, **$0.010 per user/follower read ($10.00 per 1,000 users)**, and **$0.015 to create a post ($0.20 with a URL)**, with Enterprise contracts required above 3M reads/month. For read-only workloads and AI agents, **FeedMCP** charges **$0.002/call** for search, posts, replies and X Articles (~**$0.10 per 1,000 search posts**, ~98% less than X official) and **$0.0003/item** (**$0.30 per 1,000**) for quotes, mentions and full threads—with $0.10 free trial credit and failed calls free.
+**In 2026, the official X (Twitter) API has no permanent free tier for reading public data**: X phased out its legacy Free, Basic ($200/mo) and Pro ($5,000/mo) subscriptions in favor of prepaid pay-per-use credits—charging **$0.005 per post read ($5.00 per 1,000 posts)**, **$0.010 per user/follower read ($10.00 per 1,000 users)**, and **$0.015 to create a post ($0.20 with a URL)**, with Enterprise contracts required above 3M reads/month. For read-only workloads and AI agents, **FeedMCP** charges **$0.03/page** for keyword search (~**$1.50 per 1,000 search posts** at 20 per page), **$0.002/call** for post details, replies and X Articles, and **$0.0003/item** (**$0.30 per 1,000**) for quotes, mentions and full threads—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-07 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-08 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official X (Twitter) API cost? Quotas & access rules
 
@@ -31,7 +31,7 @@ Under X's pay-per-use credit rate card in the X Developer Console, removing the 
 
 ## Where the official API runs out or blocks you
 
-- **$5 per 1,000 posts and $10 per 1,000 users adds up fast:** Pulling 20 pages of search (~400 tweets) for an AI research run costs ~$2.00 on X official vs $0.04 on FeedMCP.
+- **$5 per 1,000 posts and $10 per 1,000 users adds up fast:** Pulling 20 pages of search (~400 tweets) for an AI research run costs ~$2.00 on X official vs $0.60 on FeedMCP.
 - **No built-in video transcripts or cross-platform schema:** Summarizing X video posts requires your own download + transcription pipeline, and every other platform requires a separate parser.
 - **Hard 3M cap before Enterprise:** High-volume public monitoring hits the 3M monthly read cap and forces custom Enterprise contracts.
 
@@ -41,7 +41,7 @@ FeedMCP offers 21 read-only X (Twitter) public endpoints billed per page or per 
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
-| Search posts by keyword (~20 per page) | [`x.posts.search`](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ **$0.10** (vs $5.00 official) | Failures free; empty search billed |
+| Search posts by keyword (~20 per page) | [`x.posts.search`](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03** | ~50 pages ≈ **$1.50** (vs $5.00 official) | Failures free; empty search billed |
 | List a user's public posts (~20/page) | [`x.users.posts.list`](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ **$0.10** (vs $5.00 official) | Failures, timeouts & 404 free |
 | List a user's followers (paginated) | [`x.users.followers.list`](https://feedmcp.com/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ **$0.10** (vs $10.00 official) | Failures, timeouts & 404 free |
 | Read a full thread (billed per item) | [`x.posts.thread.list`](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.0003 per item ($0.0003–0.015 a call)** | 1,000 items = **$0.30** (vs $5.00 official) | Failures, timeouts & 404 free |
@@ -58,7 +58,7 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 ```bash
 curl "https://api.feedmcp.com/v1/x/posts/search?keyword=camping" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.03"
 ```
 
 ### Ask your AI over MCP
@@ -80,7 +80,7 @@ No. X phased out legacy Free, Basic ($200/mo) and Pro ($5,000/mo) subscriptions 
 
 ### How much do 1,000 X posts cost on the official API vs FeedMCP?
 
-Official X API credits charge **$5.00** for 1,000 post reads ($0.005 each). FeedMCP costs **~$0.10** for 1,000 posts via `x.posts.search` ($0.002/page of ~20 posts), or **$0.30** for 1,000 quotes, mentions or thread items ($0.0003/item).
+Official X API credits charge **$5.00** for 1,000 post reads ($0.005 each). FeedMCP costs **~$1.50** for 1,000 posts via `x.posts.search` ($0.03/page of ~20 posts), or **$0.30** for 1,000 quotes, mentions or thread items ($0.0003/item).
 
 ### How does FeedMCP per-item pricing work on X endpoints?
 
@@ -92,7 +92,7 @@ No. FeedMCP is read-only for public data. Use the official X API whenever your a
 
 ## Official sources
 
-Official X (Twitter) pricing and quota details verified on 2026-12-07 from:
+Official X (Twitter) pricing and quota details verified on 2026-12-08 from:
 
 - [X API official pricing documentation](https://docs.x.com/x-api/getting-started/pricing)
 - [X API rate limits reference](https://docs.x.com/x-api/fundamentals/rate-limits)

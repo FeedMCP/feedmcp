@@ -1,6 +1,6 @@
 ---
 title: "X（Twitter）API 接口（2026）：21 个接口，$0.0003/条起 | FeedMCP"
-description: "按需付费的 X（Twitter）公开数据接口：21 个端点覆盖推文搜索、对话串、长文、视频字幕、引用提及与趋势，$0.002/次（按条 $0.0003），失败不收费，送 $0.10。"
+description: "按需付费的 X（Twitter）公开数据接口：21 个端点覆盖推文搜索（$0.03/页）、对话串、长文、视频字幕、引用提及与趋势，按条 $0.0003 起，失败不收费，送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/x/"
 ---
 [数据接口](../apis.md) / X（Twitter）
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/apis/x/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.002 |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.03 |
 | [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条帖子的正文、图片、作者，以及浏览、点赞、转发、引用、回复和收藏数 | $0.002 |
 | [X 账号的帖子](https://feedmcp.com/zh/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个账号发过的帖子，从新到旧，带互动数，可翻页 | $0.002 |
 | [X 社区的帖子](https://feedmcp.com/zh/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个社区里的帖子，按热门或最新，带浏览、点赞、回复、转发和引用数，可往后翻页 | $0.002 |

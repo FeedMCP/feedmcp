@@ -134,7 +134,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "a0afc70419fa17b4",
+    "catalog_revision": "3ead3b299b6e8fb7",
     "billing": {
       "charged": true,
       "amount": "0.04",

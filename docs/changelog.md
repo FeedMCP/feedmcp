@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/changelog/"
 ---
 # Changelog
 
-Every new endpoint, price change and rule change is listed here. Price increases are announced at least 7 days ahead.
+See recent changes to endpoints, pricing and usage rules.
 
 ## 2026-12-05 · Pricing update for transcripts, ad libraries, global endpoints and Xiaohongshu search
 

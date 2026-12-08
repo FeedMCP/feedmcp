@@ -1,6 +1,6 @@
 {
-  "revision": "a0afc70419fa17b4",
-  "price_book": 5,
+  "revision": "3ead3b299b6e8fb7",
+  "price_book": 7,
   "currency": "USD",
   "base_url": "https://api.feedmcp.com",
   "rules": {
@@ -159,7 +159,7 @@
       "path": "/v1/weibo/posts/comments/list",
       "unit": "call",
       "price": "0.002",
-      "charge_when_empty": "0.00",
+      "charge_when_empty": "0.002",
       "docs": "https://feedmcp.com/apis/weibo/posts/comments/list/"
     },
     {
@@ -422,8 +422,8 @@
       "id": "x.posts.search",
       "path": "/v1/x/posts/search",
       "unit": "call",
-      "price": "0.002",
-      "charge_when_empty": "0.002",
+      "price": "0.03",
+      "charge_when_empty": "0.03",
       "docs": "https://feedmcp.com/apis/x/posts/search/"
     },
     {

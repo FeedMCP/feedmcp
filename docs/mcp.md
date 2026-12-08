@@ -25,7 +25,7 @@ Connect FeedMCP to Claude, Cursor or Codex and ask for the data you need. The AI
 
 ## Step 2: add it to your AI
 
-Quick configs below; for **ChatGPT, DeepSeek, WorkBuddy, Windsurf, Qwen, Dify or n8n**, see all [12 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
+Quick configs below; for **ChatGPT, DeepSeek, WorkBuddy, Doubao Work, Windsurf, Qwen, Dify or n8n**, see all [12 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
 ### ChatGPT and Claude (web / desktop) connectors
 

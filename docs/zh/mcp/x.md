@@ -34,13 +34,13 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 }
 ```
 
-还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包、ChatGPT、Dify、n8n、OpenClaw）见 [12 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
+还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [12 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
 ## 2. 在 AI 里可以覆盖的 21 个 X（Twitter）接口
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.search` | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.002 |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.search` | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.03 |
 | [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.get` | 一条帖子的正文、图片、作者，以及浏览、点赞、转发、引用、回复和收藏数 | $0.002 |
 | [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.replies.list` | 一条帖子下的回复：内容、时间、回复者、点赞数和回复数 | $0.002 |
 | [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.users.get` | 账号的名字、用户名、简介、头像、网站、认证类型，以及粉丝、关注和发帖数 | $0.002 |
@@ -65,7 +65,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 ## 3. 装好后直接对 AI 这样说
 
 - 「用 FeedMCP 的 `find` 免费查一下有哪些 X（Twitter）接口和对应价格」（免费，不扣费）
-- 「调用 `x.posts.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.002」
+- 「调用 `x.posts.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.03」
 - 「查一下我当前的 FeedMCP 余额还剩多少」（调用 `account`，免费）
 
 ## 常见问题
@@ -80,7 +80,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 ### X（Twitter） MCP 支持哪些 AI 客户端？
 
-支持 Claude Code、Claude Desktop、Cursor、Codex、Windsurf、Cherry Studio、WorkBuddy、DeepSeek、豆包/扣子、Dify、n8n、OpenClaw（龙虾）和 Google Antigravity。详见 [AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
+支持 Claude Code、Claude Desktop、Cursor、Codex、Windsurf、Cherry Studio、WorkBuddy、DeepSeek、豆包工作、Dify、n8n、OpenClaw（龙虾）和 Google Antigravity。详见 [AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
 相关页面：[X（Twitter） 完整 HTTP API 文档](https://feedmcp.com/zh/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) · [MCP 服务总览](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) · [全部价格表](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) · [问题解答](https://feedmcp.com/zh/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)
 

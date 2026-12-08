@@ -74,7 +74,7 @@ Pay per call, from $0.0003. No subscription, balance never expires, **failed cal
 
 | Endpoint | ID | Per call |
 | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.search` | $0.002 |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.search` | $0.03 |
 | [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.get` | $0.002 |
 | [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.posts.replies.list` | $0.002 |
 | [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `x.users.get` | $0.002 |
@@ -368,7 +368,7 @@ Each API key can have a spend cap, and `X-Max-Price` refuses any single call tha
 
 ### Will prices change?
 
-Price cuts apply at once; increases are announced in the [changelog](https://feedmcp.com/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) at least 7 days ahead.
+Check the current price on this page or in the API catalog before a call, and set a per-call price limit.
 
 ## Popular cost comparisons
 

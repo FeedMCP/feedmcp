@@ -40,7 +40,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.search` | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.002 |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.search` | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.03 |
 | [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.get` | One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks | $0.002 |
 | [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.replies.list` | Replies under a post: text, time, author, likes and reply count | $0.002 |
 | [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.get` | An account: name, username, bio, avatar, website, verification, followers, following and post count | $0.002 |
@@ -65,7 +65,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 ## 3. Example prompts to try
 
 - "Use FeedMCP `find` to list all X (Twitter) endpoints and their prices" (free)
-- "Call `x.posts.search` and summarize the results in a Markdown table, capping max_price at $0.002"
+- "Call `x.posts.search` and summarize the results in a Markdown table, capping max_price at $0.03"
 - "Check my remaining FeedMCP balance" (calls `account`, free)
 
 ## Questions

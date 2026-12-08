@@ -1,6 +1,6 @@
 ---
 title: "X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP | FeedMCP"
-description: "Compare the current X API credit-based rates with FeedMCP. Official post reads cost $0.005 per resource, while FeedMCP search costs $0.002 per page."
+description: "Compare the current X API credit-based rates with FeedMCP. Official post reads cost $0.005 per resource, while FeedMCP search costs $0.03 per page."
 canonical: "https://feedmcp.com/compare/x-twitter-data-api/"
 ---
 [Comparisons](../compare.md)
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/compare/x-twitter-data-api/"
 
 # X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP
 
-X uses prepaid credits and charges $0.005 per post and $0.010 per user read. FeedMCP focuses on public read workloads, with $0.002 search pages and per-item billing for quotes, mentions and full threads. Effective costs depend on pagination, result counts and deduplicated reads.
+X uses prepaid credits and charges $0.005 per post and $0.010 per user read. FeedMCP focuses on public read workloads, with $0.03 search pages and per-item billing for quotes, mentions and full threads. Effective costs depend on pagination, result counts and deduplicated reads.
 
-## Try pay-per-use X API in 3 lines ($0.002/call)
+## Try pay-per-use X API in 3 lines ($0.03/call)
 
-Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) for **$0.10 free trial credit** (no card—enough for 50 X calls), or connect `https://api.feedmcp.com/mcp` directly to Claude, Cursor, ChatGPT or Codex:
+Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) for **$0.10 free trial credit** (no card—enough for 3 X keyword searches), or connect `https://api.feedmcp.com/mcp` directly to Claude, Cursor, ChatGPT or Codex:
 
 ```bash
-# Search X posts ($0.002/call, failures are free)
-curl "https://api.feedmcp.com/v1/x/posts/search?query=openai+api&limit=20" \
+# Search X posts ($0.03/call, failures are free)
+curl "https://api.feedmcp.com/v1/x/posts/search?keyword=openai+api" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.03"
 
 # Read a full thread ($0.0003/item, capped at $0.015/call)
 curl "https://api.feedmcp.com/v1/x/posts/thread/list?id=1937965171194167625" \
@@ -30,7 +30,7 @@ curl "https://api.feedmcp.com/v1/x/posts/thread/list?id=1937965171194167625" \
 
 | Workload | Official X API | FeedMCP |
 | --- | --- | --- |
-| Search 1,000 different posts | $5.00 ($0.005 per post) | ~$0.10 at 20 results per page across 50 pages |
+| Search 1,000 different posts | $5.00 ($0.005 per post) | ~$1.50 at 20 results per page across 50 pages |
 | Read 1,000 quote or thread items | $5.00 for billable post resources | $0.30 ($0.0003 per item) |
 | Publish a regular post | $0.015 per request | Public reads only |
 
@@ -57,7 +57,7 @@ X uses prepaid credits charged per resource read or write request. Ordinary Post
 
 ### How much does it cost to read 1,000 posts on FeedMCP?
 
-At $0.002 and 20 results per search page, 1,000 posts cost about $0.10. Quotes, mentions and threads cost $0.0003 per item.
+At $0.03 and 20 results per search page, 1,000 posts cost about $1.50. Quotes, mentions and threads cost $0.0003 per item.
 
 ### Can I test FeedMCP data quality before paying?
 
@@ -72,6 +72,8 @@ Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-doc
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](https://feedmcp.com/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [MCP vs REST API for social media data: which one should you use?](https://feedmcp.com/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [FeedMCP vs TikHub: multi-platform social media data API compared on price, platforms, MCP and cross-platform search](https://feedmcp.com/compare/feedmcp-vs-tikhub/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [FeedMCP vs JustOneAPI: social media and e-commerce data APIs compared on platforms, pricing and cross-platform search](https://feedmcp.com/compare/feedmcp-vs-justoneapi/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "X 帖子搜索 API：每次 $0.002 | FeedMCP"
-description: "按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数。 成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
+title: "X 帖子搜索 API：每次 $0.03 | FeedMCP"
+description: "按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数。 成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/x/posts/search/"
 ---
 [数据接口](../../../apis.md) / [X（Twitter）](../../x.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/x/posts/search/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/x/posts/search` |
 | ID | `x.posts.search` |
-| 价格 | **$0.002** / 次 |
+| 价格 | **$0.03** / 次 |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -59,7 +59,7 @@ canonical: "https://feedmcp.com/zh/apis/x/posts/search/"
 
 ## 什么时候扣费
 
-成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -107,7 +107,7 @@ console.log(await res.json());
   "params": {
     "keyword": "camping"
   },
-  "max_price": "0.002"
+  "max_price": "0.03"
 }
 ```
 
@@ -179,10 +179,10 @@ console.log(await res.json());
     "platform": "x",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "a0afc70419fa17b4",
+    "catalog_revision": "3ead3b299b6e8fb7",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.03",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -219,7 +219,7 @@ console.log(await res.json());
 
 ### X 帖子搜索接口多少钱？
 
-成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

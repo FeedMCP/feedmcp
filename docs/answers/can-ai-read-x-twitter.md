@@ -1,6 +1,6 @@
 ---
 title: "How can AI read X (Twitter) posts, full threads, X Articles and trends? | FeedMCP"
-description: "FeedMCP offers 21 X (Twitter) endpoints. Search, posts, replies, followers, communities, lists and full X Articles cost $0.002 per call. Trends cost $0.009"
+description: "FeedMCP offers 21 X (Twitter) endpoints. Keyword search costs $0.03 per page. Posts, replies, followers, communities, lists and full X Articles cost $0.002"
 canonical: "https://feedmcp.com/answers/can-ai-read-x-twitter/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/can-ai-read-x-twitter/"
 
 # How can AI read X (Twitter) posts, full threads, X Articles and trends?
 
-FeedMCP offers **21 X (Twitter) endpoints**. Search, posts, replies, followers, communities, lists and **full X Articles** cost **$0.002 per call**. Trends cost **$0.009 per call**. Quotes, mentions, threads and user search cost **$0.0003–$0.0004 per returned item**.
+FeedMCP offers **21 X (Twitter) endpoints**. Keyword search costs **$0.03 per page**. Posts, replies, followers, communities, lists and **full X Articles** cost **$0.002 per call**. Trends cost **$0.009 per call**. Quotes, mentions, threads and user search cost **$0.0003–$0.0004 per returned item**.
 
 Per-item endpoints bill only for items returned (between a published floor and cap), keeping short threads very cheap. Drop any X URL into Claude or Cursor with FeedMCP MCP to read full threads and X Articles. See [X APIs](https://feedmcp.com/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,7 +16,7 @@ Per-item endpoints bill only for items returned (between a published floor and c
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.search` | $0.002 | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.search` | $0.03 | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks |
 | [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.thread.list` | $0.0003 per item ($0.0003–0.015 a call) | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) |
 | [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.article.get` | $0.002 | The X Article (long-form post) a post shares: title, full text, cover, author, views, likes, replies and quotes |
 | [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.trends.list` | $0.009 | Up to 10 current X trends for a country (or worldwide), ordered by rank |
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/x/trends/list" \
 
 ### How can AI read X (Twitter) posts, full threads, X Articles and trends?
 
-FeedMCP offers **21 X (Twitter) endpoints**. Search, posts, replies, followers, communities, lists and **full X Articles** cost **$0.002 per call**. Trends cost **$0.009 per call**. Quotes, mentions, threads and user search cost **$0.0003–$0.0004 per returned item**.
+FeedMCP offers **21 X (Twitter) endpoints**. Keyword search costs **$0.03 per page**. Posts, replies, followers, communities, lists and **full X Articles** cost **$0.002 per call**. Trends cost **$0.009 per call**. Quotes, mentions, threads and user search cost **$0.0003–$0.0004 per returned item**.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

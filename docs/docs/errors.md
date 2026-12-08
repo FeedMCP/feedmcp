@@ -32,7 +32,7 @@ Errors look like this:
 | <a id="price_above_max"></a>`price_above_max` | 400 | The price of this call is above your X-Max-Price | `after_fix` | No |
 | <a id="unauthorized"></a>`unauthorized` | 401 | Missing or invalid API key or access token | `after_fix` | No |
 | <a id="insufficient_balance"></a>`insufficient_balance` | 402 | Insufficient balance | `no` | No |
-| <a id="key_spend_cap_reached"></a>`key_spend_cap_reached` | 402 | This key has reached its spend cap | `no` | No |
+| <a id="key_spend_cap_reached"></a>`key_spend_cap_reached` | 402 | This key has reached the spend cap you set on it. The cap belongs to this key, not to your account balance, and topping up does not raise it: raise or remove the key's cap in the console | `no` | No |
 | <a id="forbidden"></a>`forbidden` | 403 | Not allowed | `no` | No |
 | <a id="not_found"></a>`not_found` | 404 | The object does not exist, was deleted or is not visible | `no` | No |
 | <a id="video_too_long"></a>`video_too_long` | 422 | The video is longer than two minutes; on this platform only videos up to two minutes can be transcribed | `no` | No |

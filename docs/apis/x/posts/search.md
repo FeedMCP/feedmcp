@@ -1,6 +1,6 @@
 ---
-title: "X post search API: $0.002 a call | FeedMCP"
-description: "Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks. $0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "X post search API: $0.03 a call | FeedMCP"
+description: "Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks. $0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/x/posts/search/"
 ---
 [Data APIs](../../../apis.md) / [X (Twitter)](../../x.md)
@@ -14,7 +14,7 @@ Search posts by keyword, top or latest, with views, likes, reposts, replies and 
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/x/posts/search` |
 | ID | `x.posts.search` |
-| Price | **$0.002** / call |
+| Price | **$0.03** / call |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -59,7 +59,7 @@ Search posts by keyword, top or latest, with views, likes, reposts, replies and 
 
 ## When you are charged
 
-$0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -107,7 +107,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "camping"
   },
-  "max_price": "0.002"
+  "max_price": "0.03"
 }
 ```
 
@@ -179,10 +179,10 @@ The data below is made up; the shape is the real one.
     "platform": "x",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "a0afc70419fa17b4",
+    "catalog_revision": "3ead3b299b6e8fb7",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.03",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -219,7 +219,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the X post search endpoint cost?
 
-$0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

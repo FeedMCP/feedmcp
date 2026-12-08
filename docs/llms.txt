@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision a0afc70419fa17b4, price book 5. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 3ead3b299b6e8fb7, price book 7. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -83,7 +83,7 @@ Catalog revision a0afc70419fa17b4, price book 5. 中文：https://feedmcp.com/zh
 
 ### X (Twitter)
 
-- [X post search](https://feedmcp.com/apis/x/posts/search/): `x.posts.search`, $0.002. Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks
+- [X post search](https://feedmcp.com/apis/x/posts/search/): `x.posts.search`, $0.03. Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks
 - [X post](https://feedmcp.com/apis/x/posts/get/): `x.posts.get`, $0.002. One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks
 - [X post replies](https://feedmcp.com/apis/x/posts/replies/list/): `x.posts.replies.list`, $0.002. Replies under a post: text, time, author, likes and reply count
 - [X profile](https://feedmcp.com/apis/x/users/get/): `x.users.get`, $0.002. An account: name, username, bio, avatar, website, verification, followers, following and post count
@@ -302,6 +302,7 @@ Catalog revision a0afc70419fa17b4, price book 5. 中文：https://feedmcp.com/zh
 - [AI client integrations (Claude, Cursor, Codex, ChatGPT, DeepSeek, WorkBuddy, Dify, n8n)](https://feedmcp.com/integrations/)
 - [Answers (56 Q&As)](https://feedmcp.com/answers/)
 - [Guides & Tutorials](https://feedmcp.com/guides/)
+- [Social Listening API: search, comments and replies by platform](https://feedmcp.com/social-listening-api/)
 - [Comparisons & Alternatives](https://feedmcp.com/compare/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
 - [Billing](https://feedmcp.com/docs/billing/)

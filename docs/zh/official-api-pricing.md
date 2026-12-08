@@ -7,7 +7,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/"
 
 很多社媒官方 API 表面上写着「免费」，真正写代码或接 AI Agent 时才发现卡在配额、审核、专业号或商业禁令上；另一些平台（如 X 与 Reddit）则把公开读取门槛推到了高昂单价或企业合同。本栏目汇总了 **8 个主流海内外平台的 2026 官方 API 真实费用、免费配额、核心卡点**，并与 FeedMCP 实时按次单价逐项对照。
 
-核对日期：2026-12-07 · 所有 FeedMCP 价格均与 [prices.json](https://feedmcp.com/prices.json) 实时同步
+核对日期：2026-12-08 · 所有 FeedMCP 价格均与 [prices.json](https://feedmcp.com/prices.json) 实时同步
 
 ## 8 大平台官方 API 费用与限制速查表
 

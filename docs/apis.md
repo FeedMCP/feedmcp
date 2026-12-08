@@ -60,7 +60,7 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.002 |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.03 |
 | [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks | $0.002 |
 | [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Replies under a post: text, time, author, likes and reply count | $0.002 |
 | [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | An account: name, username, bio, avatar, website, verification, followers, following and post count | $0.002 |

@@ -32,7 +32,7 @@ canonical: "https://feedmcp.com/zh/docs/errors/"
 | <a id="price_above_max"></a>`price_above_max` | 400 | 这次调用的价格高于你设的 X-Max-Price | `after_fix` | 不扣 |
 | <a id="unauthorized"></a>`unauthorized` | 401 | 缺少或无效的 API Key 或登录令牌 | `after_fix` | 不扣 |
 | <a id="insufficient_balance"></a>`insufficient_balance` | 402 | 余额不足 | `no` | 不扣 |
-| <a id="key_spend_cap_reached"></a>`key_spend_cap_reached` | 402 | 这把 Key 已达到你设的花费上限 | `no` | 不扣 |
+| <a id="key_spend_cap_reached"></a>`key_spend_cap_reached` | 402 | 这把 Key 已花到你给它单独设的上限。这是这把 Key 的上限，不是账户余额，充值不会提高它：请到控制台调高或去掉这把 Key 的上限 | `no` | 不扣 |
 | <a id="forbidden"></a>`forbidden` | 403 | 没有权限 | `no` | 不扣 |
 | <a id="not_found"></a>`not_found` | 404 | 对象不存在，或已删除、设为不可见 | `no` | 不扣 |
 | <a id="video_too_long"></a>`video_too_long` | 422 | 视频超过 2 分钟，这个平台只能转写 2 分钟以内的视频 | `no` | 不扣 |

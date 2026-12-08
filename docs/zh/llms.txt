@@ -2,7 +2,7 @@
 
 > FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。193 个公开数据接口按次付费，共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 a0afc70419fa17b4, price book 5. English: https://feedmcp.com/llms.txt
+目录版本 3ead3b299b6e8fb7, price book 7. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
@@ -83,7 +83,7 @@
 
 ### X（Twitter）
 
-- [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/): `x.posts.search`, $0.002. 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数
+- [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/): `x.posts.search`, $0.03. 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数
 - [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/): `x.posts.get`, $0.002. 一条帖子的正文、图片、作者，以及浏览、点赞、转发、引用、回复和收藏数
 - [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/): `x.posts.replies.list`, $0.002. 一条帖子下的回复：内容、时间、回复者、点赞数和回复数
 - [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/): `x.users.get`, $0.002. 账号的名字、用户名、简介、头像、网站、认证类型，以及粉丝、关注和发帖数
@@ -299,9 +299,10 @@
 ## 文档与资源
 
 - [快速开始](https://feedmcp.com/zh/docs/quickstart/)
-- [AI 客户端接入（Claude、Cursor、ChatGPT、DeepSeek、WorkBuddy、豆包、Dify、n8n）](https://feedmcp.com/zh/integrations/)
+- [AI 客户端接入（Claude、Cursor、ChatGPT、DeepSeek、WorkBuddy、豆包工作、Dify、n8n）](https://feedmcp.com/zh/integrations/)
 - [常见问题与解答（56 篇）](https://feedmcp.com/zh/answers/)
 - [开发与 AI 实战指南](https://feedmcp.com/zh/guides/)
+- [社媒舆情 API：各平台能否搜索、取评论和二级回复](https://feedmcp.com/zh/social-listening-api/)
 - [方案对比与选型](https://feedmcp.com/zh/compare/)
 - [各平台官方 API 价格、配额与限制（8 个平台）](https://feedmcp.com/zh/official-api-pricing/)
 - [计费](https://feedmcp.com/zh/docs/billing/)
