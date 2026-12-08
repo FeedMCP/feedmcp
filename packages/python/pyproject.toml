@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "feedmcp-sdk"
-version = "0.1.0"
-description = "Official Python SDK and CLI for FeedMCP — unified social media, creator marketing, ad library and e-commerce public data across 21 platforms (193 endpoints)."
+name = "feedmcp"
+version = "0.2.0"
+description = "FeedMCP 官方 Python SDK：一个 Key 查小红书、抖音、微博、B站、快手、公众号、视频号、知乎、TikTok、YouTube、Instagram、X、Reddit 等 21 个平台公开数据，支持跨平台关键词搜索 / Official Python SDK for FeedMCP: public social media data across 21 Chinese and global platforms, with cross-platform keyword search."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
@@ -22,10 +22,24 @@ keywords = [
   "douyin",
   "wechat",
   "ai-agent",
+  "weibo",
+  "bilibili",
+  "kuaishou",
+  "zhihu",
+  "reddit",
+  "social-listening",
+  "brand-monitoring",
+  "cross-platform-search",
+  "小红书",
+  "抖音",
+  "微博",
+  "舆情",
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
+  "Natural Language :: Chinese (Simplified)",
+  "Natural Language :: English",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
@@ -39,7 +53,9 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://feedmcp.com"
-Documentation = "https://feedmcp.com/docs/"
+Documentation = "https://feedmcp.com/zh/docs/"
+"Cross-platform search" = "https://feedmcp.com/zh/social-listening-api/"
+Pricing = "https://feedmcp.com/zh/pricing/"
 Repository = "https://github.com/feedmcp/feedmcp"
 Issues = "https://github.com/feedmcp/feedmcp/issues"
 

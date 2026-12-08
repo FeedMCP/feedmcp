@@ -99,7 +99,7 @@ npm publish --access public
 | --- | --- | --- |
 | GitHub README / About / Awesome PR | `?utm_source=github`（可附加 `&utm_campaign=xxx`） | `github` (`dev`) |
 | npm 包页面 (`feedmcp`) | `?utm_source=npm` | `npm` (`dev`) |
-| PyPI 包页面 (`feedmcp-sdk`) | `?utm_source=pypi` | `pypi` (`dev`) |
+| PyPI 包页面 (`feedmcp`) | `?utm_source=pypi` | `pypi` (`dev`) |
 | Glama 目录 | `?utm_source=glama` | `glama` (`directory`) |
 | Smithery 目录 | `?utm_source=smithery` | `smithery` (`directory`) |
 | PulseMCP / mcp.so / Context7 | `?utm_source=pulsemcp` / `mcp.so` / `context7` | `directory` |

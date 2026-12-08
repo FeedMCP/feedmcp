@@ -1,4 +1,4 @@
-"""Minimal CLI for FeedMCP: find, describe, prices, status, call, account."""
+"""Minimal CLI for FeedMCP: find, describe, prices, status, search, call, account."""
 
 from __future__ import annotations
 
@@ -42,6 +42,13 @@ def main(argv: Optional[List[str]] = None) -> int:
     sub.add_parser("status", help="Show live health status for all 21 platforms (free)")
     sub.add_parser("account", help="Show balance for FEEDMCP_API_KEY")
 
+    p_search = sub.add_parser("search", help="Search public posts on several platforms at once (search.posts)")
+    p_search.add_argument("keyword", help="Keyword or brand name, e.g. 'Luckin Coffee'")
+    p_search.add_argument("--platforms", default="cn", help="Comma-separated platforms, or cn / global / all (default: cn)")
+    p_search.add_argument("--sort", choices=["latest", "relevance"], help="latest (default) or relevance")
+    p_search.add_argument("--cursor", help="next_cursor from the previous page")
+    p_search.add_argument("--max-price", help="Maximum USD allowed for this call (X-Max-Price)")
+
     p_call = sub.add_parser("call", help="Call a data endpoint by ID (requires FEEDMCP_API_KEY)")
     p_call.add_argument("endpoint", help="Endpoint ID, e.g. douyin.trends.list")
     p_call.add_argument("-p", "--param", action="append", default=[], help="Query parameter as key=value (repeatable)")
@@ -66,6 +73,14 @@ def main(argv: Optional[List[str]] = None) -> int:
             out = client.status()
         elif args.cmd == "account":
             out = client.account()
+        elif args.cmd == "search":
+            out = client.search_posts(
+                args.keyword,
+                args.platforms,
+                sort=args.sort,
+                cursor=args.cursor,
+                max_price=args.max_price,
+            )
         elif args.cmd == "call":
             params = _parse_kv(args.param)
             out = client.call(

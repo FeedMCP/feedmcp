@@ -9,9 +9,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
-from typing import Any, Dict, Iterator, Optional
+from typing import Any, Dict, Iterator, Optional, Sequence, Union
 
 DEFAULT_BASE_URL = "https://api.feedmcp.com"
+VERSION = "0.2.0"
+
+# Platform groups accepted by search_posts(platforms=...).
+PLATFORM_GROUPS = ("cn", "global", "all")
 
 
 def _ssl_context() -> ssl.SSLContext:
@@ -79,7 +83,7 @@ class FeedMCPClient:
 
         headers = {
             "Accept": "application/json",
-            "User-Agent": "feedmcp-python/0.1.0",
+            "User-Agent": f"feedmcp-python/{VERSION}",
         }
         if auth:
             if not self.api_key:
@@ -167,6 +171,32 @@ class FeedMCPClient:
             path,
             params=merged,
             auth=True,
+            max_price=max_price,
+            idempotency_key=idempotency_key,
+        )
+
+    def search_posts(
+        self,
+        keyword: str,
+        platforms: Union[str, Sequence[str]] = "cn",
+        *,
+        sort: Optional[str] = None,
+        cursor: Optional[str] = None,
+        max_price: Optional[str] = None,
+        idempotency_key: Optional[str] = None,
+    ) -> Dict[str, Any]:
+        """Search public posts on several platforms in one call (endpoint ``search.posts``).
+
+        ``platforms`` is a list such as ``["weibo", "douyin", "tiktok"]``, a comma-separated
+        string, or a group: ``"cn"`` (8 Chinese platforms), ``"global"`` (8 outside China) or
+        ``"all"``. Each platform that answers is charged at its own price; platforms that fail
+        or time out are free. Pass ``page["next_cursor"]`` back as ``cursor`` for the next page.
+        """
+        if not isinstance(platforms, str):
+            platforms = ",".join(platforms)
+        return self.call(
+            "search.posts",
+            {"keyword": keyword, "platforms": platforms, "sort": sort, "cursor": cursor},
             max_price=max_price,
             idempotency_key=idempotency_key,
         )

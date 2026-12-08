@@ -13,6 +13,10 @@ class _Handler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith("/v1/catalog/search"):
             self._send(200, {"items": [{"id": "douyin.trends.list", "price": "0.002"}]})
+        elif self.path.startswith("/v1/search/posts"):
+            from urllib.parse import parse_qs, urlparse
+            q = parse_qs(urlparse(self.path).query)
+            self._send(200, {"code": "ok", "data": {"items": []}, "meta": {"query": {k: v[0] for k, v in q.items()}}})
         elif self.path.startswith("/v1/douyin/trends/list"):
             if self.headers.get("Authorization") != "Bearer fmk_live_test":
                 self._send(401, {"code": "unauthorized", "message": "Invalid key", "charged": False, "retry": "after_fix"})
@@ -69,6 +73,16 @@ class FeedMCPClientTest(unittest.TestCase):
             client.call("douyin.trends.list", max_price="0.001")
         self.assertEqual(ctx.exception.code, "price_above_max")
         self.assertFalse(ctx.exception.charged)
+
+    def test_search_posts_joins_platform_list(self):
+        client = FeedMCPClient(api_key="fmk_live_test", base_url=self.base_url)
+        res = client.search_posts("瑞幸", ["weibo", "douyin", "tiktok"], sort="latest")
+        self.assertEqual(res["meta"]["query"], {"keyword": "瑞幸", "platforms": "weibo,douyin,tiktok", "sort": "latest"})
+
+    def test_search_posts_group_and_no_empty_params(self):
+        client = FeedMCPClient(api_key="fmk_live_test", base_url=self.base_url)
+        res = client.search_posts("nike", "global")
+        self.assertEqual(res["meta"]["query"], {"keyword": "nike", "platforms": "global"})
 
 
 if __name__ == "__main__":
