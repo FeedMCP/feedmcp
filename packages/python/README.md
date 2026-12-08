@@ -110,9 +110,9 @@ feedmcp account
 
 ### 选型对比
 
-- [FeedMCP 与 TikHub 对比](https://feedmcp.com/zh/compare/feedmcp-vs-tikhub/?utm_source=pypi)
-- [FeedMCP 与 JustOneAPI 对比](https://feedmcp.com/zh/compare/feedmcp-vs-justoneapi/?utm_source=pypi)
 - [社媒数据 API 与 MCP 选型](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=pypi)
+- [原始社媒接口与统一数据层怎么选](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=pypi)
+- [全部方案对比](https://feedmcp.com/zh/compare/?utm_source=pypi)
 
 > 说明：FeedMCP（feedmcp.com）是社交媒体数据 API 和 MCP 服务，不是 RSS 阅读器。
 
