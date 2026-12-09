@@ -1,6 +1,6 @@
 {
-  "revision": "3ead3b299b6e8fb7",
-  "price_book": 7,
+  "revision": "b69db20c20ba0c3f",
+  "price_book": 8,
   "currency": "USD",
   "base_url": "https://api.feedmcp.com",
   "rules": {
@@ -422,8 +422,8 @@
       "id": "x.posts.search",
       "path": "/v1/x/posts/search",
       "unit": "call",
-      "price": "0.03",
-      "charge_when_empty": "0.03",
+      "price": "0.005",
+      "charge_when_empty": "0.005",
       "docs": "https://feedmcp.com/apis/x/posts/search/"
     },
     {

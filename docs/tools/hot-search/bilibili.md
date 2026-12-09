@@ -1,35 +1,35 @@
 ---
-title: "2026-12-08 Bilibili Hot Search | FeedMCP"
-description: "2026-12-08 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-09 Bilibili Hot Search | FeedMCP"
+description: "2026-12-09 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-08 Bilibili Hot Search | FeedMCP
+# 2026-12-09 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-08T04:00:27.374Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-09T04:00:27.943Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 数学家宣称AI创造出新定义 | 7.6M |
-| 2 | 无限大8分钟实机视频 | 7.1M |
-| 3 | 一页纸速通考研政治 | 3.6M |
-| 4 | 归环全新招募实机PV | 3.4M |
-| 5 | AI攻克ABC猜想突破有多大 | 1.2M |
-| 6 | 袭击华人厨师两嫌疑人被控谋杀罪 | 939.0K |
-| 7 | 库里复出对阵鹈鹕 | 916.0K |
-| 8 | 提线木偶还能写毛笔字 | 914.4K |
-| 9 | TGA玩家之声奖第三轮提名名单 | 902.4K |
-| 10 | 空军33型主战装备亮相航展 | 882.5K |
-| 11 | 海月绮幕星辉新皮肤 | 881.8K |
-| 12 | 数学家称用AI证明数论8类难题 | 875.6K |
-| 13 | 登上月亮究竟需要多大的火箭 | 856.0K |
-| 14 | 邓紫棋新歌任天堂MV | 779.1K |
-| 15 | 新模型HappyWan直出45秒视频 | 761.6K |
-| 16 | 特朗普说我不在乎他12岁还是100岁 | 759.6K |
-| 17 | 40名复联5登场角色故事线梳理 | 750.0K |
-| 18 | 特朗普改造华盛顿引何争议 | 738.0K |
-| 19 | 烛龙新作首次试玩报告 | 730.5K |
-| 20 | 英媒称曼城将被扣207分 | 719.5K |
+| 1 | 流浪地球3首支片段 | 21.7M |
+| 2 | DDR4内存现货价率先下跌 | 2.1M |
+| 3 | 中国AI模型为何受海外欢迎 | 2.0M |
+| 4 | 珠海航展飞行表演 | 592.4K |
+| 5 | AI四天击破5个千禧年级难题 | 523.0K |
+| 6 | 麻枝准经典歌曲回顾 | 521.9K |
+| 7 | 2026年CN电竞成绩年度盘点 | 491.3K |
+| 8 | 南方下半年第一场雪或将到来 | 476.4K |
+| 9 | 谷歌NanoBanana3发布 | 469.8K |
+| 10 | 甄子丹将担任TGA颁奖嘉宾 | 449.1K |
+| 11 | 山歌版巴啦啦小魔仙 | 443.9K |
+| 12 | 巴萨2-1曼城 | 403.6K |
+| 13 | 哥斯拉大战金刚3首曝预告 | 403.6K |
+| 14 | 基围虾到底是什么虾 | 403.6K |
+| 15 | UP主李白给宣布退网 | 403.6K |
+| 16 | 甲亢哥与田一名合唱 | 403.6K |
+| 17 | 海军多款现役舰艇亮相航展 | 403.6K |
+| 18 | 三角洲S12最强武器改装方案 | 403.6K |
+| 19 | OK哥澳洲赶海竟遇心机海豹 | 403.6K |
+| 20 | 库里复出狂砍47分创纪录 | 403.6K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

@@ -53,10 +53,10 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 ## 更多对比
 
 - [原始社媒 API 与 FeedMCP 怎么选？统一返回格式、MCP 与费用控制](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [社媒数据 MCP 服务器怎么选？FeedMCP 与开源爬虫 MCP、浏览器 MCP 对比](https://feedmcp.com/zh/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [社媒数据 MCP 服务器对比（2026）：FeedMCP、TikHub、JustOneAPI、浏览器 MCP 与开源爬虫 MCP 怎么选](https://feedmcp.com/zh/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [抖音与 TikTok 数据 API 怎么选？官方研究 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [抖音数据采集 API 哪家好（2026）？官方开放平台、第三方 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [X（Twitter）官方 API 价格对比（2026）：官方按资源计费与 FeedMCP 按次计费](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [FeedMCP 和 TikHub 怎么选？多平台社交媒体数据 API 对比：价格、平台、MCP 与跨平台搜索](https://feedmcp.com/zh/compare/feedmcp-vs-tikhub/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)

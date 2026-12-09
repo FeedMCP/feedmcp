@@ -8,11 +8,11 @@ canonical: "https://feedmcp.com/compare/feedmcp-vs-justoneapi/"
 
 # FeedMCP vs JustOneAPI: social media and e-commerce data APIs compared on platforms, pricing and cross-platform search
 
-**JustOneAPI** is strongest on **Chinese e-commerce and local-services data**: Taobao/Tmall, JD, Dewu, Xianyu, 1688, Douyin and Xiaohongshu shops, plus Baidu Index, Beike and Douban. Its cross-platform search covers news and 7 Chinese content platforms, and its prices are shown only after you sign in. **FeedMCP** focuses on social media, China and global alike. Its cross-platform search covers 8 Chinese plus 8 global platforms (TikTok, YouTube, Instagram, X, Reddit and more) in one request. Every FeedMCP endpoint has a public price, failed calls are free, and it includes the Meta and Google ad libraries. Choose JustOneAPI for e-commerce product and price research; choose FeedMCP for brand monitoring and social listening, especially across Chinese and global platforms together.
+**JustOneAPI** also covers **Chinese e-commerce and local-services data** beyond social media: Taobao/Tmall, JD, Dewu, Xianyu, 1688, Douyin and Xiaohongshu shops, plus Baidu Index, Beike and Douban. Its cross-platform search covers news and 7 Chinese content platforms, and its prices are shown only after you sign in. **FeedMCP** focuses on social media, China and global alike. Its cross-platform search covers 8 Chinese plus 8 global platforms (TikTok, YouTube, Instagram, X, Reddit and more) in one request. Every FeedMCP endpoint has a public price, failed calls are free, and it includes the Meta and Google ad libraries. Choose FeedMCP for brand monitoring and social listening, especially across Chinese and global platforms together.
 
 ## Chinese and global platforms in one request
 
-People discuss the same brand on Weibo, Xiaohongshu and Douyin in China and on TikTok, Reddit and X elsewhere. Set `platforms` to `all` in FeedMCP's cross-platform search to cover all 16 platforms for $0.126 at current prices; the 8 Chinese platforms cost $0.0865 and the 8 global ones $0.0395.
+People discuss the same brand on Weibo, Xiaohongshu and Douyin in China and on TikTok, Reddit and X elsewhere. Set `platforms` to `all` in FeedMCP's cross-platform search to cover all 16 platforms for $0.106 at current prices; the 8 Chinese platforms cost $0.0865 and the 8 global ones $0.0195.
 
 ```bash
 # Luckin Coffee: weibo, xiaohongshu, douyin, kuaishou, bilibili, zhihu, wechat_mp, wechat_channels
@@ -27,7 +27,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 | Criteria | FeedMCP | JustOneAPI |
 | --- | --- | --- |
 | Focus | Social media data: 21 Chinese and global platforms, 193 endpoints | Social media + e-commerce + local services + real estate |
-| E-commerce | TikTok Shop only | Taobao/Tmall, JD, Dewu, Xianyu, 1688, AliExpress, Shopee, Amazon, Douyin and Xiaohongshu shops, TikTok Shop and more |
+| E-commerce | TikTok Shop product search, details, reviews and shop listings | Taobao/Tmall, JD, Dewu, Xianyu, 1688, AliExpress, Shopee, Amazon, Douyin and Xiaohongshu shops, TikTok Shop and more |
 | Global social | TikTok, YouTube, Instagram, X, Threads, Reddit, LinkedIn, Facebook, Pinterest, Telegram | TikTok, YouTube, Instagram, X, Reddit, LinkedIn, Facebook |
 | Ad libraries | Meta Ad Library, Google Ads Transparency, TikTok and LinkedIn ads | No global ad libraries listed in its docs |
 | Cross-platform keyword search | ✅ Up to 16 platforms per request (8 Chinese + 8 global), merged into one list | ✅ News, Weibo, WeChat, Zhihu, Douyin, Xiaohongshu, Bilibili, Kuaishou (China only) |
@@ -46,11 +46,6 @@ JustOneAPI details come from its home page and FAQ (justoneapi.com) and its API 
 - Brand monitoring or social listening across Chinese and global platforms, with merged results from one request
 - Public prices, free failed calls, and per-call and per-key limits for AI agents
 - You need Threads, Pinterest, Telegram or the Meta and Google ad libraries
-
-## When another option makes more sense
-
-- E-commerce product research, price tracking or review monitoring (Taobao/Tmall, JD, 1688, Dewu) → JustOneAPI
-- Baidu Index, Baidu Tieba, Toutiao, Douban or Beike real-estate data → JustOneAPI
 
 ## Next steps
 
@@ -76,10 +71,10 @@ Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-doc
 
 - [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls](https://feedmcp.com/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [Social media MCP servers compared: FeedMCP vs browser MCP vs local scraper MCP](https://feedmcp.com/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [Social media data MCP servers compared (2026): FeedMCP, TikHub, JustOneAPI, browser MCP and local scraper MCP](https://feedmcp.com/compare/social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](https://feedmcp.com/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [Best Douyin data API in 2026: the official open platform, third-party APIs, DIY scrapers and FeedMCP compared](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [MCP vs REST API for social media data: which one should you use?](https://feedmcp.com/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [FeedMCP vs TikHub: multi-platform social media data API compared on price, platforms, MCP and cross-platform search](https://feedmcp.com/compare/feedmcp-vs-tikhub/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)

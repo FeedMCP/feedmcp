@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/social-listening-api/"
 
 ## What each platform supports
 
-Generated from the live catalog (2026-12-08); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
+Generated from the live catalog (2026-12-09); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
 
 | Platform | Keyword search | Newest only | Comments | Replies to comments |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Generated from the live catalog (2026-12-08); prices are current, and each link 
 | **TikTok** | [✓ $0.002](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.002](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **YouTube** | [✓ $0.002](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.002](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **Instagram** | [✓ $0.003](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **X** | [✓ $0.03](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.002](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
+| **X** | [✓ $0.005](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.002](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
 | **Threads** | [✓ $0.003](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
 | **Reddit** | [✓ $0.004](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=new · time range | [✓ $0.004](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
 | **LinkedIn** | [✓ $0.004](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | — | — |
@@ -58,14 +58,14 @@ Each platform costs less in a cross-platform search than its own search does:
 | TikTok | $0.0015 | $0.002 |
 | YouTube | $0.0015 | $0.002 |
 | Instagram | $0.0025 | $0.003 |
-| X | $0.024 | $0.03 |
+| X | $0.004 | $0.005 |
 | Threads | $0.0025 | $0.003 |
 | Reddit | $0.0025 | $0.004 |
 | LinkedIn | $0.0025 | $0.004 |
 | Pinterest | $0.0025 | $0.004 |
 | **cn (8 in China)** | **$0.0865** | $0.128 |
-| **global (8 outside China)** | **$0.0395** | $0.052 |
-| **all (all 16)** | **$0.126** | $0.18 |
+| **global (8 outside China)** | **$0.0195** | $0.027 |
+| **all (all 16)** | **$0.106** | $0.155 |
 
 ## Compared with raw scraping APIs or your own scrapers
 
@@ -77,9 +77,9 @@ Each platform costs less in a cross-platform search than its own search does:
 | Double charges | Idempotency-Key: a retry within 24 hours is charged once | Build it yourself |
 | Spend control | Per-key spend cap; X-Max-Price caps one call | Build it yourself |
 | AI agents | The same key works as an MCP server | Wrap it as tools yourself |
-| Unit price | A bit higher than raw APIs, for the above | Cheaper, but needs ongoing engineering |
+| Total cost | Pay per call; no mapping, paging, retries or limits to maintain | API fees plus ongoing engineering time |
 
-If you watch a single platform and have engineers to maintain the mapping and paging, a raw API is cheaper. If you watch several platforms in China and abroad with little code, FeedMCP fits better.
+If you watch several platforms in China and abroad and want little code and no scrapers to maintain, FeedMCP fits better: fields, paging, retries and spend control are already handled.
 
 ## How to wire it: poll keywords, then page through comments
 

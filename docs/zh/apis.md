@@ -60,7 +60,7 @@ canonical: "https://feedmcp.com/zh/apis/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.03 |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.005 |
 | [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一条帖子的正文、图片、作者，以及浏览、点赞、转发、引用、回复和收藏数 | $0.002 |
 | [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一条帖子下的回复：内容、时间、回复者、点赞数和回复数 | $0.002 |
 | [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 账号的名字、用户名、简介、头像、网站、认证类型，以及粉丝、关注和发帖数 | $0.002 |

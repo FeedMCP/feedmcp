@@ -1,6 +1,6 @@
 ---
 title: "X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003 | FeedMCP"
-description: "Pay-per-use X (Twitter) API with 21 read-only endpoints—keyword search at $0.03/page, plus threads, X Articles, transcripts, quotes and trends from $0.0003/item."
+description: "Pay-per-use X (Twitter) API with 21 read-only endpoints—keyword search at $0.005/page, plus threads, X Articles, transcripts, quotes and trends from $0.0003/item."
 canonical: "https://feedmcp.com/apis/x/"
 ---
 [Data APIs](../apis.md) / X (Twitter)
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/apis/x/"
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.03 |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.005 |
 | [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks | $0.002 |
 | [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's posts, newest first, with engagement, page by page | $0.002 |
 | [X community posts](https://feedmcp.com/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A community's posts, top or latest, with views, likes, replies, reposts and quotes, page by page | $0.002 |

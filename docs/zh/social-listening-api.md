@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/zh/social-listening-api/"
 
 ## 每个平台能做什么
 
-下表按接口目录自动生成，价格是实时价格（2026-12-08），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
+下表按接口目录自动生成，价格是实时价格（2026-12-09），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
 
 | 平台 | 关键词搜索内容 | 只看新内容 | 评论 | 二级回复 |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ canonical: "https://feedmcp.com/zh/social-listening-api/"
 | **TikTok** | [✓ $0.002](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.002](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **YouTube** | [✓ $0.002](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.002](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **Instagram** | [✓ $0.003](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **X** | [✓ $0.03](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.002](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
+| **X** | [✓ $0.005](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.002](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
 | **Threads** | [✓ $0.003](https://feedmcp.com/zh/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
 | **Reddit** | [✓ $0.004](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=new · 时间范围 | [✓ $0.004](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
 | **LinkedIn** | [✓ $0.004](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | — | — |
@@ -58,14 +58,14 @@ curl "https://api.feedmcp.com/v1/search/posts?keyword=iPhone%2017&platforms=weib
 | TikTok | $0.0015 | $0.002 |
 | YouTube | $0.0015 | $0.002 |
 | Instagram | $0.0025 | $0.003 |
-| X | $0.024 | $0.03 |
+| X | $0.004 | $0.005 |
 | Threads | $0.0025 | $0.003 |
 | Reddit | $0.0025 | $0.004 |
 | LinkedIn | $0.0025 | $0.004 |
 | Pinterest | $0.0025 | $0.004 |
 | **cn（国内 8 个）** | **$0.0865** | $0.128 |
-| **global（海外 8 个）** | **$0.0395** | $0.052 |
-| **all（全部 16 个）** | **$0.126** | $0.18 |
+| **global（海外 8 个）** | **$0.0195** | $0.027 |
+| **all（全部 16 个）** | **$0.106** | $0.155 |
 
 ## 和直接接原始接口、自己写爬虫比
 
@@ -77,9 +77,9 @@ curl "https://api.feedmcp.com/v1/search/posts?keyword=iPhone%2017&platforms=weib
 | 重复扣费 | 传 Idempotency-Key，24 小时内重试只收一次 | 自己实现 |
 | 控制花费 | 每把 Key 设花费上限，单次调用用 X-Max-Price 限价 | 自己做额度控制 |
 | 给 AI 用 | 同一把 Key 直接作为 MCP 服务器使用 | 要自己包装成工具 |
-| 单价 | 比原始接口高一些，换来上面这些 | 更便宜，但要工程师长期维护 |
+| 总成本 | 按调用付费，字段、翻页、重试和限额都不用自己维护 | 接口费之外，还要工程师长期维护 |
 
-如果你只监测一个平台、团队里有人长期维护字段和翻页，直接接原始接口更省钱；要同时看国内外多个平台、想少写代码，FeedMCP 更合适。
+要同时看国内外多个平台、想少写代码、不想养人维护爬虫，FeedMCP 更合适：字段、翻页、失败重试和花费控制都已经做好。
 
 ## 舆情看板怎么接：定时搜关键词，再翻页取评论
 

@@ -85,12 +85,12 @@
 
 ### 方案与价格对比
 - [2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比](./compare/best-social-media-data-apis.md)
-- [抖音与 TikTok 数据 API 怎么选？官方研究 API、自建爬虫与 FeedMCP 对比](./compare/douyin-and-tiktok-data-api.md)
+- [抖音数据采集 API 哪家好（2026）？官方开放平台、第三方 API、自建爬虫与 FeedMCP 对比](./compare/douyin-and-tiktok-data-api.md)
 - [FeedMCP 和 JustOneAPI 怎么选？社交媒体与电商数据 API 对比：平台、价格、跨平台搜索](./compare/feedmcp-vs-justoneapi.md)
 - [FeedMCP 和 TikHub 怎么选？多平台社交媒体数据 API 对比：价格、平台、MCP 与跨平台搜索](./compare/feedmcp-vs-tikhub.md)
 - [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](./compare/mcp-vs-rest-api-for-social-data.md)
 - [原始社媒 API 与 FeedMCP 怎么选？统一返回格式、MCP 与费用控制](./compare/raw-social-apis-vs-feedmcp.md)
-- [社媒数据 MCP 服务器怎么选？FeedMCP 与开源爬虫 MCP、浏览器 MCP 对比](./compare/social-media-mcp-servers.md)
+- [社媒数据 MCP 服务器对比（2026）：FeedMCP、TikHub、JustOneAPI、浏览器 MCP 与开源爬虫 MCP 怎么选](./compare/social-media-mcp-servers.md)
 - [微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](./compare/wechat-mp-data-api.md)
 - [X（Twitter）官方 API 价格对比（2026）：官方按资源计费与 FeedMCP 按次计费](./compare/x-twitter-data-api.md)
 - [小红书数据接口怎么选？官方开放平台、MediaCrawler、SaaS 工具与 FeedMCP 对比](./compare/xiaohongshu-data-api.md)
@@ -98,12 +98,12 @@
 ## 6. 免费实时热搜榜与历史存档
 
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-08 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-08 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-08 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-08 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-08 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-08 知乎热榜](./tools/hot-search/zhihu.md)
+- [2026-12-09 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-09 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-09 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-09 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-09 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-09 知乎热榜](./tools/hot-search/zhihu.md)
 
 ## 7. 常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
 
@@ -403,7 +403,7 @@
 - [X 帖子的引用 API：每条 $0.0003](./apis/x/posts/quotes/list.md)
 - [X 帖子的回复 API：每次 $0.002](./apis/x/posts/replies/list.md)
 - [X 帖子的转发者 API：每次 $0.002](./apis/x/posts/retweeters/list.md)
-- [X 帖子搜索 API：每次 $0.03](./apis/x/posts/search.md)
+- [X 帖子搜索 API：每次 $0.005](./apis/x/posts/search.md)
 - [X 对话串 API：每条 $0.0003](./apis/x/posts/thread/list.md)
 - [X 视频字幕 API：每次 $0.006](./apis/x/posts/transcript/get.md)
 - [X 热门趋势 API：每次 $0.009](./apis/x/trends/list.md)

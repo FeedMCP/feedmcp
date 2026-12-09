@@ -1,6 +1,6 @@
 ---
-title: "X post search API: $0.03 a call | FeedMCP"
-description: "Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks. $0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "X post search API: $0.005 a call | FeedMCP"
+description: "Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks. $0.005 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/x/posts/search/"
 ---
 [Data APIs](../../../apis.md) / [X (Twitter)](../../x.md)
@@ -14,7 +14,7 @@ Search posts by keyword, top or latest, with views, likes, reposts, replies and 
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/x/posts/search` |
 | ID | `x.posts.search` |
-| Price | **$0.03** / call |
+| Price | **$0.005** / call |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -59,7 +59,7 @@ Search posts by keyword, top or latest, with views, likes, reposts, replies and 
 
 ## When you are charged
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.005 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -107,7 +107,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "camping"
   },
-  "max_price": "0.03"
+  "max_price": "0.005"
 }
 ```
 
@@ -122,50 +122,50 @@ The data below is made up; the shape is the real one.
   "data": {
     "items": [
       {
-        "id": "2123520987698270601",
+        "id": "2123584023813398551",
         "platform": "x",
         "type": "post",
-        "url": "https://x.com/campdaily/status/2123520987698270601",
+        "url": "https://x.com/trail_mia/status/2123584023813398551",
         "title": null,
-        "text": "First night of the season under the stars. Gear list below 1",
-        "created_at": "2026-11-19T20:57:11.000Z",
+        "text": "Best campsite this year 1",
+        "created_at": "2026-11-20T01:07:40.000Z",
         "author": {
-          "id": "campdaily",
-          "name": "Camp Daily",
-          "avatar": "https://pbs.twimg.com/profile_images/mock_normal.jpg"
+          "id": "trail_mia",
+          "name": "Trail Mia",
+          "avatar": "https://pbs.twimg.com/a.jpg"
         },
         "metrics": {
-          "views": 196557,
-          "likes": 698,
-          "comments": 53,
-          "shares": 103,
-          "quotes": 10,
-          "favorites": 32
+          "views": 114,
+          "likes": 3,
+          "comments": 0,
+          "shares": 1,
+          "quotes": 0,
+          "favorites": 0
         },
-        "cover": "https://pbs.twimg.com/media/mock.jpg"
+        "cover": null
       },
       {
-        "id": "2123520987698270602",
+        "id": "2123584023813398552",
         "platform": "x",
         "type": "post",
-        "url": "https://x.com/campdaily/status/2123520987698270602",
+        "url": "https://x.com/trail_mia/status/2123584023813398552",
         "title": null,
-        "text": "First night of the season under the stars. Gear list below 2",
-        "created_at": "2026-11-19T20:57:11.000Z",
+        "text": "Best campsite this year 2",
+        "created_at": "2026-11-20T01:07:40.000Z",
         "author": {
-          "id": "campdaily",
-          "name": "Camp Daily",
-          "avatar": "https://pbs.twimg.com/profile_images/mock_normal.jpg"
+          "id": "trail_mia",
+          "name": "Trail Mia",
+          "avatar": "https://pbs.twimg.com/a.jpg"
         },
         "metrics": {
-          "views": 196557,
-          "likes": 698,
-          "comments": 53,
-          "shares": 103,
-          "quotes": 10,
-          "favorites": 32
+          "views": 114,
+          "likes": 3,
+          "comments": 0,
+          "shares": 1,
+          "quotes": 0,
+          "favorites": 0
         },
-        "cover": "https://pbs.twimg.com/media/mock.jpg"
+        "cover": null
       }
     ]
   },
@@ -179,10 +179,10 @@ The data below is made up; the shape is the real one.
     "platform": "x",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3ead3b299b6e8fb7",
+    "catalog_revision": "b69db20c20ba0c3f",
     "billing": {
       "charged": true,
-      "amount": "0.03",
+      "amount": "0.005",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -219,7 +219,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the X post search endpoint cost?
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.005 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

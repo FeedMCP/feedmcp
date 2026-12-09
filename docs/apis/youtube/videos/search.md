@@ -132,7 +132,7 @@ The data below is made up; the shape is the real one.
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn1",
         "title": "Watch this before you buy camping gear 1",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-06T17:26:53.393Z",
+        "created_at": "2026-12-07T13:32:57.478Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -153,7 +153,7 @@ The data below is made up; the shape is the real one.
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn2",
         "title": "Watch this before you buy camping gear 2",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-06T17:26:53.394Z",
+        "created_at": "2026-12-07T13:32:57.478Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -179,7 +179,7 @@ The data below is made up; the shape is the real one.
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3ead3b299b6e8fb7",
+    "catalog_revision": "b69db20c20ba0c3f",
     "billing": {
       "charged": true,
       "amount": "0.002",

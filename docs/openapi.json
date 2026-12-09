@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "3ead3b299b6e8fb7",
+    "version": "b69db20c20ba0c3f",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -4654,11 +4654,11 @@
       "get": {
         "operationId": "x.posts.search",
         "summary": "X post search",
-        "description": "Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks\n\n按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数\n\nPrice: $0.03 per call. Docs: https://feedmcp.com/apis/x/posts/search/",
+        "description": "Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks\n\n按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数\n\nPrice: $0.005 per call. Docs: https://feedmcp.com/apis/x/posts/search/",
         "tags": [
           "x"
         ],
-        "x-price-usd": "0.03",
+        "x-price-usd": "0.005",
         "parameters": [
           {
             "name": "keyword",

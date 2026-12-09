@@ -7,6 +7,10 @@ canonical: "https://feedmcp.com/zh/changelog/"
 
 查看接口、价格和使用规则的近期变化。
 
+## 2026-12-09 · X 关键词搜索降价
+
+X 关键词搜索（`x.posts.search`）由 $0.03 降为 $0.005/页，每页约 20 条帖子。参数、排序、翻页和返回字段都不变。价目表版本升至 8。
+
 ## 2026-12-05 · 调整海外平台、广告库、视频字幕与小红书搜索价格
 
 7 个视频字幕接口（`*.transcript.get`）由 $0.002 调整为 $0.006/次。Reddit、LinkedIn、Facebook、Pinterest、Meta/Google/TikTok 广告库、TikTok Shop 与 Threads 账号帖子等 32 个接口由 $0.002 调整为 $0.004/次。小红书笔记搜索（`xiaohongshu.notes.search`）由 $0.02 调整为 $0.03/次（含多上游自动兜底）。价目表版本升至 4。

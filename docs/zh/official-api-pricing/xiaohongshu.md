@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/xiaohongshu/"
 
 **小红书官方开放平台本身不按调用次数收费（$0），但它根本没有面向普通开发者提供「全网公开笔记搜索、他人笔记详情或评论抓取」的接口**：官方开放平台（`open.xiaohongshu.com`）仅服务企业认证的小红书电商商家（商品、订单、ERP），商业开放平台（聚光 / 蒲公英 API）则要求认证企业专业号、具备可投状态的聚光广告账户或代理商主账号审批，且只开放自有授权数据。使用 **FeedMCP** 无需企业资质、个人扫码或维护易触发 461 滑块的 Cookie：22 个小红书接口中，笔记详情、评论、二级回复、博主资料与博主笔记列表均为 **$0.02/次**，笔记搜索与 15 个蒲公英达人/关键词商业接口为 **$0.04/次**；注册送 $0.10 试用额度，失败和 404 不收费。
 
-核对日期：2026-12-08 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-09 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## 小红书官方 API 怎么收费？配额与门槛一览
 
@@ -90,7 +90,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list?id=69edd9380000
 
 ## 官方参考来源
 
-本页关于小红书官方规则的说明核对于 2026-12-08，原始文档见：
+本页关于小红书官方规则的说明核对于 2026-12-09，原始文档见：
 
 - [小红书电商开放平台官网](https://open.xiaohongshu.com/)
 - [小红书聚光商业开放平台](https://ad-market.xiaohongshu.com/)

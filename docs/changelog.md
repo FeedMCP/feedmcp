@@ -7,6 +7,10 @@ canonical: "https://feedmcp.com/changelog/"
 
 See recent changes to endpoints, pricing and usage rules.
 
+## 2026-12-09 · X keyword search price cut
+
+X keyword search (`x.posts.search`) now costs $0.005 per page instead of $0.03, with about 20 posts a page. Parameters, sorting, paging and fields are unchanged. These prices are in price book version 8.
+
 ## 2026-12-05 · Pricing update for transcripts, ad libraries, global endpoints and Xiaohongshu search
 
 All 7 video transcript endpoints (`*.transcript.get`) changed from $0.002 to $0.006 per call. 32 endpoints across Reddit, LinkedIn, Facebook, Pinterest, Meta/Google/TikTok Ad Libraries, TikTok Shop and Threads user posts changed from $0.002 to $0.004 per call. Xiaohongshu note search (`xiaohongshu.notes.search`) changed from $0.02 to $0.03 per call (with multi-upstream fallback). These prices are in price book version 4.

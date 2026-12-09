@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/reddit/"
 
 **Reddit 官方 Data API 仅对经审核批准的非商业用途免费（每 OAuth 客户端每分钟 100 次查询，10 分钟窗口均值）**；商业用途虽曾公布 **$0.24 / 千次调用** 的基准费率（对应大额商业起订），但**没有自助付费开通入口**，必须与 Reddit 单独谈企业协议，且 Reddit 已大幅收紧乃至停止普通公开 API 新申请、严禁未经授权的商业与 AI 数据抓取。使用 **FeedMCP** 无需申请 Reddit OAuth 审核或企业合同：Reddit 全站搜索、版块帖子、帖子详情、评论树与版块资料均为 **$0.004/次**，Reddit 视频字幕 **$0.006/次**；注册送 $0.10 试用额度（可调 25 次），失败不收费。
 
-核对日期：2026-12-08 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-09 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## Reddit官方 API 怎么收费？配额与门槛一览
 
@@ -89,7 +89,7 @@ curl "https://api.feedmcp.com/v1/reddit/subreddits/posts/list?id=camping&sort=to
 
 ## 官方参考来源
 
-本页关于Reddit官方规则的说明核对于 2026-12-08，原始文档见：
+本页关于Reddit官方规则的说明核对于 2026-12-09，原始文档见：
 
 - [Reddit 官方帮助中心：Data API Wiki](https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki)
 - [Reddit Data API 服务条款](https://www.reddit.com/wiki/api-terms/)

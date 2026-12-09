@@ -40,7 +40,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.search` | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.03 |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.search` | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 | $0.005 |
 | [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.get` | 一条帖子的正文、图片、作者，以及浏览、点赞、转发、引用、回复和收藏数 | $0.002 |
 | [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.posts.replies.list` | 一条帖子下的回复：内容、时间、回复者、点赞数和回复数 | $0.002 |
 | [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `x.users.get` | 账号的名字、用户名、简介、头像、网站、认证类型，以及粉丝、关注和发帖数 | $0.002 |
@@ -65,7 +65,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 ## 3. 装好后直接对 AI 这样说
 
 - 「用 FeedMCP 的 `find` 免费查一下有哪些 X（Twitter）接口和对应价格」（免费，不扣费）
-- 「调用 `x.posts.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.03」
+- 「调用 `x.posts.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.005」
 - 「查一下我当前的 FeedMCP 余额还剩多少」（调用 `account`，免费）
 
 ## 常见问题

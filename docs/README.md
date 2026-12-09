@@ -86,12 +86,12 @@
 
 ### Comparisons
 - [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators](./compare/best-social-media-data-apis.md)
-- [Douyin & TikTok data API comparison: Official Research API vs Scrapers vs FeedMCP](./compare/douyin-and-tiktok-data-api.md)
+- [Best Douyin data API in 2026: the official open platform, third-party APIs, DIY scrapers and FeedMCP compared](./compare/douyin-and-tiktok-data-api.md)
 - [FeedMCP vs JustOneAPI: social media and e-commerce data APIs compared on platforms, pricing and cross-platform search](./compare/feedmcp-vs-justoneapi.md)
 - [FeedMCP vs TikHub: multi-platform social media data API compared on price, platforms, MCP and cross-platform search](./compare/feedmcp-vs-tikhub.md)
 - [MCP vs REST API for social media data: which one should you use?](./compare/mcp-vs-rest-api-for-social-data.md)
 - [Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls](./compare/raw-social-apis-vs-feedmcp.md)
-- [Social media MCP servers compared: FeedMCP vs browser MCP vs local scraper MCP](./compare/social-media-mcp-servers.md)
+- [Social media data MCP servers compared (2026): FeedMCP, TikHub, JustOneAPI, browser MCP and local scraper MCP](./compare/social-media-mcp-servers.md)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](./compare/wechat-mp-data-api.md)
 - [X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](./compare/x-twitter-data-api.md)
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](./compare/xiaohongshu-data-api.md)
@@ -99,12 +99,12 @@
 ## 6. Free Hot Search Tools
 
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-08 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-08 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-08 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-08 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-08 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-08 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-09 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-09 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-09 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-09 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-09 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-09 Zhihu Hot List](./tools/hot-search/zhihu.md)
 
 ## 7. Answers & Troubleshooting
 
@@ -404,7 +404,7 @@
 - [X post quotes API: $0.0003 per item](./apis/x/posts/quotes/list.md)
 - [X post replies API: $0.002 a call](./apis/x/posts/replies/list.md)
 - [X post retweeters API: $0.002 a call](./apis/x/posts/retweeters/list.md)
-- [X post search API: $0.03 a call](./apis/x/posts/search.md)
+- [X post search API: $0.005 a call](./apis/x/posts/search.md)
 - [X thread API: $0.0003 per item](./apis/x/posts/thread/list.md)
 - [X video transcript API: $0.006 a call](./apis/x/posts/transcript/get.md)
 - [X trends API: $0.009 a call](./apis/x/trends/list.md)
