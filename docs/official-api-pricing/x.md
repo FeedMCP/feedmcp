@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/x/"
 
 **In 2026, the official X (Twitter) API has no permanent free tier for reading public data**: X phased out its legacy Free, Basic ($200/mo) and Pro ($5,000/mo) subscriptions in favor of prepaid pay-per-use credits—charging **$0.005 per post read ($5.00 per 1,000 posts)**, **$0.010 per user/follower read ($10.00 per 1,000 users)**, and **$0.015 to create a post ($0.20 with a URL)**, with Enterprise contracts required above 3M reads/month. For read-only workloads and AI agents, **FeedMCP** charges **$0.005/page** for keyword search (~**$0.25 per 1,000 search posts** at 20 per page), **$0.002/call** for post details, replies and X Articles, and **$0.0003/item** (**$0.30 per 1,000**) for quotes, mentions and full threads—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-09 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-10 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official X (Twitter) API cost? Quotas & access rules
 
@@ -92,7 +92,7 @@ No. FeedMCP is read-only for public data. Use the official X API whenever your a
 
 ## Official sources
 
-Official X (Twitter) pricing and quota details verified on 2026-12-09 from:
+Official X (Twitter) pricing and quota details verified on 2026-12-10 from:
 
 - [X API official pricing documentation](https://docs.x.com/x-api/getting-started/pricing)
 - [X API rate limits reference](https://docs.x.com/x-api/fundamentals/rate-limits)

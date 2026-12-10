@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/xiaohongshu/"
 
 **Xiaohongshu (RedNote) does not charge per-call API fees ($0), but its official open platform offers zero public note-search, external post or comment APIs for general developers**: `open.xiaohongshu.com` is built strictly for verified merchants (shop/ERP orders), while Spotlight (Juguang) and Pugongying (PGY) commercial APIs require verified Chinese corporate accounts, active ad spend or agency approval and only expose your own authorized data. With **FeedMCP**, you skip enterprise onboarding, personal cookies and 461 captcha blocks: across 22 Xiaohongshu endpoints, note details, comments, replies, user profiles and user notes cost **$0.02/call**, while note search (with multi-upstream auto-fallback) and 15 PGY creator/keyword endpoints cost **$0.04/call**—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-09 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-10 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Xiaohongshu (RedNote) API cost? Quotas & access rules
 
@@ -90,7 +90,7 @@ No. Calls never touch your personal account, eliminating cookie expiration, 461 
 
 ## Official sources
 
-Official Xiaohongshu (RedNote) pricing and quota details verified on 2026-12-09 from:
+Official Xiaohongshu (RedNote) pricing and quota details verified on 2026-12-10 from:
 
 - [Xiaohongshu Open Platform (Merchants & ISVs)](https://open.xiaohongshu.com/)
 - [Xiaohongshu Spotlight Marketing Platform](https://ad-market.xiaohongshu.com/)

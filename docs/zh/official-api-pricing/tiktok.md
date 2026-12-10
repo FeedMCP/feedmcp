@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/tiktok/"
 
 **TikTok 官方开发者 API 全部免费（$0），但没有面向商业开发者开放「搜索全网公开视频、评论或 TikTok Shop」的官方接口**：Display API 只能读取完成 OAuth 登录的用户自己的账号与视频（600 次/分钟），Research API 仅审批欧美等地高校与非营利学术机构（默认 1,000 次/天、严禁商业用途），Commercial Content API 主要聚焦欧盟等地区广告透明数据。使用 **FeedMCP** 无需应用审核或 TikTok 账号：15 个 TikTok 接口覆盖视频搜索/详情/评论/热榜（**$0.002/次**）、广告库与 TikTok Shop 商品/评价（**$0.004/次**）、视频逐字稿（**$0.006/次**）；注册送 $0.10 试用额度（可调 50 次），失败不收费。
 
-核对日期：2026-12-09 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-10 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## TikTok官方 API 怎么收费？配额与门槛一览
 
@@ -90,7 +90,7 @@ TikTok 官方的 Display API、Research API、Content Posting API 和 Commercial
 
 ## 官方参考来源
 
-本页关于TikTok官方规则的说明核对于 2026-12-09，原始文档见：
+本页关于TikTok官方规则的说明核对于 2026-12-10，原始文档见：
 
 - [TikTok Display API 官方文档](https://developers.tiktok.com/products/display-api/)
 - [TikTok Research API 申请与限制说明](https://developers.tiktok.com/products/research-api/)

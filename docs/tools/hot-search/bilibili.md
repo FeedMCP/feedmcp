@@ -1,35 +1,35 @@
 ---
-title: "2026-12-09 Bilibili Hot Search | FeedMCP"
-description: "2026-12-09 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-10 Bilibili Hot Search | FeedMCP"
+description: "2026-12-10 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-09 Bilibili Hot Search | FeedMCP
+# 2026-12-10 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-09T04:00:27.943Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-10T04:00:30.569Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 流浪地球3首支片段 | 21.7M |
-| 2 | DDR4内存现货价率先下跌 | 2.1M |
-| 3 | 中国AI模型为何受海外欢迎 | 2.0M |
-| 4 | 珠海航展飞行表演 | 592.4K |
-| 5 | AI四天击破5个千禧年级难题 | 523.0K |
-| 6 | 麻枝准经典歌曲回顾 | 521.9K |
-| 7 | 2026年CN电竞成绩年度盘点 | 491.3K |
-| 8 | 南方下半年第一场雪或将到来 | 476.4K |
-| 9 | 谷歌NanoBanana3发布 | 469.8K |
-| 10 | 甄子丹将担任TGA颁奖嘉宾 | 449.1K |
-| 11 | 山歌版巴啦啦小魔仙 | 443.9K |
-| 12 | 巴萨2-1曼城 | 403.6K |
-| 13 | 哥斯拉大战金刚3首曝预告 | 403.6K |
-| 14 | 基围虾到底是什么虾 | 403.6K |
-| 15 | UP主李白给宣布退网 | 403.6K |
-| 16 | 甲亢哥与田一名合唱 | 403.6K |
-| 17 | 海军多款现役舰艇亮相航展 | 403.6K |
-| 18 | 三角洲S12最强武器改装方案 | 403.6K |
-| 19 | OK哥澳洲赶海竟遇心机海豹 | 403.6K |
-| 20 | 库里复出狂砍47分创纪录 | 403.6K |
+| 1 | 罗翔谈纽约华人厨师遇害案 | 2.9M |
+| 2 | 谷歌AI用17.8亿行代码攻克数学猜想 | 2.7M |
+| 3 | 麦迪时刻上演22周年 | 873.0K |
+| 4 | 猎鹰官宣正式下放大表哥与京介 | 871.0K |
+| 5 | 我国成功发射一箭六星 | 867.3K |
+| 6 | 复仇者联盟灭建国版 | 855.5K |
+| 7 | 解放军未来新枪如何做到自瞄 | 838.9K |
+| 8 | 流浪地球3预告有哪些彩蛋 | 752.7K |
+| 9 | Tank献唱镇魂街5片尾曲 | 747.6K |
+| 10 | 2027年承载了哪些特殊意义 | 701.5K |
+| 11 | 五角大楼审计为何连续九年未通过 | 700.6K |
+| 12 | 四川有一种烧烤直接扔炭上烤 | 699.0K |
+| 13 | 假如沈腾在霍格沃茨上课 | 698.3K |
+| 14 | 真人手搓演绎非凡之爱 | 688.9K |
+| 15 | 欧冠皇马客胜阿森纳提前出线 | 687.5K |
+| 16 | 流浪地球3首支片段 | 685.2K |
+| 17 | 大学生用秸秆做猫砂获国家级特等奖 | 681.2K |
+| 18 | 我军无人自主排首秀 | 664.9K |
+| 19 | 多特蒙德读秒绝杀国际米兰 | 664.3K |
+| 20 | 食贫道对谈台大教授 | 663.3K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

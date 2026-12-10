@@ -98,12 +98,12 @@
 ## 6. 免费实时热搜榜与历史存档
 
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-09 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-09 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-09 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-09 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-09 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-09 知乎热榜](./tools/hot-search/zhihu.md)
+- [2026-12-10 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-10 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-10 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-10 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-10 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-10 知乎热榜](./tools/hot-search/zhihu.md)
 
 ## 7. 常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
 

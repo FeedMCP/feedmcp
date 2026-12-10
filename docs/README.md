@@ -99,12 +99,12 @@
 ## 6. Free Hot Search Tools
 
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-09 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-09 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-09 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-09 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-09 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-09 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-10 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-10 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-10 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-10 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-10 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-10 Zhihu Hot List](./tools/hot-search/zhihu.md)
 
 ## 7. Answers & Troubleshooting
 

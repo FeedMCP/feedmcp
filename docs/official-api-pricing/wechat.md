@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/wechat/"
 
 **WeChat's official Official Account (MP) API charges $0 per call (businesses pay ¥300/year for WeChat Verification to unlock advanced endpoints), but it is strictly limited to managing your own account**: it **cannot** search external Official Accounts, fetch other accounts' article histories, read their view/like/share counts or comments, or query WeChat Index, and daily calls are capped (returning error `45009` when exceeded). With **FeedMCP**, you can read public WeChat MP article full text, read/like/share stats, comments, account profiles, article history and WeChat article search at **$0.02/call** (verified business owner and WeChat Index at **$0.10/call**) with no WeChat login or QR scan—$0.10 free trial credit and failed calls free.
 
-Verified 2026-12-09 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-10 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official WeChat Official Accounts API cost? Quotas & access rules
 
@@ -91,7 +91,7 @@ Never. Deleted articles, bad URLs and timeouts return `charged: false`.
 
 ## Official sources
 
-Official WeChat Official Accounts pricing and quota details verified on 2026-12-09 from:
+Official WeChat Official Accounts pricing and quota details verified on 2026-12-10 from:
 
 - [WeChat Official Account Developer Docs](https://developers.weixin.qq.com/doc/offiaccount/Getting_Started/Overview.html)
 - [WeChat MP API call frequency limits (45009)](https://developers.weixin.qq.com/doc/offiaccount/Message_Management/API_Call_Limits.html)
