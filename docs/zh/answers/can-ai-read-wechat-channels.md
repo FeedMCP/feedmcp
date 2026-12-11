@@ -1,6 +1,6 @@
 ---
 title: "有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？ | FeedMCP"
-description: "有。FeedMCP 提供 7 个微信视频号公开数据接口，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 $0.02）、评论回复（$0.015）以及直播回放列表（$0.05），全部支持 HTTP API 和 MCP 直接调用。"
+description: "有。FeedMCP 提供 7 个微信视频号公开数据接口，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 $0.02）、评论回复（$0.015）以及直播回放列表（$0.05）。在 ChatGPT / Claude 中只需填 https://api.feedmcp.com/"
 canonical: "https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/"
 
 # 有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？
 
-有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.02**）、评论回复（**$0.015**）以及直播回放列表（**$0.05**），全部支持 HTTP API 和 MCP 直接调用。
+有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.02**）、评论回复（**$0.015**）以及直播回放列表（**$0.05**）。在 ChatGPT / Claude 中只需填 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**即可调用，也支持标准 REST API。
 
 微信视频号本身没有对普通开发者开放的公开内容检索接口，且链接结构封闭。通过 FeedMCP 可以先用 `wechat.accounts.search` 或 `wechat_channels.videos.search` 定位目标视频号和作品 ID，再自动拉取评论做竞品和客诉分析。详见 [视频号 API](https://feedmcp.com/zh/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/wechat_channels/videos/search" \
 
 ### 有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？
 
-有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.02**）、评论回复（**$0.015**）以及直播回放列表（**$0.05**），全部支持 HTTP API 和 MCP 直接调用。
+有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.02**）、评论回复（**$0.015**）以及直播回放列表（**$0.05**）。在 ChatGPT / Claude 中只需填 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**即可调用，也支持标准 REST API。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
@@ -70,10 +70,10 @@ curl "https://api.feedmcp.com/v1/wechat_channels/videos/search" \
 
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 AI 读取微信公众号文章全文、阅读点赞数和评论？](https://feedmcp.com/zh/answers/can-ai-read-wechat-official-accounts/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [ChatGPT 能直接读小红书笔记和评论吗？不用填 API Key 的 OAuth 接入方法](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 ChatGPT、Claude 等 AI 读取微信公众号文章全文、阅读点赞数和评论？](https://feedmcp.com/zh/answers/can-ai-read-wechat-official-accounts/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 
 ---
 

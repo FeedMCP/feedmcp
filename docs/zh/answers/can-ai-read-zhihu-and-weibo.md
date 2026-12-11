@@ -1,6 +1,6 @@
 ---
 title: "怎么让 AI 同时读取知乎问答、热榜和微博热搜、评论？ | FeedMCP"
-description: "在 FeedMCP 中，10 个知乎接口（全部 $0.002/次）和 8 个微博接口（基础接口 $0.002/次，微博搜索 $0.003/次）共用同一把 Key 和统一返回格式，可一次性监控知乎热榜/高赞回答与微博热搜/实时舆情评论。"
+description: "在 ChatGPT / Claude 中添加 https://api.feedmcp.com/mcp（OAuth 登录点「允许」、不用填 API Key）或在脚本中使用同一把 API Key，即可一次性调用 10 个知乎接口（全部 $0.002/次）和 8 个微博接口（基础接口 $0.002/次，微博搜索 $"
 canonical: "https://feedmcp.com/zh/answers/can-ai-read-zhihu-and-weibo/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-zhihu-and-weibo/"
 
 # 怎么让 AI 同时读取知乎问答、热榜和微博热搜、评论？
 
-在 FeedMCP 中，**10 个知乎接口**（全部 **$0.002/次**）和 **8 个微博接口**（基础接口 **$0.002/次**，微博搜索 **$0.003/次**）共用同一把 Key 和统一返回格式，可一次性监控知乎热榜/高赞回答与微博热搜/实时舆情评论。
+在 ChatGPT / Claude 中添加 `https://api.feedmcp.com/mcp`（**OAuth 登录点「允许」、不用填 API Key**）或在脚本中使用同一把 API Key，即可一次性调用 **10 个知乎接口**（全部 **$0.002/次**）和 **8 个微博接口**（基础接口 **$0.002/次**，微博搜索 **$0.003/次**），统一返回格式，监控知乎热榜/高赞回答与微博热搜/实时舆情评论。
 
 知乎擅长深度行业评测和长尾决策问题，微博擅长突发舆情和品牌危机监测。把两者接进同一个 AI 工作流里，每天不到 `$0.05` 就能自动产出品牌口碑日报。详见 [知乎 API](https://feedmcp.com/zh/apis/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 和 [微博 API](https://feedmcp.com/zh/apis/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/weibo/trends/list" \
 
 ### 怎么让 AI 同时读取知乎问答、热榜和微博热搜、评论？
 
-在 FeedMCP 中，**10 个知乎接口**（全部 **$0.002/次**）和 **8 个微博接口**（基础接口 **$0.002/次**，微博搜索 **$0.003/次**）共用同一把 Key 和统一返回格式，可一次性监控知乎热榜/高赞回答与微博热搜/实时舆情评论。
+在 ChatGPT / Claude 中添加 `https://api.feedmcp.com/mcp`（**OAuth 登录点「允许」、不用填 API Key**）或在脚本中使用同一把 API Key，即可一次性调用 **10 个知乎接口**（全部 **$0.002/次**）和 **8 个微博接口**（基础接口 **$0.002/次**，微博搜索 **$0.003/次**），统一返回格式，监控知乎热榜/高赞回答与微博热搜/实时舆情评论。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
@@ -71,9 +71,9 @@ curl "https://api.feedmcp.com/v1/weibo/trends/list" \
 - [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [ChatGPT 能直接读小红书笔记和评论吗？不用填 API Key 的 OAuth 接入方法](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 
 ---
 

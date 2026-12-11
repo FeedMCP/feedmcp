@@ -1,14 +1,14 @@
 ---
-title: "怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？ | FeedMCP"
-description: "FeedMCP 提供 8 个 B 站公开接口：视频详情、评论、楼中楼回复、UP 主资料、UP 主视频列表、账号搜索和热门榜均为 $0.002/次，视频关键词搜索 $0.003/次，失败不收费，无需处理 B 站 WBI 签名或 Cookie 412 风控。"
+title: "怎么让 AI 读取 B站视频信息、评论、UP 主作品和热门榜？ | FeedMCP"
+description: "在 ChatGPT / Claude 中添加 FeedMCP 远程 MCP（https://api.feedmcp.com/mcp，OAuth 登录点「允许」、不用填 API Key）或在 Cursor / DeepSeek 中配置同一地址，即可调用 8 个 B站公开接口：视频详情、评论、楼中楼回复、UP 主"
 canonical: "https://feedmcp.com/zh/answers/can-ai-read-bilibili/"
 ---
 [问题解答](../answers.md)
 
 
-# 怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？
+# 怎么让 AI 读取 B站视频信息、评论、UP 主作品和热门榜？
 
-FeedMCP 提供 **8 个 B 站公开接口**：视频详情、评论、楼中楼回复、UP 主资料、UP 主视频列表、账号搜索和热门榜均为 **$0.002/次**，视频关键词搜索 **$0.003/次**，失败不收费，无需处理 B 站 WBI 签名或 Cookie 412 风控。
+在 ChatGPT / Claude 中添加 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`，**OAuth 登录点「允许」、不用填 API Key**）或在 Cursor / DeepSeek 中配置同一地址，即可调用 **8 个 B站公开接口**：视频详情、评论、楼中楼回复、UP 主资料、UP 主视频列表、账号搜索和热门榜均为 **$0.002/次**，视频关键词搜索 **$0.003/次**，失败不收费，无需处理 B站 WBI 签名或 Cookie 412 风控。
 
 支持直接传入 BV 号（如 `BV1xx411c7mD`）查询视频和评论区，非常适合数码评测、游戏、二次元和知识区的内容选题与舆情分析。详见 [B 站 API](https://feedmcp.com/zh/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -53,9 +53,9 @@ curl "https://api.feedmcp.com/v1/bilibili/trends/list" \
 
 ## 常见问题
 
-### 怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？
+### 怎么让 AI 读取 B站视频信息、评论、UP 主作品和热门榜？
 
-FeedMCP 提供 **8 个 B 站公开接口**：视频详情、评论、楼中楼回复、UP 主资料、UP 主视频列表、账号搜索和热门榜均为 **$0.002/次**，视频关键词搜索 **$0.003/次**，失败不收费，无需处理 B 站 WBI 签名或 Cookie 412 风控。
+在 ChatGPT / Claude 中添加 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`，**OAuth 登录点「允许」、不用填 API Key**）或在 Cursor / DeepSeek 中配置同一地址，即可调用 **8 个 B站公开接口**：视频详情、评论、楼中楼回复、UP 主资料、UP 主视频列表、账号搜索和热门榜均为 **$0.002/次**，视频关键词搜索 **$0.003/次**，失败不收费，无需处理 B站 WBI 签名或 Cookie 412 风控。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
@@ -70,9 +70,9 @@ FeedMCP 提供 **8 个 B 站公开接口**：视频详情、评论、楼中楼�
 - [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [ChatGPT 能直接读小红书笔记和评论吗？不用填 API Key 的 OAuth 接入方法](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 
 ---
 

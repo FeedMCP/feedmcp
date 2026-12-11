@@ -1,5 +1,5 @@
 ---
-title: "Social Media API Pricing: Pay Per Call From $0.0003, $0.10 Free Trial, $10 Min Top-Up | FeedMCP"
+title: "Social Media API Pricing: From $0.0003, $0.10 Free Trial (50 Calls), $10 Min Top-Up, Failures Free | FeedMCP"
 description: "Pay-per-call social media API with no monthly subscription and balances that never expire. From $0.0003/call ($0.002 Douyin/TikTok/YouTube/Weibo/Bilibili; $0.02–$0.04 Xiaohongshu/WeChat). $0.10 free trial (no card, up to 50 calls), $10 min top-up, failed calls $0.00."
 canonical: "https://feedmcp.com/pricing/"
 ---

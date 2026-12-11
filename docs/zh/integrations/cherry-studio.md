@@ -1,12 +1,12 @@
 ---
-title: "怎么把社媒数据接进 Cherry Studio（FeedMCP 接入指南） | FeedMCP"
+title: "Cherry Studio 接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明） | FeedMCP"
 description: "Cherry Studio 原生支持 Streamable HTTP MCP，非常适合搭配 DeepSeek、Claude、GPT 或本地模型一起调用 FeedMCP，不用写任何代码即可让 AI 读小红书、抖音、公众号和海外社媒。"
 canonical: "https://feedmcp.com/zh/integrations/cherry-studio/"
 ---
 [客户端接入](../integrations.md) / Cherry Studio
 
 
-# 怎么把社媒数据接进 Cherry Studio（FeedMCP 接入指南）
+# Cherry Studio 接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）
 
 Cherry Studio 原生支持 Streamable HTTP MCP，非常适合搭配 DeepSeek、Claude、GPT 或本地模型一起调用 FeedMCP，不用写任何代码即可让 AI 读小红书、抖音、公众号和海外社媒。
 
@@ -16,7 +16,7 @@ Cherry Studio 原生支持 Streamable HTTP MCP，非常适合搭配 DeepSeek、C
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10 |
+| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 
@@ -41,6 +41,20 @@ Authorization=Bearer fmk_live_你的Key
 ### 3. 验证连通性
 
 保存后点工具列表图标，能看到 `find`、`describe`、`call`、`account` 四个工具即连通成功。
+
+## 中国大陆网络访问与连接说明
+
+- **免本地爬虫与代理池**：`https://api.feedmcp.com/mcp` 与 `https://api.feedmcp.com/v1/*` 托管在 Cloudflare 全球边缘网络（标准 HTTPS 443 端口、无状态 Streamable HTTP）。小红书、抖音、公众号、B站、知乎、微博的数据获取全部在服务端完成，**无需本机运行爬虫、无需登录任何社媒账号，也无需自备住宅代理**。
+- **1 秒验证本机连通性（免费、免 Key）**：配置前建议先运行一次免费状态探针确认当前网络出口延迟：
+
+```bash
+curl -i https://api.feedmcp.com/v1/catalog/status
+```
+
+- **连接超时 / TLS 复位排查**：若所在宽带、运营商出口或公司内网访问 Cloudflare 边缘节点存在偶发波动或超时：
+  - **桌面客户端（Cherry Studio / WorkBuddy / 豆包工作）**：在客户端设置中启用系统代理或 HTTPS 代理，确保发往 `api.feedmcp.com` 的 Streamable HTTP 请求走同一稳定链路，且不要截断分块响应。
+  - **API / 脚本 / 工作流（DeepSeek API / Dify / n8n / Qwen-Agent）**：建议将单次请求超时设为 **30 秒**（搜索类接口通常 2–8 秒返回），必要时配置 `HTTPS_PROXY`，并在失败重试时携带同一个 `Idempotency-Key`（24 小时内绝不重复扣费）。
+- **国内友好计费与支付**：邮箱注册免绑卡送 **$0.10 免费试用额度**（最高 50 次 `$0.002` 接口）；在线自助 **$10 起充并直接支持支付宝**，余额永不过期、超时与失败扣费 **$0.00**。
 
 ## 第一次对话可以这样问
 
@@ -67,6 +81,10 @@ Authorization=Bearer fmk_live_你的Key
 ### 在 Cherry Studio 里能读哪些平台的数据？
 
 全部 21 个平台、193 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+
+### 在中国大陆网络环境下，Cherry Studio 能正常连接 FeedMCP MCP 吗？
+
+FeedMCP（`https://api.feedmcp.com/mcp`）托管在 Cloudflare 全球边缘网络（标准 HTTPS 443 端口），所有平台抓取均在云端完成，**不需要本机爬虫、小红书/抖音/公众号账号或住宅代理池**。配置前可先免费访问 `GET https://api.feedmcp.com/v1/catalog/status` 验证连通性；若当地运营商访问 Cloudflare 偶发波动或超时，在客户端开启系统代理/HTTPS 代理并将单次超时设为 30 秒即可（重试带同一个 `Idempotency-Key` 不重复扣费）。在线充值 $10 起且直接支持支付宝。
 
 ## 其他 AI 客户端接入
 

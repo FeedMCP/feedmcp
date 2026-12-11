@@ -16,7 +16,7 @@ Connect FeedMCP to OpenAI Codex CLI with 3 lines in `~/.codex/config.toml` so Co
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit |
+| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 

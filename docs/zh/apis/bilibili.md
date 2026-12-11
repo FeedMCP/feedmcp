@@ -1,6 +1,6 @@
 ---
-title: "B 站数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论 | FeedMCP"
-description: "免 WBI 签名、免 412 风控的第三方 B 站 API（8 个接口）：关键词搜视频（$0.003）、按 BV 号查播放/投币/收藏详情、分页评论与楼中楼回复、UP 主作品列表与 B 站热搜榜（$0.002），失败不收费，注册送 $0.10。"
+title: "B站（Bilibili）数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论 | FeedMCP"
+description: "免 WBI 签名、免 412 风控的第三方 B站 API（8 个接口）：关键词搜视频（$0.003）、按 BV 号查播放/投币/收藏详情、分页评论与楼中楼回复、UP 主作品列表与 B站热搜榜（$0.002），失败不收费，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/bilibili/"
 ---
 [数据接口](../apis.md) / B 站
@@ -82,7 +82,7 @@ canonical: "https://feedmcp.com/zh/apis/bilibili/"
 
 - [指南：B 站有 API 吗？用 Python 搜视频、拉播放投币收藏与导出评论 CSV（2026）](https://feedmcp.com/zh/guides/bilibili-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
-- [怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？](https://feedmcp.com/zh/answers/can-ai-read-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [怎么让 AI 读取 B站视频信息、评论、UP 主作品和热门榜？](https://feedmcp.com/zh/answers/can-ai-read-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么批量导出 B 站视频评论区和楼中楼回复？](https://feedmcp.com/zh/answers/export-bilibili-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [MediaCrawler 频繁失效、要扫码登录怎么办？有什么稳定替代方案？](https://feedmcp.com/zh/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [调 B 站接口报 -412 或 -352 风控怎么解决？](https://feedmcp.com/zh/answers/bilibili-error-412-and-352/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

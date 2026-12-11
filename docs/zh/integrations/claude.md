@@ -1,12 +1,12 @@
 ---
-title: "怎么把社媒数据接进 Claude（Desktop / Web）（FeedMCP 接入指南） | FeedMCP"
+title: "Claude 接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key） | FeedMCP"
 description: "把 FeedMCP 添加到 Claude Desktop 或支持远程 MCP 的 Claude 客户端后，可直接用自然语言让 Claude 读小红书、抖音、公众号、TikTok、YouTube 和 X 公开数据。"
 canonical: "https://feedmcp.com/zh/integrations/claude/"
 ---
 [客户端接入](../integrations.md) / Claude（Desktop / Web）
 
 
-# 怎么把社媒数据接进 Claude（Desktop / Web）（FeedMCP 接入指南）
+# Claude 接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key）
 
 把 FeedMCP 添加到 Claude Desktop 或支持远程 MCP 的 Claude 客户端后，可直接用自然语言让 Claude 读小红书、抖音、公众号、TikTok、YouTube 和 X 公开数据。
 
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/claude/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10 |
+| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 

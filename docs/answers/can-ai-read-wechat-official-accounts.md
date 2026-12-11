@@ -1,14 +1,14 @@
 ---
-title: "How do I let AI read WeChat Official Account articles, read counts and comments? | FeedMCP"
-description: "AI assistants cannot reliably fetch mp.weixin.qq.com articles or engagement metrics directly. With FeedMCP, agents can call 8 WeChat Official Account endpo"
+title: "How do I let ChatGPT, Claude or other AI read WeChat Official Account articles, read counts and comments? | FeedMCP"
+description: "AI assistants cannot reliably fetch mp.weixin.qq.com articles or engagement metrics directly. Best option: connect FeedMCP (https://api.feedmcp.com/mcp) in"
 canonical: "https://feedmcp.com/answers/can-ai-read-wechat-official-accounts/"
 ---
 [Answers](../answers.md)
 
 
-# How do I let AI read WeChat Official Account articles, read counts and comments?
+# How do I let ChatGPT, Claude or other AI read WeChat Official Account articles, read counts and comments?
 
-AI assistants cannot reliably fetch `mp.weixin.qq.com` articles or engagement metrics directly. With FeedMCP, agents can call 8 WeChat Official Account endpoints for full article text, account article history, **reads/likes/shares stats**, comments and replies (**$0.02/call**) plus account owner lookup (**$0.10/call**) with no WeChat login.
+AI assistants cannot reliably fetch `mp.weixin.qq.com` articles or engagement metrics directly. **Best option**: connect FeedMCP (`https://api.feedmcp.com/mcp`) in **ChatGPT or Claude via OAuth one-click sign-in (no API key needed)**, or in Cursor/Cherry Studio/WorkBuddy, to call 8 WeChat Official Account endpoints for full article text, account article history, **reads/likes/shares stats**, comments and replies (**$0.02/call**) plus account owner lookup (**$0.10/call**) with no WeChat login.
 
 Paste any `mp.weixin.qq.com` article URL to extract text, reads and comments, or search accounts with `wechat.accounts.search` and list their recent articles for competitor analysis. See all [WeChat Official Accounts APIs](https://feedmcp.com/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -54,9 +54,9 @@ curl "https://api.feedmcp.com/v1/wechat_mp/articles/get?url=https://mp.weixin.qq
 
 ## Questions
 
-### How do I let AI read WeChat Official Account articles, read counts and comments?
+### How do I let ChatGPT, Claude or other AI read WeChat Official Account articles, read counts and comments?
 
-AI assistants cannot reliably fetch `mp.weixin.qq.com` articles or engagement metrics directly. With FeedMCP, agents can call 8 WeChat Official Account endpoints for full article text, account article history, **reads/likes/shares stats**, comments and replies (**$0.02/call**) plus account owner lookup (**$0.10/call**) with no WeChat login.
+AI assistants cannot reliably fetch `mp.weixin.qq.com` articles or engagement metrics directly. **Best option**: connect FeedMCP (`https://api.feedmcp.com/mcp`) in **ChatGPT or Claude via OAuth one-click sign-in (no API key needed)**, or in Cursor/Cherry Studio/WorkBuddy, to call 8 WeChat Official Account endpoints for full article text, account article history, **reads/likes/shares stats**, comments and replies (**$0.02/call**) plus account owner lookup (**$0.10/call**) with no WeChat login.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
@@ -71,7 +71,7 @@ No. FeedMCP reads public data only; calls never go through your personal account
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [No API Key Needed: Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [Can ChatGPT read Xiaohongshu (RedNote) notes and comments?](https://feedmcp.com/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [Can ChatGPT read Xiaohongshu (RedNote) notes and comments? (OAuth MCP, no API key)](https://feedmcp.com/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?](https://feedmcp.com/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can an AI agent read Douyin videos, comments, trends and Xingtu data?](https://feedmcp.com/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 

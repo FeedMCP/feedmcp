@@ -16,7 +16,7 @@ Import `https://feedmcp.com/openapi.json` directly into Dify as a custom tool, o
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit |
+| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -46,6 +46,18 @@ In an **HTTP Request** node:
 
 Run a test call in Dify or Execute Node in n8n and verify `code: "ok"` with `meta.billing`.
 
+## Mainland China network & connectivity notes
+
+- **No local scraper or proxy pool**: `https://api.feedmcp.com/mcp` and `https://api.feedmcp.com/v1/*` run on Cloudflare's global edge over standard HTTPS (port 443, stateless Streamable HTTP). All social platform requests run server-side—no local browser, platform account or residential proxies required.
+- **Verify connectivity in 1 second (free, no key)**:
+
+```bash
+curl -i https://api.feedmcp.com/v1/catalog/status
+```
+
+- **Troubleshooting timeouts or TLS resets from mainland China networks**: If your local ISP or corporate firewall throttles Cloudflare edge routes, enable your system/HTTPS proxy inside desktop clients (Cherry Studio, WorkBuddy, Doubao Work) or set `HTTPS_PROXY` in server/workflow runners (DeepSeek API, Dify, n8n, Qwen-Agent), use a **30-second** request timeout, and send the same `Idempotency-Key` on retries.
+- **Alipay & zero-risk trial**: Sign up with email for **$0.10 free trial credit** (no card, up to 50 calls), self-serve top-ups start at **$10 with Alipay supported**, balances never expire, and timeouts or failures cost **$0.00**.
+
 ## First prompts to try
 
 | Prompt | Estimated cost |
@@ -71,6 +83,10 @@ Set a total spend cap on the API key in the console, and use `X-Max-Price` / `ma
 ### Which platforms can Dify & n8n Workflows read through FeedMCP?
 
 All 21 platforms and 193 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
+
+### How should users in mainland China connect Dify & n8n Workflows to FeedMCP?
+
+FeedMCP (`https://api.feedmcp.com/mcp`) runs on Cloudflare's global edge over standard HTTPS (port 443). All platform fetching runs server-side—no local browser scraper, platform cookies or residential proxy pool is needed. Test connectivity first with the free `GET https://api.feedmcp.com/v1/catalog/status` endpoint; if a local carrier or corporate network drops Cloudflare connections, route the client through an HTTPS/system proxy with a 30s timeout and reuse `Idempotency-Key` on retries. Top-ups start at $10 with Alipay supported.
 
 ## Other AI client guides
 

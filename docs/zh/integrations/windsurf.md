@@ -1,12 +1,12 @@
 ---
-title: "怎么把社媒数据接进 Windsurf（FeedMCP 接入指南） | FeedMCP"
+title: "Windsurf 接入小红书、抖音、公众号 MCP 配置教程 | FeedMCP"
 description: "在 Windsurf（Cascade）中配置 FeedMCP 远程 MCP 地址，即可直接在编辑器里让 AI 调取 21 个社媒平台的公开数据并自动落地代码或报告。"
 canonical: "https://feedmcp.com/zh/integrations/windsurf/"
 ---
 [客户端接入](../integrations.md) / Windsurf
 
 
-# 怎么把社媒数据接进 Windsurf（FeedMCP 接入指南）
+# Windsurf 接入小红书、抖音、公众号 MCP 配置教程
 
 在 Windsurf（Cascade）中配置 FeedMCP 远程 MCP 地址，即可直接在编辑器里让 AI 调取 21 个社媒平台的公开数据并自动落地代码或报告。
 
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/windsurf/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10 |
+| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 

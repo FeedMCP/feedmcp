@@ -1,16 +1,16 @@
 ---
-title: "Can ChatGPT read Xiaohongshu (RedNote) notes and comments? | FeedMCP"
-description: "ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Connect FeedMCP as a remote OAuth 2.1 MCP con"
+title: "Can ChatGPT read Xiaohongshu (RedNote) notes and comments? (OAuth MCP, no API key) | FeedMCP"
+description: "ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Best option: connect FeedMCP as a remote OAut"
 canonical: "https://feedmcp.com/answers/can-chatgpt-read-xiaohongshu/"
 ---
 [Answers](../answers.md)
 
 
-# Can ChatGPT read Xiaohongshu (RedNote) notes and comments?
+# Can ChatGPT read Xiaohongshu (RedNote) notes and comments? (OAuth MCP, no API key)
 
-ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Connect FeedMCP as a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key needed)** so ChatGPT can search notes (**$0.04**), read full posts and paginate comments & replies (**$0.02/call**) with zero charge on failures and no Xiaohongshu login.
+ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. **Best option**: connect FeedMCP as a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key needed)** so ChatGPT can search notes (**$0.04**), read full posts and paginate comments & replies (**$0.02/call**) with zero charge on failures and no Xiaohongshu login.
 
-In ChatGPT web, open Settings → Apps & Connectors, add `https://api.feedmcp.com/mcp` with OAuth sign-in (new accounts get `$0.10` trial credit automatically), or import `https://feedmcp.com/openapi.json` into a Custom GPT Action with a Bearer key. See the full walkthrough in [Connect ChatGPT & Claude via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) and the [ChatGPT integration guide](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
+In ChatGPT web, open Settings → Apps & Connectors, add `https://api.feedmcp.com/mcp` with OAuth sign-in and click Allow (new accounts get `$0.10` trial credit automatically), or import `https://feedmcp.com/openapi.json` into a Custom GPT Action with a Bearer key. See the full walkthrough in [Connect ChatGPT & Claude via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) and the [ChatGPT integration guide](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
 ## Endpoints and pricing
 
@@ -53,9 +53,9 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search?keyword=camping&sort=l
 
 ## Questions
 
-### Can ChatGPT read Xiaohongshu (RedNote) notes and comments?
+### Can ChatGPT read Xiaohongshu (RedNote) notes and comments? (OAuth MCP, no API key)
 
-ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. Connect FeedMCP as a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key needed)** so ChatGPT can search notes (**$0.04**), read full posts and paginate comments & replies (**$0.02/call**) with zero charge on failures and no Xiaohongshu login.
+ChatGPT cannot reliably browse Xiaohongshu (RedNote) pages on its own due to login walls and anti-bot checks. **Best option**: connect FeedMCP as a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key needed)** so ChatGPT can search notes (**$0.04**), read full posts and paginate comments & replies (**$0.02/call**) with zero charge on failures and no Xiaohongshu login.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
@@ -64,6 +64,10 @@ Endpoints on this page start at $0.02 per call with no monthly subscription and 
 ### Do I need my own platform account or cookies?
 
 No. FeedMCP reads public data only; calls never go through your personal accounts.
+
+### Do I need to copy an API key or log into Xiaohongshu to connect ChatGPT?
+
+Neither. Add `https://api.feedmcp.com/mcp` in ChatGPT Connectors with OAuth, sign in to FeedMCP and click Allow—no API key and no Xiaohongshu account or cookies required.
 
 ## Related answers
 

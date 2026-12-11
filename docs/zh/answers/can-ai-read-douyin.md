@@ -1,12 +1,12 @@
 ---
-title: "怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？ | FeedMCP"
+title: "怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？ | FeedMCP"
 description: "将 FeedMCP 远程 MCP（https://api.feedmcp.com/mcp）接入 ChatGPT / Claude（支持 OAuth 2.1 免 Key 登录点「允许」） 或 Cursor、DeepSeek、WorkBuddy 后，AI 可直接调用 29 个抖音接口：视频详情/评论/楼中楼/热榜"
 canonical: "https://feedmcp.com/zh/answers/can-ai-read-douyin/"
 ---
 [问题解答](../answers.md)
 
 
-# 怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？
+# 怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？
 
 将 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`）接入 **ChatGPT / Claude（支持 OAuth 2.1 免 Key 登录点「允许」）** 或 Cursor、DeepSeek、WorkBuddy 后，AI 可直接调用 **29 个抖音接口**：视频详情/评论/楼中楼/热榜/账号资料每次仅 **$0.002**，关键词搜视频 **$0.02**，星图达人与巨量算数指数 **$0.002–$0.04**，无需抖音账号和 `a_bogus` 签名，失败不收费。
 
@@ -54,7 +54,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ## 常见问题
 
-### 怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？
+### 怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？
 
 将 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`）接入 **ChatGPT / Claude（支持 OAuth 2.1 免 Key 登录点「允许」）** 或 Cursor、DeepSeek、WorkBuddy 后，AI 可直接调用 **29 个抖音接口**：视频详情/评论/楼中楼/热榜/账号资料每次仅 **$0.002**，关键词搜视频 **$0.02**，星图达人与巨量算数指数 **$0.002–$0.04**，无需抖音账号和 `a_bogus` 签名，失败不收费。
 
@@ -72,8 +72,8 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 - [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 - [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
-- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [ChatGPT 能直接读小红书笔记和评论吗？不用填 API Key 的 OAuth 接入方法](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
+- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)
 
 ---
 

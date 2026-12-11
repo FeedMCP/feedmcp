@@ -3,13 +3,13 @@ title: "社媒数据 MCP 服务（OAuth 免 Key）：让 ChatGPT、Claude、Curs
 description: "一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor 直接读取小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录授权（不用填 API Key），不需要平台账号，注册送 $0.10 试用，失败不收费。"
 canonical: "https://feedmcp.com/zh/mcp/"
 ---
-# FeedMCP 的 MCP 服务：让 AI 读 TikTok、YouTube、小红书、抖音
+# 社媒数据 MCP 服务（OAuth 免 Key）：让 ChatGPT、Claude、Cursor 读小红书、抖音、公众号
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
 一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor 直接读取小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录授权（不用填 API Key），不需要平台账号，注册送 $0.10 试用，失败不收费。
 
-把 FeedMCP 装进 Claude、Cursor 或 Codex，直接说你要什么数据，AI 就能找到合适的接口、查看价格并调用。共 193 个接口，按次付费。
+在 **ChatGPT、Claude（网页版 / 桌面版）或豆包工作**中只填一个地址 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**，或在 Cursor、Claude Code、Codex、Cherry Studio、WorkBuddy 中接入同一地址，直接说你要什么数据，AI 就能自动找到接口、查看价格并调用。共 193 个接口，按次付费、失败不收费。
 
 | 项目 | 值 |
 | --- | --- |

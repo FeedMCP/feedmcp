@@ -1,12 +1,12 @@
 ---
-title: "怎么把社媒数据接进 OpenAI Codex CLI（FeedMCP 接入指南） | FeedMCP"
+title: "OpenAI Codex CLI 接入小红书、抖音、公众号 MCP 配置教程 | FeedMCP"
 description: "在 OpenAI Codex CLI 中只需 3 行 TOML 配置即可接入 FeedMCP 远程 MCP，让 Codex 在命令行直接查社媒数据、抓视频字幕和生成分析脚本。"
 canonical: "https://feedmcp.com/zh/integrations/codex/"
 ---
 [客户端接入](../integrations.md) / OpenAI Codex CLI
 
 
-# 怎么把社媒数据接进 OpenAI Codex CLI（FeedMCP 接入指南）
+# OpenAI Codex CLI 接入小红书、抖音、公众号 MCP 配置教程
 
 在 OpenAI Codex CLI 中只需 3 行 TOML 配置即可接入 FeedMCP 远程 MCP，让 Codex 在命令行直接查社媒数据、抓视频字幕和生成分析脚本。
 
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/codex/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10 |
+| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 

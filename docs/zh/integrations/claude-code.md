@@ -1,12 +1,12 @@
 ---
-title: "怎么把社媒数据接进 Claude Code（FeedMCP 接入指南） | FeedMCP"
+title: "Claude Code 接入小红书、抖音、公众号 MCP 配置教程 | FeedMCP"
 description: "一行命令把 FeedMCP 装进 Claude Code，让终端里的 AI 编程助手直接查询 TikTok、YouTube、X、小红书、抖音、公众号等 21 个平台的公开数据，按次付费、失败不收费。"
 canonical: "https://feedmcp.com/zh/integrations/claude-code/"
 ---
 [客户端接入](../integrations.md) / Claude Code
 
 
-# 怎么把社媒数据接进 Claude Code（FeedMCP 接入指南）
+# Claude Code 接入小红书、抖音、公众号 MCP 配置教程
 
 一行命令把 FeedMCP 装进 Claude Code，让终端里的 AI 编程助手直接查询 TikTok、YouTube、X、小红书、抖音、公众号等 21 个平台的公开数据，按次付费、失败不收费。
 
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/claude-code/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10 |
+| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 

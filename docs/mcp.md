@@ -3,13 +3,13 @@ title: "Social Media MCP Server (OAuth, No API Key): Connect ChatGPT, Claude & C
 description: "One hosted MCP server (https://api.feedmcp.com/mcp) for ChatGPT, Claude and Cursor across 21 platforms including TikTok, YouTube, X, Xiaohongshu and Douyin. OAuth 2.1 one-click sign-in (no API key needed), $0.10 free trial, failed calls free."
 canonical: "https://feedmcp.com/mcp/"
 ---
-# FeedMCP MCP server: let your AI read TikTok, YouTube, Instagram, X and Xiaohongshu
+# FeedMCP MCP server (OAuth, no API key): let ChatGPT, Claude & Cursor read 21 social platforms
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
 One hosted MCP server (https://api.feedmcp.com/mcp) for ChatGPT, Claude and Cursor across 21 platforms including TikTok, YouTube, X, Xiaohongshu and Douyin. OAuth 2.1 one-click sign-in (no API key needed), $0.10 free trial, failed calls free.
 
-Connect FeedMCP to Claude, Cursor or Codex and ask for the data you need. The AI finds the right endpoint, checks its price and calls it. All 193 endpoints are billed per call.
+Connect **ChatGPT, Claude (web / desktop) or Doubao Work** with just `https://api.feedmcp.com/mcp` via **OAuth one-click sign-in (no API key needed)**, or add the same URL to Cursor, Claude Code, Codex, Cherry Studio or WorkBuddy. The AI finds the right endpoint, checks its price and calls it across all 193 endpoints—pay per call, failures free.
 
 | Item | Value |
 | --- | --- |

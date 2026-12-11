@@ -7,31 +7,31 @@ canonical: "https://feedmcp.com/zh/status/"
 
 根据最近 30 分钟的真实调用结果计算，每 10 分钟更新一次。只统计平台侧和我们自己的错误，不计入参数错误。
 
-共监控 **21 个平台、193 个接口**：当前 **17 / 21 个平台正常**（已观测平台实时正常率 **89.5%**，17/19），1 个部分受影响，1 个不可用；最近检查：2026-12-11 19:20 (UTC+8)；失败调用扣费 **$0.00**。
+共监控 **21 个平台、193 个接口**：当前 **17 / 21 个平台正常**（已观测平台实时正常率 **89.5%**，17/19），1 个部分受影响，1 个不可用；最近检查：2026-12-11 19:40 (UTC+8)；失败调用扣费 **$0.00**。
 
 | 平台 | 接口数 | 实时状态 | 最近检查 |
 | --- | --- | --- | --- |
-| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 15 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [YouTube](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [Instagram](https://feedmcp.com/zh/apis/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 9 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [X（Twitter）](https://feedmcp.com/zh/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 21 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [Threads](https://feedmcp.com/zh/apis/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [Telegram](https://feedmcp.com/zh/apis/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 暂无近期样本 | 2026-12-11 19:20 (UTC+8) |
-| [Reddit](https://feedmcp.com/zh/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 6 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [LinkedIn](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [Facebook](https://feedmcp.com/zh/apis/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 4 | 暂无近期样本 | 2026-12-11 19:20 (UTC+8) |
-| [Pinterest](https://feedmcp.com/zh/apis/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [小红书](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 22 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [抖音](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 29 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [快手](https://feedmcp.com/zh/apis/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 不可用 | 2026-12-11 19:20 (UTC+8) |
-| [微信公众号](https://feedmcp.com/zh/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [视频号](https://feedmcp.com/zh/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 7 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [微信搜一搜](https://feedmcp.com/zh/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 部分受影响 | 2026-12-11 19:20 (UTC+8) |
-| [微博](https://feedmcp.com/zh/apis/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [知乎](https://feedmcp.com/zh/apis/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 10 | 正常 | 2026-12-11 19:20 (UTC+8) |
-| [B 站](https://feedmcp.com/zh/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:20 (UTC+8) |
+| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 15 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [YouTube](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [Instagram](https://feedmcp.com/zh/apis/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 9 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [X（Twitter）](https://feedmcp.com/zh/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 21 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [Threads](https://feedmcp.com/zh/apis/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [Telegram](https://feedmcp.com/zh/apis/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 暂无近期样本 | 2026-12-11 19:40 (UTC+8) |
+| [Reddit](https://feedmcp.com/zh/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 6 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [LinkedIn](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [Facebook](https://feedmcp.com/zh/apis/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 4 | 暂无近期样本 | 2026-12-11 19:40 (UTC+8) |
+| [Pinterest](https://feedmcp.com/zh/apis/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [小红书](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 22 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [抖音](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 29 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [快手](https://feedmcp.com/zh/apis/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 不可用 | 2026-12-11 19:40 (UTC+8) |
+| [微信公众号](https://feedmcp.com/zh/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [视频号](https://feedmcp.com/zh/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 7 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [微信搜一搜](https://feedmcp.com/zh/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | 部分受影响 | 2026-12-11 19:40 (UTC+8) |
+| [微博](https://feedmcp.com/zh/apis/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [知乎](https://feedmcp.com/zh/apis/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 10 | 正常 | 2026-12-11 19:40 (UTC+8) |
+| [B 站](https://feedmcp.com/zh/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 正常 | 2026-12-11 19:40 (UTC+8) |
 
 ## 状态口径说明
 

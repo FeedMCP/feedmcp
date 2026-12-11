@@ -38,18 +38,18 @@
 
 ## 2. 12 个 AI 客户端接入指南（Claude / Cursor / Codex / DeepSeek / WorkBuddy / 豆包 / Dify / n8n）
 
-- [怎么把社媒数据接进 ChatGPT（连接器 / Custom GPT Actions）（FeedMCP 接入指南）](./integrations/chatgpt.md)
-- [怎么把社媒数据接进 Cherry Studio（FeedMCP 接入指南）](./integrations/cherry-studio.md)
-- [怎么把社媒数据接进 Claude Code（FeedMCP 接入指南）](./integrations/claude-code.md)
-- [怎么把社媒数据接进 Claude（Desktop / Web）（FeedMCP 接入指南）](./integrations/claude.md)
-- [怎么把社媒数据接进 OpenAI Codex CLI（FeedMCP 接入指南）](./integrations/codex.md)
-- [怎么把社媒数据接进 Cursor（FeedMCP 接入指南）](./integrations/cursor.md)
-- [怎么把社媒数据接进 DeepSeek（FeedMCP 接入指南）](./integrations/deepseek.md)
-- [怎么把社媒数据接进 Dify 与 n8n 自动化工作流（FeedMCP 接入指南）](./integrations/dify-n8n.md)
-- [怎么把社媒数据接进 豆包工作（FeedMCP 接入指南）](./integrations/doubao.md)
-- [怎么把社媒数据接进 通义千问（Qwen / 百炼 / 千问办公）（FeedMCP 接入指南）](./integrations/qwen.md)
-- [怎么把社媒数据接进 Windsurf（FeedMCP 接入指南）](./integrations/windsurf.md)
-- [怎么把社媒数据接进 WorkBuddy（FeedMCP 接入指南）](./integrations/workbuddy.md)
+- [ChatGPT 接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key）](./integrations/chatgpt.md)
+- [Cherry Studio 接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）](./integrations/cherry-studio.md)
+- [Claude Code 接入小红书、抖音、公众号 MCP 配置教程](./integrations/claude-code.md)
+- [Claude 接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key）](./integrations/claude.md)
+- [OpenAI Codex CLI 接入小红书、抖音、公众号 MCP 配置教程](./integrations/codex.md)
+- [Cursor 接入小红书、抖音、公众号 MCP 配置教程](./integrations/cursor.md)
+- [DeepSeek 接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）](./integrations/deepseek.md)
+- [Dify 与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明）](./integrations/dify-n8n.md)
+- [豆包工作接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key + 国内网络说明）](./integrations/doubao.md)
+- [通义千问接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）](./integrations/qwen.md)
+- [Windsurf 接入小红书、抖音、公众号 MCP 配置教程](./integrations/windsurf.md)
+- [WorkBuddy 接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）](./integrations/workbuddy.md)
 
 ## 3. 核心开发文档与数据对象
 
@@ -115,18 +115,18 @@
 ## 7. 常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
 
 - [调 B 站接口报 -412 或 -352 风控怎么解决？](./answers/bilibili-error-412-and-352.md)
-- [怎么让 AI 读取 B 站视频信息、评论、UP 主作品和热门榜？](./answers/can-ai-read-bilibili.md)
-- [怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？](./answers/can-ai-read-douyin.md)
+- [怎么让 AI 读取 B站视频信息、评论、UP 主作品和热门榜？](./answers/can-ai-read-bilibili.md)
+- [怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？](./answers/can-ai-read-douyin.md)
 - [不需要 Instagram 账号登录，怎么让 AI 读取 Instagram 帖子、Reels 和评论？](./answers/can-ai-read-instagram.md)
 - [怎么让 AI 读取 Reddit 版块帖子、嵌套评论和视频字幕做市场调研？](./answers/can-ai-read-reddit.md)
 - [有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？](./answers/can-ai-read-wechat-channels.md)
-- [怎么让 AI 读取微信公众号文章全文、阅读点赞数和评论？](./answers/can-ai-read-wechat-official-accounts.md)
+- [怎么让 ChatGPT、Claude 等 AI 读取微信公众号文章全文、阅读点赞数和评论？](./answers/can-ai-read-wechat-official-accounts.md)
 - [怎么让 AI 读取 X（Twitter）推文、完整对话串、X 长文和趋势热搜？](./answers/can-ai-read-x-twitter.md)
 - [怎么让 AI 批量获取 YouTube 视频字幕、评论和频道视频列表？](./answers/can-ai-read-youtube-transcripts.md)
 - [怎么让 AI 同时读取知乎问答、热榜和微博热搜、评论？](./answers/can-ai-read-zhihu-and-weibo.md)
-- [ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？](./answers/can-chatgpt-read-xiaohongshu.md)
+- [ChatGPT 能直接读小红书笔记和评论吗？不用填 API Key 的 OAuth 接入方法](./answers/can-chatgpt-read-xiaohongshu.md)
 - [怎么让 Claude 或 Cursor 读取 TikTok 视频、字幕、评论、广告和 TikTok Shop？](./answers/can-claude-read-tiktok.md)
-- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？](./answers/can-claude-read-xiaohongshu.md)
+- [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？](./answers/can-claude-read-xiaohongshu.md)
 - [蝉妈妈、千瓜、新榜有公开 API 吗？开发或接 AI 有什么替代方案？](./answers/chanmama-qiangua-newrank-api-alternative.md)
 - [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](./answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin.md)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](./answers/connect-openclaw-antigravity-grok-to-social-media-mcp.md)
@@ -175,7 +175,7 @@
 ## 8. 21 平台 193 个数据接口明细
 
 ### 平台总览页
-- [B 站数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论](./apis/bilibili.md)
+- [B站（Bilibili）数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论](./apis/bilibili.md)
 - [抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人](./apis/douyin.md)
 - [Facebook API：4 个接口，按次付费](./apis/facebook.md)
 - [Google 广告透明中心 API：3 个接口，按次付费](./apis/google.md)
@@ -197,7 +197,7 @@
 - [YouTube API：8 个接口，按次付费](./apis/youtube.md)
 - [知乎数据 API（2026 第三方）：关键词搜问题回答、全文、评论与知乎热榜](./apis/zhihu.md)
 
-### B 站数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论（8 个接口）
+### B站（Bilibili）数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论（8 个接口）
 
 - **[平台总览](./apis/bilibili.md)** · **[MCP 接入](./mcp/bilibili.md)**
 - [B 站热搜 API：每次 $0.002](./apis/bilibili/trends/list.md)

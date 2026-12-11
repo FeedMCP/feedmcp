@@ -1,12 +1,12 @@
 ---
-title: "怎么把社媒数据接进 ChatGPT（连接器 / Custom GPT Actions）（FeedMCP 接入指南） | FeedMCP"
+title: "ChatGPT 接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key） | FeedMCP"
 description: "在 ChatGPT 中，首选添加 FeedMCP **远程 MCP 连接器（`https://api.feedmcp.com/mcp`，OAuth 2.1 一键登录点「允许」，不用填 API Key）**，也可通过 Custom GPT Actions 导入公开 OpenAPI 规范（`https://fee"
 canonical: "https://feedmcp.com/zh/integrations/chatgpt/"
 ---
 [客户端接入](../integrations.md) / ChatGPT（连接器 / Custom GPT Actions）
 
 
-# 怎么把社媒数据接进 ChatGPT（连接器 / Custom GPT Actions）（FeedMCP 接入指南）
+# ChatGPT 接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key）
 
 在 ChatGPT 中，首选添加 FeedMCP **远程 MCP 连接器（`https://api.feedmcp.com/mcp`，OAuth 2.1 一键登录点「允许」，不用填 API Key）**，也可通过 Custom GPT Actions 导入公开 OpenAPI 规范（`https://feedmcp.com/openapi.json`），直接读取小红书、抖音、公众号、TikTok 和 X 公开数据。
 
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/chatgpt/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10 |
+| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 
