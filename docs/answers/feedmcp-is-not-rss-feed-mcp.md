@@ -17,7 +17,7 @@ If you want Claude, Cursor, Codex or your codebase to query live social posts, c
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
 | [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 ($0.03 when the backup route serves it) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
 | [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.002 | The Douyin trending list right now: rank, heat and label |
 | [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.get` | $0.02 | One WeChat article: title, account, author, publish time, cover, digest and body text |
 

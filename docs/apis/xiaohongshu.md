@@ -1,6 +1,6 @@
 ---
-title: "Xiaohongshu (RedNote) API (2026): 22 Endpoints, No Login | FeedMCP"
-description: "No-cookie Xiaohongshu (RedNote) API with 22 endpoints: note search ($0.04), details, comments ($0.02) & 15 PGY creator analytics endpoints. Failures free; $0.10 trial."
+title: "Xiaohongshu (RedNote) Data API (2026): Search Notes, Comments, Likes & PGY | FeedMCP"
+description: "No-cookie Xiaohongshu (RedNote) API with 22 endpoints: keyword note search ($0.04), details, likes/collects, paginated comments & replies ($0.02) and 15 PGY creator endpoints. $0.00 on failure; $0.10 free trial."
 canonical: "https://feedmcp.com/apis/xiaohongshu/"
 ---
 [Data APIs](../apis.md) / Xiaohongshu (RedNote)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/xiaohongshu/"
 
 # Xiaohongshu (RedNote) data API
 
-22 Xiaohongshu (RedNote) endpoints: posts, comments, accounts, search and trending, from $0.02 a call. Failures are free. No Xiaohongshu (RedNote) account needed.
+Call 22 public Xiaohongshu (RedNote) endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.02/call**, pay per call with no subscription and **$0.00 charged on failures**. No Xiaohongshu (RedNote) account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 22 endpoints
 
@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/apis/xiaohongshu/"
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares | $0.02 |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares | $0.02 ($0.03 when the backup route serves it) |
 | [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator's notes, newest first, page by page | $0.02 |
 | [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search notes by keyword, ordered by relevance, newest or most liked, within a time range | $0.04 |
 
@@ -98,12 +98,15 @@ No. Calls do not go through your account.
 - [Compare：Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Daily E-Commerce Trend Tracking: Douyin & Xiaohongshu Keyword Heat API Guide (2026)](https://feedmcp.com/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Douyin Xingtu + Xiaohongshu PGY Creator Screening API Guide: Followers, Rates & Audience (2026)](https://feedmcp.com/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Automated Consumer Brand Weekly Report API: Xiaohongshu, Weibo, WeChat Articles & WeChat Index (2026)](https://feedmcp.com/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [No API Key Needed: Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Can ChatGPT read Xiaohongshu (RedNote) notes and comments?](https://feedmcp.com/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?](https://feedmcp.com/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
-- [How do I batch export Xiaohongshu comments and replies to CSV or Excel?](https://feedmcp.com/answers/export-xiaohongshu-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 
 ---
 

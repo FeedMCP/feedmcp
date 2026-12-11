@@ -1,6 +1,6 @@
 ---
-title: "知乎 API：10 个接口，按次付费 | FeedMCP"
-description: "知乎数据接口：内容、评论、账号、搜索和热榜，每次 $0.002 起，失败不收费，不需要知乎账号。"
+title: "知乎数据 API（2026 第三方）：关键词搜问题回答、全文、评论与知乎热榜 | FeedMCP"
+description: "免登录调用 10 个知乎公开数据接口（全接口 $0.002/次）：按关键词搜索问题和回答、读取回答全文、分页采集一级评论与回复、问题回答列表及知乎热榜，失败不收费，注册送 $0.10（可调 50 次）。"
 canonical: "https://feedmcp.com/zh/apis/zhihu/"
 ---
 [数据接口](../apis.md) / 知乎
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/zhihu/"
 
 # 知乎数据 API
 
-10 个知乎接口：内容、评论、账号、搜索和热榜，每次 $0.002 起，按次付费，失败不收费。不需要知乎账号。
+通过统一第三方 REST API 和远程 MCP 调用 10 个知乎公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要知乎账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 10 个接口
 
@@ -82,6 +82,7 @@ canonical: "https://feedmcp.com/zh/apis/zhihu/"
 
 ## 相关问题解答、指南与对比
 
+- [指南：知乎有 API 吗？用 Python 搜问题回答、读回答全文与采集评论（2026）](https://feedmcp.com/zh/guides/zhihu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么让 AI 同时读取知乎问答、热榜和微博热搜、评论？](https://feedmcp.com/zh/answers/can-ai-read-zhihu-and-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么批量导出知乎某个问题下的高赞回答和评论？](https://feedmcp.com/zh/answers/export-zhihu-answers-and-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [MediaCrawler 频繁失效、要扫码登录怎么办？有什么稳定替代方案？](https://feedmcp.com/zh/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

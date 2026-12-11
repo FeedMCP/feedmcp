@@ -146,7 +146,7 @@ console.log(await res.json());
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b69db20c20ba0c3f",
+    "catalog_revision": "207c855a0b600595",
     "billing": {
       "charged": true,
       "amount": "0.02",
@@ -188,6 +188,7 @@ console.log(await res.json());
 
 ## 相关问题解答与指南
 
+- [指南：微信视频号有 API 吗？用 Python 定期跟踪账号作品、评论与直播回放（2026）](https://feedmcp.com/zh/guides/wechat-channels-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？](https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 
 ---

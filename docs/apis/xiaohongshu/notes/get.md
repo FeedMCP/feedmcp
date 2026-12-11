@@ -1,6 +1,6 @@
 ---
-title: "Xiaohongshu note API: $0.02 a call | FeedMCP"
-description: "One note: title, text, tags, cover, author, and its likes, saves, comments and shares. $0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Xiaohongshu note API: from $0.02 a call | FeedMCP"
+description: "One note: title, text, tags, cover, author, and its likes, saves, comments and shares. $0.02 per call that returns data, or $0.03 when the primary route fails and the backup route answers (meta.billing.route is backup). The backup route is skipped when your max_price, key spend cap or balance cannot cover $0.03. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/xiaohongshu/notes/get/"
 ---
 [Data APIs](../../../apis.md) / [Xiaohongshu (RedNote)](../../xiaohongshu.md)
@@ -14,7 +14,7 @@ One note: title, text, tags, cover, author, and its likes, saves, comments and s
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/xiaohongshu/notes/get` |
 | ID | `xiaohongshu.notes.get` |
-| Price | **$0.02** / call |
+| Price | **$0.02** / call ($0.03 when the backup route serves it) |
 | Returns | One Post object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ Use `view=full` to add reviewed platform business fields as `raw`, at the same p
 
 ## When you are charged
 
-$0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.02 per call that returns data, or $0.03 when the primary route fails and the backup route answers (meta.billing.route is backup). The backup route is skipped when your max_price, key spend cap or balance cannot cover $0.03. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -108,7 +108,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "69edd938000000001b0222be"
   },
-  "max_price": "0.02"
+  "max_price": "0.03"
 }
 ```
 
@@ -153,7 +153,7 @@ The data below is made up; the shape is the real one.
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b69db20c20ba0c3f",
+    "catalog_revision": "207c855a0b600595",
     "billing": {
       "charged": true,
       "amount": "0.02",
@@ -194,7 +194,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the Xiaohongshu note endpoint cost?
 
-$0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.02 per call that returns data, or $0.03 when the primary route fails and the backup route answers (meta.billing.route is backup). The backup route is skipped when your max_price, key spend cap or balance cannot cover $0.03. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

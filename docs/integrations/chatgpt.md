@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to ChatGPT (connectors / Custom GPT Actions) (Social Media Data MCP & API) | FeedMCP"
-description: "Connect FeedMCP to ChatGPT today via **Custom GPT Actions** using our public OpenAPI schema (`https://feedmcp.com/openapi.json`) or a platform subset, lett"
+description: "Connect FeedMCP to ChatGPT via a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key)**, or via Custom GP"
 canonical: "https://feedmcp.com/integrations/chatgpt/"
 ---
 [Integrations](../integrations.md) / ChatGPT (connectors / Custom GPT Actions)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/integrations/chatgpt/"
 
 # Connect FeedMCP to ChatGPT (connectors / Custom GPT Actions) (Social Media Data MCP & API)
 
-Connect FeedMCP to ChatGPT today via **Custom GPT Actions** using our public OpenAPI schema (`https://feedmcp.com/openapi.json`) or a platform subset, letting ChatGPT query TikTok, Xiaohongshu, Douyin, WeChat and X.
+Connect FeedMCP to ChatGPT via a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key)**, or via Custom GPT Actions using our public OpenAPI schema (`https://feedmcp.com/openapi.json`), to query TikTok, Xiaohongshu, Douyin, WeChat and X.
 
 | Item | Value |
 | --- | --- |

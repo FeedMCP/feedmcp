@@ -1,6 +1,6 @@
 ---
-title: "抖音 API：29 个接口，按次付费 | FeedMCP"
-description: "抖音数据接口：内容、评论、账号、搜索和热榜，每次 $0.002 起，失败不收费，不需要抖音账号。"
+title: "抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人 | FeedMCP"
+description: "免 Cookie、免 a_bogus 签名的第三方抖音数据 API（29 个接口）：关键词搜视频（$0.02）、视频详情/播放点赞、分页评论与二级回复、热榜与账号资料（$0.002）、星图达人报价与巨量算数指数，失败不收费，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/douyin/"
 ---
 [数据接口](../apis.md) / 抖音
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 
 # 抖音数据 API
 
-29 个抖音接口：内容、评论、账号、搜索和热榜，每次 $0.002 起，按次付费，失败不收费。不需要抖音账号。
+通过统一第三方 REST API 和远程 MCP 调用 29 个抖音公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要抖音账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 29 个接口
 
@@ -112,14 +112,16 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 ## 相关问题解答、指南与对比
 
 - [对比：抖音数据采集 API 哪家好（2026）？官方开放平台、第三方 API、自建爬虫与 FeedMCP 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
-- [指南：用 Python 调用抖音 API：拉热榜、抓评论与查星图达人报价](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [指南：抖音有 API 吗？用 Python 关键词搜视频、抓评论与查播放点赞（2026）](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [指南：用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [指南：电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [指南：抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？](https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么低成本导出抖音视频评论区数据做用户反馈分析？](https://feedmcp.com/zh/answers/export-douyin-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
-- [MediaCrawler 频繁失效、要扫码登录怎么办？有什么稳定替代方案？](https://feedmcp.com/zh/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 
 ---
 

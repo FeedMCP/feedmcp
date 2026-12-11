@@ -1,6 +1,6 @@
 ---
-title: "微信公众号 API：8 个接口，按次付费 | FeedMCP"
-description: "微信公众号数据接口：内容、评论、账号和搜索，每次 $0.02 起，失败不收费，不需要微信公众号账号。"
+title: "微信公众号数据 API（2026 第三方）：关键词搜文章、正文、阅读数与精选留言 | FeedMCP"
+description: "免微信登录的第三方微信公众号 API（8 个接口，$0.02/次起）：按关键词搜公众号文章、提取正文全文、查阅读/点赞/在看/转发数、分页读精选留言与回复、历史文章列表与主体信息，失败不收费，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/wechat_mp/"
 ---
 [数据接口](../apis.md) / 微信公众号
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/"
 
 # 微信公众号数据 API
 
-8 个微信公众号接口：内容、评论、账号和搜索，每次 $0.02 起，按次付费，失败不收费。不需要微信公众号账号。
+通过统一第三方 REST API 和远程 MCP 调用 8 个微信公众号公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.02 起**，纯按次付费（无月费）、**失败不收费**。不需要微信公众号账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 8 个接口
 
@@ -78,6 +78,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/"
 - [官方 API 价格与限制：微信公众号官方 API 收费吗（2026）？¥300 认证费、频控与外部文章/阅读数限制全解析](https://feedmcp.com/zh/official-api-pricing/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [对比：微信公众号数据接口对比：官方 MP API、wewe-rss、新榜与 FeedMCP 怎么选？](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [指南：用 Python 自动采集微信公众号历史文章、阅读点赞数与留言](https://feedmcp.com/zh/guides/wechat-mp-articles-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [指南：消费品牌声量周报怎么用 API 自动生成？小红书、微博、公众号讨论量 + 微信指数（2026）](https://feedmcp.com/zh/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？](https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么让 AI 读取微信公众号文章全文、阅读点赞数和评论？](https://feedmcp.com/zh/answers/can-ai-read-wechat-official-accounts/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

@@ -1,6 +1,6 @@
 ---
-title: "Bilibili API: 8 endpoints, pay per call | FeedMCP"
-description: "Bilibili data API: posts, comments, accounts, search and trending, from $0.002 a call."
+title: "Bilibili Data API (2026): Video Search, Views/Coins/Favorites & Comments | FeedMCP"
+description: "No-WBI, no-412 Bilibili API (8 endpoints): keyword video search ($0.003), BV video details (views, coins, favorites), paginated comments & replies, creator uploads and trending ($0.002). Failures free; $0.10 trial."
 canonical: "https://feedmcp.com/apis/bilibili/"
 ---
 [Data APIs](../apis.md) / Bilibili
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/bilibili/"
 
 # Bilibili data API
 
-8 Bilibili endpoints: posts, comments, accounts, search and trending, from $0.002 a call. Failures are free. No Bilibili account needed.
+Call 8 public Bilibili endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Bilibili account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 
@@ -80,6 +80,7 @@ No. Calls do not go through your account.
 
 ## Related guides, comparisons & answers
 
+- [Guide：Does Bilibili Have an API? Python Guide for Video Search, Coins, Favorites & Comments (2026)](https://feedmcp.com/guides/bilibili-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can AI read Bilibili videos, comments, creator uploads and trending charts?](https://feedmcp.com/answers/can-ai-read-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do I export Bilibili video comments and nested replies?](https://feedmcp.com/answers/export-bilibili-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

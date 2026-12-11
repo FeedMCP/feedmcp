@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/linkedin/"
 
 # LinkedIn data API
 
-8 LinkedIn endpoints: posts, accounts, ads and search, from $0.004 a call. Failures are free. No LinkedIn account needed.
+Call 8 public LinkedIn endpoints over one unified REST API and hosted MCP server — covering posts, accounts, ads and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No LinkedIn account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 

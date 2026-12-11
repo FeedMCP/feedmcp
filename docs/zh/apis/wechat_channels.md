@@ -1,6 +1,6 @@
 ---
-title: "视频号 API：7 个接口，按次付费 | FeedMCP"
-description: "视频号数据接口：内容、评论、账号和搜索，每次 $0.015 起，失败不收费，不需要视频号账号。"
+title: "微信视频号数据 API（2026 第三方）：账号作品、评论与直播回放列表 | FeedMCP"
+description: "定期跟踪微信视频号公开数据的第三方 API（7 个接口）：按账号分页拉作品列表、按关键词搜索视频、查视频详情与评论（$0.02）、评论回复（$0.015）及直播回放列表（$0.05），支持 REST 与 MCP，失败不收费。"
 canonical: "https://feedmcp.com/zh/apis/wechat_channels/"
 ---
 [数据接口](../apis.md) / 视频号
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_channels/"
 
 # 视频号数据 API
 
-7 个视频号接口：内容、评论、账号和搜索，每次 $0.015 起，按次付费，失败不收费。不需要视频号账号。
+通过统一第三方 REST API 和远程 MCP 调用 7 个视频号公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.015 起**，纯按次付费（无月费）、**失败不收费**。不需要视频号账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 7 个接口
 
@@ -74,6 +74,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_channels/"
 
 ## 相关问题解答、指南与对比
 
+- [指南：微信视频号有 API 吗？用 Python 定期跟踪账号作品、评论与直播回放（2026）](https://feedmcp.com/zh/guides/wechat-channels-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？](https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 
 ---

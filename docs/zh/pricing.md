@@ -1,11 +1,46 @@
 ---
-title: "定价：按次付费，失败不收费 | FeedMCP"
-description: "社媒数据接口按次付费，没有月费，余额不过期，失败不收费。每个接口的价格都写在这里。"
+title: "社媒数据 API 定价：按次付费 $0.0003 起，注册送 $0.10（最高 50 次），$10 起充 | FeedMCP"
+description: "FeedMCP 纯按次付费、无月费、余额永不过期、失败不收费。单次 $0.0003 起（抖音/微博/知乎/B 站基础接口 $0.002，小红书/公众号 $0.02–$0.04）；注册免绑卡送 $0.10（最多 50 次），$10 起充支持支付宝，首充满 $25 送 $5。"
 canonical: "https://feedmcp.com/zh/pricing/"
 ---
-# 定价
+# 社媒数据 API 定价
 
-按次付费，每次 $0.0003 起。没有月费，余额不过期，**失败不收费**。注册送 $0.10 试用额度。
+纯按次付费，单次 **$0.0003 起**，无月费、余额永不过期、**失败调用扣费 $0.00**。新用户邮箱注册即送 **$0.10 免费试用额度**（免绑卡，最多可调 50 次 `$0.002` 接口）；在线自助 **$10 起充**（支持支付宝、信用卡、Apple Pay），单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。
+
+## 计费与免费额度速览
+
+| 项目 | 规则与价格 |
+| --- | --- |
+| 免费试用 | 注册送 **$0.10**（免绑卡）：可调 50 次 `$0.002` 接口（抖音评论/热榜、微博、知乎、B 站、TikTok、YouTube），或 5 次 `$0.02` 接口（小红书评论、公众号、视频号、抖音搜索） |
+| 最低起充与支付 | **$10 起充**（余额永不过期，无月费），支持支付宝、信用卡、Apple Pay、Google Pay，付款后数秒自动到账 |
+| 充值赠送 | 第一次单笔充 $25 以上额外送 **$5**；单笔 $25 起再享 **5%–20%** 阶梯赠送（如首充 $25 到账 $31.25） |
+| 热门国内平台单价 | 抖音评论/热榜/资料 **$0.002**、搜索 **$0.02**；小红书评论 **$0.02**、搜索 **$0.04**；微博/B 站基础 **$0.002**、搜索 **$0.003**；知乎全接口 **$0.002**；公众号/视频号 **$0.02** |
+| 失败与空结果 | 平台报错、超时、对象不存在均 **$0.00**；支持单 Key 花费上限、`X-Max-Price` 单次限价、24 小时 `Idempotency-Key` 防重扣 |
+
+## 典型任务要花多少钱
+
+| 常见场景 | 调用组合 | 预估花费 |
+| --- | --- | --- |
+| 每天自动拉 4 大热榜（微博+知乎+B 站+抖音） | `*.trends.list` × 4 | **$0.008 / 轮**（30 天约 **$0.24**） |
+| 抖音关键词搜视频 + 抓 5 页评论 | `douyin.videos.search` + `comments.list` × 5 | **$0.03** |
+| 小红书关键词搜笔记 + 导 3 页评论 | `xiaohongshu.notes.search` + `comments.list` × 3 | **$0.10**（注册免费额度即可跑通） |
+| 公众号搜文章 + 读全文 + 查阅读点赞 + 读留言 | `articles.search` + `get` + `stats` + `comments.list` | **$0.08** |
+| B 站/微博关键词搜 1 次 + 抓 10 页评论 | `search` ($0.003) + `comments.list` × 10 | **$0.023** |
+
+## 充值与满赠阶梯
+
+在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)支持在线自助充值（最低 **$10** 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账）；如需大额充值或发票，也可以在同一页面提交申请。
+
+按单笔金额多送额度，单价不变。第一次单笔充值 $25 以上再送 **$5**。赠送额度永不过期，所有接口都能用，不能提现或转让。
+
+| 单笔充值 | 多送 | 常规到账（首充再 +$5） |
+| --- | --- | --- |
+| $10 – $24 | 不送 | $10 → $10 |
+| $25 – $49 | +5% | $25 → $26.25 |
+| $50 – $99 | +8% | $50 → $54 |
+| $100 – $199 | +12% | $100 → $112 |
+| $200 – $499 | +15% | $200 → $230 |
+| $500 以上 | +20% | $500 → $600 |
 
 ## 计费规则
 
@@ -21,7 +56,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | 列表翻页 | 每页单独收 |
 | 按条计费的接口 | 按返回的条数收，每次有下限和上限 |
 
-## 每个接口的价格
+## 全部 193 个接口的价格
 
 ### TikTok
 
@@ -177,7 +212,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.get` | $0.02 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.get` | $0.02（主线路失败、改走备用线路时 $0.03） |
 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.comments.list` | $0.02 |
 | [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.get` | $0.02 |
 | [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.notes.list` | $0.02 |
@@ -322,23 +357,6 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [B 站账号搜索](https://feedmcp.com/zh/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.users.search` | $0.002 |
 
 机器可读的价格表：[prices.json](https://feedmcp.com/prices.json)，或者调用 `GET https://api.feedmcp.com/v1/catalog/prices`（免费，不要 Key）。
-
-## 充值
-
-在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)支持在线自助充值（最低 $10 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账）；如需大额充值或发票，也可以在同一页面提交申请。
-
-### 充得多送得多
-
-按单笔金额多送额度，单价不变。第一次单笔充值 $25 以上再送 $5。赠送额度永不过期，所有接口都能用，不能提现或转让。
-
-| 单笔充值 | 多送 | 例子 |
-| --- | --- | --- |
-| $10 – $24 | 不送 | $10 → $10 |
-| $25 – $49 | +5% | $25 → $26.25 |
-| $50 – $99 | +8% | $50 → $54 |
-| $100 – $199 | +12% | $100 → $112 |
-| $200 – $499 | +15% | $200 → $230 |
-| $500 以上 | +20% | $500 → $600 |
 
 ## 常见问题
 

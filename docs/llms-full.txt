@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision b69db20c20ba0c3f, price book 8. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 207c855a0b600595, price book 9. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -168,7 +168,7 @@ Catalog revision b69db20c20ba0c3f, price book 8. 中文：https://feedmcp.com/zh
 
 ### Xiaohongshu (RedNote)
 
-- [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/): `xiaohongshu.notes.get`, $0.02. One note: title, text, tags, cover, author, and its likes, saves, comments and shares
+- [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/): `xiaohongshu.notes.get`, $0.02 ($0.03 when the backup route serves it). One note: title, text, tags, cover, author, and its likes, saves, comments and shares
 - [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/): `xiaohongshu.notes.comments.list`, $0.02. Comments under a note: text, time, commenter, likes and reply count, page by page
 - [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/): `xiaohongshu.users.get`, $0.02. A creator: name, RED ID, bio, avatar, followers, following and likes received
 - [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/): `xiaohongshu.users.notes.list`, $0.02. A creator's notes, newest first, page by page
@@ -300,15 +300,20 @@ Catalog revision b69db20c20ba0c3f, price book 8. 中文：https://feedmcp.com/zh
 
 - [Quickstart](https://feedmcp.com/docs/quickstart/)
 - [AI client integrations (Claude, Cursor, Codex, ChatGPT, DeepSeek, WorkBuddy, Dify, n8n)](https://feedmcp.com/integrations/)
-- [Answers (56 Q&As)](https://feedmcp.com/answers/)
-- [Guides & Tutorials](https://feedmcp.com/guides/)
+- [Answers (57 Q&As)](https://feedmcp.com/answers/)
+- [Guides & Python Tutorials (Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, WeChat, E-commerce Heat, Creator Screening & Brand Reports)](https://feedmcp.com/guides/)
 - [Social Listening API: search, comments and replies by platform](https://feedmcp.com/social-listening-api/)
 - [Comparisons & Alternatives](https://feedmcp.com/compare/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
+- [Live Status (21 platforms, 193 endpoints)](https://feedmcp.com/status/)
+- [No API Key: Connect ChatGPT & Claude to Xiaohongshu & Douyin via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
+- [Apifox Interactive Chinese Docs (193 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
+- [Official Python SDK: pip install feedmcp-sdk (PyPI)](https://pypi.org/project/feedmcp-sdk/)
+- [Official GitHub Repo & 193-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
 - [Billing](https://feedmcp.com/docs/billing/)
 - [Errors](https://feedmcp.com/docs/errors/)
 - [Objects](https://feedmcp.com/docs/objects/)
-- [Pricing](https://feedmcp.com/pricing/)
+- [Pricing (from $0.0003, $0.10 free trial, $10 min top-up, failures free)](https://feedmcp.com/pricing/)
 - Every page has a Markdown version: replace the trailing slash with .md, e.g. https://feedmcp.com/pricing.md
 
 ## Official API Pricing & Limits (8 platforms)
@@ -333,7 +338,7 @@ Contact: support@feedmcp.com
 Xiaohongshu note (小红书笔记详情). One note: title, text, tags, cover, author, and its likes, saves, comments and shares
 
 - `GET https://api.feedmcp.com/v1/xiaohongshu/notes/get`
-- Price: $0.02 per call; nothing when nothing is found
+- Price: $0.02 ($0.03 when the backup route serves it) per call; nothing when nothing is found
 - Returns: one post object
 - Parameters: `id` (one of the group): Note ID; `url` (one of the group): Note link or share link
 - Docs: https://feedmcp.com/apis/xiaohongshu/notes/get/

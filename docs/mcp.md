@@ -1,13 +1,13 @@
 ---
-title: "MCP server: let Claude and Cursor read TikTok, YouTube, Instagram, X and Xiaohongshu | FeedMCP"
-description: "FeedMCP connects 21 platforms through one MCP server. Failed calls are free. New users get $0.10 in free trial credit."
+title: "Social Media MCP Server (OAuth, No API Key): Connect ChatGPT, Claude & Cursor to 21 Platforms | FeedMCP"
+description: "One hosted MCP server (https://api.feedmcp.com/mcp) for ChatGPT, Claude and Cursor across 21 platforms including TikTok, YouTube, X, Xiaohongshu and Douyin. OAuth 2.1 one-click sign-in (no API key needed), $0.10 free trial, failed calls free."
 canonical: "https://feedmcp.com/mcp/"
 ---
 # FeedMCP MCP server: let your AI read TikTok, YouTube, Instagram, X and Xiaohongshu
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-FeedMCP connects 21 platforms through one MCP server. Failed calls are free. New users get $0.10 in free trial credit.
+One hosted MCP server (https://api.feedmcp.com/mcp) for ChatGPT, Claude and Cursor across 21 platforms including TikTok, YouTube, X, Xiaohongshu and Douyin. OAuth 2.1 one-click sign-in (no API key needed), $0.10 free trial, failed calls free.
 
 Connect FeedMCP to Claude, Cursor or Codex and ask for the data you need. The AI finds the right endpoint, checks its price and calls it. All 193 endpoints are billed per call.
 
@@ -15,8 +15,11 @@ Connect FeedMCP to Claude, Cursor or Codex and ask for the data you need. The AI
 | --- | --- |
 | URL | `https://api.feedmcp.com/mcp` |
 | Transport | Streamable HTTP |
-| Auth | OAuth 2.1 sign-in (no key), or `Authorization: Bearer fmk_live_…` |
+| Auth | OAuth 2.1 one-click sign-in (PKCE S256 + dynamic client registration, no key), or `Authorization: Bearer fmk_live_…` |
+| OAuth discovery (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` · `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 | Tools | `find` · `describe` · `call` · `account` |
+
+Step-by-step zero-key setup for ChatGPT and Claude: [Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
 ## Step 1: choose how to sign in
 

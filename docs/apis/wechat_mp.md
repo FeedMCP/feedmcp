@@ -1,6 +1,6 @@
 ---
-title: "WeChat Official Accounts API: 8 endpoints, pay per call | FeedMCP"
-description: "WeChat Official Accounts data API: posts, comments, accounts and search, from $0.02 a call."
+title: "WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments | FeedMCP"
+description: "Third-party WeChat Official Accounts API (8 endpoints from $0.02/call, no WeChat login): keyword article search, full text, reads/likes/shares stats, paginated comments & replies, account history and owner info. Failures free."
 canonical: "https://feedmcp.com/apis/wechat_mp/"
 ---
 [Data APIs](../apis.md) / WeChat Official Accounts
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/wechat_mp/"
 
 # WeChat Official Accounts data API
 
-8 WeChat Official Accounts endpoints: posts, comments, accounts and search, from $0.02 a call. Failures are free. No WeChat Official Accounts account needed.
+Call 8 public WeChat Official Accounts endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.02/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Official Accounts account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 
@@ -78,6 +78,7 @@ No. Calls do not go through your account.
 - [Official API Pricing：Is the WeChat Official Account API Free? (2026) ¥300 Verification, Quotas & Read-Count Limits](https://feedmcp.com/official-api-pricing/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Compare：WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](https://feedmcp.com/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Python guide: fetch WeChat Official Account articles, stats and comments](https://feedmcp.com/guides/wechat-mp-articles-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Automated Consumer Brand Weekly Report API: Xiaohongshu, Weibo, WeChat Articles & WeChat Index (2026)](https://feedmcp.com/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do I let AI read WeChat Official Account articles, read counts and comments?](https://feedmcp.com/answers/can-ai-read-wechat-official-accounts/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

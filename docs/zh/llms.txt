@@ -2,7 +2,7 @@
 
 > FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。193 个公开数据接口按次付费，共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 b69db20c20ba0c3f, price book 8. English: https://feedmcp.com/llms.txt
+目录版本 207c855a0b600595, price book 9. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
@@ -168,7 +168,7 @@
 
 ### 小红书
 
-- [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/): `xiaohongshu.notes.get`, $0.02. 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数
+- [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/): `xiaohongshu.notes.get`, $0.02（主线路失败、改走备用线路时 $0.03）. 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数
 - [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/): `xiaohongshu.notes.comments.list`, $0.02. 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页
 - [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/): `xiaohongshu.users.get`, $0.02. 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数
 - [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/): `xiaohongshu.users.notes.list`, $0.02. 一个博主发过的笔记，从新到旧，可翻页
@@ -300,15 +300,20 @@
 
 - [快速开始](https://feedmcp.com/zh/docs/quickstart/)
 - [AI 客户端接入（Claude、Cursor、ChatGPT、DeepSeek、WorkBuddy、豆包工作、Dify、n8n）](https://feedmcp.com/zh/integrations/)
-- [常见问题与解答（56 篇）](https://feedmcp.com/zh/answers/)
-- [开发与 AI 实战指南](https://feedmcp.com/zh/guides/)
+- [常见问题与解答（57 篇）](https://feedmcp.com/zh/answers/)
+- [开发与 AI 实战指南（含抖音/小红书/B 站/微博/知乎/视频号 Python 教程、电商选品、达人筛选与品牌声量周报）](https://feedmcp.com/zh/guides/)
 - [社媒舆情 API：各平台能否搜索、取评论和二级回复](https://feedmcp.com/zh/social-listening-api/)
 - [方案对比与选型](https://feedmcp.com/zh/compare/)
 - [各平台官方 API 价格、配额与限制（8 个平台）](https://feedmcp.com/zh/official-api-pricing/)
+- [实时运行状态（21 个平台、193 个接口）](https://feedmcp.com/zh/status/)
+- [不用填 API Key：用 OAuth 让 ChatGPT、Claude 读小红书和抖音](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
+- [Apifox 中文在线调试文档（193 端点，支持 LLMs.txt 与在线试调）](https://feedmcp.apifox.cn)
+- [官方 Python SDK：pip install feedmcp-sdk（PyPI）](https://pypi.org/project/feedmcp-sdk/)
+- [GitHub 官方仓库与 193 接口单页速查表（docs/reference.md）](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
 - [计费](https://feedmcp.com/zh/docs/billing/)
 - [错误码](https://feedmcp.com/zh/docs/errors/)
 - [统一对象](https://feedmcp.com/zh/docs/objects/)
-- [定价](https://feedmcp.com/zh/pricing/)
+- [定价（$0.0003 起，注册送 $0.10，$10 起充，失败不收费）](https://feedmcp.com/zh/pricing/)
 - 每个页面都有 Markdown 版：网址结尾换成 .md, 例如 https://feedmcp.com/zh/pricing.md
 
 ## 各平台官方 API 价格与限制（8 个平台）

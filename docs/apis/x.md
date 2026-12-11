@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/x/"
 
 # X (Twitter) data API
 
-21 X (Twitter) endpoints: posts, comments, accounts, search and trending, from $0.0003 a call. Failures are free. No X (Twitter) account needed.
+Call 21 public X (Twitter) endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.0003/call**, pay per call with no subscription and **$0.00 charged on failures**. No X (Twitter) account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 21 endpoints
 

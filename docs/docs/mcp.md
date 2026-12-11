@@ -1,12 +1,12 @@
 ---
-title: "MCP reference | FeedMCP docs"
-description: "The FeedMCP MCP server: URL, auth and the four tools."
+title: "MCP reference: URL, OAuth 2.1 discovery & 4 tools | FeedMCP docs"
+description: "FeedMCP hosted MCP reference: URL, RFC 9728 OAuth 2.1 metadata, dynamic client registration and the four tools."
 canonical: "https://feedmcp.com/docs/mcp/"
 ---
 [Docs](../docs.md)
 
 
-# MCP reference
+# MCP reference: URL, OAuth 2.1 discovery & 4 tools
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
@@ -14,7 +14,9 @@ canonical: "https://feedmcp.com/docs/mcp/"
 | --- | --- |
 | URL | `https://api.feedmcp.com/mcp` |
 | Transport | Streamable HTTP (stateless, JSON responses) |
-| Auth | OAuth 2.1 (authorization code + PKCE S256, dynamic registration), or `Authorization: Bearer fmk_live_…`; `find` and `describe` work free without a key, while `call` and `account` answer 401 + `WWW-Authenticate` without credentials |
+| Auth | OAuth 2.1 (authorization code + PKCE S256, dynamic registration at `POST /oauth/register`), or `Authorization: Bearer fmk_live_…`; unauthenticated requests return 401 + `WWW-Authenticate` |
+| Protected Resource Metadata (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` |
+| Authorization Server Metadata (RFC 8414) | `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 
 Install: see [MCP](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs). Auth details: [Authentication](https://feedmcp.com/docs/authentication/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs).
 

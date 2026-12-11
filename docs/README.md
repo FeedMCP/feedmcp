@@ -57,7 +57,7 @@
 - [Authentication | FeedMCP docs](./docs/authentication.md)
 - [Billing | FeedMCP docs](./docs/billing.md)
 - [Errors | FeedMCP docs](./docs/errors.md)
-- [MCP reference | FeedMCP docs](./docs/mcp.md)
+- [MCP reference: URL, OAuth 2.1 discovery & 4 tools | FeedMCP docs](./docs/mcp.md)
 - [Objects | FeedMCP docs](./docs/objects.md)
 - [Quickstart | FeedMCP docs](./docs/quickstart.md)
 - [Requests and responses | FeedMCP docs](./docs/requests.md)
@@ -76,13 +76,20 @@
 
 ### Guides
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](./guides/ai-agent-cost-control.md)
+- [Does Bilibili Have an API? Python Guide for Video Search, Coins, Favorites & Comments (2026)](./guides/bilibili-api-python.md)
+- [Automated Consumer Brand Weekly Report API: Xiaohongshu, Weibo, WeChat Articles & WeChat Index (2026)](./guides/brand-share-of-voice-wechat-index-api.md)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](./guides/competitor-ad-library-monitor.md)
-- [Python guide: Douyin trending, video comments and Xingtu creator rates](./guides/douyin-api-python.md)
+- [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](./guides/douyin-api-python.md)
+- [Daily E-Commerce Trend Tracking: Douyin & Xiaohongshu Keyword Heat API Guide (2026)](./guides/douyin-xiaohongshu-keyword-heat-ecommerce.md)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](./guides/social-comment-pain-point-mining.md)
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](./guides/tiktok-youtube-transcripts-ai.md)
+- [WeChat Channels API in Python (2026): Track Creator Videos, Comments & Live Replays](./guides/wechat-channels-api-python.md)
 - [Python guide: fetch WeChat Official Account articles, stats and comments](./guides/wechat-mp-articles-python.md)
+- [Does Weibo Have an API? Python Guide for Real-Time Search, Comments & Hot Search (2026)](./guides/weibo-api-python.md)
 - [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](./guides/x-twitter-pay-per-item-guide.md)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](./guides/xiaohongshu-api-python.md)
+- [Douyin Xingtu + Xiaohongshu PGY Creator Screening API Guide: Followers, Rates & Audience (2026)](./guides/xingtu-pgy-creator-screening-api.md)
+- [Does Zhihu Have an API? Python Guide to Search Q&As, Read Full Answers & Comments (2026)](./guides/zhihu-api-python.md)
 
 ### Comparisons
 - [Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators](./compare/best-social-media-data-apis.md)
@@ -99,12 +106,12 @@
 ## 6. Free Hot Search Tools
 
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-10 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-10 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-10 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-10 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-10 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-10 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-11 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-11 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-11 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-11 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-11 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-11 Zhihu Hot List](./tools/hot-search/zhihu.md)
 
 ## 7. Answers & Troubleshooting
 
@@ -122,6 +129,7 @@
 - [How can Claude or Cursor read TikTok videos, transcripts, comments, ads and TikTok Shop?](./answers/can-claude-read-tiktok.md)
 - [How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?](./answers/can-claude-read-xiaohongshu.md)
 - [Do Chanmama, Qiangua or Newrank have public APIs? What can developers & AI use instead?](./answers/chanmama-qiangua-newrank-api-alternative.md)
+- [No API Key Needed: Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](./answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin.md)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](./answers/connect-openclaw-antigravity-grok-to-social-media-mcp.md)
 - [What are Douyin a_bogus, msToken and sec_uid, and how do I avoid signing them?](./answers/douyin-a-bogus-mstoken-sec-uid.md)
 - [How do I export Bilibili video comments and nested replies?](./answers/export-bilibili-comments.md)
@@ -168,8 +176,8 @@
 ## 8. All 193 Endpoints across 21 Platforms
 
 ### Platform Hubs
-- [Bilibili API: 8 endpoints, pay per call](./apis/bilibili.md)
-- [Douyin API: 29 endpoints, pay per call](./apis/douyin.md)
+- [Bilibili Data API (2026): Video Search, Views/Coins/Favorites & Comments](./apis/bilibili.md)
+- [Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu](./apis/douyin.md)
 - [Facebook API: 4 endpoints, pay per call](./apis/facebook.md)
 - [Google Ads Transparency API: 3 endpoints, pay per call](./apis/google.md)
 - [Instagram API: 9 endpoints, pay per call](./apis/instagram.md)
@@ -182,15 +190,15 @@
 - [Threads API: 5 endpoints, pay per call](./apis/threads.md)
 - [TikTok API: 15 endpoints, pay per call](./apis/tiktok.md)
 - [WeChat Search API: 3 endpoints, pay per call](./apis/wechat.md)
-- [WeChat Channels API: 7 endpoints, pay per call](./apis/wechat_channels.md)
-- [WeChat Official Accounts API: 8 endpoints, pay per call](./apis/wechat_mp.md)
-- [Weibo API: 8 endpoints, pay per call](./apis/weibo.md)
+- [WeChat Channels Data API (2026): Creator Videos, Comments & Live Replays](./apis/wechat_channels.md)
+- [WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments](./apis/wechat_mp.md)
+- [Weibo Data API (2026): Real-Time Keyword Search, Comments & Hot Search](./apis/weibo.md)
 - [X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003](./apis/x.md)
-- [Xiaohongshu (RedNote) API (2026): 22 Endpoints, No Login](./apis/xiaohongshu.md)
+- [Xiaohongshu (RedNote) Data API (2026): Search Notes, Comments, Likes & PGY](./apis/xiaohongshu.md)
 - [YouTube API: 8 endpoints, pay per call](./apis/youtube.md)
-- [Zhihu API: 10 endpoints, pay per call](./apis/zhihu.md)
+- [Zhihu Data API (2026): Search Questions & Answers, Full Text, Comments & Hot List](./apis/zhihu.md)
 
-### Bilibili API: 8 endpoints, pay per call (8 endpoints)
+### Bilibili Data API (2026): Video Search, Views/Coins/Favorites & Comments (8 endpoints)
 
 - **[Platform overview](./apis/bilibili.md)** · **[MCP guide](./mcp/bilibili.md)**
 - [Bilibili trending searches API: $0.002 a call](./apis/bilibili/trends/list.md)
@@ -202,7 +210,7 @@
 - [Bilibili video API: $0.002 a call](./apis/bilibili/videos/get.md)
 - [Bilibili video search API: $0.003 a call](./apis/bilibili/videos/search.md)
 
-### Douyin API: 29 endpoints, pay per call (29 endpoints)
+### Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu (29 endpoints)
 
 - **[Platform overview](./apis/douyin.md)** · **[MCP guide](./mcp/douyin.md)**
 - [Douyin creator audience (Ocean Engine) API: $0.002 a call](./apis/douyin/index/creators/audience/get.md)
@@ -355,7 +363,7 @@
 - [WeChat Index API: $0.10 a call](./apis/wechat/index/history.md)
 - [WeChat Search suggestions API: $0.10 a call](./apis/wechat/keywords/related.md)
 
-### WeChat Channels API: 7 endpoints, pay per call (7 endpoints)
+### WeChat Channels Data API (2026): Creator Videos, Comments & Live Replays (7 endpoints)
 
 - **[Platform overview](./apis/wechat_channels.md)** · **[MCP guide](./mcp/wechat_channels.md)**
 - [WeChat Channels profile API: $0.02 a call](./apis/wechat_channels/users/get.md)
@@ -366,7 +374,7 @@
 - [WeChat Channels video API: $0.02 a call](./apis/wechat_channels/videos/get.md)
 - [WeChat Channels video search API: $0.02 a call](./apis/wechat_channels/videos/search.md)
 
-### WeChat Official Accounts API: 8 endpoints, pay per call (8 endpoints)
+### WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments (8 endpoints)
 
 - **[Platform overview](./apis/wechat_mp.md)** · **[MCP guide](./mcp/wechat_mp.md)**
 - [WeChat Official Account articles API: $0.02 a call](./apis/wechat_mp/accounts/articles/list.md)
@@ -378,7 +386,7 @@
 - [WeChat article search API: $0.02 a call](./apis/wechat_mp/articles/search.md)
 - [WeChat article reads and engagement API: $0.02 a call](./apis/wechat_mp/articles/stats.md)
 
-### Weibo API: 8 endpoints, pay per call (8 endpoints)
+### Weibo Data API (2026): Real-Time Keyword Search, Comments & Hot Search (8 endpoints)
 
 - **[Platform overview](./apis/weibo.md)** · **[MCP guide](./mcp/weibo.md)**
 - [Weibo comment replies API: $0.002 a call](./apis/weibo/comments/replies/list.md)
@@ -415,12 +423,12 @@
 - [X account posts API: $0.002 a call](./apis/x/users/posts/list.md)
 - [X account search API: $0.0004 per item](./apis/x/users/search.md)
 
-### Xiaohongshu (RedNote) API (2026): 22 Endpoints, No Login (22 endpoints)
+### Xiaohongshu (RedNote) Data API (2026): Search Notes, Comments, Likes & PGY (22 endpoints)
 
 - **[Platform overview](./apis/xiaohongshu.md)** · **[MCP guide](./mcp/xiaohongshu.md)**
 - [Xiaohongshu note comments API: $0.02 a call](./apis/xiaohongshu/notes/comments/list.md)
 - [Xiaohongshu comment replies API: $0.02 a call](./apis/xiaohongshu/notes/comments/replies/list.md)
-- [Xiaohongshu note API: $0.02 a call](./apis/xiaohongshu/notes/get.md)
+- [Xiaohongshu note API: from $0.02 a call](./apis/xiaohongshu/notes/get.md)
 - [Xiaohongshu note search API: $0.04 a call](./apis/xiaohongshu/notes/search.md)
 - [PGY blogger daily figures API: $0.04 a call](./apis/xiaohongshu/pgy/creators/costs/history.md)
 - [PGY blogger follower profile API: $0.04 a call](./apis/xiaohongshu/pgy/creators/followers/get.md)
@@ -453,7 +461,7 @@
 - [YouTube video search API: $0.002 a call](./apis/youtube/videos/search.md)
 - [YouTube transcript API: $0.006 a call](./apis/youtube/videos/transcript/get.md)
 
-### Zhihu API: 10 endpoints, pay per call (10 endpoints)
+### Zhihu Data API (2026): Search Questions & Answers, Full Text, Comments & Hot List (10 endpoints)
 
 - **[Platform overview](./apis/zhihu.md)** · **[MCP guide](./mcp/zhihu.md)**
 - [Zhihu answer comments API: $0.002 a call](./apis/zhihu/answers/comments/list.md)

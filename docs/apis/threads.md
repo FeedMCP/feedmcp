@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/threads/"
 
 # Threads data API
 
-5 Threads endpoints: posts, comments, accounts and search, from $0.003 a call. Failures are free. No Threads account needed.
+Call 5 public Threads endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Threads account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 5 endpoints
 

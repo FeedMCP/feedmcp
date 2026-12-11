@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/pinterest/"
 
 # Pinterest data API
 
-3 Pinterest endpoints: posts and search, from $0.004 a call. Failures are free. No Pinterest account needed.
+Call 3 public Pinterest endpoints over one unified REST API and hosted MCP server — covering posts and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Pinterest account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 3 endpoints
 

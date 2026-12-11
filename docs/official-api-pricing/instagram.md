@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/instagram/"
 
 **The Instagram Graph API is free ($0) from Meta, with no per-call fees, but access is tightly gated**: it requires an Instagram Professional account (Business or Creator), Meta App Review and Business Verification for external users, caps Hashtag Search and Business Discovery at platform rate limits (typically 200 calls/user/hour) and **at most 30 unique hashtags per rolling 7-day window**, and cannot read personal public accounts or external post comments. With **FeedMCP**, you skip Meta App Review and Facebook Page linking: profiles cost **$0.002/call**, posts, comments, Reels search and hashtag posts cost **$0.003/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-10 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-11 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Instagram API cost? Quotas & access rules
 
@@ -90,7 +90,7 @@ No. FeedMCP reads public data only—sign up with an email for $0.10 free trial 
 
 ## Official sources
 
-Official Instagram pricing and quota details verified on 2026-12-10 from:
+Official Instagram pricing and quota details verified on 2026-12-11 from:
 
 - [Meta: Instagram Platform overview](https://developers.facebook.com/docs/instagram-platform/)
 - [Meta: Instagram Business Discovery reference](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/business_discovery)

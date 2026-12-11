@@ -1,6 +1,6 @@
 ---
-title: "WeChat Channels API: 7 endpoints, pay per call | FeedMCP"
-description: "WeChat Channels data API: posts, comments, accounts and search, from $0.015 a call."
+title: "WeChat Channels Data API (2026): Creator Videos, Comments & Live Replays | FeedMCP"
+description: "Third-party WeChat Channels API (7 endpoints): creator video lists, keyword video search, video details & comments ($0.02), comment replies ($0.015) and live replay lists ($0.05) via REST and MCP. Failures free."
 canonical: "https://feedmcp.com/apis/wechat_channels/"
 ---
 [Data APIs](../apis.md) / WeChat Channels
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/wechat_channels/"
 
 # WeChat Channels data API
 
-7 WeChat Channels endpoints: posts, comments, accounts and search, from $0.015 a call. Failures are free. No WeChat Channels account needed.
+Call 7 public WeChat Channels endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.015/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Channels account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 7 endpoints
 
@@ -74,6 +74,7 @@ No. Calls do not go through your account.
 
 ## Related guides, comparisons & answers
 
+- [Guide：WeChat Channels API in Python (2026): Track Creator Videos, Comments & Live Replays](https://feedmcp.com/guides/wechat-channels-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Is there an API or MCP server to read WeChat Channels videos, comments and live replays?](https://feedmcp.com/answers/can-ai-read-wechat-channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 
 ---

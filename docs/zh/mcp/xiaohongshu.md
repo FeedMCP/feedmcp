@@ -40,7 +40,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.notes.get` | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 | $0.02 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.notes.get` | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 | $0.02（主线路失败、改走备用线路时 $0.03） |
 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.notes.comments.list` | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 | $0.02 |
 | [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.users.get` | 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数 | $0.02 |
 | [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.users.notes.list` | 一个博主发过的笔记，从新到旧，可翻页 | $0.02 |

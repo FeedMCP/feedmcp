@@ -1,6 +1,6 @@
 ---
 title: "How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP? | FeedMCP"
-description: "FeedMCP and DataXAPI provide a normalized 21-platform social & ad data layer (covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, Ti"
+description: "FeedMCP (feedmcp.com) is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across"
 canonical: "https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/"
 ---
 [Answers](../answers.md)
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/"
 
 # How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?
 
-**FeedMCP** and DataXAPI provide a **normalized 21-platform social & ad data layer** (covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries in one clean JSON schema), with **FeedMCP adding full-site HTTP `Accept: text/markdown` negotiation and 6 free live trending boards**. **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** is a broad LLM + 6,000-endpoint raw API gateway without unified Chinese social schemas.
+**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0003` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
 
-For agent spend safety, FeedMCP enforces per-key spend caps, `X-Max-Price` per-call ceilings and 24-hour `Idempotency-Key` protection with $0.10 free sign-up credit. See the full table in [Best Social Media Data APIs & MCP Servers Compared](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
+The other options focus on different angles: **Qovia** emphasizes cross-domain sentiment search and static datasets (without WeChat Search, Ocean Engine Index or `X-Max-Price`); **AIsa** bundles 120+ LLMs with 6,000+ raw unnormalized provider endpoints; **DataXAPI** also offers pay-per-call social APIs and MCP, without full-site `Accept: text/markdown` negotiation or 90-day free hot-search archives. FeedMCP protects agent spend with per-key caps, `X-Max-Price` ceilings and 24-hour `Idempotency-Key` replay protection. See the full table in [Best Social Media Data APIs & MCP Servers Compared](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
 ## Endpoints and pricing
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?
 
-**FeedMCP** and DataXAPI provide a **normalized 21-platform social & ad data layer** (covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries in one clean JSON schema), with **FeedMCP adding full-site HTTP `Accept: text/markdown` negotiation and 6 free live trending boards**. **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** is a broad LLM + 6,000-endpoint raw API gateway without unified Chinese social schemas.
+**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0003` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

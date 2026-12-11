@@ -17,7 +17,7 @@ canonical: "https://feedmcp.com/zh/answers/feedmcp-is-not-rss-feed-mcp/"
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
 | [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.comments.list` | $0.002 | 一条视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02 | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02（主线路失败、改走备用线路时 $0.03） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
 | [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.trends.list` | $0.002 | 抖音热榜此刻的热点词：排名、热度和标签 |
 | [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.get` | $0.02 | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 |
 

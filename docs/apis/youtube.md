@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/youtube/"
 
 # YouTube data API
 
-8 YouTube endpoints: posts, comments, accounts and search, from $0.002 a call. Failures are free. No YouTube account needed.
+Call 8 public YouTube endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No YouTube account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 

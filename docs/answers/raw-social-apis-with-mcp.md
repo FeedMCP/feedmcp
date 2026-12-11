@@ -17,7 +17,7 @@ Alongside Douyin, Xiaohongshu and TikTok, FeedMCP includes WeChat Index, verifie
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
 | [Douyin video](https://feedmcp.com/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.get` | $0.002 | One video: caption, hashtags, cover, length, author, and its plays, likes, comments, shares and saves |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 ($0.03 when the backup route serves it) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
 | [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.get` | $0.002 | One video: caption, hashtags, cover, duration, author, and its views, likes, comments, shares and saves |
 | [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.index.history` | $0.10 | A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more) |
 

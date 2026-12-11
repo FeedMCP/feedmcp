@@ -18,14 +18,24 @@ export FEEDMCP_API_KEY="fmk_live_…"
 
 ## 2. First call
 
-Get the Douyin trending list:
+Get the Douyin trending list (cURL):
 
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/trends/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
-`data.items` holds the list; `meta.billing` says what the call cost and what is left.
+Or call it with the zero-dependency Python SDK (`pip install feedmcp-sdk`, [PyPI](https://pypi.org/project/feedmcp-sdk/)):
+
+```python
+from feedmcp import FeedMCPClient
+
+client = FeedMCPClient()  # 读取环境变量 FEEDMCP_API_KEY
+res = client.call("douyin.trends.list", max_price="0.002")
+print(res["data"]["items"][:5])
+```
+
+`data.items` holds the list; `meta.billing` says what the call cost and what is left. You can also browse and test all 193 endpoints interactively in the [Apifox Chinese docs](https://feedmcp.apifox.cn).
 
 ## 3. Connect your AI
 

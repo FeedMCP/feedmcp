@@ -1,6 +1,6 @@
 ---
-title: "Douyin API: 29 endpoints, pay per call | FeedMCP"
-description: "Douyin data API: posts, comments, accounts, search and trending, from $0.002 a call."
+title: "Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu | FeedMCP"
+description: "Third-party Douyin API (29 endpoints, no cookies or a_bogus signing): keyword video search ($0.02), video metrics, paginated comments & replies, profiles and hot search ($0.002), plus Xingtu rates & Ocean Engine Index. $0.10 free trial."
 canonical: "https://feedmcp.com/apis/douyin/"
 ---
 [Data APIs](../apis.md) / Douyin
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/douyin/"
 
 # Douyin data API
 
-29 Douyin endpoints: posts, comments, accounts, search and trending, from $0.002 a call. Failures are free. No Douyin account needed.
+Call 29 public Douyin endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Douyin account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 29 endpoints
 
@@ -112,14 +112,16 @@ No. Calls do not go through your account.
 ## Related guides, comparisons & answers
 
 - [Compare：Best Douyin data API in 2026: the official open platform, third-party APIs, DIY scrapers and FeedMCP compared](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
-- [Guide：Python guide: Douyin trending, video comments and Xingtu creator rates](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Daily E-Commerce Trend Tracking: Douyin & Xiaohongshu Keyword Heat API Guide (2026)](https://feedmcp.com/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Douyin Xingtu + Xiaohongshu PGY Creator Screening API Guide: Followers, Rates & Audience (2026)](https://feedmcp.com/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [No API Key Needed: Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can an AI agent read Douyin videos, comments, trends and Xingtu data?](https://feedmcp.com/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can I export Douyin video comments cheaply for feedback analysis?](https://feedmcp.com/answers/export-douyin-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
-- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 
 ---
 

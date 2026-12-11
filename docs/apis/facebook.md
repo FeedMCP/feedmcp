@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/facebook/"
 
 # Facebook data API
 
-4 Facebook endpoints: posts, comments and accounts, from $0.004 a call. Failures are free. No Facebook account needed.
+Call 4 public Facebook endpoints over one unified REST API and hosted MCP server — covering posts, comments and accounts from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Facebook account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 4 endpoints
 

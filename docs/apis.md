@@ -163,7 +163,7 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares | $0.02 |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares | $0.02 ($0.03 when the backup route serves it) |
 | [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Comments under a note: text, time, commenter, likes and reply count, page by page | $0.02 |
 | [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A creator: name, RED ID, bio, avatar, followers, following and likes received | $0.02 |
 | [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A creator's notes, newest first, page by page | $0.02 |

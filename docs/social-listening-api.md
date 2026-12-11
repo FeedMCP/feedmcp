@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/social-listening-api/"
 
 ## What each platform supports
 
-Generated from the live catalog (2026-12-10); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
+Generated from the live catalog (2026-12-11); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
 
 | Platform | Keyword search | Newest only | Comments | Replies to comments |
 | --- | --- | --- | --- | --- |

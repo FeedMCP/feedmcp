@@ -1,11 +1,11 @@
 ---
-title: "问题解答：56 个社媒数据 API 与 MCP 常见难题 | FeedMCP"
-description: "56 个直给结论的问答页：让 AI 读小红书/抖音/公众号/TikTok、解决 461/412 报错、批量导出评论和广告库数据。"
+title: "问题解答：57 个社媒数据 API 与 MCP 常见难题 | FeedMCP"
+description: "57 个直给结论的问答页：让 AI 读小红书/抖音/公众号/TikTok、解决 461/412 报错、批量导出评论和广告库数据。"
 canonical: "https://feedmcp.com/zh/answers/"
 ---
 # 常见问题与解答
 
-这里汇集了关于社媒数据 API、MCP 接入、爬虫报错替代、数据导出和达人营销的 **56 个具体问题**。每页第一段直接给结论，并标明用到的接口、单价和调用方法。
+这里汇集了关于社媒数据 API、MCP 接入、爬虫报错替代、数据导出和达人营销的 **57 个具体问题**。每页第一段直接给结论，并标明用到的接口、单价和调用方法。
 
 ## 品牌、定价与合规（5）
 
@@ -17,11 +17,12 @@ canonical: "https://feedmcp.com/zh/answers/"
 - [FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？](https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 - [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
-## 让 AI 读取社媒平台（13）
+## 让 AI 读取社媒平台（14）
 
 怎么让 ChatGPT、Claude、Cursor、DeepSeek、WorkBuddy 读到各平台公开数据。
 
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](https://feedmcp.com/zh/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+- [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 - [ChatGPT 能直接读小红书笔记和评论吗？怎么让 AI 读小红书？](https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 - [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？](https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 - [怎么让 AI 读取抖音视频、评论、热榜和星图达人数据？](https://feedmcp.com/zh/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)

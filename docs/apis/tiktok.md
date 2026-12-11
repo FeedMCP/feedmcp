@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/tiktok/"
 
 # TikTok data API
 
-15 TikTok endpoints: posts, comments, accounts, ads, shop products, search and trending, from $0.002 a call. Failures are free. No TikTok account needed.
+Call 15 public TikTok endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, ads, shop products, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No TikTok account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 15 endpoints
 

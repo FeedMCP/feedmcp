@@ -1,6 +1,6 @@
 ---
 title: "How can an AI agent read Douyin videos, comments, trends and Xingtu data? | FeedMCP"
-description: "Connect FeedMCP (https://api.feedmcp.com/mcp) to Claude, Cursor, DeepSeek or WorkBuddy to query 29 Douyin endpoints: video details, comments and trends cos"
+description: "Connect FeedMCP (https://api.feedmcp.com/mcp) to ChatGPT or Claude (via OAuth 2.1 one-click sign-in, no API key) or Cursor, DeepSeek and WorkBuddy to query"
 canonical: "https://feedmcp.com/answers/can-ai-read-douyin/"
 ---
 [Answers](../answers.md)
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/answers/can-ai-read-douyin/"
 
 # How can an AI agent read Douyin videos, comments, trends and Xingtu data?
 
-Connect FeedMCP (`https://api.feedmcp.com/mcp`) to Claude, Cursor, DeepSeek or WorkBuddy to query **29 Douyin endpoints**: video details, comments and trends cost **$0.002/call**, video search costs **$0.02**, and Xingtu creator & Ocean Engine index endpoints range from **$0.002 to $0.04**—with no Douyin login or `a_bogus` signing.
+Connect FeedMCP (`https://api.feedmcp.com/mcp`) to **ChatGPT or Claude (via OAuth 2.1 one-click sign-in, no API key)** or Cursor, DeepSeek and WorkBuddy to query **29 Douyin endpoints**: video details, comments, replies, trends and profiles cost **$0.002/call**, keyword video search costs **$0.02**, and Xingtu creator & Ocean Engine index endpoints cost **$0.002–$0.04**—no Douyin login or `a_bogus` signing, failures free.
 
-Every Douyin endpoint returns the same normalized `post`, `comment`, `account` and `trend` schema used across TikTok and Xiaohongshu, making cross-platform analysis seamless for AI agents. Browse all endpoints on the [Douyin API page](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
+Every Douyin endpoint returns the same normalized `post`, `comment`, `account` and `trend` schema used across TikTok and Xiaohongshu, making cross-platform analysis seamless for AI agents. See [OAuth MCP for ChatGPT & Claude](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) and the [Douyin API page](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
 ## Endpoints and pricing
 
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### How can an AI agent read Douyin videos, comments, trends and Xingtu data?
 
-Connect FeedMCP (`https://api.feedmcp.com/mcp`) to Claude, Cursor, DeepSeek or WorkBuddy to query **29 Douyin endpoints**: video details, comments and trends cost **$0.002/call**, video search costs **$0.02**, and Xingtu creator & Ocean Engine index endpoints range from **$0.002 to $0.04**—with no Douyin login or `a_bogus` signing.
+Connect FeedMCP (`https://api.feedmcp.com/mcp`) to **ChatGPT or Claude (via OAuth 2.1 one-click sign-in, no API key)** or Cursor, DeepSeek and WorkBuddy to query **29 Douyin endpoints**: video details, comments, replies, trends and profiles cost **$0.002/call**, keyword video search costs **$0.02**, and Xingtu creator & Ocean Engine index endpoints cost **$0.002–$0.04**—no Douyin login or `a_bogus` signing, failures free.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
@@ -71,9 +71,9 @@ No. FeedMCP reads public data only; calls never go through your personal account
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [No API Key Needed: Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [Can ChatGPT read Xiaohongshu (RedNote) notes and comments?](https://feedmcp.com/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?](https://feedmcp.com/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I let AI read WeChat Official Account articles, read counts and comments?](https://feedmcp.com/answers/can-ai-read-wechat-official-accounts/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

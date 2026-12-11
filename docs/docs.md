@@ -17,6 +17,12 @@ One HTTP interface for public data from 21 platforms, with one set of parameter 
 | [Objects](https://feedmcp.com/docs/objects/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Fields of posts, comments, accounts, trends, ads and products |
 | [MCP](https://feedmcp.com/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | The four tools in detail |
 
+## Interactive API docs & official SDKs
+
+- **Apifox Interactive Docs (Chinese, 193 endpoints)**: [feedmcp.apifox.cn](https://feedmcp.apifox.cn)
+- **Official Python SDK (zero dependencies)**: `pip install feedmcp-sdk` ([PyPI](https://pypi.org/project/feedmcp-sdk/) · [GitHub](https://github.com/FeedMCP/feedmcp) · [193-endpoint reference](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md))
+- **Official JS / TS SDK (zero dependencies)**: `npm install feedmcp` ([npm](https://www.npmjs.com/package/feedmcp))
+
 For AI agents: [llms.txt](https://feedmcp.com/llms.txt), [llms-full.txt](https://feedmcp.com/llms-full.txt), [agents.md](https://feedmcp.com/agents.md), [openapi.json](https://feedmcp.com/openapi.json).
 
 ---

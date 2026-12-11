@@ -17,7 +17,7 @@ canonical: "https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/"
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
 | [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.get` | $0.002 | 一个作品的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02 | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02（主线路失败、改走备用线路时 $0.03） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
 | [TikTok 视频详情](https://feedmcp.com/zh/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.get` | $0.002 | 一条视频的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
 | [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.index.history` | $0.10 | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） |
 

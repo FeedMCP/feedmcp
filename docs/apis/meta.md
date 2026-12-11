@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/meta/"
 
 # Meta Ad Library data API
 
-5 Meta Ad Library endpoints: advertisers, ads and search, from $0.004 a call. Failures are free. No Meta Ad Library account needed.
+Call 5 public Meta Ad Library endpoints over one unified REST API and hosted MCP server — covering advertisers, ads and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Meta Ad Library account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 5 endpoints
 

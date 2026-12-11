@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/youtube/"
 
 # YouTube 数据 API
 
-8 个 YouTube 接口：内容、评论、账号和搜索，每次 $0.002 起，按次付费，失败不收费。不需要 YouTube 账号。
+通过统一第三方 REST API 和远程 MCP 调用 8 个 YouTube 公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要 YouTube 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 8 个接口
 

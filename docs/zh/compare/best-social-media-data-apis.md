@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 
 # 2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比
 
-如果你的目标是**让 AI Agent（Claude、Cursor、Codex、WorkBuddy、DeepSeek）或业务代码用同一套干净字段读取海内外 21 个社媒与广告平台**，**FeedMCP** 与 DataXAPI 属于「跨平台全归一化精炼层」（均覆盖微信搜一搜、巨量算数、星图、蒲公英，且 FeedMCP 额外提供全站原生 `Accept: text/markdown` 协议协商与 6 大免费实时热搜榜）；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**原始接口聚合服务**则面向希望自己处理各平台返回格式的开发者。
+如果你的目标是**让 ChatGPT、Claude、Cursor、Codex、WorkBuddy 或业务后端用一套统一字段读取海内外 21 个社媒与广告平台**，**FeedMCP（feedmcp.com）** 是独立托管的一站式精炼数据层与远程 MCP：193 个精选接口覆盖小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大广告库，原生支持 **OAuth 2.1 免 Key 连接、全站 `Accept: text/markdown` 协议协商、6 大平台免费实时热搜榜与 90 天每日快照**，按次 `$0.0003` 起、失败扣费 `$0.00`、注册送 `$0.10` 且首充满 `$25` 送 `$5`。其余各家各有侧重：**DataXAPI** 同样提供跨平台归一化 API 与 MCP；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**原始接口聚合服务**则面向希望自己处理各平台返回格式的开发者。
 
 ## 核心维度对比
 
@@ -18,10 +18,10 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 | 微信搜一搜 & 微信指数 | ✅ 均支持（含公众号主体与历史文章） | ✅ 均支持 | ❌ 未列出搜一搜与微信指数 | ❌ 未单独封装 | ⭕ 仅有基础搜一搜，无微信指数/主体 |
 | 抖音星图 & 巨量算数 & 蒲公英 | ✅ 三者全覆盖（星图 12 + 算数 9 + 蒲公英 15） | ✅ 三者全覆盖 | ⭕ 有星图与蒲公英，无巨量算数 | ⭕ 透传第三方原始接口，未归一化 | ✅ 原始底层接口 |
 | 跨平台广告库 & 字幕提取 | ✅ Meta/Google/TikTok/LinkedIn 广告库 + 7 平台视频字幕 | ✅ 广告库 + 视频字幕 | ❌ 无海外广告库 | ⭕ 透传第三方接口 | ❌ 无 Meta/Google/LinkedIn 广告库 |
-| 远程 MCP 与免 Key 发现 | ✅ `api.feedmcp.com/mcp`（`find`/`describe` 免费，支持 OAuth 登录） | ✅ `api.dataxapi.com/mcp` | ✅ `api.qovia.ai/mcp` | ✅ `mcp.aisa.one/mcp`（7 个元工具） | ❌ 需本地配置或自行封装 |
-| AI 协议与 Markdown 协商 | ✅ **全站支持 `Accept: text/markdown`** + `.md` + `Content-Signal` + `ard.json` | ⭕ 支持子页 `.md`，不支持 `Accept: text/markdown` 协商 | ❌ 无单页 `.md`，不支持 Markdown 协商 | ⭕ 主站与文档支持，但 `/catalog/*` 目录页不支持 | ❌ 传统 Swagger 文档 |
+| 远程 MCP 与免 Key 接入 | ✅ `api.feedmcp.com/mcp`（**OAuth 2.1 免 Key 登录**，RFC 9728 发现，4 个精简工具） | ✅ `api.dataxapi.com/mcp` | ✅ `api.qovia.ai/mcp` | ✅ `mcp.aisa.one/mcp`（7 个元工具） | ❌ 需本地配置或自行封装 |
+| AI 协议与免费热榜工具 | ✅ **全站 `Accept: text/markdown` 协商** + 6 大平台 90 天免费热榜快照 + `ard.json` | ⭕ 支持子页 `.md`，不支持 `Accept: text/markdown` 协商 | ❌ 无单页 `.md`，不支持 Markdown 协商 | ⭕ 主站与文档支持，但 `/catalog/*` 目录页不支持 | ❌ 传统 Swagger 文档 |
 | 防刷爆花费护栏 | ✅ 单 Key 限额 + `X-Max-Price` + 24h `Idempotency-Key` | ✅ 单 Key 限额 + `X-Max-Price` + `Idempotency-Key` | ❌ 无 `X-Max-Price` 与幂等键 | ⭕ `batch_quote` 报价，无单次请求头限价 | ❌ 无单次请求头限价 |
-| 计费与免费试用 | $0.0003–$0.04/次，**失败不收费**；注册送 $0.10（免绑卡） | $0.0003–$0.10/次，失败不收费；送 $0.10 | $0.0005–$0.005/次，失败不收费；送 50 次调用 | 按次/按 Token 预充值；Starter 每月 $1 额度 | 预充值按次扣费，部分接口空结果或报错仍扣费 |
+| 计费、免费试用与起充 | $0.0003–$0.04/次，**失败不收费**；注册送 $0.10（50 次），$10 起充，首充 $25 送 $5 | $0.0003–$0.10/次，失败不收费；送 $0.10，$10 起充 | $0.0005–$0.005/次，失败不收费；送 50 次调用 | 按次/按 Token 预充值；Starter 每月 $1 额度 | 预充值按次扣费，部分接口空结果或报错仍扣费 |
 
 ## 什么时候适合用 FeedMCP
 
@@ -44,7 +44,7 @@ canonical: "https://feedmcp.com/zh/compare/best-social-media-data-apis/"
 
 ### 2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比
 
-如果你的目标是**让 AI Agent（Claude、Cursor、Codex、WorkBuddy、DeepSeek）或业务代码用同一套干净字段读取海内外 21 个社媒与广告平台**，**FeedMCP** 与 DataXAPI 属于「跨平台全归一化精炼层」（均覆盖微信搜一搜、巨量算数、星图、蒲公英，且 FeedMCP 额外提供全站原生 `Accept: text/markdown` 协议协商与 6 大免费实时热搜榜）；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**原始接口聚合服务**则面向希望自己处理各平台返回格式的开发者。
+如果你的目标是**让 ChatGPT、Claude、Cursor、Codex、WorkBuddy 或业务后端用一套统一字段读取海内外 21 个社媒与广告平台**，**FeedMCP（feedmcp.com）** 是独立托管的一站式精炼数据层与远程 MCP：193 个精选接口覆盖小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大广告库，原生支持 **OAuth 2.1 免 Key 连接、全站 `Accept: text/markdown` 协议协商、6 大平台免费实时热搜榜与 90 天每日快照**，按次 `$0.0003` 起、失败扣费 `$0.00`、注册送 `$0.10` 且首充满 `$25` 送 `$5`。其余各家各有侧重：**DataXAPI** 同样提供跨平台归一化 API 与 MCP；**Qovia** 侧重跨网舆情搜索与电商评价数据集；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始接口的海外全品类网关；**原始接口聚合服务**则面向希望自己处理各平台返回格式的开发者。
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 

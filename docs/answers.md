@@ -1,11 +1,11 @@
 ---
-title: "Answers: 56 social media data API & MCP questions | FeedMCP"
-description: "56 concise answers on reading Xiaohongshu, Douyin, WeChat, TikTok, YouTube and X from AI agents, fixing scraper errors and exporting data."
+title: "Answers: 57 social media data API & MCP questions | FeedMCP"
+description: "57 concise answers on reading Xiaohongshu, Douyin, WeChat, TikTok, YouTube and X from AI agents, fixing scraper errors and exporting data."
 canonical: "https://feedmcp.com/answers/"
 ---
 # Answers
 
-**56 direct answers** on social media data APIs, MCP setup, scraper error alternatives, batch exports and creator analytics. Every page starts with the direct answer, exact endpoints and live pricing.
+**57 direct answers** on social media data APIs, MCP setup, scraper error alternatives, batch exports and creator analytics. Every page starts with the direct answer, exact endpoints and live pricing.
 
 ## Brand, pricing & compliance（5）
 
@@ -17,11 +17,12 @@ How FeedMCP differs from RSS feed-mcp tools, plus pricing and public-data bounda
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
-## Let AI read social platforms（13）
+## Let AI read social platforms（14）
 
 How to let ChatGPT, Claude, Cursor, DeepSeek and other AI agents read social platforms.
 
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+- [No API Key Needed: Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 - [Can ChatGPT read Xiaohongshu (RedNote) notes and comments?](https://feedmcp.com/answers/can-chatgpt-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 - [How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?](https://feedmcp.com/answers/can-claude-read-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 - [How can an AI agent read Douyin videos, comments, trends and Xingtu data?](https://feedmcp.com/answers/can-ai-read-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)

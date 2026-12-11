@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/reddit/"
 
 # Reddit data API
 
-6 Reddit endpoints: posts, comments, accounts and search, from $0.004 a call. Failures are free. No Reddit account needed.
+Call 6 public Reddit endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Reddit account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 6 endpoints
 

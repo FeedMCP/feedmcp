@@ -1,12 +1,12 @@
 ---
-title: "MCP 参考 | FeedMCP 文档"
-description: "FeedMCP 的 MCP 服务：地址、认证和四个工具的参数。"
+title: "MCP 参考：地址、OAuth 2.1 发现与四个工具 | FeedMCP 文档"
+description: "FeedMCP 远程 MCP 服务完整参考：地址、RFC 9728 OAuth 2.1 元数据、动态注册与四个工具参数。"
 canonical: "https://feedmcp.com/zh/docs/mcp/"
 ---
 [文档](../docs.md)
 
 
-# MCP 参考
+# MCP 参考：地址、OAuth 2.1 发现与四个工具
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
@@ -14,7 +14,9 @@ canonical: "https://feedmcp.com/zh/docs/mcp/"
 | --- | --- |
 | 地址 | `https://api.feedmcp.com/mcp` |
 | 传输 | Streamable HTTP（无状态，直接返回 JSON） |
-| 认证 | OAuth 2.1（授权码 + PKCE S256，动态注册），或 `Authorization: Bearer fmk_live_…`；`find` / `describe` 免 Key 免费，调用 `call` / `account` 没带凭证返回 401 + `WWW-Authenticate` |
+| 认证 | OAuth 2.1（授权码 + PKCE S256，动态注册 `POST /oauth/register`），或 `Authorization: Bearer fmk_live_…`；未带凭证时返回 401 + `WWW-Authenticate` |
+| 受保护资源元数据 (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` |
+| 授权服务器元数据 (RFC 8414) | `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 
 安装方法见 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)，认证细节见[认证和 Key](https://feedmcp.com/zh/docs/authentication/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)。
 

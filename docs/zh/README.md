@@ -56,7 +56,7 @@
 - [认证和 Key | FeedMCP 文档](./docs/authentication.md)
 - [计费 | FeedMCP 文档](./docs/billing.md)
 - [错误码 | FeedMCP 文档](./docs/errors.md)
-- [MCP 参考 | FeedMCP 文档](./docs/mcp.md)
+- [MCP 参考：地址、OAuth 2.1 发现与四个工具 | FeedMCP 文档](./docs/mcp.md)
 - [统一对象 | FeedMCP 文档](./docs/objects.md)
 - [快速开始 | FeedMCP 文档](./docs/quickstart.md)
 - [请求和返回 | FeedMCP 文档](./docs/requests.md)
@@ -75,13 +75,20 @@
 
 ### 实战指南
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](./guides/ai-agent-cost-control.md)
+- [B 站有 API 吗？用 Python 搜视频、拉播放投币收藏与导出评论 CSV（2026）](./guides/bilibili-api-python.md)
+- [消费品牌声量周报怎么用 API 自动生成？小红书、微博、公众号讨论量 + 微信指数（2026）](./guides/brand-share-of-voice-wechat-index-api.md)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](./guides/competitor-ad-library-monitor.md)
-- [用 Python 调用抖音 API：拉热榜、抓评论与查星图达人报价](./guides/douyin-api-python.md)
+- [抖音有 API 吗？用 Python 关键词搜视频、抓评论与查播放点赞（2026）](./guides/douyin-api-python.md)
+- [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](./guides/douyin-xiaohongshu-keyword-heat-ecommerce.md)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](./guides/social-comment-pain-point-mining.md)
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](./guides/tiktok-youtube-transcripts-ai.md)
+- [微信视频号有 API 吗？用 Python 定期跟踪账号作品、评论与直播回放（2026）](./guides/wechat-channels-api-python.md)
 - [用 Python 自动采集微信公众号历史文章、阅读点赞数与留言](./guides/wechat-mp-articles-python.md)
+- [微博有 API 吗？用 Python 实时搜微博、抓评论与拉微博热搜榜（2026）](./guides/weibo-api-python.md)
 - [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](./guides/x-twitter-pay-per-item-guide.md)
 - [小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论](./guides/xiaohongshu-api-python.md)
+- [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](./guides/xingtu-pgy-creator-screening-api.md)
+- [知乎有 API 吗？用 Python 搜问题回答、读回答全文与采集评论（2026）](./guides/zhihu-api-python.md)
 
 ### 方案与价格对比
 - [2026 社媒数据 API 与 MCP 哪家好：FeedMCP、DataXAPI、Qovia、AIsa 与原始接口方案对比](./compare/best-social-media-data-apis.md)
@@ -98,12 +105,12 @@
 ## 6. 免费实时热搜榜与历史存档
 
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-10 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-10 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-10 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-10 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-10 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-10 知乎热榜](./tools/hot-search/zhihu.md)
+- [2026-12-11 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-11 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-11 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-11 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-11 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-11 知乎热榜](./tools/hot-search/zhihu.md)
 
 ## 7. 常见报错与实操问答（小红书 461 / 抖音星图 / 微信 200013 / 导出评论）
 
@@ -121,6 +128,7 @@
 - [怎么让 Claude 或 Cursor 读取 TikTok 视频、字幕、评论、广告和 TikTok Shop？](./answers/can-claude-read-tiktok.md)
 - [怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据？](./answers/can-claude-read-xiaohongshu.md)
 - [蝉妈妈、千瓜、新榜有公开 API 吗？开发或接 AI 有什么替代方案？](./answers/chanmama-qiangua-newrank-api-alternative.md)
+- [不用填 API Key：怎么在 ChatGPT 或 Claude 里用 OAuth 接入小红书和抖音 MCP（2026）？](./answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin.md)
 - [怎么在 OpenClaw（龙虾）、Antigravity、Windsurf 或 Grok 中接入小红书和抖音数据 MCP？](./answers/connect-openclaw-antigravity-grok-to-social-media-mcp.md)
 - [抖音接口的 a_bogus、msToken 是什么？sec_uid 怎么获取？](./answers/douyin-a-bogus-mstoken-sec-uid.md)
 - [怎么批量导出 B 站视频评论区和楼中楼回复？](./answers/export-bilibili-comments.md)
@@ -167,8 +175,8 @@
 ## 8. 21 平台 193 个数据接口明细
 
 ### 平台总览页
-- [B 站 API：8 个接口，按次付费](./apis/bilibili.md)
-- [抖音 API：29 个接口，按次付费](./apis/douyin.md)
+- [B 站数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论](./apis/bilibili.md)
+- [抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人](./apis/douyin.md)
 - [Facebook API：4 个接口，按次付费](./apis/facebook.md)
 - [Google 广告透明中心 API：3 个接口，按次付费](./apis/google.md)
 - [Instagram API：9 个接口，按次付费](./apis/instagram.md)
@@ -181,15 +189,15 @@
 - [Threads API：5 个接口，按次付费](./apis/threads.md)
 - [TikTok API：15 个接口，按次付费](./apis/tiktok.md)
 - [微信搜一搜 API：3 个接口，按次付费](./apis/wechat.md)
-- [视频号 API：7 个接口，按次付费](./apis/wechat_channels.md)
-- [微信公众号 API：8 个接口，按次付费](./apis/wechat_mp.md)
-- [微博 API：8 个接口，按次付费](./apis/weibo.md)
+- [微信视频号数据 API（2026 第三方）：账号作品、评论与直播回放列表](./apis/wechat_channels.md)
+- [微信公众号数据 API（2026 第三方）：关键词搜文章、正文、阅读数与精选留言](./apis/wechat_mp.md)
+- [微博数据 API（2026 第三方）：关键词实时搜索、评论采集与微博热搜榜](./apis/weibo.md)
 - [X（Twitter）API 接口（2026）：21 个接口，$0.0003/条起](./apis/x.md)
-- [小红书 API 接口（2026）：22 个接口含蒲公英，免 Cookie 按次付费](./apis/xiaohongshu.md)
+- [小红书数据 API（2026 第三方免爬虫）：关键词搜笔记、评论点赞收藏与蒲公英](./apis/xiaohongshu.md)
 - [YouTube API：8 个接口，按次付费](./apis/youtube.md)
-- [知乎 API：10 个接口，按次付费](./apis/zhihu.md)
+- [知乎数据 API（2026 第三方）：关键词搜问题回答、全文、评论与知乎热榜](./apis/zhihu.md)
 
-### B 站 API：8 个接口，按次付费（8 个接口）
+### B 站数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论（8 个接口）
 
 - **[平台总览](./apis/bilibili.md)** · **[MCP 接入](./mcp/bilibili.md)**
 - [B 站热搜 API：每次 $0.002](./apis/bilibili/trends/list.md)
@@ -201,7 +209,7 @@
 - [B 站视频详情 API：每次 $0.002](./apis/bilibili/videos/get.md)
 - [B 站视频搜索 API：每次 $0.003](./apis/bilibili/videos/search.md)
 
-### 抖音 API：29 个接口，按次付费（29 个接口）
+### 抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人（29 个接口）
 
 - **[平台总览](./apis/douyin.md)** · **[MCP 接入](./mcp/douyin.md)**
 - [巨量算数达人粉丝画像 API：每次 $0.002](./apis/douyin/index/creators/audience/get.md)
@@ -354,7 +362,7 @@
 - [微信指数 API：每次 $0.10](./apis/wechat/index/history.md)
 - [微信搜一搜联想词 API：每次 $0.10](./apis/wechat/keywords/related.md)
 
-### 视频号 API：7 个接口，按次付费（7 个接口）
+### 微信视频号数据 API（2026 第三方）：账号作品、评论与直播回放列表（7 个接口）
 
 - **[平台总览](./apis/wechat_channels.md)** · **[MCP 接入](./mcp/wechat_channels.md)**
 - [视频号账号资料 API：每次 $0.02](./apis/wechat_channels/users/get.md)
@@ -365,7 +373,7 @@
 - [视频号作品详情 API：每次 $0.02](./apis/wechat_channels/videos/get.md)
 - [视频号视频搜索 API：每次 $0.02](./apis/wechat_channels/videos/search.md)
 
-### 微信公众号 API：8 个接口，按次付费（8 个接口）
+### 微信公众号数据 API（2026 第三方）：关键词搜文章、正文、阅读数与精选留言（8 个接口）
 
 - **[平台总览](./apis/wechat_mp.md)** · **[MCP 接入](./mcp/wechat_mp.md)**
 - [公众号历史文章 API：每次 $0.02](./apis/wechat_mp/accounts/articles/list.md)
@@ -377,7 +385,7 @@
 - [公众号文章搜索 API：每次 $0.02](./apis/wechat_mp/articles/search.md)
 - [公众号文章阅读数和互动 API：每次 $0.02](./apis/wechat_mp/articles/stats.md)
 
-### 微博 API：8 个接口，按次付费（8 个接口）
+### 微博数据 API（2026 第三方）：关键词实时搜索、评论采集与微博热搜榜（8 个接口）
 
 - **[平台总览](./apis/weibo.md)** · **[MCP 接入](./mcp/weibo.md)**
 - [微博评论的回复 API：每次 $0.002](./apis/weibo/comments/replies/list.md)
@@ -414,12 +422,12 @@
 - [X 账号的帖子 API：每次 $0.002](./apis/x/users/posts/list.md)
 - [X 账号搜索 API：每条 $0.0004](./apis/x/users/search.md)
 
-### 小红书 API 接口（2026）：22 个接口含蒲公英，免 Cookie 按次付费（22 个接口）
+### 小红书数据 API（2026 第三方免爬虫）：关键词搜笔记、评论点赞收藏与蒲公英（22 个接口）
 
 - **[平台总览](./apis/xiaohongshu.md)** · **[MCP 接入](./mcp/xiaohongshu.md)**
 - [小红书笔记评论 API：每次 $0.02](./apis/xiaohongshu/notes/comments/list.md)
 - [小红书评论的回复 API：每次 $0.02](./apis/xiaohongshu/notes/comments/replies/list.md)
-- [小红书笔记详情 API：每次 $0.02](./apis/xiaohongshu/notes/get.md)
+- [小红书笔记详情 API：每次 $0.02 起](./apis/xiaohongshu/notes/get.md)
 - [小红书笔记搜索 API：每次 $0.04](./apis/xiaohongshu/notes/search.md)
 - [蒲公英博主每日数据 API：每次 $0.04](./apis/xiaohongshu/pgy/creators/costs/history.md)
 - [蒲公英博主粉丝画像 API：每次 $0.04](./apis/xiaohongshu/pgy/creators/followers/get.md)
@@ -452,7 +460,7 @@
 - [YouTube 视频搜索 API：每次 $0.002](./apis/youtube/videos/search.md)
 - [YouTube 视频字幕 API：每次 $0.006](./apis/youtube/videos/transcript/get.md)
 
-### 知乎 API：10 个接口，按次付费（10 个接口）
+### 知乎数据 API（2026 第三方）：关键词搜问题回答、全文、评论与知乎热榜（10 个接口）
 
 - **[平台总览](./apis/zhihu.md)** · **[MCP 接入](./mcp/zhihu.md)**
 - [知乎回答的评论 API：每次 $0.002](./apis/zhihu/answers/comments/list.md)

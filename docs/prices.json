@@ -1,13 +1,14 @@
 {
-  "revision": "b69db20c20ba0c3f",
-  "price_book": 8,
+  "revision": "207c855a0b600595",
+  "price_book": 9,
   "currency": "USD",
   "base_url": "https://api.feedmcp.com",
   "rules": {
     "failed_call": "not charged",
     "empty_result": "not charged, except search (an empty search is still an answer); an empty trending list is a platform error and free",
     "object_not_found": "not charged",
-    "pagination": "each page is charged on its own"
+    "pagination": "each page is charged on its own",
+    "backup_price": "endpoints with backup_price charge it only when the primary route fails and the backup route answers; if your max price, key spend cap or balance cannot cover it, the backup route is skipped"
   },
   "endpoints": [
     {
@@ -15,6 +16,7 @@
       "path": "/v1/xiaohongshu/notes/get",
       "unit": "call",
       "price": "0.02",
+      "backup_price": "0.03",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/xiaohongshu/notes/get/"
     },

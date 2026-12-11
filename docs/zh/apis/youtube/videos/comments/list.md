@@ -116,7 +116,7 @@ console.log(await res.json());
         "id": "Ugyv6rkt-mock1",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 1",
-        "created_at": "2026-12-10T00:16:54.860Z",
+        "created_at": "2026-12-11T00:21:14.942Z",
         "author": {
           "id": "UCmockViewer1",
           "name": "@viewer1"
@@ -129,7 +129,7 @@ console.log(await res.json());
         "id": "Ugyv6rkt-mock2",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 2",
-        "created_at": "2026-12-10T00:16:54.860Z",
+        "created_at": "2026-12-11T00:21:14.942Z",
         "author": {
           "id": "UCmockViewer2",
           "name": "@viewer2"
@@ -150,7 +150,7 @@ console.log(await res.json());
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b69db20c20ba0c3f",
+    "catalog_revision": "207c855a0b600595",
     "billing": {
       "charged": true,
       "amount": "0.002",

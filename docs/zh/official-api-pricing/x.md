@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/x/"
 
 **2026 年 X（Twitter）官方 API 没有常驻免费读数据档位**：X 已逐步下线旧版 Free、Basic（$200/月）和 Pro（$5,000/月）固定套餐，全面转向开发者控制台预购点数的按量计费——**每读取 1 条推文收 $0.005（每千条 $5.00），每读取 1 个用户资料/关注列表成员收 $0.010（每千人 $10.00），普通发帖 $0.015/次（带链接发帖 $0.20/次）**，且月读超过 300 万条仍需签企业合同。对于只读公开数据的脚本和 AI Agent，**FeedMCP** 的 X 关键词搜索为 **$0.005/页**（按约 20 条/页估算，约 **$0.25/千条搜索推文**），帖子详情、回复和 X 长文为 **$0.002/次**，引用、提及与完整对话串按条仅 **$0.0003/条**（**$0.30/千条**，比官方低 94%）；注册送 $0.10 试用额度，失败不收费。
 
-核对日期：2026-12-10 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-11 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## X（Twitter）官方 API 怎么收费？配额与门槛一览
 
@@ -92,7 +92,7 @@ X 官方按 $0.005/条收 **$5.00**；FeedMCP 按页调用 `x.posts.search`（$0
 
 ## 官方参考来源
 
-本页关于X（Twitter）官方规则的说明核对于 2026-12-10，原始文档见：
+本页关于X（Twitter）官方规则的说明核对于 2026-12-11，原始文档见：
 
 - [X 官方 API 定价文档](https://docs.x.com/x-api/getting-started/pricing)
 - [X 官方 API 速率限制说明](https://docs.x.com/x-api/fundamentals/rate-limits)

@@ -1,35 +1,35 @@
 ---
-title: "2026-12-10 Bilibili Hot Search | FeedMCP"
-description: "2026-12-10 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-11 Bilibili Hot Search | FeedMCP"
+description: "2026-12-11 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-10 Bilibili Hot Search | FeedMCP
+# 2026-12-11 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-10T04:00:30.569Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-11T04:00:27.866Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 罗翔谈纽约华人厨师遇害案 | 2.9M |
-| 2 | 谷歌AI用17.8亿行代码攻克数学猜想 | 2.7M |
-| 3 | 麦迪时刻上演22周年 | 873.0K |
-| 4 | 猎鹰官宣正式下放大表哥与京介 | 871.0K |
-| 5 | 我国成功发射一箭六星 | 867.3K |
-| 6 | 复仇者联盟灭建国版 | 855.5K |
-| 7 | 解放军未来新枪如何做到自瞄 | 838.9K |
-| 8 | 流浪地球3预告有哪些彩蛋 | 752.7K |
-| 9 | Tank献唱镇魂街5片尾曲 | 747.6K |
-| 10 | 2027年承载了哪些特殊意义 | 701.5K |
-| 11 | 五角大楼审计为何连续九年未通过 | 700.6K |
-| 12 | 四川有一种烧烤直接扔炭上烤 | 699.0K |
-| 13 | 假如沈腾在霍格沃茨上课 | 698.3K |
-| 14 | 真人手搓演绎非凡之爱 | 688.9K |
-| 15 | 欧冠皇马客胜阿森纳提前出线 | 687.5K |
-| 16 | 流浪地球3首支片段 | 685.2K |
-| 17 | 大学生用秸秆做猫砂获国家级特等奖 | 681.2K |
-| 18 | 我军无人自主排首秀 | 664.9K |
-| 19 | 多特蒙德读秒绝杀国际米兰 | 664.3K |
-| 20 | 食贫道对谈台大教授 | 663.3K |
+| 1 | TGA2026年度游戏大选 | 13.2M |
+| 2 | 影之刃零获TGA最佳动作游戏 | 12.1M |
+| 3 | 镇魂街第五季今日开播 | 5.9M |
+| 4 | 双人成行2首支预告 | 3.7M |
+| 5 | 梁其伟甄子丹TGA现场合影 | 1.5M |
+| 6 | OpenAI解散数学团队可信吗 | 646.7K |
+| 7 | 生化危机安魂曲全新DLC预告 | 646.6K |
+| 8 | 复联5观影前必补剧情 | 646.5K |
+| 9 | 直击珠海航展首个公众日 | 645.7K |
+| 10 | 巫师4 TGA最新预告 | 642.5K |
+| 11 | 27考研政治肖四分析题带背 | 638.6K |
+| 12 | 流浪地球3片段藏了MOSS哪些计划 | 609.4K |
+| 13 | 时之笛重制版获TGA最佳艺术指导 | 609.4K |
+| 14 | 英雄联盟获TGA最佳电竞游戏奖 | 609.4K |
+| 15 | 火影手游神威卡带全技能爆料 | 609.1K |
+| 16 | Anthropic向用户开放ClaudeDuet | 608.2K |
+| 17 | 假如沈腾在霍格沃茨上课 | 608.2K |
+| 18 | 四六级必考词汇预测 | 608.2K |
+| 19 | 特朗普家族为何盯上体育生意 | 607.7K |
+| 20 | 陈梦回忆巴黎奥运女单决赛 | 605.6K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

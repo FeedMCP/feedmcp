@@ -40,7 +40,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.notes.get` | One note: title, text, tags, cover, author, and its likes, saves, comments and shares | $0.02 |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.notes.get` | One note: title, text, tags, cover, author, and its likes, saves, comments and shares | $0.02 ($0.03 when the backup route serves it) |
 | [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.notes.comments.list` | Comments under a note: text, time, commenter, likes and reply count, page by page | $0.02 |
 | [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.users.get` | A creator: name, RED ID, bio, avatar, followers, following and likes received | $0.02 |
 | [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.users.notes.list` | A creator's notes, newest first, page by page | $0.02 |

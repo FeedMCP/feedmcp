@@ -1,13 +1,13 @@
 ---
-title: "MCP 服务：让 Claude、Cursor 读 TikTok、YouTube、小红书、抖音 | FeedMCP"
-description: "FeedMCP 通过一个 MCP 服务统一接入 21 个平台。失败不收费，新用户注册即送 $0.10 免费试用额度。"
+title: "社媒数据 MCP 服务（OAuth 免 Key）：让 ChatGPT、Claude、Cursor 读小红书、抖音、公众号 | FeedMCP"
+description: "一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor 直接读取小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录授权（不用填 API Key），不需要平台账号，注册送 $0.10 试用，失败不收费。"
 canonical: "https://feedmcp.com/zh/mcp/"
 ---
 # FeedMCP 的 MCP 服务：让 AI 读 TikTok、YouTube、小红书、抖音
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-FeedMCP 通过一个 MCP 服务统一接入 21 个平台。失败不收费，新用户注册即送 $0.10 免费试用额度。
+一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor 直接读取小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录授权（不用填 API Key），不需要平台账号，注册送 $0.10 试用，失败不收费。
 
 把 FeedMCP 装进 Claude、Cursor 或 Codex，直接说你要什么数据，AI 就能找到合适的接口、查看价格并调用。共 193 个接口，按次付费。
 
@@ -15,8 +15,11 @@ FeedMCP 通过一个 MCP 服务统一接入 21 个平台。失败不收费，新
 | --- | --- |
 | 地址 | `https://api.feedmcp.com/mcp` |
 | 传输方式 | Streamable HTTP |
-| 认证 | OAuth 2.1 登录（不用 Key），或 `Authorization: Bearer fmk_live_…` |
+| 认证 | OAuth 2.1 一键登录（PKCE S256 + 动态注册，不用填 Key），或 `Authorization: Bearer fmk_live_…` |
+| OAuth 发现元数据 | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` · `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 | 工具 | `find` · `describe` · `call` · `account` |
+
+专门看 ChatGPT / Claude 免 Key 读小红书和抖音步骤：[不用填 API Key：用 OAuth 让 ChatGPT、Claude 读小红书和抖音（2026）](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
 ## 第一步：选一种登录方式
 

@@ -1,11 +1,46 @@
 ---
-title: "Pricing: pay per call, failures are free | FeedMCP"
-description: "Pay per call, no subscription, balance never expires, failures are free. Every endpoint price is listed."
+title: "Social Media API Pricing: Pay Per Call From $0.0003, $0.10 Free Trial, $10 Min Top-Up | FeedMCP"
+description: "Pay-per-call social media API with no monthly subscription and balances that never expire. From $0.0003/call ($0.002 Douyin/TikTok/YouTube/Weibo/Bilibili; $0.02–$0.04 Xiaohongshu/WeChat). $0.10 free trial (no card, up to 50 calls), $10 min top-up, failed calls $0.00."
 canonical: "https://feedmcp.com/pricing/"
 ---
-# Pricing
+# Social Media Data API Pricing
 
-Pay per call, from $0.0003. No subscription, balance never expires, **failed calls are free**. $0.10 trial credit on sign-up.
+Pure pay-per-call pricing from **$0.0003 per call** — no monthly subscription, balances never expire, and **failed calls cost $0.00**. Sign up with email for **$0.10 free trial credit** (no card required, up to 50 calls on `$0.002` endpoints). Self-serve top-ups start at **$10** (card, Alipay, Apple Pay); top-ups from $25 get 5% extra, up to 20%, and your first top-up of $25+ gets another $5.
+
+## Pricing & free trial at a glance
+
+| Item | Details |
+| --- | --- |
+| Free trial | **$0.10** on sign-up (no card): 50 calls to `$0.002` endpoints (TikTok, YouTube, Douyin comments/trends, Weibo, Zhihu, Bilibili) or 5 calls to `$0.02` endpoints (Xiaohongshu comments, WeChat, Douyin search) |
+| Minimum top-up | **$10 minimum** (never expires, no subscription) via card, Alipay, Apple Pay or Google Pay; instant credit |
+| Top-up bonuses | First top-up of $25+ gets **$5** extra, stacked with **5%–20%** tier bonuses (e.g. first $25 top-up credits $31.25) |
+| Popular platform rates | Douyin details/comments/trends **$0.002**, search **$0.02**; Xiaohongshu comments **$0.02**, search **$0.04**; Weibo/Bilibili **$0.002–$0.003**; Zhihu **$0.002**; WeChat **$0.02** |
+| Failures & guardrails | **$0.00** on errors, timeouts and missing objects; protected by per-key spend caps, `X-Max-Price` and 24h `Idempotency-Key` |
+
+## What real tasks cost
+
+| Typical workflow | Endpoints used | Estimated cost |
+| --- | --- | --- |
+| Daily 4-platform hot search digest (Weibo + Zhihu + Bilibili + Douyin) | `*.trends.list` × 4 | **$0.008 / run** (~**$0.24 / 30 days**) |
+| Douyin keyword video search + 5 pages of comments | `douyin.videos.search` + `comments.list` × 5 | **$0.03** |
+| Xiaohongshu note search + 3 pages of comments | `xiaohongshu.notes.search` + `comments.list` × 3 | **$0.10** (covered by free trial) |
+| WeChat article search + full text + stats + comments | `articles.search` + `get` + `stats` + `comments.list` | **$0.08** |
+| Bilibili or Weibo search + 10 pages of comments | `search` ($0.003) + `comments.list` × 10 | **$0.023** |
+
+## Top up & bonuses
+
+Instant self-serve top-up is available in the [console](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at **$10** (card, Alipay, Apple Pay, Google Pay; credited within seconds). Enterprise top-ups and invoices can also be requested on the same page.
+
+Larger single top-ups get extra credit at the same prices. Your first top-up of $25+ gets another **$5**. Bonus credit never expires, works on every endpoint, and cannot be withdrawn or transferred.
+
+| Single top-up | Bonus | Credited (+$5 on 1st $25+) |
+| --- | --- | --- |
+| $10 – $24 | None | $10 → $10 |
+| $25 – $49 | +5% | $25 → $26.25 |
+| $50 – $99 | +8% | $50 → $54 |
+| $100 – $199 | +12% | $100 → $112 |
+| $200 – $499 | +15% | $200 → $230 |
+| $500+ | +20% | $500 → $600 |
 
 ## Billing rules
 
@@ -21,7 +56,7 @@ Pay per call, from $0.0003. No subscription, balance never expires, **failed cal
 | Pagination | Each page is billed |
 | Per-item endpoints | Per item returned, with a floor and a cap per call |
 
-## Price of every endpoint
+## Price of all 193 endpoints
 
 ### TikTok
 
@@ -177,7 +212,7 @@ Pay per call, from $0.0003. No subscription, balance never expires, **failed cal
 
 | Endpoint | ID | Per call |
 | --- | --- | --- |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.get` | $0.02 |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.get` | $0.02 ($0.03 when the backup route serves it) |
 | [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.notes.comments.list` | $0.02 |
 | [Xiaohongshu creator profile](https://feedmcp.com/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.get` | $0.02 |
 | [Xiaohongshu creator notes](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.users.notes.list` | $0.02 |
@@ -322,23 +357,6 @@ Pay per call, from $0.0003. No subscription, balance never expires, **failed cal
 | [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `bilibili.users.search` | $0.002 |
 
 Machine-readable: [prices.json](https://feedmcp.com/prices.json), or `GET https://api.feedmcp.com/v1/catalog/prices` (free, no key).
-
-## Top up
-
-Instant self-serve top-up is available in the [console](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at $10 (card, Alipay, Apple Pay, Google Pay; credited within seconds). Enterprise top-ups and invoices can also be requested on the same page.
-
-### Top-up bonus
-
-Larger single top-ups get extra credit at the same prices. Your first top-up of $25+ gets another $5. Bonus credit never expires, works on every endpoint, and cannot be withdrawn or transferred.
-
-| Single top-up | Bonus | Example |
-| --- | --- | --- |
-| $10 – $24 | None | $10 → $10 |
-| $25 – $49 | +5% | $25 → $26.25 |
-| $50 – $99 | +8% | $50 → $54 |
-| $100 – $199 | +12% | $100 → $112 |
-| $200 – $499 | +15% | $200 → $230 |
-| $500+ | +20% | $500 → $600 |
 
 ## Questions
 

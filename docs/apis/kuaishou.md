@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/kuaishou/"
 
 # Kuaishou data API
 
-8 Kuaishou endpoints: posts, comments, accounts, search and trending, from $0.002 a call. Failures are free. No Kuaishou account needed.
+Call 8 public Kuaishou endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Kuaishou account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 

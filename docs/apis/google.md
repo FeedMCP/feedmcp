@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/google/"
 
 # Google Ads Transparency data API
 
-3 Google Ads Transparency endpoints: advertisers, ads and search, from $0.004 a call. Failures are free. No Google Ads Transparency account needed.
+Call 3 public Google Ads Transparency endpoints over one unified REST API and hosted MCP server — covering advertisers, ads and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Google Ads Transparency account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 3 endpoints
 

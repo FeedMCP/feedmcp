@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/google/"
 
 # Google 广告透明中心数据 API
 
-3 个 Google 广告透明中心接口：广告主、广告和搜索，每次 $0.004 起，按次付费，失败不收费。不需要 Google 广告透明中心账号。
+通过统一第三方 REST API 和远程 MCP 调用 3 个 Google 广告透明中心公开数据接口，覆盖广告主、广告和搜索，每次 **$0.004 起**，纯按次付费（无月费）、**失败不收费**。不需要 Google 广告透明中心账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 3 个接口
 

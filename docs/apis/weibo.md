@@ -1,6 +1,6 @@
 ---
-title: "Weibo API: 8 endpoints, pay per call | FeedMCP"
-description: "Weibo data API: posts, comments, accounts, search and trending, from $0.002 a call."
+title: "Weibo Data API (2026): Real-Time Keyword Search, Comments & Hot Search | FeedMCP"
+description: "Third-party Weibo API (8 endpoints, no Weibo account or cookies): real-time keyword search ($0.003), post comments & replies, Weibo Hot Search, user profiles and posts ($0.002). Unified JSON & MCP; $0.10 free trial."
 canonical: "https://feedmcp.com/apis/weibo/"
 ---
 [Data APIs](../apis.md) / Weibo
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/weibo/"
 
 # Weibo data API
 
-8 Weibo endpoints: posts, comments, accounts, search and trending, from $0.002 a call. Failures are free. No Weibo account needed.
+Call 8 public Weibo endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Weibo account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 
@@ -80,6 +80,8 @@ No. Calls do not go through your account.
 
 ## Related guides, comparisons & answers
 
+- [Guide：Does Weibo Have an API? Python Guide for Real-Time Search, Comments & Hot Search (2026)](https://feedmcp.com/guides/weibo-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Automated Consumer Brand Weekly Report API: Xiaohongshu, Weibo, WeChat Articles & WeChat Index (2026)](https://feedmcp.com/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can AI read Zhihu Q&As, Zhihu Hot List and Weibo trending posts & comments?](https://feedmcp.com/answers/can-ai-read-zhihu-and-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

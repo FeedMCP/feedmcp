@@ -1,6 +1,6 @@
 ---
-title: "小红书笔记详情 API：每次 $0.02 | FeedMCP"
-description: "一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数。 成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "小红书笔记详情 API：每次 $0.02 起 | FeedMCP"
+description: "一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数。 成功取到数据一次 $0.02；主线路失败、改走备用线路取到时这次 $0.03（返回的 meta.billing.route 是 backup）。你设的 max_price、Key 花费上限或余额放不下 $0.03 时不走备用线路。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/get/"
 ---
 [数据接口](../../../apis.md) / [小红书](../../xiaohongshu.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/get/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/xiaohongshu/notes/get` |
 | ID | `xiaohongshu.notes.get` |
-| 价格 | **$0.02** / 次 |
+| 价格 | **$0.02** / 次（主线路失败、改走备用线路时 $0.03） |
 | 返回 | 一个 内容（帖子）对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/get/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.02；主线路失败、改走备用线路取到时这次 $0.03（返回的 meta.billing.route 是 backup）。你设的 max_price、Key 花费上限或余额放不下 $0.03 时不走备用线路。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -108,7 +108,7 @@ console.log(await res.json());
   "params": {
     "id": "69edd938000000001b0222be"
   },
-  "max_price": "0.02"
+  "max_price": "0.03"
 }
 ```
 
@@ -153,7 +153,7 @@ console.log(await res.json());
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b69db20c20ba0c3f",
+    "catalog_revision": "207c855a0b600595",
     "billing": {
       "charged": true,
       "amount": "0.02",
@@ -194,7 +194,7 @@ console.log(await res.json());
 
 ### 小红书笔记详情接口多少钱？
 
-成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.02；主线路失败、改走备用线路取到时这次 $0.03（返回的 meta.billing.route 是 backup）。你设的 max_price、Key 花费上限或余额放不下 $0.03 时不走备用线路。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

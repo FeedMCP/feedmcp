@@ -1,6 +1,6 @@
 ---
-title: "微博 API：8 个接口，按次付费 | FeedMCP"
-description: "微博数据接口：内容、评论、账号、搜索和热榜，每次 $0.002 起，失败不收费，不需要微博账号。"
+title: "微博数据 API（2026 第三方）：关键词实时搜索、评论采集与微博热搜榜 | FeedMCP"
+description: "免微博账号与 Cookie 的第三方微博数据 API（8 个接口）：按关键词实时搜微博（$0.003）、单条微博评论与二级回复、微博热搜主榜、用户资料与发帖列表（$0.002），统一 JSON 与 MCP 接入，失败不收费，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/weibo/"
 ---
 [数据接口](../apis.md) / 微博
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/weibo/"
 
 # 微博数据 API
 
-8 个微博接口：内容、评论、账号、搜索和热榜，每次 $0.002 起，按次付费，失败不收费。不需要微博账号。
+通过统一第三方 REST API 和远程 MCP 调用 8 个微博公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要微博账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 8 个接口
 
@@ -80,6 +80,8 @@ canonical: "https://feedmcp.com/zh/apis/weibo/"
 
 ## 相关问题解答、指南与对比
 
+- [指南：微博有 API 吗？用 Python 实时搜微博、抓评论与拉微博热搜榜（2026）](https://feedmcp.com/zh/guides/weibo-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+- [指南：消费品牌声量周报怎么用 API 自动生成？小红书、微博、公众号讨论量 + 微信指数（2026）](https://feedmcp.com/zh/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么用远程 MCP 统一调用抖音、小红书和 X API？](https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [怎么让 AI 同时读取知乎问答、热榜和微博热搜、评论？](https://feedmcp.com/zh/answers/can-ai-read-zhihu-and-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 - [MediaCrawler 频繁失效、要扫码登录怎么办？有什么稳定替代方案？](https://feedmcp.com/zh/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

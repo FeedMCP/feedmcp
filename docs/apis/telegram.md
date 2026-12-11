@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/telegram/"
 
 # Telegram data API
 
-3 Telegram endpoints: posts and accounts, from $0.002 a call. Failures are free. No Telegram account needed.
+Call 3 public Telegram endpoints over one unified REST API and hosted MCP server — covering posts and accounts from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Telegram account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 3 endpoints
 

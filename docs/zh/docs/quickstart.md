@@ -18,14 +18,24 @@ export FEEDMCP_API_KEY="fmk_live_…"
 
 ## 2. 第一次调用
 
-取抖音热榜：
+取抖音热榜（HTTP cURL）：
 
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/trends/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
-返回里 `data.items` 是热榜条目，`meta.billing` 写着这次扣了多少、还剩多少。
+或者直接用零依赖官方 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）：
+
+```python
+from feedmcp import FeedMCPClient
+
+client = FeedMCPClient()  # 读取环境变量 FEEDMCP_API_KEY
+res = client.call("douyin.trends.list", max_price="0.002")
+print(res["data"]["items"][:5])
+```
+
+返回里 `data.items` 是热榜条目，`meta.billing` 写着这次扣了多少、还剩多少。也可以在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) 中直接可视化试调全部 193 个端点。
 
 ## 3. 接进 AI
 

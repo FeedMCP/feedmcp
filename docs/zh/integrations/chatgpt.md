@@ -1,6 +1,6 @@
 ---
 title: "怎么把社媒数据接进 ChatGPT（连接器 / Custom GPT Actions）（FeedMCP 接入指南） | FeedMCP"
-description: "在 ChatGPT Plus / Team / Enterprise 中，可以通过 **Custom GPT Actions** 直接导入 FeedMCP 的公开 OpenAPI 规范（`https://feedmcp.com/openapi.json`）或按需精简子集，立即让 ChatGPT 读小红书、抖音"
+description: "在 ChatGPT 中，首选添加 FeedMCP **远程 MCP 连接器（`https://api.feedmcp.com/mcp`，OAuth 2.1 一键登录点「允许」，不用填 API Key）**，也可通过 Custom GPT Actions 导入公开 OpenAPI 规范（`https://fee"
 canonical: "https://feedmcp.com/zh/integrations/chatgpt/"
 ---
 [客户端接入](../integrations.md) / ChatGPT（连接器 / Custom GPT Actions）
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/integrations/chatgpt/"
 
 # 怎么把社媒数据接进 ChatGPT（连接器 / Custom GPT Actions）（FeedMCP 接入指南）
 
-在 ChatGPT Plus / Team / Enterprise 中，可以通过 **Custom GPT Actions** 直接导入 FeedMCP 的公开 OpenAPI 规范（`https://feedmcp.com/openapi.json`）或按需精简子集，立即让 ChatGPT 读小红书、抖音、公众号、TikTok 和 X 数据。
+在 ChatGPT 中，首选添加 FeedMCP **远程 MCP 连接器（`https://api.feedmcp.com/mcp`，OAuth 2.1 一键登录点「允许」，不用填 API Key）**，也可通过 Custom GPT Actions 导入公开 OpenAPI 规范（`https://feedmcp.com/openapi.json`），直接读取小红书、抖音、公众号、TikTok 和 X 公开数据。
 
 | 项目 | 说明 |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
-title: "Zhihu API: 10 endpoints, pay per call | FeedMCP"
-description: "Zhihu data API: posts, comments, accounts, search and trending, from $0.002 a call."
+title: "Zhihu Data API (2026): Search Questions & Answers, Full Text, Comments & Hot List | FeedMCP"
+description: "10 public Zhihu API endpoints ($0.002/call each, no login): search questions & answers, read full answers, paginate comments & replies, list question answers and Zhihu Hot List. Failures free; $0.10 trial (50 calls)."
 canonical: "https://feedmcp.com/apis/zhihu/"
 ---
 [Data APIs](../apis.md) / Zhihu
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/zhihu/"
 
 # Zhihu data API
 
-10 Zhihu endpoints: posts, comments, accounts, search and trending, from $0.002 a call. Failures are free. No Zhihu account needed.
+Call 10 public Zhihu endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Zhihu account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 10 endpoints
 
@@ -82,6 +82,7 @@ No. Calls do not go through your account.
 
 ## Related guides, comparisons & answers
 
+- [Guide：Does Zhihu Have an API? Python Guide to Search Q&As, Read Full Answers & Comments (2026)](https://feedmcp.com/guides/zhihu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How can AI read Zhihu Q&As, Zhihu Hot List and Weibo trending posts & comments?](https://feedmcp.com/answers/can-ai-read-zhihu-and-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do I export top answers and comments for a Zhihu question?](https://feedmcp.com/answers/export-zhihu-answers-and-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

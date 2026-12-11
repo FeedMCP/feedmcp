@@ -7,6 +7,10 @@ canonical: "https://feedmcp.com/changelog/"
 
 See recent changes to endpoints, pricing and usage rules.
 
+## 2026-12-11 · Backup route for Xiaohongshu note details
+
+Xiaohongshu note details (xiaohongshu.notes.get) now switch to a backup route when the primary route fails. That call costs $0.03; calls the primary route answers still cost $0.02. Responses from the backup route have meta.billing.route set to backup. If your max_price, key spend cap or balance cannot cover $0.03, the backup route is skipped and a failed call stays free. These prices are in price book version 9.
+
 ## 2026-12-09 · X keyword search price cut
 
 X keyword search (`x.posts.search`) now costs $0.005 per page instead of $0.03, with about 20 posts a page. Parameters, sorting, paging and fields are unchanged. These prices are in price book version 8.
