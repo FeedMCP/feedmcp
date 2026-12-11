@@ -1,5 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/feedmcp/feedmcp",
+  "public_key": "pk_LmaqIIk6G5qy5WylovX6C",
   "projectTitle": "FeedMCP",
   "description": "Social media data MCP server, REST API, Python SDK and JavaScript/TypeScript SDK covering 21 global and Chinese platforms (193 endpoints). Pay per call; failures are free.",
   "folders": [
