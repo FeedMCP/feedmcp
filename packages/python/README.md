@@ -6,12 +6,14 @@
 
 FeedMCP 官方 Python SDK。用一个 API Key 就能查询 **21 个国内外社交媒体与广告平台**的公开数据（共 193 个接口），还能**一次请求按关键词同时搜多个平台**。适合做品牌舆情监测、社媒聆听、竞品分析，也可以给 AI Agent 取数。
 
-支持的平台：**小红书、抖音、快手、微博、B 站、知乎、微信公众号、视频号、微信搜一搜、TikTok、YouTube、Instagram、X（Twitter）、Threads、Reddit、LinkedIn、Facebook、Pinterest、Telegram、Meta 广告库、Google 广告透明中心**。
+支持的平台：**小红书、抖音、快手、微博、B站（哔哩哔哩）、知乎、微信公众号、微信视频号、微信搜一搜、TikTok、YouTube、Instagram、X（Twitter）、Threads、Reddit、LinkedIn、Facebook、Pinterest、Telegram、Meta 广告库、Google 广告透明中心**。
 
 - 官网：<https://feedmcp.com/zh/?utm_source=pypi>
+- Apifox 中文在线调试文档（193 端点）：<https://feedmcp.apifox.cn>
 - 跨平台搜索 / 社媒聆听：<https://feedmcp.com/zh/social-listening-api/?utm_source=pypi>
-- 价格表：<https://feedmcp.com/zh/pricing/?utm_source=pypi>
-- 远程 MCP 地址：`https://api.feedmcp.com/mcp`。Claude、Cursor、Codex、豆包等客户端可以直接接入。
+- 价格表与免费额度：<https://feedmcp.com/zh/pricing/?utm_source=pypi>
+- 21 平台实时可用率状态页：<https://feedmcp.com/zh/status/?utm_source=pypi>
+- 远程 MCP 地址：`https://api.feedmcp.com/mcp`（支持 **ChatGPT / Claude OAuth 2.1 免 Key 授权登录**，以及 Claude Code、Cursor、Codex、豆包等客户端）。
 
 ### 安装
 
@@ -28,7 +30,7 @@ from feedmcp import FeedMCPClient
 
 client = FeedMCPClient()  # 从环境变量 FEEDMCP_API_KEY 读取 Key
 
-# cn 表示国内 8 个平台：微博、小红书、抖音、快手、B 站、知乎、公众号、视频号
+# cn 表示国内 8 个平台：微博、小红书、抖音、快手、B站、知乎、公众号、视频号
 res = client.search_posts("瑞幸咖啡", "cn")
 
 # 也可以自己挑平台，国内和海外可以混搭
@@ -49,7 +51,7 @@ next_cursor = res["page"]["next_cursor"]  # 翻下一页时传给 cursor=
 | 小红书 `xiaohongshu` | 0.034 | YouTube `youtube` | 0.0015 |
 | 抖音 `douyin` | 0.012 | Instagram `instagram` | 0.0025 |
 | 快手 `kuaishou` | 0.012 | X `x` | 0.024 |
-| B 站 `bilibili` | 0.0015 | Threads `threads` | 0.0025 |
+| B站 `bilibili` | 0.0015 | Threads `threads` | 0.0025 |
 | 知乎 `zhihu` | 0.0015 | Reddit `reddit` | 0.0025 |
 | 公众号 `wechat_mp` | 0.012 | LinkedIn `linkedin` | 0.0025 |
 | 视频号 `wechat_channels` | 0.012 | Pinterest `pinterest` | 0.0025 |
@@ -81,7 +83,7 @@ for page in client.paginate("douyin.videos.comments.list", {"id": "7372484719365
 | 抖音 | 29 | 视频搜索、评论、用户作品、星图达人、巨量算数 |
 | 快手 | 8 | 视频搜索、评论、用户 |
 | 微博 | 8 | 微博搜索、评论、用户 |
-| B 站 | 8 | 视频搜索、评论、用户 |
+| B站（哔哩哔哩） | 8 | 视频搜索、详情（含投币/收藏/播放）、评论、UP主 |
 | 知乎 | 10 | 内容搜索、回答、用户 |
 | 微信公众号 / 视频号 / 搜一搜 | 8 / 7 / 3 | 文章搜索、正文、阅读点赞、视频号搜索、微信指数 |
 | TikTok | 15 | 视频搜索、评论、字幕、广告库、TikTok Shop |
@@ -108,11 +110,11 @@ feedmcp account
 - 邮箱注册送 $0.10 试用额度，不用绑卡：<https://feedmcp.com/zh/console/keys/?utm_source=pypi>
 - 充值最低 $10，支持支付宝、银行卡、Apple Pay 和 Google Pay。
 
-### 选型对比
+### Python 实战教程与选型对比
 
-- [社媒数据 API 与 MCP 选型](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=pypi)
-- [原始社媒接口与统一数据层怎么选](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=pypi)
-- [全部方案对比](https://feedmcp.com/zh/compare/?utm_source=pypi)
+- [抖音 API Python 教程](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=pypi) · [小红书 API Python 教程](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=pypi) · [B站 API Python 教程](https://feedmcp.com/zh/guides/bilibili-api-python/?utm_source=pypi) · [微博 API Python 教程](https://feedmcp.com/zh/guides/weibo-api-python/?utm_source=pypi) · [知乎 API Python 教程](https://feedmcp.com/zh/guides/zhihu-api-python/?utm_source=pypi) · [微信视频号 API Python 教程](https://feedmcp.com/zh/guides/wechat-channels-api-python/?utm_source=pypi)
+- [抖音/小红书电商选品热度](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=pypi) · [星图与蒲公英达人筛选](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=pypi) · [品牌声量与微信指数](https://feedmcp.com/zh/guides/brand-share-of-voice-wechat-index-api/?utm_source=pypi)
+- [社媒数据 API 与 MCP 选型](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=pypi) · [原始社媒接口与统一数据层怎么选](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=pypi) · [Apifox 中文在线文档](https://feedmcp.apifox.cn)
 
 > 说明：FeedMCP（feedmcp.com）是社交媒体数据 API 和 MCP 服务，不是 RSS 阅读器。
 

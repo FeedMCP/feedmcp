@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "feedmcp-sdk"
-version = "0.2.0"
+version = "0.2.1"
 description = "FeedMCP 官方 Python SDK：一个 Key 查小红书、抖音、微博、B站、快手、公众号、视频号、知乎、TikTok、YouTube、Instagram、X、Reddit 等 21 个平台公开数据，支持跨平台关键词搜索 / Official Python SDK for FeedMCP: public social media data across 21 Chinese and global platforms, with cross-platform keyword search."
 readme = "README.md"
 license = "MIT"
@@ -33,6 +33,12 @@ keywords = [
   "小红书",
   "抖音",
   "微博",
+  "B站",
+  "知乎",
+  "微信公众号",
+  "视频号",
+  "星图",
+  "蒲公英",
   "舆情",
 ]
 classifiers = [
@@ -54,8 +60,10 @@ dependencies = []
 [project.urls]
 Homepage = "https://feedmcp.com"
 Documentation = "https://feedmcp.com/zh/docs/"
+"Apifox Docs (ZH)" = "https://feedmcp.apifox.cn"
 "Cross-platform search" = "https://feedmcp.com/zh/social-listening-api/"
 Pricing = "https://feedmcp.com/zh/pricing/"
+Status = "https://feedmcp.com/zh/status/"
 Repository = "https://github.com/feedmcp/feedmcp"
 Issues = "https://github.com/feedmcp/feedmcp/issues"
 

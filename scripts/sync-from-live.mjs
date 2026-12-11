@@ -19,7 +19,7 @@ const UTM_MEDIUM = 'docs';
 const CONCURRENCY = Number(process.env.SYNC_CONCURRENCY || 12);
 const MIN_EXPECTED_DOCS = 500;
 
-const PRESERVED_DOCS = new Set(['guardrails.md', 'mcp-setup.md', 'platforms.md']);
+const PRESERVED_DOCS = new Set(['guardrails.md', 'mcp-setup.md', 'platforms.md', 'reference.md']);
 const EXTRA_MD_FILES = ['agents.md', 'auth.md'];
 const RAW_MACHINE_FILES = [
   'llms.txt',

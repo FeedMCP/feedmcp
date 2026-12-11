@@ -2,11 +2,11 @@
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-[English README](./README.md) · [官网](https://feedmcp.com/zh/?utm_source=github) · [接口与定价](https://feedmcp.com/zh/pricing/?utm_source=github) · [官方 API 收费对比](./docs/zh/official-api-pricing.md) · [文档](https://feedmcp.com/zh/docs/?utm_source=github) · [AI 客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [中文 `llms.txt`](https://feedmcp.com/zh/llms.txt)
+[English README](./README.md) · [Apifox 中文在线调试](https://feedmcp.apifox.cn) · [193 接口单页速查](./docs/reference.md) · [官网](https://feedmcp.com/zh/?utm_source=github) · [接口与定价](https://feedmcp.com/zh/pricing/?utm_source=github) · [21 平台实时状态](https://feedmcp.com/zh/status/?utm_source=github) · [文档](https://feedmcp.com/zh/docs/?utm_source=github) · [AI 客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github) · [中文 `llms.txt`](https://feedmcp.com/zh/llms.txt)
 
 **官网 14 语种直达**：[简体中文](https://feedmcp.com/zh/?utm_source=github) · [English](https://feedmcp.com/?utm_source=github) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github) · [日本語](https://feedmcp.com/ja/?utm_source=github) · [한국어](https://feedmcp.com/ko/?utm_source=github) · [Español](https://feedmcp.com/es/?utm_source=github) · [Português](https://feedmcp.com/pt/?utm_source=github) · [Français](https://feedmcp.com/fr/?utm_source=github) · [Deutsch](https://feedmcp.com/de/?utm_source=github) · [Русский](https://feedmcp.com/ru/?utm_source=github) · [Bahasa Indonesia](https://feedmcp.com/id/?utm_source=github) · [Tiếng Việt](https://feedmcp.com/vi/?utm_source=github) · [Türkçe](https://feedmcp.com/tr/?utm_source=github) · [Italiano](https://feedmcp.com/it/?utm_source=github)
 
-**一把 API Key、一套统一返回格式，提供小红书、抖音、微博、微信公众号/视频号、B 站、知乎、快手及 X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、四大广告库等 21 个平台（193 个公开接口）的公开帖子搜索、评论采集、跨平台舆情监控 REST API 与远程 MCP 服务。** 纯按次付费（每次 **$0.0003** 起，无月费、余额永不过期），失败、超时和对象不存在的调用**全部免费**。
+**一把 API Key、一套统一返回格式，提供小红书、抖音、微博、微信公众号/视频号、B站（哔哩哔哩）、知乎、快手及 X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、四大广告库等 21 个平台（193 个公开接口）的公开帖子搜索、评论采集、跨平台舆情监控 REST API 与远程 MCP 服务。** 纯按次付费（每次 **$0.0003** 起，无月费、余额永不过期），失败、超时和对象不存在的调用**全部免费**。
 
 > **说明**：FeedMCP（`feedmcp.com`）是托管式**社媒数据 MCP 服务器和 HTTP API**，与 GitHub 上用于解析 RSS 订阅源的开源项目 `feed-mcp` 无关。
 
@@ -24,6 +24,9 @@
 ## 快速接入远程 MCP（`https://api.feedmcp.com/mcp`）
 
 提供 4 个工具：`find`（免费找接口）、`describe`（免费看参数和价格）、`call`（调用取数）、`account`（查余额与 Key 上限）。
+
+### ChatGPT / Claude（网页版 & 桌面版）OAuth 2.1 免 Key 接入
+在自定义 MCP 连接器中直接填写 `https://api.feedmcp.com/mcp`，认证方式选 **OAuth**（标准 RFC 9728 / 8414 自动发现 + PKCE），浏览器邮箱验证码登录并点「允许」即可，**无需手动复制 API Key**。详见：[ChatGPT 与 Claude OAuth 接入小红书/抖音教程](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github)。
 
 ### Claude Code
 ```bash
@@ -121,7 +124,9 @@ FeedMCP 原生支持完整的 AI Agent 自动发现协议与纯文本协商：
 
 本仓库已同步镜像官网全部 700+ 篇中英文文档（21 个平台 MCP 指南、193 个接口参数与定价文档、12 个 AI 客户端接入指南、56 篇常见报错与实操问答、竞品对比及 OpenAPI / 实时价格表）：
 
+- **[全部 193 个接口单页速查表（`docs/reference.md`）](./docs/reference.md)** · **[Apifox 中文在线调试文档（`feedmcp.apifox.cn`）](https://feedmcp.apifox.cn)**
 - **[中文完整文档总索引（`docs/zh/README.md`）](./docs/zh/README.md)** · **[English Docs Index（`docs/README.md`）](./docs/README.md)**
+- Python 实战教程：[抖音搜索与评论 CSV](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github) · [小红书免 Cookie 评论](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github) · [B站视频搜索与三连/投币](https://feedmcp.com/zh/guides/bilibili-api-python/?utm_source=github) · [微博实时搜索与热搜](https://feedmcp.com/zh/guides/weibo-api-python/?utm_source=github) · [知乎回答全文与评论](https://feedmcp.com/zh/guides/zhihu-api-python/?utm_source=github) · [微信视频号搜索与回放](https://feedmcp.com/zh/guides/wechat-channels-api-python/?utm_source=github) · [电商选品热度](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github) · [星图与蒲公英达人筛选](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github) · [品牌声量与微信指数](https://feedmcp.com/zh/guides/brand-share-of-voice-wechat-index-api/?utm_source=github)
 - 热门中文平台 MCP 文档：[小红书 + 蒲公英 MCP](./docs/zh/mcp/xiaohongshu.md) · [抖音 + 星图 + 巨量算数 MCP](./docs/zh/mcp/douyin.md) · [微信公众号 MCP](./docs/zh/mcp/wechat_mp.md) · [微信视频号 MCP](./docs/zh/mcp/wechat_channels.md) · [微博 MCP](./docs/zh/mcp/weibo.md) · [知乎 MCP](./docs/zh/mcp/zhihu.md) · [B 站 MCP](./docs/zh/mcp/bilibili.md) · [TikTok MCP](./docs/zh/mcp/tiktok.md)
 - AI 客户端接入指南：[DeepSeek](./docs/zh/integrations/deepseek.md) · [WorkBuddy](./docs/zh/integrations/workbuddy.md) · [Claude Code](./docs/zh/integrations/claude-code.md) · [Cursor](./docs/zh/integrations/cursor.md) · [Codex](./docs/zh/integrations/codex.md) · [Cherry Studio](./docs/zh/integrations/cherry-studio.md) · [豆包 / 扣子](./docs/zh/integrations/doubao.md) · [Dify & n8n](./docs/zh/integrations/dify-n8n.md)
 - 热门实操问答：[公众号导出历史文章与阅读数](./docs/zh/answers/export-wechat-mp-article-history.md) · [微信公众号 200013 限频替代方案](./docs/zh/answers/wechat-error-200013-rate-limit.md) · [小红书 461 / xsec_token 报错替代](./docs/zh/answers/xiaohongshu-error-461-xsec-token.md) · [2026 社媒数据 MCP 选型对比](./docs/zh/compare/best-social-media-data-apis.md)

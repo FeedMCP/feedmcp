@@ -2,9 +2,9 @@
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-> **中文简介**：一把 API Key、一套统一返回格式，提供**小红书（含蒲公英）、抖音（含星图与巨量算数）、微博、微信公众号/视频号/搜一搜、B 站、知乎、快手**及 **X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、LinkedIn、四大广告库**等 21 个平台（193 个公开接口）的**公开帖子关键词搜索、定期评论采集、跨平台舆情监控 REST API 与远程 MCP 服务**（支持 Claude、Cursor、Codex、DeepSeek Harness、WorkBuddy 及任意 Python/JS/HTTP 后端）。按次付费 **$0.0003 起，失败不收费，注册送 $0.10**。👉 **[中文说明](./README.zh-CN.md)** · **[中文完整文档（700+ 篇）](./docs/zh/README.md)** · **[8 大平台官方 API 收费对比](./docs/zh/official-api-pricing.md)** · **[免费领 Key](https://feedmcp.com/zh/console/keys/?utm_source=github)**
+> **中文简介**：一把 API Key、一套统一返回格式，提供**小红书（含蒲公英）、抖音（含星图与巨量算数）、微博、微信公众号/视频号/搜一搜、B站（哔哩哔哩）、知乎、快手**及 **X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、LinkedIn、四大广告库**等 21 个平台（193 个公开接口）的**公开帖子关键词搜索、定期评论采集、跨平台舆情监控 REST API 与远程 MCP 服务**（支持 ChatGPT / Claude OAuth 2.1 免 Key 授权登录，以及 Cursor、Codex、DeepSeek Harness、WorkBuddy 及任意 Python/JS/HTTP 后端）。按次付费 **$0.0003 起，失败不收费，注册送 $0.10**。👉 **[中文说明](./README.zh-CN.md)** · **[Apifox 中文在线调试文档](https://feedmcp.apifox.cn)** · **[193 接口单页速查](./docs/reference.md)** · **[21 平台实时状态页](https://feedmcp.com/zh/status/?utm_source=github)** · **[免费领 Key](https://feedmcp.com/zh/console/keys/?utm_source=github)**
 
-[中文文档](./README.zh-CN.md) · [Website](https://feedmcp.com/?utm_source=github) · [Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=github) · [Official API Pricing](./docs/official-api-pricing.md) · [Docs](https://feedmcp.com/docs/?utm_source=github) · [Integrations](https://feedmcp.com/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [`llms.txt`](https://feedmcp.com/llms.txt)
+[中文文档](./README.zh-CN.md) · [Apifox 中文文档](https://feedmcp.apifox.cn) · [API Reference (193)](./docs/reference.md) · [Website](https://feedmcp.com/?utm_source=github) · [Endpoints & Pricing](https://feedmcp.com/pricing/?utm_source=github) · [Live Status](https://feedmcp.com/status/?utm_source=github) · [Docs](https://feedmcp.com/docs/?utm_source=github) · [Integrations](https://feedmcp.com/integrations/?utm_source=github) · [Glama](https://glama.ai/mcp/connectors/com.feedmcp/mcp) · [`llms.txt`](https://feedmcp.com/llms.txt)
 
 **Official Docs in 14 Languages**: [English](https://feedmcp.com/?utm_source=github) · [简体中文](https://feedmcp.com/zh/?utm_source=github) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github) · [日本語](https://feedmcp.com/ja/?utm_source=github) · [한국어](https://feedmcp.com/ko/?utm_source=github) · [Español](https://feedmcp.com/es/?utm_source=github) · [Português](https://feedmcp.com/pt/?utm_source=github) · [Français](https://feedmcp.com/fr/?utm_source=github) · [Deutsch](https://feedmcp.com/de/?utm_source=github) · [Русский](https://feedmcp.com/ru/?utm_source=github) · [Bahasa Indonesia](https://feedmcp.com/id/?utm_source=github) · [Tiếng Việt](https://feedmcp.com/vi/?utm_source=github) · [Türkçe](https://feedmcp.com/tr/?utm_source=github) · [Italiano](https://feedmcp.com/it/?utm_source=github)
 
@@ -31,6 +31,9 @@ FeedMCP runs a stateless **Streamable HTTP** MCP server with 4 tools:
 - `describe` — inspect parameters, fields, and pricing (**free, no key**)
 - `call` — execute any endpoint with optional `max_price` and `idempotency_key`
 - `account` — check remaining balance and key spend against its cap
+
+### ChatGPT & Claude (Web / Desktop) — OAuth 2.1, No API Key Required
+Add `https://api.feedmcp.com/mcp` as a custom MCP connector with **OAuth** authentication (RFC 9728 / RFC 8414 discovery + PKCE S256 dynamic registration). Sign in with your email code and click **Allow**—no manual API key copying needed. Guide: [ChatGPT & Claude OAuth MCP setup](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github).
 
 ### Claude Code
 ```bash
@@ -175,6 +178,7 @@ FeedMCP implements standard agent discovery endpoints:
 
 All 700+ English and Chinese documentation pages (21 platform MCP guides, 193 endpoint references, 12 AI client setup guides, 56 troubleshooting answers, comparisons, and OpenAPI/prices specs) are mirrored directly in this repository:
 
+- **[All 193 Endpoints Single-Page Reference (`docs/reference.md`)](./docs/reference.md)** · **[Apifox Chinese Interactive Docs (`feedmcp.apifox.cn`)](https://feedmcp.apifox.cn)**
 - **[English Documentation Index (`docs/README.md`)](./docs/README.md)** · **[中文完整文档索引 (`docs/zh/README.md`)](./docs/zh/README.md)**
 - Popular MCP guides: [Xiaohongshu (RedNote)](./docs/zh/mcp/xiaohongshu.md) · [Douyin & Xingtu](./docs/zh/mcp/douyin.md) · [WeChat Official Accounts](./docs/zh/mcp/wechat_mp.md) · [Weibo](./docs/zh/mcp/weibo.md) · [Bilibili](./docs/zh/mcp/bilibili.md) · [TikTok](./docs/mcp/tiktok.md) · [YouTube](./docs/mcp/youtube.md) · [Instagram](./docs/mcp/instagram.md) · [X (Twitter)](./docs/mcp/x.md) · [LinkedIn](./docs/mcp/linkedin.md)
 - Client integration guides: [DeepSeek](./docs/zh/integrations/deepseek.md) · [Claude Code](./docs/integrations/claude-code.md) · [Cursor](./docs/integrations/cursor.md) · [Codex](./docs/integrations/codex.md) · [WorkBuddy](./docs/zh/integrations/workbuddy.md) · [Cherry Studio](./docs/zh/integrations/cherry-studio.md) · [Dify & n8n](./docs/integrations/dify-n8n.md)
