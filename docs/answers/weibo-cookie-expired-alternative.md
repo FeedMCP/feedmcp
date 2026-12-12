@@ -1,6 +1,6 @@
 ---
 title: "Weibo scraper cookies keep expiring—what is a stable API alternative? | FeedMCP"
-description: "Weibo web scrapers constantly break as SUB cookies expire. FeedMCP provides 8 cookie-free Weibo endpoints: trending, posts, comments, replies, profiles and"
+description: "Weibo web scrapers constantly break as SUB cookies expire. FeedMCP provides 8 cookie-free Weibo endpoints: trending, posts, comments, replies, profiles…"
 canonical: "https://feedmcp.com/answers/weibo-cookie-expired-alternative/"
 ---
 [Answers](../answers.md)
@@ -67,9 +67,9 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
+- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI read Zhihu Q&As, Zhihu Hot List and Weibo trending posts & comments?](https://feedmcp.com/answers/can-ai-read-zhihu-and-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I fix Xiaohongshu error 461 or missing xsec_token when fetching notes?](https://feedmcp.com/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [What are Douyin a_bogus, msToken and sec_uid, and how do I avoid signing them?](https://feedmcp.com/answers/douyin-a-bogus-mstoken-sec-uid/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [wewe-rss / we-mp-rss keeps breaking—what is a stable WeChat Official Account API alternative?](https://feedmcp.com/answers/wewe-rss-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)

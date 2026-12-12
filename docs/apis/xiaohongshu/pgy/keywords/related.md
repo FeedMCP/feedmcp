@@ -1,6 +1,6 @@
 ---
 title: "PGY related keywords API: $0.04 a call | FeedMCP"
-description: "What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. $0.04 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
+description: "What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged. $0.04 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
 canonical: "https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/"
 ---
 [Data APIs](../../../../apis.md) / [Xiaohongshu (RedNote)](../../../xiaohongshu.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/"
 
 # PGY related keywords API
 
-What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas.
+What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged.
 
 | Item | Value |
 | --- | --- |
@@ -131,7 +131,7 @@ The data below is made up; the shape is the real one.
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "207c855a0b600595",
+    "catalog_revision": "3431c595e152802e",
     "billing": {
       "charged": true,
       "amount": "0.04",

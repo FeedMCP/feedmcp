@@ -1,12 +1,12 @@
 ---
-title: "MCP reference: URL, OAuth 2.1 discovery & 4 tools | FeedMCP docs"
-description: "FeedMCP hosted MCP reference: URL, RFC 9728 OAuth 2.1 metadata, dynamic client registration and the four tools."
+title: "MCP Tools Reference: 4 Compact Tools for YouTube, X, Instagram, TikTok, LinkedIn & Reddit (No Context Bloat) | FeedMCP docs"
+description: "FeedMCP hosted Streamable HTTP MCP reference: how 4 compact discovery and execution tools (find, describe, call, account) cover YouTube, X, Instagram, TikTok, LinkedIn, Reddit and Ad Libraries without context bloat, plus OAuth 2.1, OpenAPI and SDKs."
 canonical: "https://feedmcp.com/docs/mcp/"
 ---
 [Docs](../docs.md)
 
 
-# MCP reference: URL, OAuth 2.1 discovery & 4 tools
+# MCP Tools Reference: 4 Compact Tools for YouTube, X, Instagram, TikTok, LinkedIn & Reddit (No Context Bloat)
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
@@ -18,32 +18,37 @@ canonical: "https://feedmcp.com/docs/mcp/"
 | Protected Resource Metadata (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` |
 | Authorization Server Metadata (RFC 8414) | `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 
-Install: see [MCP](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs). Auth details: [Authentication](https://feedmcp.com/docs/authentication/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs).
+Install: see [MCP](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs). Auth details: [Authentication](https://feedmcp.com/docs/authentication/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs). Compare hosted options: [Hosted Social Media MCP Servers Compared](https://feedmcp.com/compare/western-social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs).
+
+## Why 4 compact tools instead of 100+ tool schemas?
+
+Connecting separate MCP servers for **YouTube, X (Twitter), Instagram, TikTok, LinkedIn and Reddit** loads dozens or hundreds of tool definitions into the LLM on every turn—bloating the context window and increasing wrong-tool selection. FeedMCP exposes **193 normalized endpoints across 21 platforms** (including Meta, Google, LinkedIn and TikTok Ad Libraries, Threads, Telegram, Pinterest and Chinese platforms) behind **4 compact discovery and execution tools**. Looking up endpoints (`find`) and inspecting schemas/prices (`describe`) cost **$0.00**.
+
+For backend scripts and hybrid pipelines, every MCP endpoint maps 1:1 to our REST API, the machine-readable **[OpenAPI 3.1 spec](https://feedmcp.com/openapi.json)**, and zero-dependency official SDKs (**Python**: `pip install feedmcp-sdk` · **TypeScript / Node.js**: `npm install feedmcp`).
 
 ## find
 
-Find endpoints in plain words. Params: `query` (required), `platform` (optional). Free.
+Find endpoints in plain words across YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Ad Libraries and more. Params: `query` (required), `platform` (optional). Free.
 
 ```json
 {
-  "query": "xiaohongshu note comments"
+  "query": "youtube video comments replies and transcript"
 }
 ```
 
 ## describe
 
-Parameters, fields, price and an example call. Param: `endpoint`. Free.
+Parameters, normalized response fields, price and an example call for one endpoint (for example `x.posts.thread.list`, `linkedin.ads.search`, `instagram.reels.search` or `reddit.posts.search`). Param: `endpoint`. Free.
 
 ## call
 
-Call an endpoint. Params: `endpoint`, `params`, `max_price` (USD), `idempotency_key`. Answers like the HTTP API.
+Execute an endpoint. Params: `endpoint`, `params`, `max_price` (per-call USD ceiling; refuses execution if exceeded), `idempotency_key` (24-hour free replay on retry). Failed, timed-out or not-found calls cost `$0.00`. Answers match the REST API envelope.
 
 ```json
 {
-  "endpoint": "douyin.videos.comments.list",
+  "endpoint": "youtube.videos.comments.list",
   "params": {
-    "id": "7372484719365098803",
-    "limit": 20
+    "id": "dQw4w9WgXcQ"
   },
   "max_price": "0.002"
 }

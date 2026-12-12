@@ -1,6 +1,6 @@
 ---
 title: "Douyin keyword index API: $0.006 a call | FeedMCP"
-description: "Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province. $0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+description: "Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province. Only keywords Douyin Index tracks have data; rare long-tail words have none. $0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/douyin/index/keywords/history/"
 ---
 [Data APIs](../../../../apis.md) / [Douyin](../../../douyin.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/douyin/index/keywords/history/"
 
 # Douyin keyword index API
 
-Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province.
+Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province. Only keywords Douyin Index tracks have data; rare long-tail words have none.
 
 | Item | Value |
 | --- | --- |
@@ -134,7 +134,7 @@ The data below is made up; the shape is the real one.
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "207c855a0b600595",
+    "catalog_revision": "3431c595e152802e",
     "billing": {
       "charged": true,
       "amount": "0.006",

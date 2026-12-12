@@ -16,8 +16,8 @@ FeedMCP 提供 **8 个巨量算数指数接口**：关键词每日指数（**$0.
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.history` | $0.006 | 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份 |
-| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.related` | $0.002 | 和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化 |
+| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.history` | $0.006 | 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
+| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.related` | $0.002 | 和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
 | [巨量算数关键词人群画像](https://feedmcp.com/zh/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.audience.get` | $0.002 | 在抖音搜和看这个关键词的人：年龄、性别、省份、城市、城市等级和兴趣分布，每项带占比和 TGI |
 | [巨量算数实时热点](https://feedmcp.com/zh/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.trends.list` | $0.002 | 巨量算数的实时热点榜或上升最快的热点榜，约 30 条：热点、热度指数和分类 |
 

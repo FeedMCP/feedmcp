@@ -1,25 +1,25 @@
 ---
-title: "2026-12-11 X (Twitter) 热门趋势 | FeedMCP"
-description: "2026-12-11 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
+title: "2026-12-12 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-12 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
 
-# 2026-12-11 X (Twitter) 热门趋势 | FeedMCP
+# 2026-12-12 X (Twitter) 热门趋势 | FeedMCP
 
-抓取时间: 2026-12-11T04:00:44.231Z · API: `x.trends.list` ($0.002/call)
+抓取时间: 2026-12-12T04:00:37.409Z · API: `x.trends.list` ($0.002/call)
 
 | # | 热搜词 | 热度 |
 | --- | --- | --- |
-| 1 | #TheGameAwards | — |
-| 2 | Injustice 3 | — |
-| 3 | Big Walk | — |
-| 4 | Geoff | — |
-| 5 | Tifa | — |
-| 6 | Vikings | — |
-| 7 | Persona 6 | — |
-| 8 | Lady Gaga | — |
-| 9 | Free Palestine | — |
-| 10 | Veronica | — |
+| 1 | #FuryJoshua | — |
+| 2 | Spurs | — |
+| 3 | Tatum | — |
+| 4 | Wilder | — |
+| 5 | Celtics | — |
+| 6 | Paul George | — |
+| 7 | Wemby | — |
+| 8 | Milwaukee | — |
+| 9 | NBA Cup | — |
+| 10 | Mitchell Robinson | — |
 
 HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 

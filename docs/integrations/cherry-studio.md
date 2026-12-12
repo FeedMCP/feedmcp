@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to Cherry Studio (Social Media Data MCP & API) | FeedMCP"
-description: "Cherry Studio natively supports Streamable HTTP MCP, making it the easiest no-code desktop client to pair DeepSeek, Claude or GPT with FeedMCP across all 2"
+description: "Cherry Studio natively supports Streamable HTTP MCP, making it the easiest no-code desktop client to pair DeepSeek, Claude or GPT with FeedMCP across all…"
 canonical: "https://feedmcp.com/integrations/cherry-studio/"
 ---
 [Integrations](../integrations.md) / Cherry Studio

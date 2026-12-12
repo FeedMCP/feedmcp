@@ -29,7 +29,7 @@ Errors look like this:
 | code | HTTP | Meaning | retry | Charged |
 | --- | --- | --- | --- | --- |
 | <a id="invalid_params"></a>`invalid_params` | 400 | The parameters are not valid | `after_fix` | No |
-| <a id="price_above_max"></a>`price_above_max` | 400 | The price of this call is above your X-Max-Price | `after_fix` | No |
+| <a id="price_above_max"></a>`price_above_max` | 400 | The price of this call is above the price limit you set (the X-Max-Price header, or max_price in MCP) | `after_fix` | No |
 | <a id="unauthorized"></a>`unauthorized` | 401 | Missing or invalid API key or access token | `after_fix` | No |
 | <a id="insufficient_balance"></a>`insufficient_balance` | 402 | Insufficient balance | `no` | No |
 | <a id="key_spend_cap_reached"></a>`key_spend_cap_reached` | 402 | This key has reached the spend cap you set on it. The cap belongs to this key, not to your account balance, and topping up does not raise it: raise or remove the key's cap in the console | `no` | No |

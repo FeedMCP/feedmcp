@@ -1,35 +1,35 @@
 ---
-title: "2026-12-11 Bilibili Hot Search | FeedMCP"
-description: "2026-12-11 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-12 Bilibili Hot Search | FeedMCP"
+description: "2026-12-12 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-11 Bilibili Hot Search | FeedMCP
+# 2026-12-12 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-11T04:00:27.866Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-12T04:00:27.156Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | TGA2026年度游戏大选 | 13.2M |
-| 2 | 影之刃零获TGA最佳动作游戏 | 12.1M |
-| 3 | 镇魂街第五季今日开播 | 5.9M |
-| 4 | 双人成行2首支预告 | 3.7M |
-| 5 | 梁其伟甄子丹TGA现场合影 | 1.5M |
-| 6 | OpenAI解散数学团队可信吗 | 646.7K |
-| 7 | 生化危机安魂曲全新DLC预告 | 646.6K |
-| 8 | 复联5观影前必补剧情 | 646.5K |
-| 9 | 直击珠海航展首个公众日 | 645.7K |
-| 10 | 巫师4 TGA最新预告 | 642.5K |
-| 11 | 27考研政治肖四分析题带背 | 638.6K |
-| 12 | 流浪地球3片段藏了MOSS哪些计划 | 609.4K |
-| 13 | 时之笛重制版获TGA最佳艺术指导 | 609.4K |
-| 14 | 英雄联盟获TGA最佳电竞游戏奖 | 609.4K |
-| 15 | 火影手游神威卡带全技能爆料 | 609.1K |
-| 16 | Anthropic向用户开放ClaudeDuet | 608.2K |
-| 17 | 假如沈腾在霍格沃茨上课 | 608.2K |
-| 18 | 四六级必考词汇预测 | 608.2K |
-| 19 | 特朗普家族为何盯上体育生意 | 607.7K |
-| 20 | 陈梦回忆巴黎奥运女单决赛 | 605.6K |
+| 1 | 2026年度热梗盲盒上线 | 25.8M |
+| 2 | 韩立炼制降灵符 | 23.8M |
+| 3 | 绿军胜马刺夺NBA杯冠军 | 2.3M |
+| 4 | 白银之城灰姑娘角色PV | 2.3M |
+| 5 | 第一视角看珠海航展 | 1.0M |
+| 6 | 羊年拜年纪预约正式启动 | 1.0M |
+| 7 | 年终手机续航大盘点 | 992.4K |
+| 8 | 德爷51岁荒野求生状态 | 955.3K |
+| 9 | GPT Astra6.3编程榜第一实测 | 908.3K |
+| 10 | 喋血复仇2首曝PV | 902.6K |
+| 11 | 流放之路2正式版开荒 | 902.6K |
+| 12 | 找不到外星人与超级AI有关吗 | 902.6K |
+| 13 | 穿越火线潜伏定档PV | 902.6K |
+| 14 | 南方暴雪来了 | 902.6K |
+| 15 | 复联5观影前必补剧情 | 902.4K |
+| 16 | GPT6.3 Astra六维能力测试 | 901.7K |
+| 17 | 东北地区进入极寒模式 | 899.4K |
+| 18 | 把年轻人的大集搬进村给老人 | 889.8K |
+| 19 | 莫桑比克有资源为何还富不了 | 888.9K |
+| 20 | 利维坦深度解析球3片段 | 877.8K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

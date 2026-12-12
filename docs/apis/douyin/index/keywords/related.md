@@ -1,6 +1,6 @@
 ---
 title: "Douyin related keywords API: $0.002 a call | FeedMCP"
-description: "The words most related to a keyword on Douyin for a week: rank, search index and change in relevance. $0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
+description: "The words most related to a keyword on Douyin for a week: rank, search index and change in relevance. Only keywords Douyin Index tracks have data; rare long-tail words have none. $0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
 canonical: "https://feedmcp.com/apis/douyin/index/keywords/related/"
 ---
 [Data APIs](../../../../apis.md) / [Douyin](../../../douyin.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/douyin/index/keywords/related/"
 
 # Douyin related keywords API
 
-The words most related to a keyword on Douyin for a week: rank, search index and change in relevance.
+The words most related to a keyword on Douyin for a week: rank, search index and change in relevance. Only keywords Douyin Index tracks have data; rare long-tail words have none.
 
 | Item | Value |
 | --- | --- |
@@ -132,7 +132,7 @@ The data below is made up; the shape is the real one.
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "207c855a0b600595",
+    "catalog_revision": "3431c595e152802e",
     "billing": {
       "charged": true,
       "amount": "0.002",

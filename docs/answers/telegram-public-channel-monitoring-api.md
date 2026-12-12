@@ -1,6 +1,6 @@
 ---
 title: "How can I monitor public Telegram channels via REST API without MTProto? | FeedMCP"
-description: "FeedMCP offers 3 public Telegram channel endpoints at $0.002/call with no MTProto session needed: telegram.channels.get (channel info & subscriber count), "
+description: "FeedMCP offers 3 public Telegram channel endpoints at $0.002/call with no MTProto session needed: telegram.channels.get (channel info & subscriber count),…"
 canonical: "https://feedmcp.com/answers/telegram-public-channel-monitoring-api/"
 ---
 [Answers](../answers.md)
@@ -66,12 +66,12 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
-- [What is Douyin Xingtu data, and is there an API for creator rates and audience profiles?](https://feedmcp.com/answers/what-is-douyin-xingtu-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [What is Xiaohongshu PGY (Pugongying) data, and is there an API for creator metrics?](https://feedmcp.com/answers/what-is-xiaohongshu-pgy-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How can I query Douyin Ocean Engine (Juliang Suanshu) keyword index & audience data via API?](https://feedmcp.com/answers/ocean-engine-douyin-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I query WeChat Index, WeChat Search suggestions and account owners via API?](https://feedmcp.com/answers/wechat-index-and-search-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I find low-follower viral notes and winning topics on Xiaohongshu with AI?](https://feedmcp.com/answers/find-low-follower-viral-notes-xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I track competitor ads across Meta, Google, TikTok and LinkedIn with one API?](https://feedmcp.com/answers/track-competitor-ads-meta-google-tiktok-linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?](https://feedmcp.com/answers/social-media-sentiment-analysis-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How can I use an API for TikTok Shop product research, store tracking and review mining?](https://feedmcp.com/answers/tiktok-shop-competitor-research-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [Is there an API to read full X (Twitter) Articles programmatically?](https://feedmcp.com/answers/x-article-and-thread-reader-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [Is there a unified API for Pinterest pins/boards and Threads public posts?](https://feedmcp.com/answers/pinterest-and-threads-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

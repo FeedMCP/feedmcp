@@ -1,6 +1,6 @@
 ---
 title: "巨量算数关键词指数 API：每次 $0.006 | FeedMCP"
-description: "1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。 成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
+description: "1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到。 成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/douyin/index/keywords/history/"
 ---
 [数据接口](../../../../apis.md) / [抖音](../../../douyin.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/index/keywords/history/"
 
 # 巨量算数关键词指数 API
 
-1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。
+1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到。
 
 | 项目 | 值 |
 | --- | --- |
@@ -134,7 +134,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "207c855a0b600595",
+    "catalog_revision": "3431c595e152802e",
     "billing": {
       "charged": true,
       "amount": "0.006",

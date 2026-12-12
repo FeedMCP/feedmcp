@@ -1,11 +1,11 @@
 ---
-title: "Answers: 57 social media data API & MCP questions | FeedMCP"
-description: "57 concise answers on reading Xiaohongshu, Douyin, WeChat, TikTok, YouTube and X from AI agents, fixing scraper errors and exporting data."
+title: "Answers: 58 social media data API & MCP questions | FeedMCP"
+description: "58 concise answers on reading Xiaohongshu, Douyin, WeChat, TikTok, YouTube and X from AI agents, fixing scraper errors and exporting data."
 canonical: "https://feedmcp.com/answers/"
 ---
 # Answers
 
-**57 direct answers** on social media data APIs, MCP setup, scraper error alternatives, batch exports and creator analytics. Every page starts with the direct answer, exact endpoints and live pricing.
+**58 direct answers** on social media data APIs, MCP setup, scraper error alternatives, batch exports and creator analytics. Every page starts with the direct answer, exact endpoints and live pricing.
 
 ## Brand, pricing & compliance（5）
 
@@ -17,7 +17,7 @@ How FeedMCP differs from RSS feed-mcp tools, plus pricing and public-data bounda
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
-## Let AI read social platforms（14）
+## Let AI read social platforms（15）
 
 How to let ChatGPT, Claude, Cursor, DeepSeek and other AI agents read social platforms.
 
@@ -35,6 +35,7 @@ How to let ChatGPT, Claude, Cursor, DeepSeek and other AI agents read social pla
 - [How can AI read Reddit subreddit posts, comments and transcripts for market research?](https://feedmcp.com/answers/can-ai-read-reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 - [How can AI read Bilibili videos, comments, creator uploads and trending charts?](https://feedmcp.com/answers/can-ai-read-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 - [How can AI read Zhihu Q&As, Zhihu Hot List and Weibo trending posts & comments?](https://feedmcp.com/answers/can-ai-read-zhihu-and-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+- [How do I connect Claude and ChatGPT to live Reddit, X (Twitter), YouTube and LinkedIn data via OAuth MCP without an API key?](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
 ## Export & batch collection（13）
 

@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "207c855a0b600595",
+    "version": "3431c595e152802e",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -13432,7 +13432,7 @@
       "get": {
         "operationId": "xiaohongshu.pgy.keywords.related",
         "summary": "PGY related keywords",
-        "description": "What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas\n\n用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题\n\nPrice: $0.04 per call. Docs: https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/",
+        "description": "What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged\n\n用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费\n\nPrice: $0.04 per call. Docs: https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/",
         "tags": [
           "xiaohongshu"
         ],
@@ -13507,7 +13507,7 @@
       "get": {
         "operationId": "douyin.index.keywords.history",
         "summary": "Douyin keyword index",
-        "description": "Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province\n\n1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/douyin/index/keywords/history/",
+        "description": "Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province. Only keywords Douyin Index tracks have data; rare long-tail words have none\n\n1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/douyin/index/keywords/history/",
         "tags": [
           "douyin"
         ],
@@ -13609,7 +13609,7 @@
       "get": {
         "operationId": "douyin.index.keywords.related",
         "summary": "Douyin related keywords",
-        "description": "The words most related to a keyword on Douyin for a week: rank, search index and change in relevance\n\n和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化\n\nPrice: $0.002 per call. Docs: https://feedmcp.com/apis/douyin/index/keywords/related/",
+        "description": "The words most related to a keyword on Douyin for a week: rank, search index and change in relevance. Only keywords Douyin Index tracks have data; rare long-tail words have none\n\n和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到\n\nPrice: $0.002 per call. Docs: https://feedmcp.com/apis/douyin/index/keywords/related/",
         "tags": [
           "douyin"
         ],

@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-11)
+## Douyin Hot Search (2026-12-12)
 
-0. 中央经济工作会议发出号召
-1. 影之刃零获TGA最佳动作游戏 (11.8M)
-2. 2026TGA年度游戏颁奖典礼 (11.5M)
-3. 2026何以中国理想都城 (11.2M)
-4. 残阵活塞大胜76人 (10.9M)
-5. 天津迎来了真正的宣发期 (10.3M)
-6. 发改委宣布油价本次不作调整 (10.2M)
-7. 内塔尼亚胡下台意味着什么 (8.9M)
-8. 新疆三文鱼这回鲜到眼前了 (8.9M)
-9. 冬天一起去汤泉咕嘟咕嘟 (8.9M)
+0. 关于G20，习主席曾提到桥和潮
+1. 普京与特朗普通话谈新年停火 (12.1M)
+2. 黄河石林的弯挡不住上进的心 (11.9M)
+3. 8个数看中国经济今年成绩 (10.9M)
+4. 盘点航展多国飞行队名场面 (10.7M)
+5. 风景这边独好开播 (9.7M)
+6. 退役空军老兵在航展圆梦了 (9.6M)
+7. 特殊视角解锁中国航空实力 (8.4M)
+8. NBA杯凯尔特人夺冠 (8.4M)
+9. 穿了和穿搭是两回事 (8.2M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-11)
+## Weibo Hot Search (2026-12-12)
 
-0. 2027经济工作要把握好6个重大问题
-1. 中央定调生育政策 (1.3M)
-2. 内塔尼亚胡直接离场 (871.9K)
-3. 明年经济工作这些内容与你我有关 (698.3K)
-4. 始祖鸟回应情侣购物被销售夸儿子真帅 (624.3K)
-5. 爱吃苹果糖的人天塌了 (542.0K)
-6. 影之刃零获TGA最佳动作游戏 (337.2K)
-7. 以色列新总理的儿子侄子外甥均阵亡 (335.1K)
-8. 青稚主动和suk换位置 (300.1K)
-9. 厉娜承认指控许飞仅凭猜测
+0. 关于G20习近平曾提到桥和潮
+1. 四级翻译 (8.6M)
+2. 四级作文 (5.1M)
+3. 青知讲说人 (1.8M)
+4. 近十年真爆剧仅15部 (1.6M)
+5. 四级答案 (1.4M)
+6. 六级 (1.1M)
+7. 第一个反对奶茶店苹果糖的人真好 (534.1K)
+8. 网友总结近十年真爆剧 (526.9K)
+9. 茶百道员工说做苹果糖近5小时 (401.3K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-11)
+## Bilibili Hot Search (2026-12-12)
 
-1. TGA2026年度游戏大选 (13.2M)
-2. 影之刃零获TGA最佳动作游戏 (12.1M)
-3. 镇魂街第五季今日开播 (5.9M)
-4. 双人成行2首支预告 (3.7M)
-5. 梁其伟甄子丹TGA现场合影 (1.5M)
-6. OpenAI解散数学团队可信吗 (646.7K)
-7. 生化危机安魂曲全新DLC预告 (646.6K)
-8. 复联5观影前必补剧情 (646.5K)
-9. 直击珠海航展首个公众日 (645.7K)
-10. 巫师4 TGA最新预告 (642.5K)
+1. 2026年度热梗盲盒上线 (25.8M)
+2. 韩立炼制降灵符 (23.8M)
+3. 绿军胜马刺夺NBA杯冠军 (2.3M)
+4. 白银之城灰姑娘角色PV (2.3M)
+5. 第一视角看珠海航展 (1.0M)
+6. 羊年拜年纪预约正式启动 (1.0M)
+7. 年终手机续航大盘点 (992.4K)
+8. 德爷51岁荒野求生状态 (955.3K)
+9. GPT Astra6.3编程榜第一实测 (908.3K)
+10. 喋血复仇2首曝PV (902.6K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-11)
+## Zhihu Hot List (2026-12-12)
 
-1. 男子上班时间取奶茶摔骨裂，申请工伤被拒，人社局称奶茶非「必需的基本生理需要」，有道理吗？该算工伤吗？ (6.7M)
-2. 内塔尼亚胡下台，埃森科特就任以色列新一任总理，他有哪些政治主张？以色列可能发生哪些变化？ (4.2M)
-3. 《影之刃零》获 2026TGA 最佳动作游戏奖，梁其伟获奖感言致谢所有影之刃玩家，对此你有什么想说的？ (3.5M)
-4. 西安铁警通报「女子列车霸座自称养128个人」，扰乱公共交通工具秩序，已被行政拘留，这一处罚力度如何？ (3.3M)
-5. 季布、英布、栾布、吕布他们为什么叫“布”呢？ (2.9M)
-6. 外卖大战最后的结果是不是京东出局？京东的战略转型失败了吗？ (2.8M)
-7. 如何看待诉状披露 Dario 亲自批准BT下载盗版书库 LibGen，且追溯至 GPT-3 研发时期？ (2.6M)
-8. 标榜「全网唯一真吃」的吃播博主邓炫疯，被线下粉丝拍到假吃铁证，你怎么看吃播行业屡禁不止的「假吃」乱象？ (2.4M)
-9. 2026 年，你见过最离谱的学术造假是什么？ (2.2M)
-10. 山东艺考被曝多名考生睫毛被剪掉，具体是什么情况？艺考仅要求卸妆、不戴美瞳，要求剪睫毛是否矫枉过正了？ (2.1M)
+1. 网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？ (5.7M)
+2. B站因电诈问题被约谈，被指反诈主体责任落实不力、涉诈风险持续外溢，什么情况？诈骗分子是如何实施诈骗的？ (3.6M)
+3. 学号不吉利、没及时回消息等成为举报理由，有老师为自证清白含泪写下三万字材料，为何投诉老师现象越来越多？ (1.6M)
+4. 女子雨夜驾车在高速上逆行近 50 公里，车速飙至 136 km/h，最终获刑三年，如何从法律角度解读？ (1.5M)
+5. 中央决定明年继续提高养老金，具体将如何施行？对农村居民养老将产生哪些影响？ (1.1M)
+6. 如何评价游戏《三角洲行动》于2026年12月11日上线的纵横巅峰赛模式? (1.1M)
+7. MiniMax 因 M4 模型密码学能力出众而限制其公开使用，如何理解这一做法？ (1.0M)
+8. 瑞幸前员工反映被开除后因工时未满 600 小时，自费买的工服无法报销，这一规定合理吗？ (1.0M)
+9. 为什么哈登明明每次转会都是打算当辅助的，却总是莫名其妙变成老大，然后队友变菜，球队战绩突然血崩？ (980.0K)
+10. 高速上遇到障碍物时，正确的处理方式是什么？我和岳父因此争执，应该怎么判断谁的做法更合理？ (980.0K)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-11)
+## Kuaishou Trending (2026-12-12)
 
-0. 习近平总书记指引数字经济发展
-1. 中央定调生育政策 (13.2M)
-2. 以色列新一届政府成立 (13.2M)
-3. 中国经济稳在哪新在哪 (13.2M)
-4. 影之刃零获TGA最佳动作游戏 (13.2M)
-5. 内塔尼亚胡下台 (13.2M)
-6. 高市早苗不愿意承认日本战争罪行 (13.2M)
-7. 吉林零下二十多度女子穿短裙自拍 (12.6M)
-8. 以色列新总理儿子侄子外甥均阵亡 (12.0M)
-9. 男子被好友骗卖到缅甸 (11.8M)
+0. 以桥为喻 读懂G20
+1. 习近平将赴美出席G20峰会 (12.8M)
+2. 2026最具幸福感城市名单发布 (12.8M)
+3. 中央定调扩大内需和就业优先 (12.8M)
+4. 凯尔特人夺NBA杯冠军 (12.8M)
+5. 珠海航展三位女飞圈粉无数 (11.3M)
+6. 双十二超火播 吃喝囤好物 (0)
+7. 日本小型飞机坠毁3人下落不明 (11.0M)
+8. 遇袭离世厨师捐款能汇回国吗 (10.8M)
+9. 英国男子试图从母亲身边拽走女童 (10.6M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-11)
+## X (Twitter) Trends (2026-12-12)
 
-1. #TheGameAwards
-2. Injustice 3
-3. Big Walk
-4. Geoff
-5. Tifa
-6. Vikings
-7. Persona 6
-8. Lady Gaga
-9. Free Palestine
-10. Veronica
+1. #FuryJoshua
+2. Spurs
+3. Tatum
+4. Wilder
+5. Celtics
+6. Paul George
+7. Wemby
+8. Milwaukee
+9. NBA Cup
+10. Mitchell Robinson
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

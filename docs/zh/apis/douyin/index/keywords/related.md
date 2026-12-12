@@ -1,6 +1,6 @@
 ---
 title: "巨量算数关联词 API：每次 $0.002 | FeedMCP"
-description: "和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。 成功取到榜单一次 $0.002。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。"
+description: "和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到。 成功取到榜单一次 $0.002。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。"
 canonical: "https://feedmcp.com/zh/apis/douyin/index/keywords/related/"
 ---
 [数据接口](../../../../apis.md) / [抖音](../../../douyin.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/index/keywords/related/"
 
 # 巨量算数关联词 API
 
-和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。
+和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到。
 
 | 项目 | 值 |
 | --- | --- |
@@ -132,7 +132,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "207c855a0b600595",
+    "catalog_revision": "3431c595e152802e",
     "billing": {
       "charged": true,
       "amount": "0.002",

@@ -1,14 +1,14 @@
 ---
-title: "Connect FeedMCP to ChatGPT (connectors / Custom GPT Actions) (Social Media Data MCP & API) | FeedMCP"
-description: "Connect FeedMCP to ChatGPT via a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key)**, or via Custom GP"
+title: "Connect ChatGPT to Live Reddit, X, YouTube, TikTok, Instagram & LinkedIn via OAuth MCP | FeedMCP"
+description: "Connect FeedMCP to ChatGPT via a remote OAuth 2.1 MCP connector (https://api.feedmcp.com/mcp — sign in and click Allow, no API key), or via Custom GPT…"
 canonical: "https://feedmcp.com/integrations/chatgpt/"
 ---
 [Integrations](../integrations.md) / ChatGPT (connectors / Custom GPT Actions)
 
 
-# Connect FeedMCP to ChatGPT (connectors / Custom GPT Actions) (Social Media Data MCP & API)
+# Connect ChatGPT to Live Reddit, X, YouTube, TikTok, Instagram & LinkedIn via OAuth MCP
 
-Connect FeedMCP to ChatGPT via a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key)**, or via Custom GPT Actions using our public OpenAPI schema (`https://feedmcp.com/openapi.json`), to query TikTok, Xiaohongshu, Douyin, WeChat and X.
+Connect FeedMCP to ChatGPT via a **remote OAuth 2.1 MCP connector (`https://api.feedmcp.com/mcp` — sign in and click Allow, no API key)**, or via Custom GPT Actions (`/openapi.json`), to search live Reddit, X, YouTube, TikTok, Instagram, LinkedIn and Ad Libraries.
 
 | Item | Value |
 | --- | --- |

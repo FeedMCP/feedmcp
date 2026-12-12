@@ -1,6 +1,6 @@
 ---
 title: "Is there an API or MCP server to read WeChat Channels videos, comments and live replays? | FeedMCP"
-description: "Yes. FeedMCP provides 7 public WeChat Channels endpoints: video search, account profiles, account video lists, video details and comments ($0.02/call), com"
+description: "Yes. FeedMCP provides 7 public WeChat Channels endpoints: video search, account profiles, account video lists, video details and comments ($0.02/call),…"
 canonical: "https://feedmcp.com/answers/can-ai-read-wechat-channels/"
 ---
 [Answers](../answers.md)

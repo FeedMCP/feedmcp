@@ -1,6 +1,6 @@
 ---
 title: "Official X (Twitter) API is $200/month—what is a cheaper pay-per-call alternative? | FeedMCP"
-description: "FeedMCP offers 21 X endpoints with no subscription. Keyword search costs $0.005 per page. Posts, replies, followers and X Articles cost $0.002 per call. Tr"
+description: "FeedMCP offers 21 X endpoints with no subscription. Keyword search costs $0.005 per page. Posts, replies, followers and X Articles cost $0.002 per call.…"
 canonical: "https://feedmcp.com/answers/twitter-x-api-100-month-alternative/"
 ---
 [Answers](../answers.md)
@@ -68,12 +68,12 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
+- [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](https://feedmcp.com/answers/youtube-transcript-api-ip-blocked/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI read X (Twitter) posts, full threads, X Articles and trends?](https://feedmcp.com/answers/can-ai-read-x-twitter/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I export a full X (Twitter) thread, quotes and replies?](https://feedmcp.com/answers/export-x-twitter-threads-and-replies/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

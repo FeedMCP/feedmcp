@@ -1,6 +1,6 @@
 ---
 title: "蒲公英关键词关联词 API：每次 $0.04 | FeedMCP"
-description: "用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。 成功取到榜单一次 $0.04。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。"
+description: "用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费。 成功取到榜单一次 $0.04。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。"
 canonical: "https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/"
 ---
 [数据接口](../../../../apis.md) / [小红书](../../../xiaohongshu.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/"
 
 # 蒲公英关键词关联词 API
 
-用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。
+用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费。
 
 | 项目 | 值 |
 | --- | --- |
@@ -131,7 +131,7 @@ console.log(await res.json());
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "207c855a0b600595",
+    "catalog_revision": "3431c595e152802e",
     "billing": {
       "charged": true,
       "amount": "0.04",

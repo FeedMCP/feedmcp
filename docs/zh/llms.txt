@@ -2,7 +2,7 @@
 
 > FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。193 个公开数据接口按次付费，共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 207c855a0b600595, price book 9. English: https://feedmcp.com/llms.txt
+目录版本 3431c595e152802e, price book 9. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
@@ -189,7 +189,7 @@
 - [蒲公英内容广场热门笔记](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/trending/): `xiaohongshu.pgy.notes.trending`, $0.04. 蒲公英内容广场的热门笔记榜：小红书热门、产品种草、电商推广、蒲公英合作等 8 个榜，近 3–30 天，带阅读、点赞、收藏、评论数
 - [蒲公英关键词概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/metrics/): `xiaohongshu.pgy.keywords.metrics`, $0.04. 一个关键词在小红书近 30 天的搜索指数、笔记数、创作者数、曝光、阅读、互动，以及和上个周期比的变化
 - [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/): `xiaohongshu.pgy.keywords.history`, $0.04. 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动
-- [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/): `xiaohongshu.pgy.keywords.related`, $0.04. 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题
+- [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/): `xiaohongshu.pgy.keywords.related`, $0.04. 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费
 
 ### 抖音
 
@@ -213,8 +213,8 @@
 - [星图达人的作品](https://feedmcp.com/zh/apis/douyin/xingtu/creators/videos/list/): `douyin.xingtu.creators.videos.list`, $0.004. 一个达人的作品，带星图给的播放量、点赞、评论、完播率和互动率，每页 20 条
 - [星图相似达人](https://feedmcp.com/zh/apis/douyin/xingtu/creators/similar/list/): `douyin.xingtu.creators.similar.list`, $0.002. 星图推荐的和这个达人内容相近的达人：粉丝数、预期播放、星图指数和 CPM
 - [星图视频数据报告](https://feedmcp.com/zh/apis/douyin/xingtu/videos/report/get/): `douyin.xingtu.videos.report.get`, $0.004. 星图对一条抖音视频的数据：播放量、点赞、评论、分享、收藏、完播率、互动率和时长
-- [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/): `douyin.index.keywords.history`, $0.006. 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份
-- [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/): `douyin.index.keywords.related`, $0.002. 和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化
+- [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/): `douyin.index.keywords.history`, $0.006. 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到
+- [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/): `douyin.index.keywords.related`, $0.002. 和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到
 - [巨量算数关键词人群画像](https://feedmcp.com/zh/apis/douyin/index/keywords/audience/get/): `douyin.index.keywords.audience.get`, $0.002. 在抖音搜和看这个关键词的人：年龄、性别、省份、城市、城市等级和兴趣分布，每项带占比和 TGI
 - [巨量算数实时热点](https://feedmcp.com/zh/apis/douyin/index/trends/list/): `douyin.index.trends.list`, $0.002. 巨量算数的实时热点榜或上升最快的热点榜，约 30 条：热点、热度指数和分类
 - [巨量算数高指数视频](https://feedmcp.com/zh/apis/douyin/index/videos/search/): `douyin.index.videos.search`, $0.002. 巨量算数为一个关键词推荐的高指数视频：文案、作者、点赞、指数、时长，可只看低粉爆款、高完播、高涨粉或高点赞的
@@ -300,7 +300,7 @@
 
 - [快速开始](https://feedmcp.com/zh/docs/quickstart/)
 - [AI 客户端接入（Claude、Cursor、ChatGPT、DeepSeek、WorkBuddy、豆包工作、Dify、n8n）](https://feedmcp.com/zh/integrations/)
-- [常见问题与解答（57 篇）](https://feedmcp.com/zh/answers/)
+- [常见问题与解答（58 篇）](https://feedmcp.com/zh/answers/)
 - [开发与 AI 实战指南（含抖音/小红书/B 站/微博/知乎/视频号 Python 教程、电商选品、达人筛选与品牌声量周报）](https://feedmcp.com/zh/guides/)
 - [社媒舆情 API：各平台能否搜索、取评论和二级回复](https://feedmcp.com/zh/social-listening-api/)
 - [方案对比与选型](https://feedmcp.com/zh/compare/)

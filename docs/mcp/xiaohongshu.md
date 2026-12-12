@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/xiaohongshu/"
 
 # Xiaohongshu (RedNote) MCP Server: Let Claude, Cursor & AI Agents Read Xiaohongshu (RedNote) Data
 
-Connect the **Xiaohongshu (RedNote) MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **22 Xiaohongshu (RedNote) public data endpoints** in plain language. From **$0.02/call**, failed calls free, no Xiaohongshu (RedNote) login or cookies needed.
+Connect the **Xiaohongshu (RedNote) MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **22 Xiaohongshu (RedNote) public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.02/call**, failed calls free, no Xiaohongshu (RedNote) login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 
@@ -61,7 +61,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 | [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.notes.trending` | PGY’s content square boards (Xiaohongshu hot, product seeding, e-commerce, PGY collaborations and more), over the last 3–30 days, with reads, likes, saves and comments | $0.04 |
 | [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.keywords.metrics` | A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period | $0.04 |
 | [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.keywords.history` | A keyword’s search index, notes, creators, impressions, reads and engagements for each day of about the last three months | $0.04 |
-| [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.keywords.related` | What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas | $0.04 |
+| [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.keywords.related` | What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged | $0.04 |
 
 ## 3. Example prompts to try
 

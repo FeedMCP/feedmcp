@@ -1,6 +1,6 @@
 ---
-title: "TikTok API: 15 endpoints, pay per call | FeedMCP"
-description: "TikTok data API: posts, comments, accounts, ads, shop products, search and trending, from $0.002 a call."
+title: "Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads | FeedMCP"
+description: "Commercial-use TikTok API & hosted MCP (15 endpoints from $0.002/call, alternative to academic-only Research API): regional keyword video search, creator discovery, trending searches, comments & replies, transcripts, TikTok Shop reviews and EU Ads Library."
 canonical: "https://feedmcp.com/apis/tiktok/"
 ---
 [Data APIs](../apis.md) / TikTok
@@ -9,6 +9,13 @@ canonical: "https://feedmcp.com/apis/tiktok/"
 # TikTok data API
 
 Call 15 public TikTok endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, ads, shop products, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No TikTok account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+
+| Verification item | FeedMCP guarantee |
+| --- | --- |
+| Account & login requirement | Cloud-hosted requests read publicly visible data only—**no TikTok login**, personal account cookies or browser automation required. |
+| Commercial use & uptime | Permitted for commercial SaaS, analytics pipelines and AI agents under our [Terms of Service](https://feedmcp.com/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis); live endpoint availability on the [Status page](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis). |
+| Billing & spend guardrails | Pure pay-per-call (no monthly subscription); failed, timed-out or not-found calls cost `$0.00`; per-call `X-Max-Price`, per-key spend caps and 24h `Idempotency-Key`. |
+| Protocols & SDKs | REST API, [OpenAPI 3.1 spec](https://feedmcp.com/openapi.json), hosted Streamable HTTP MCP (`https://api.feedmcp.com/mcp`, 4 compact tools, OAuth 2.1 or API key), plus Python (`feedmcp-sdk`) and TypeScript (`feedmcp`) SDKs. |
 
 ## The 15 endpoints
 
@@ -104,6 +111,8 @@ No. Calls do not go through your account.
 
 - [Official API Pricing：Is the TikTok API Free? (2026) Display, Research & Commercial API Limits](https://feedmcp.com/official-api-pricing/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Compare：Best Douyin data API in 2026: the official open platform, third-party APIs, DIY scrapers and FeedMCP compared](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Compare：Hosted Social Media MCP Servers Compared (2026): FeedMCP vs SocialAPI, SocialCrawl, SocialTap & Apify](https://feedmcp.com/compare/western-social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Compare：Commercial TikTok Data APIs (2026): Alternatives to TikTok's Academic-Only Research API for Search, Trends, Comments & Shop](https://feedmcp.com/compare/tiktok-commercial-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

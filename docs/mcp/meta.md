@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/meta/"
 
 # Meta Ad Library MCP Server: Let Claude, Cursor & AI Agents Read Meta Ad Library Data
 
-Connect the **Meta Ad Library MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **5 Meta Ad Library public data endpoints** in plain language. From **$0.004/call**, failed calls free, no Meta Ad Library login or cookies needed.
+Connect the **Meta Ad Library MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **5 Meta Ad Library public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.004/call**, failed calls free, no Meta Ad Library login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 

@@ -1,14 +1,14 @@
 ---
-title: "Connect FeedMCP to OpenAI Codex CLI (Social Media Data MCP & API) | FeedMCP"
-description: "Connect FeedMCP to OpenAI Codex CLI with 3 lines in `~/.codex/config.toml` so Codex can query 193 social data endpoints right from your terminal."
+title: "Connect OpenAI Codex CLI to YouTube, X, Instagram, TikTok, LinkedIn & Reddit MCP | FeedMCP"
+description: "Connect FeedMCP to OpenAI Codex CLI with 3 lines in ~/.codex/config.toml so Codex can query YouTube, X, Instagram, TikTok, LinkedIn, Reddit and Ad…"
 canonical: "https://feedmcp.com/integrations/codex/"
 ---
 [Integrations](../integrations.md) / OpenAI Codex CLI
 
 
-# Connect FeedMCP to OpenAI Codex CLI (Social Media Data MCP & API)
+# Connect OpenAI Codex CLI to YouTube, X, Instagram, TikTok, LinkedIn & Reddit MCP
 
-Connect FeedMCP to OpenAI Codex CLI with 3 lines in `~/.codex/config.toml` so Codex can query 193 social data endpoints right from your terminal.
+Connect FeedMCP to OpenAI Codex CLI with 3 lines in `~/.codex/config.toml` so Codex can query YouTube, X, Instagram, TikTok, LinkedIn, Reddit and Ad Libraries via 4 compact MCP tools.
 
 | Item | Value |
 | --- | --- |

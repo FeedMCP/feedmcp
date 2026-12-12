@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 207c855a0b600595, price book 9. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 3431c595e152802e, price book 9. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -189,7 +189,7 @@ Catalog revision 207c855a0b600595, price book 9. 中文：https://feedmcp.com/zh
 - [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/): `xiaohongshu.pgy.notes.trending`, $0.04. PGY’s content square boards (Xiaohongshu hot, product seeding, e-commerce, PGY collaborations and more), over the last 3–30 days, with reads, likes, saves and comments
 - [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/): `xiaohongshu.pgy.keywords.metrics`, $0.04. A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period
 - [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/): `xiaohongshu.pgy.keywords.history`, $0.04. A keyword’s search index, notes, creators, impressions, reads and engagements for each day of about the last three months
-- [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/): `xiaohongshu.pgy.keywords.related`, $0.04. What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas
+- [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/): `xiaohongshu.pgy.keywords.related`, $0.04. What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged
 
 ### Douyin
 
@@ -213,8 +213,8 @@ Catalog revision 207c855a0b600595, price book 9. 中文：https://feedmcp.com/zh
 - [Xingtu creator videos](https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/): `douyin.xingtu.creators.videos.list`, $0.004. A creator's videos with the views, likes, comments, completion and interaction rates Xingtu shows, 20 a page
 - [Xingtu similar creators](https://feedmcp.com/apis/douyin/xingtu/creators/similar/list/): `douyin.xingtu.creators.similar.list`, $0.002. Creators Xingtu recommends as similar in content: followers, expected views, star index and CPM
 - [Xingtu video report](https://feedmcp.com/apis/douyin/xingtu/videos/report/get/): `douyin.xingtu.videos.report.get`, $0.004. Xingtu's figures for one Douyin video: views, likes, comments, shares, saves, completion and interaction rates and length
-- [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/): `douyin.index.keywords.history`, $0.006. Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province
-- [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/): `douyin.index.keywords.related`, $0.002. The words most related to a keyword on Douyin for a week: rank, search index and change in relevance
+- [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/): `douyin.index.keywords.history`, $0.006. Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province. Only keywords Douyin Index tracks have data; rare long-tail words have none
+- [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/): `douyin.index.keywords.related`, $0.002. The words most related to a keyword on Douyin for a week: rank, search index and change in relevance. Only keywords Douyin Index tracks have data; rare long-tail words have none
 - [Douyin keyword audience](https://feedmcp.com/apis/douyin/index/keywords/audience/get/): `douyin.index.keywords.audience.get`, $0.002. Who searches and watches a keyword on Douyin: age, gender, province, city, city tier and interests, with share and TGI
 - [Douyin live topics](https://feedmcp.com/apis/douyin/index/trends/list/): `douyin.index.trends.list`, $0.002. Ocean Engine’s live topic board or fastest-rising board, about 30 entries: topic, heat index and category
 - [Douyin high-index videos](https://feedmcp.com/apis/douyin/index/videos/search/): `douyin.index.videos.search`, $0.002. High-index Douyin videos Ocean Engine puts forward for a keyword: caption, author, likes, index and length, optionally only low-follower hits or high completion, follow or like rates
@@ -300,10 +300,17 @@ Catalog revision 207c855a0b600595, price book 9. 中文：https://feedmcp.com/zh
 
 - [Quickstart](https://feedmcp.com/docs/quickstart/)
 - [AI client integrations (Claude, Cursor, Codex, ChatGPT, DeepSeek, WorkBuddy, Dify, n8n)](https://feedmcp.com/integrations/)
-- [Answers (57 Q&As)](https://feedmcp.com/answers/)
+- [Answers (58 Q&As)](https://feedmcp.com/answers/)
 - [Guides & Python Tutorials (Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, WeChat, E-commerce Heat, Creator Screening & Brand Reports)](https://feedmcp.com/guides/)
 - [Social Listening API: search, comments and replies by platform](https://feedmcp.com/social-listening-api/)
 - [Comparisons & Alternatives](https://feedmcp.com/compare/)
+- [MCP Tools Reference: 4 Compact Tools (No Context Bloat) + OpenAPI & SDKs](https://feedmcp.com/docs/mcp/)
+- [Hosted Social Media MCP Servers Compared: FeedMCP vs SocialAPI, SocialCrawl, SocialTap & Apify](https://feedmcp.com/compare/western-social-media-mcp-servers/)
+- [YouTube Data API Alternatives: Bypass 10,000-Unit Quota, Public Transcripts & Nested Replies](https://feedmcp.com/compare/youtube-data-api-alternatives/)
+- [Instagram Public Data APIs Without Creator OAuth: Reels Search, Hashtags & Replies](https://feedmcp.com/compare/instagram-public-data-api/)
+- [Commercial TikTok Data APIs: Alternatives to TikTok's Academic-Only Research API](https://feedmcp.com/compare/tiktok-commercial-data-api/)
+- [No API Key: Connect Claude & ChatGPT to Live Reddit, X, YouTube & LinkedIn via OAuth 2.1 MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/)
+- [Terms of Service (commercial SaaS & AI agent usage)](https://feedmcp.com/terms/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
 - [Live Status (21 platforms, 193 endpoints)](https://feedmcp.com/status/)
 - [No API Key: Connect ChatGPT & Claude to Xiaohongshu & Douyin via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)

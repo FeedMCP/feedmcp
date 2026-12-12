@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/google/"
 
 # Google Ads Transparency MCP Server: Let Claude, Cursor & AI Agents Read Google Ads Transparency Data
 
-Connect the **Google Ads Transparency MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **3 Google Ads Transparency public data endpoints** in plain language. From **$0.004/call**, failed calls free, no Google Ads Transparency login or cookies needed.
+Connect the **Google Ads Transparency MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **3 Google Ads Transparency public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.004/call**, failed calls free, no Google Ads Transparency login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 

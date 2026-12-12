@@ -1,6 +1,6 @@
 ---
-title: "TikTok MCP Server: 15 Endpoints for AI Agents | FeedMCP"
-description: "TikTok remote MCP server for Claude Code, Cursor & Codex: 15 endpoints from $0.002/call, set up with one command."
+title: "TikTok MCP Server (Hosted OAuth 2.1, No Login): 15 Public Data Endpoints for Claude, ChatGPT & Cursor | FeedMCP"
+description: "Hosted Streamable HTTP TikTok MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 15 public endpoints from $0.002/call via 4 compact tools. OAuth 2.1 or API key, no TikTok login or cookies, failed calls free."
 canonical: "https://feedmcp.com/mcp/tiktok/"
 ---
 [MCP](../mcp.md) / [TikTok](../apis/tiktok.md)
@@ -8,7 +8,14 @@ canonical: "https://feedmcp.com/mcp/tiktok/"
 
 # TikTok MCP Server: Let Claude, Cursor & AI Agents Read TikTok Data
 
-Connect the **TikTok MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **15 TikTok public data endpoints** in plain language. From **$0.002/call**, failed calls free, no TikTok login or cookies needed.
+Connect the **TikTok MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **15 TikTok public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.002/call**, failed calls free, no TikTok login or cookies needed.
+
+| Verification item | FeedMCP guarantee |
+| --- | --- |
+| Account & login requirement | Cloud-hosted requests read publicly visible data only—**no TikTok login**, personal account cookies or browser automation required. |
+| Commercial use & uptime | Permitted for commercial SaaS, analytics pipelines and AI agents under our [Terms of Service](https://feedmcp.com/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp); live endpoint availability on the [Status page](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp). |
+| Billing & spend guardrails | Pure pay-per-call (no monthly subscription); failed, timed-out or not-found calls cost `$0.00`; per-call `X-Max-Price`, per-key spend caps and 24h `Idempotency-Key`. |
+| Protocols & SDKs | REST API, [OpenAPI 3.1 spec](https://feedmcp.com/openapi.json), hosted Streamable HTTP MCP (`https://api.feedmcp.com/mcp`, 4 compact tools, OAuth 2.1 or API key), plus Python (`feedmcp-sdk`) and TypeScript (`feedmcp`) SDKs. |
 
 ## 1. Add the MCP server to your AI
 
