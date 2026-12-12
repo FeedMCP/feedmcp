@@ -12,7 +12,7 @@ import uuid
 from typing import Any, Dict, Iterator, Optional, Sequence, Union
 
 DEFAULT_BASE_URL = "https://api.feedmcp.com"
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 
 # Platform groups accepted by search_posts(platforms=...).
 PLATFORM_GROUPS = ("cn", "global", "all")
@@ -228,3 +228,28 @@ class FeedMCPClient:
             cursor = page.get("next_cursor")
             if not cursor or not page.get("has_more", True):
                 break
+
+    def iter_items(
+        self,
+        endpoint_id: str,
+        params: Optional[Dict[str, Any]] = None,
+        *,
+        max_pages: int = 5,
+        max_items: Optional[int] = None,
+        max_price: Optional[str] = None,
+        view: Optional[str] = None,
+    ) -> Iterator[Dict[str, Any]]:
+        """Yield individual items from data.items across up to max_pages pages."""
+        count = 0
+        for body in self.paginate(
+            endpoint_id,
+            params,
+            max_pages=max_pages,
+            max_price=max_price,
+            view=view,
+        ):
+            for item in (body.get("data") or {}).get("items") or []:
+                yield item
+                count += 1
+                if max_items is not None and count >= max_items:
+                    return
