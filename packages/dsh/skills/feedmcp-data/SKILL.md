@@ -26,7 +26,7 @@ whenToUse: 用户需要查询或定时监测社媒/内容平台的公开数据�
 
 `find` 和 `describe` 无需 Key 即可正常使用：先帮用户查清接口 ID、参数和每次单价。准备调用 `call` 或 `account` 时若提示未授权，请引导用户：
 
-1. 打开 **[FeedMCP 控制台](https://feedmcp.com/zh/console/keys/?utm_source=dsh_plugin)**（英文版：`https://feedmcp.com/console/keys/?utm_source=dsh_plugin`），用邮箱验证码注册即可获赠 **$0.10 免费试用额度**（无需绑卡，余额永不过期）；
+1. 打开 **[FeedMCP 控制台](https://feedmcp.com/zh/console/keys/?utm_source=dsh_plugin&utm_medium=mcp_plugin)**（[English Console](https://feedmcp.com/console/keys/?utm_source=dsh_plugin&utm_medium=mcp_plugin)），用邮箱验证码注册即可获赠 **$0.10 免费试用额度**（无需绑卡，余额永不过期）；
 2. 新建一把专门给 DeepSeek Harness 使用的 API Key（`fmk_live_...`），建议顺手设置 **Key 花费上限（Spend Cap）**；
 3. 将 Key 设为环境变量 `FEEDMCP_API_KEY` 后重启 DeepSeek Harness：
    ```bash
@@ -37,7 +37,7 @@ whenToUse: 用户需要查询或定时监测社媒/内容平台的公开数据�
 
 ## 常见错误处理
 
-- **余额不足（`402 insufficient_balance`）或触达单 Key 上限（`key_spend_cap_reached`）**：立即停止调用，把返回结果里的充值/管理链接发给用户，不要循环重试。
+- **余额不足（`402 insufficient_balance`）或触达单 Key 上限（`key_spend_cap_reached`）**：立即停止调用，把返回结果里的充值/管理链接（[充值页](https://feedmcp.com/zh/console/top-up/?utm_source=dsh_plugin&utm_medium=mcp_plugin) / [Key 管理](https://feedmcp.com/zh/console/keys/?utm_source=dsh_plugin&utm_medium=mcp_plugin)）发给用户，不要循环重试。
 - **对象不存在（`not_found`）**：目标帖子/账号确实不存在或未公开，不要重试，该次调用不收费。
 - **频率受限（`429`）**：按返回提示的等待秒数后再试。
 - **参数错误（`invalid_params`）**：对照 `describe` 修正参数后再调用（失败不收费）。

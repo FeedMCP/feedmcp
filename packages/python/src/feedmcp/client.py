@@ -88,7 +88,7 @@ class FeedMCPClient:
         if auth:
             if not self.api_key:
                 raise FeedMCPError(
-                    "Missing API key. Set FEEDMCP_API_KEY or pass api_key=... (get $0.10 free trial at https://feedmcp.com/console/keys/).",
+                    "Missing API key. Set FEEDMCP_API_KEY or pass api_key=... (get $0.10 free trial at https://feedmcp.com/console/keys/?utm_source=feedmcp-sdk&utm_medium=sdk_error&utm_campaign=python).",
                     status=401,
                     code="unauthorized",
                     charged=False,

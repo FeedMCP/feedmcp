@@ -38,7 +38,7 @@ export class FeedMCPClient {
     if (auth) {
       if (!this.apiKey) {
         throw new FeedMCPError(
-          "Missing API key. Set FEEDMCP_API_KEY or pass { apiKey } (get $0.10 free trial at https://feedmcp.com/console/keys/).",
+          "Missing API key. Set FEEDMCP_API_KEY or pass { apiKey } (get $0.10 free trial at https://feedmcp.com/console/keys/?utm_source=feedmcp-sdk&utm_medium=sdk_error&utm_campaign=js).",
           { status: 401, code: "unauthorized", charged: false, retry: "after_fix" },
         );
       }

@@ -65,13 +65,13 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://feedmcp.com"
-Documentation = "https://feedmcp.com/docs/"
-"Cross-platform search" = "https://feedmcp.com/social-listening-api/"
-Pricing = "https://feedmcp.com/pricing/"
-Status = "https://feedmcp.com/status/"
-"中文文档 (ZH)" = "https://feedmcp.com/zh/docs/"
-"中文定价 (ZH)" = "https://feedmcp.com/zh/pricing/"
+Homepage = "https://feedmcp.com/?utm_source=pypi&utm_medium=sdk_docs&utm_campaign=feedmcp-sdk"
+Documentation = "https://feedmcp.com/docs/?utm_source=pypi&utm_medium=sdk_docs&utm_campaign=feedmcp-sdk"
+"Cross-platform search" = "https://feedmcp.com/social-listening-api/?utm_source=pypi&utm_medium=sdk_docs&utm_campaign=feedmcp-sdk"
+Pricing = "https://feedmcp.com/pricing/?utm_source=pypi&utm_medium=sdk_docs&utm_campaign=feedmcp-sdk"
+Status = "https://feedmcp.com/status/?utm_source=pypi&utm_medium=sdk_docs&utm_campaign=feedmcp-sdk"
+"中文文档 (ZH)" = "https://feedmcp.com/zh/docs/?utm_source=pypi&utm_medium=sdk_docs&utm_campaign=feedmcp-sdk"
+"中文定价 (ZH)" = "https://feedmcp.com/zh/pricing/?utm_source=pypi&utm_medium=sdk_docs&utm_campaign=feedmcp-sdk"
 "Apifox Docs (ZH)" = "https://feedmcp.apifox.cn"
 Repository = "https://github.com/FeedMCP/feedmcp-python"
 "Monorepo & Docs" = "https://github.com/FeedMCP/feedmcp"
