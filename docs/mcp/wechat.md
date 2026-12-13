@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/wechat/"
 
 # WeChat Search MCP Server: Let Claude, Cursor & AI Agents Read WeChat Search Data
 
-Connect the **WeChat Search MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **3 WeChat Search public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.02/call**, failed calls free, no WeChat Search login or cookies needed.
+Connect the **WeChat Search MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **3 WeChat Search public data endpoints** in plain language. From **$0.02/call**, failed calls free, no WeChat Search login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 

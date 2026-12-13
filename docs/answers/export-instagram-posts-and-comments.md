@@ -1,6 +1,6 @@
 ---
 title: "How can I export posts and comments from a public Instagram account? | FeedMCP"
-description: "Look up the profile with instagram.users.get ($0.002), paginate posts via instagram.users.posts.list ($0.003/page), and fetch comments on key posts via…"
+description: "Look up the profile with instagram.users.get ($0.002), paginate posts via instagram.users.posts.list ($0.003/page), and fetch comments on key posts via ins"
 canonical: "https://feedmcp.com/answers/export-instagram-posts-and-comments/"
 ---
 [Answers](../answers.md)
@@ -69,10 +69,10 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 - [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI read Instagram posts, Reels and comments without logging in?](https://feedmcp.com/answers/can-ai-read-instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [Instagram requires login and Graph API is restricted—how do I fetch public posts & Reels?](https://feedmcp.com/answers/instagram-login-required-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](https://feedmcp.com/answers/youtube-transcript-api-ip-blocked/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I connect Claude and ChatGPT to live Reddit, X (Twitter), YouTube and LinkedIn data via OAuth MCP without an API key?](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I export TikTok video comments to CSV for product research?](https://feedmcp.com/answers/export-tiktok-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I batch export Xiaohongshu comments and replies to CSV or Excel?](https://feedmcp.com/answers/export-xiaohongshu-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I export a WeChat Official Account's article history and full text?](https://feedmcp.com/answers/export-wechat-mp-article-history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [Is there an API to get WeChat Official Account article reads, likes and shares?](https://feedmcp.com/answers/get-wechat-article-reads-likes-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How can I export Douyin video comments cheaply for feedback analysis?](https://feedmcp.com/answers/export-douyin-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

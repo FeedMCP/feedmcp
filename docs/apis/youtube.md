@@ -1,6 +1,6 @@
 ---
-title: "YouTube Data API (2026): Search Videos, Channels, Nested Comment Replies & Public Transcripts ($0.002) | FeedMCP"
-description: "Third-party YouTube Data API & hosted MCP (8 endpoints from $0.002/call, no 10,000-unit daily search quota wall): keyword video search, channel lookup, paginated comments & nested replies, and public video transcripts. Failures free; $0.10 trial."
+title: "YouTube API: 8 endpoints, pay per call | FeedMCP"
+description: "YouTube data API: posts, comments, accounts and search, from $0.002 a call."
 canonical: "https://feedmcp.com/apis/youtube/"
 ---
 [Data APIs](../apis.md) / YouTube
@@ -9,13 +9,6 @@ canonical: "https://feedmcp.com/apis/youtube/"
 # YouTube data API
 
 Call 8 public YouTube endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No YouTube account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
-
-| Verification item | FeedMCP guarantee |
-| --- | --- |
-| Account & login requirement | Cloud-hosted requests read publicly visible data only—**no YouTube login**, personal account cookies or browser automation required. |
-| Commercial use & uptime | Permitted for commercial SaaS, analytics pipelines and AI agents under our [Terms of Service](https://feedmcp.com/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis); live endpoint availability on the [Status page](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis). |
-| Billing & spend guardrails | Pure pay-per-call (no monthly subscription); failed, timed-out or not-found calls cost `$0.00`; per-call `X-Max-Price`, per-key spend caps and 24h `Idempotency-Key`. |
-| Protocols & SDKs | REST API, [OpenAPI 3.1 spec](https://feedmcp.com/openapi.json), hosted Streamable HTTP MCP (`https://api.feedmcp.com/mcp`, 4 compact tools, OAuth 2.1 or API key), plus Python (`feedmcp-sdk`) and TypeScript (`feedmcp`) SDKs. |
 
 ## The 8 endpoints
 
@@ -88,8 +81,6 @@ No. Calls do not go through your account.
 ## Related guides, comparisons & answers
 
 - [Official API Pricing：Is the YouTube Data API Free? (2026) Quota Costs, 100-Search Limit & Pricing](https://feedmcp.com/official-api-pricing/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
-- [Compare：Hosted Social Media MCP Servers Compared (2026): FeedMCP vs SocialAPI, SocialCrawl, SocialTap & Apify](https://feedmcp.com/compare/western-social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
-- [Compare：Best Third-Party YouTube Data APIs (2026): Bypass the 10,000-Unit Quota & Fetch Public Transcripts and Nested Replies](https://feedmcp.com/compare/youtube-data-api-alternatives/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
@@ -97,7 +88,6 @@ No. Calls do not go through your account.
 - [How do I batch export transcripts and comments for a YouTube channel?](https://feedmcp.com/answers/export-youtube-comments-and-transcripts/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](https://feedmcp.com/answers/youtube-transcript-api-ip-blocked/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?](https://feedmcp.com/answers/social-media-sentiment-analysis-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
-- [How do I connect Claude and ChatGPT to live Reddit, X (Twitter), YouTube and LinkedIn data via OAuth MCP without an API key?](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 
 ---
 

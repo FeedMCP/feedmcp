@@ -1,6 +1,6 @@
 ---
 title: "How do I export a full X (Twitter) thread, quotes and replies? | FeedMCP"
-description: "Use x.posts.thread.list ($0.0003/item, $0.0003–$0.015 per call) to retrieve the full thread in one call, plus x.posts.quotes.list ($0.0003/item, max…"
+description: "Use x.posts.thread.list ($0.0003/item, $0.0003–$0.015 per call) to retrieve the full thread in one call, plus x.posts.quotes.list ($0.0003/item, max $0.006"
 canonical: "https://feedmcp.com/answers/export-x-twitter-threads-and-replies/"
 ---
 [Answers](../answers.md)
@@ -67,12 +67,12 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
-- [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI read X (Twitter) posts, full threads, X Articles and trends?](https://feedmcp.com/answers/can-ai-read-x-twitter/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [Official X (Twitter) API is $200/month—what is a cheaper pay-per-call alternative?](https://feedmcp.com/answers/twitter-x-api-100-month-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](https://feedmcp.com/answers/youtube-transcript-api-ip-blocked/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I batch export Xiaohongshu comments and replies to CSV or Excel?](https://feedmcp.com/answers/export-xiaohongshu-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I export a WeChat Official Account's article history and full text?](https://feedmcp.com/answers/export-wechat-mp-article-history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

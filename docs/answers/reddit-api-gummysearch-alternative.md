@@ -1,6 +1,6 @@
 ---
 title: "Looking for a pay-per-call Reddit API or GummySearch alternative for pain-point research? | FeedMCP"
-description: "Combine FeedMCP's 6 Reddit endpoints ($0.004/call, video transcripts $0.006/call, no subscription) with Claude or Cursor over MCP to search topics,…"
+description: "Combine FeedMCP's 6 Reddit endpoints ($0.004/call, video transcripts $0.006/call, no subscription) with Claude or Cursor over MCP to search topics, inspect"
 canonical: "https://feedmcp.com/answers/reddit-api-gummysearch-alternative/"
 ---
 [Answers](../answers.md)
@@ -67,12 +67,12 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
-- [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](https://feedmcp.com/answers/youtube-transcript-api-ip-blocked/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI read Reddit subreddit posts, comments and transcripts for market research?](https://feedmcp.com/answers/can-ai-read-reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?](https://feedmcp.com/answers/social-media-sentiment-analysis-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I connect Claude and ChatGPT to live Reddit, X (Twitter), YouTube and LinkedIn data via OAuth MCP without an API key?](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [TikTok scraper blocked or returning empty responses—what pay-per-call API works?](https://feedmcp.com/answers/tiktok-scraper-blocked-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I fix Xiaohongshu error 461 or missing xsec_token when fetching notes?](https://feedmcp.com/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [What are Douyin a_bogus, msToken and sec_uid, and how do I avoid signing them?](https://feedmcp.com/answers/douyin-a-bogus-mstoken-sec-uid/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [wewe-rss / we-mp-rss keeps breaking—what is a stable WeChat Official Account API alternative?](https://feedmcp.com/answers/wewe-rss-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

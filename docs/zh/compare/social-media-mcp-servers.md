@@ -116,10 +116,6 @@ FeedMCP 的 `find`、`describe`、`account` 免费，只有 `call` 按接口标�
 - [社媒数据接入选 MCP 还是 REST API？什么时候用哪一种](https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [FeedMCP 和 TikHub 怎么选？多平台社交媒体数据 API 对比：价格、平台、MCP 与跨平台搜索](https://feedmcp.com/zh/compare/feedmcp-vs-tikhub/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [FeedMCP 和 JustOneAPI 怎么选？社交媒体与电商数据 API 对比：平台、价格、跨平台搜索](https://feedmcp.com/zh/compare/feedmcp-vs-justoneapi/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [2026 海外六大社媒托管 MCP 对比：FeedMCP vs SocialAPI、SocialCrawl、SocialTap 与 Apify](https://feedmcp.com/zh/compare/western-social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [2026 第三方 YouTube 数据 API 对比：突破每日 10,000 配额限制、提取公开字幕与楼中楼评论](https://feedmcp.com/zh/compare/youtube-data-api-alternatives/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [2026 免授权公开 Instagram 数据 API 对比：Reels 关键词搜索、Hashtag、主页与二级评论](https://feedmcp.com/zh/compare/instagram-public-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [2026 商用 TikTok 数据 API 对比：替代限学术的官方 Research API（视频搜索、热搜、评论、Shop 与欧洲广告库）](https://feedmcp.com/zh/compare/tiktok-commercial-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 
 ---
 

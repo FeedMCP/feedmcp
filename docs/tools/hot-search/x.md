@@ -1,25 +1,25 @@
 ---
-title: "2026-12-12 X (Twitter) Trends | FeedMCP"
-description: "2026-12-12 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
+title: "2026-12-13 X (Twitter) Trends | FeedMCP"
+description: "2026-12-13 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/x/"
 ---
 
-# 2026-12-12 X (Twitter) Trends | FeedMCP
+# 2026-12-13 X (Twitter) Trends | FeedMCP
 
-Fetched at: 2026-12-12T04:00:37.409Z · API: `x.trends.list` ($0.002/call)
+Fetched at: 2026-12-13T04:00:42.028Z · API: `x.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | #FuryJoshua | — |
-| 2 | Spurs | — |
-| 3 | Tatum | — |
-| 4 | Wilder | — |
-| 5 | Celtics | — |
-| 6 | Paul George | — |
-| 7 | Wemby | — |
-| 8 | Milwaukee | — |
-| 9 | NBA Cup | — |
-| 10 | Mitchell Robinson | — |
+| 1 | #UFC335 | — |
+| 2 | Heisman | — |
+| 3 | Moreno | — |
+| 4 | Jeremiah Smith | — |
+| 5 | Charles Johnson | — |
+| 6 | Giannis | — |
+| 7 | Jared Gordon | — |
+| 8 | #NXTTLC | — |
+| 9 | Ewing | — |
+| 10 | Sixers | — |
 
 HTML: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

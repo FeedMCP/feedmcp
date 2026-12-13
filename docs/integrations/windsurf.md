@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to Windsurf (Social Media Data MCP & API) | FeedMCP"
-description: "Add FeedMCP to Windsurf's mcp_config.json so Cascade can query 21 social platforms and turn live posts, comments and ads straight into code or reports."
+description: "Add FeedMCP to Windsurf's `mcp_config.json` so Cascade can query 21 social platforms and turn live posts, comments and ads straight into code or reports."
 canonical: "https://feedmcp.com/integrations/windsurf/"
 ---
 [Integrations](../integrations.md) / Windsurf

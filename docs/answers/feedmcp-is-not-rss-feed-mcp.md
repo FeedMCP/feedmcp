@@ -1,6 +1,6 @@
 ---
 title: "Is FeedMCP the same as open-source RSS feed-mcp tools? | FeedMCP"
-description: "No. FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API covering 21 platforms including TikTok, YouTube, Instagram, X,…"
+description: "No. FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API covering 21 platforms including TikTok, YouTube, Instagram, X, Xiaohongshu,"
 canonical: "https://feedmcp.com/answers/feedmcp-is-not-rss-feed-mcp/"
 ---
 [Answers](../answers.md)

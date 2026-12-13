@@ -1,15 +1,15 @@
 ---
-title: "Remote Social Media MCP Server (OAuth 2.1): Connect Claude, ChatGPT & Cursor to YouTube, X, Instagram, TikTok, LinkedIn & Reddit | FeedMCP"
-description: "One hosted Streamable HTTP MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Cursor and Codex across 21 platforms including YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit and Ad Libraries. OAuth 2.1 one-click sign-in (no API key), 4 compact tools, $0.10 free trial, failed calls free."
+title: "Social Media MCP Server (OAuth, No API Key): Connect ChatGPT, Claude & Cursor to 21 Platforms | FeedMCP"
+description: "One hosted MCP server (https://api.feedmcp.com/mcp) for ChatGPT, Claude and Cursor across 21 platforms including TikTok, YouTube, X, Xiaohongshu and Douyin. OAuth 2.1 one-click sign-in (no API key needed), $0.10 free trial, failed calls free."
 canonical: "https://feedmcp.com/mcp/"
 ---
-# FeedMCP MCP Server (OAuth 2.1, No API Key): Connect Claude, ChatGPT & Cursor to YouTube, X, Instagram, TikTok, LinkedIn, Reddit & 15 More Platforms
+# FeedMCP MCP server (OAuth, no API key): let ChatGPT, Claude & Cursor read 21 social platforms
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-One hosted Streamable HTTP MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Cursor and Codex across 21 platforms including YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit and Ad Libraries. OAuth 2.1 one-click sign-in (no API key), 4 compact tools, $0.10 free trial, failed calls free.
+One hosted MCP server (https://api.feedmcp.com/mcp) for ChatGPT, Claude and Cursor across 21 platforms including TikTok, YouTube, X, Xiaohongshu and Douyin. OAuth 2.1 one-click sign-in (no API key needed), $0.10 free trial, failed calls free.
 
-Connect **Claude (web / desktop) or ChatGPT** with just `https://api.feedmcp.com/mcp` via **OAuth 2.1 one-click sign-in (no API key needed)**, or add the same hosted endpoint to **Claude Code, Cursor, Codex or Windsurf**—no local Docker containers, Playwright browsers or social media cookies. Instead of loading 100+ tool schemas into your context window, your AI discovers, prices and executes all 193 endpoints across **YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit, Meta/Google/LinkedIn/TikTok Ad Libraries**, plus Chinese platforms (Xiaohongshu/RedNote, Douyin, WeChat) through 4 compact tools—pay per call, failures free.
+Connect **ChatGPT, Claude (web / desktop) or Doubao Work** with just `https://api.feedmcp.com/mcp` via **OAuth one-click sign-in (no API key needed)**, or add the same URL to Cursor, Claude Code, Codex, Cherry Studio or WorkBuddy. The AI finds the right endpoint, checks its price and calls it across all 193 endpoints—pay per call, failures free.
 
 | Item | Value |
 | --- | --- |
@@ -19,7 +19,7 @@ Connect **Claude (web / desktop) or ChatGPT** with just `https://api.feedmcp.com
 | OAuth discovery (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` · `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 | Tools | `find` · `describe` · `call` · `account` |
 
-Step-by-step zero-key OAuth setup for Claude and ChatGPT: [Connect to Reddit, X, YouTube & LinkedIn](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) · [Connect to Xiaohongshu & Douyin](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
+Step-by-step zero-key setup for ChatGPT and Claude: [Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
 ## Step 1: choose how to sign in
 
@@ -28,7 +28,7 @@ Step-by-step zero-key OAuth setup for Claude and ChatGPT: [Connect to Reddit, X,
 
 ## Step 2: add it to your AI
 
-Quick configs below; for **ChatGPT, Windsurf, n8n, Dify, DeepSeek and more**, see all [12 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
+Quick configs below; for **ChatGPT, DeepSeek, WorkBuddy, Doubao Work, Windsurf, Qwen, Dify or n8n**, see all [12 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
 ### ChatGPT and Claude (web / desktop) connectors
 
@@ -77,11 +77,11 @@ URL `https://api.feedmcp.com/mcp`, Streamable HTTP transport. Clients with OAuth
 
 ## Step 3: just ask
 
-- "Search Reddit and X for recent threads comparing our product with competitors and summarize top complaints."
-- "Pull the transcript and top comments under this YouTube or TikTok video and break down the opening hooks."
-- "Check this company's latest public LinkedIn posts and active ads in the LinkedIn, Meta and Google Ad Libraries."
-- "Summarize the comments and nested replies under this Instagram Reel."
-- "Compare consumer sentiment across TikTok, Instagram and Xiaohongshu (RedNote) for portable espresso makers."
+- "What are people asking under this TikTok video?" (paste the link)
+- "Find this month's YouTube videos about camping gear and sort them by views."
+- "What is trending on X in the UK right now?"
+- "Summarize the comments under this Instagram reel."
+- "What are people asking under this Xiaohongshu note?"
 
 ## The four tools
 

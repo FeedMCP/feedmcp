@@ -1,6 +1,6 @@
 ---
 title: "Is there an API to read full X (Twitter) Articles programmatically? | FeedMCP"
-description: "Yes. Call FeedMCP's x.posts.article.get ($0.002/call) with the post/article ID to fetch the full X Article text, or x.posts.thread.list ($0.0003/item) for…"
+description: "Yes. Call FeedMCP's x.posts.article.get ($0.002/call) with the post/article ID to fetch the full X Article text, or x.posts.thread.list ($0.0003/item) for "
 canonical: "https://feedmcp.com/answers/x-article-and-thread-reader-api/"
 ---
 [Answers](../answers.md)

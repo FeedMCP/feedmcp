@@ -300,7 +300,7 @@
 
 - [快速开始](https://feedmcp.com/zh/docs/quickstart/)
 - [AI 客户端接入（Claude、Cursor、ChatGPT、DeepSeek、WorkBuddy、豆包工作、Dify、n8n）](https://feedmcp.com/zh/integrations/)
-- [常见问题与解答（58 篇）](https://feedmcp.com/zh/answers/)
+- [常见问题与解答（57 篇）](https://feedmcp.com/zh/answers/)
 - [开发与 AI 实战指南（含抖音/小红书/B 站/微博/知乎/视频号 Python 教程、电商选品、达人筛选与品牌声量周报）](https://feedmcp.com/zh/guides/)
 - [社媒舆情 API：各平台能否搜索、取评论和二级回复](https://feedmcp.com/zh/social-listening-api/)
 - [方案对比与选型](https://feedmcp.com/zh/compare/)

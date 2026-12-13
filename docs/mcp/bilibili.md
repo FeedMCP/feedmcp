@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/bilibili/"
 
 # Bilibili MCP Server: Let Claude, Cursor & AI Agents Read Bilibili Data
 
-Connect the **Bilibili MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 Bilibili public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.002/call**, failed calls free, no Bilibili login or cookies needed.
+Connect the **Bilibili MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **8 Bilibili public data endpoints** in plain language. From **$0.002/call**, failed calls free, no Bilibili login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 

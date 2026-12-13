@@ -1,14 +1,14 @@
 ---
-title: "Connect Claude Desktop & Claude.ai to Reddit, X, YouTube, TikTok, IG & LinkedIn MCP (OAuth 2.1) | FeedMCP"
-description: "Connect FeedMCP to Claude Desktop or Claude.ai via OAuth 2.1 (no API key) so Claude can search live public posts, comments, transcripts and ads across…"
+title: "Connect FeedMCP to Claude (Desktop / Web) (Social Media Data MCP & API) | FeedMCP"
+description: "Connect FeedMCP to Claude Desktop or any Claude client supporting remote MCP so Claude can query public data from TikTok, YouTube, Instagram, X, Xiaohongsh"
 canonical: "https://feedmcp.com/integrations/claude/"
 ---
 [Integrations](../integrations.md) / Claude (Desktop / Web)
 
 
-# Connect Claude Desktop & Claude.ai to Reddit, X, YouTube, TikTok, IG & LinkedIn MCP (OAuth 2.1)
+# Connect FeedMCP to Claude (Desktop / Web) (Social Media Data MCP & API)
 
-Connect FeedMCP to Claude Desktop or Claude.ai via OAuth 2.1 (no API key) so Claude can search live public posts, comments, transcripts and ads across Reddit, X, YouTube, TikTok, Instagram, LinkedIn and more.
+Connect FeedMCP to Claude Desktop or any Claude client supporting remote MCP so Claude can query public data from TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin and WeChat in plain language.
 
 | Item | Value |
 | --- | --- |

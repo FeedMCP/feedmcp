@@ -1,6 +1,6 @@
 ---
 title: "Is using a public social media data API compliant and what are the boundaries? | FeedMCP"
-description: "FeedMCP only returns publicly accessible data that does not sit behind a login wall, designed for market research, competitor tracking, sentiment…"
+description: "FeedMCP only returns publicly accessible data that does not sit behind a login wall, designed for market research, competitor tracking, sentiment analysis,"
 canonical: "https://feedmcp.com/answers/is-public-social-media-data-api-legal/"
 ---
 [Answers](../answers.md)

@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/douyin/"
 
 # Douyin MCP Server: Let Claude, Cursor & AI Agents Read Douyin Data
 
-Connect the **Douyin MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **29 Douyin public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.002/call**, failed calls free, no Douyin login or cookies needed.
+Connect the **Douyin MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude Code, Cursor, Codex or Windsurf in one command and query **29 Douyin public data endpoints** in plain language. From **$0.002/call**, failed calls free, no Douyin login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 

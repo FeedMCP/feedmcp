@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/roles/ecommerce/"
 
 # Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop)
 
-Product research starts with real buyer reviews. FeedMCP normalizes TikTok Shop and Xiaohongshu Shop products and customer reviews into standard `product` and `comment` objects for rapid product research and sentiment analysis.
+Product research starts with real buyer reviews. FeedMCP normalizes TikTok Shop and Xiaohongshu Shop products and customer reviews into standard `product` and `comment` objects for rapid选品 and sentiment analysis.
 
 ## All 4 endpoints and prices
 

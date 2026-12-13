@@ -19,32 +19,32 @@
 - [Douyin MCP Server: 29 Endpoints for AI Agents](./mcp/douyin.md)
 - [Facebook MCP Server: 4 Endpoints for AI Agents](./mcp/facebook.md)
 - [Google Ads Transparency MCP Server: 3 Endpoints for AI Agents](./mcp/google.md)
-- [Instagram MCP Server (Hosted OAuth 2.1, No Login): 9 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/instagram.md)
+- [Instagram MCP Server: 9 Endpoints for AI Agents](./mcp/instagram.md)
 - [Kuaishou MCP Server: 8 Endpoints for AI Agents](./mcp/kuaishou.md)
-- [LinkedIn MCP Server (Hosted OAuth 2.1, No Login): 8 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/linkedin.md)
+- [LinkedIn MCP Server: 8 Endpoints for AI Agents](./mcp/linkedin.md)
 - [Meta Ad Library MCP Server: 5 Endpoints for AI Agents](./mcp/meta.md)
 - [Pinterest MCP Server: 3 Endpoints for AI Agents](./mcp/pinterest.md)
-- [Reddit MCP Server (Hosted OAuth 2.1, No Login): 6 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/reddit.md)
+- [Reddit MCP Server: 6 Endpoints for AI Agents](./mcp/reddit.md)
 - [Telegram MCP Server: 3 Endpoints for AI Agents](./mcp/telegram.md)
 - [Threads MCP Server: 5 Endpoints for AI Agents](./mcp/threads.md)
-- [TikTok MCP Server (Hosted OAuth 2.1, No Login): 15 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/tiktok.md)
+- [TikTok MCP Server: 15 Endpoints for AI Agents](./mcp/tiktok.md)
 - [WeChat Search MCP Server: 3 Endpoints for AI Agents](./mcp/wechat.md)
 - [WeChat Channels MCP Server: 7 Endpoints for AI Agents](./mcp/wechat_channels.md)
 - [WeChat Official Accounts MCP Server: 8 Endpoints for AI Agents](./mcp/wechat_mp.md)
 - [Weibo MCP Server: 8 Endpoints for AI Agents](./mcp/weibo.md)
-- [X (Twitter) MCP Server (Hosted OAuth 2.1, No Login): 21 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/x.md)
+- [X (Twitter) MCP Server: 21 Endpoints for AI Agents](./mcp/x.md)
 - [Xiaohongshu (RedNote) MCP Server: 22 Endpoints for AI Agents](./mcp/xiaohongshu.md)
-- [YouTube MCP Server (Hosted OAuth 2.1, No Login): 8 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/youtube.md)
+- [YouTube MCP Server: 8 Endpoints for AI Agents](./mcp/youtube.md)
 - [Zhihu MCP Server: 10 Endpoints for AI Agents](./mcp/zhihu.md)
 
 ## 2. AI Client Integrations (12 Clients)
 
-- [Connect ChatGPT to Live Reddit, X, YouTube, TikTok, Instagram & LinkedIn via OAuth MCP](./integrations/chatgpt.md)
+- [Connect FeedMCP to ChatGPT (connectors / Custom GPT Actions) (Social Media Data MCP & API)](./integrations/chatgpt.md)
 - [Connect FeedMCP to Cherry Studio (Social Media Data MCP & API)](./integrations/cherry-studio.md)
-- [Connect Claude Code to YouTube, X, Instagram, TikTok, LinkedIn & Reddit via Remote MCP](./integrations/claude-code.md)
-- [Connect Claude Desktop & Claude.ai to Reddit, X, YouTube, TikTok, IG & LinkedIn MCP (OAuth 2.1)](./integrations/claude.md)
-- [Connect OpenAI Codex CLI to YouTube, X, Instagram, TikTok, LinkedIn & Reddit MCP](./integrations/codex.md)
-- [Connect Cursor to YouTube, X, Instagram, TikTok, LinkedIn & Reddit via Remote MCP](./integrations/cursor.md)
+- [Connect FeedMCP to Claude Code (Social Media Data MCP & API)](./integrations/claude-code.md)
+- [Connect FeedMCP to Claude (Desktop / Web) (Social Media Data MCP & API)](./integrations/claude.md)
+- [Connect FeedMCP to OpenAI Codex CLI (Social Media Data MCP & API)](./integrations/codex.md)
+- [Connect FeedMCP to Cursor (Social Media Data MCP & API)](./integrations/cursor.md)
 - [Connect FeedMCP to DeepSeek (Social Media Data MCP & API)](./integrations/deepseek.md)
 - [Connect FeedMCP to Dify & n8n Workflows (Social Media Data MCP & API)](./integrations/dify-n8n.md)
 - [Connect FeedMCP to Doubao Work (Social Media Data MCP & API)](./integrations/doubao.md)
@@ -57,7 +57,7 @@
 - [Authentication | FeedMCP docs](./docs/authentication.md)
 - [Billing | FeedMCP docs](./docs/billing.md)
 - [Errors | FeedMCP docs](./docs/errors.md)
-- [MCP Tools Reference: 4 Compact Tools for YouTube, X, Instagram, TikTok, LinkedIn & Reddit (No Context Bloat) | FeedMCP docs](./docs/mcp.md)
+- [MCP reference: URL, OAuth 2.1 discovery & 4 tools | FeedMCP docs](./docs/mcp.md)
 - [Objects | FeedMCP docs](./docs/objects.md)
 - [Quickstart | FeedMCP docs](./docs/quickstart.md)
 - [Requests and responses | FeedMCP docs](./docs/requests.md)
@@ -96,27 +96,23 @@
 - [Best Douyin data API in 2026: the official open platform, third-party APIs, DIY scrapers and FeedMCP compared](./compare/douyin-and-tiktok-data-api.md)
 - [FeedMCP vs JustOneAPI: social media and e-commerce data APIs compared on platforms, pricing and cross-platform search](./compare/feedmcp-vs-justoneapi.md)
 - [FeedMCP vs TikHub: multi-platform social media data API compared on price, platforms, MCP and cross-platform search](./compare/feedmcp-vs-tikhub.md)
-- [Public Instagram Reels, Hashtag & Comment APIs Without Creator OAuth (2026): FeedMCP vs StoriesFly, Bridgly & EnsembleData](./compare/instagram-public-data-api.md)
 - [MCP vs REST API for social media data: which one should you use?](./compare/mcp-vs-rest-api-for-social-data.md)
 - [Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls](./compare/raw-social-apis-vs-feedmcp.md)
 - [Social media data MCP servers compared (2026): FeedMCP, TikHub, JustOneAPI, browser MCP and local scraper MCP](./compare/social-media-mcp-servers.md)
-- [Commercial TikTok Data APIs (2026): Alternatives to TikTok's Academic-Only Research API for Search, Trends, Comments & Shop](./compare/tiktok-commercial-data-api.md)
 - [WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP](./compare/wechat-mp-data-api.md)
-- [Hosted Social Media MCP Servers Compared (2026): FeedMCP vs SocialAPI, SocialCrawl, SocialTap & Apify](./compare/western-social-media-mcp-servers.md)
 - [X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](./compare/x-twitter-data-api.md)
 - [Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP](./compare/xiaohongshu-data-api.md)
-- [Best Third-Party YouTube Data APIs (2026): Bypass the 10,000-Unit Quota & Fetch Public Transcripts and Nested Replies](./compare/youtube-data-api-alternatives.md)
 
 ## 6. Free Hot Search Tools
 
 - [Douyin (Chinese TikTok) Comment Exporter (Free): CSV, Excel & Replies](./tools/douyin-comment-export.md)
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-12 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-12 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-12 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-12 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-12 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-12 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-13 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-13 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-13 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-13 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-13 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-13 Zhihu Hot List](./tools/hot-search/zhihu.md)
 - [WeChat Official Account Article Exporter (Markdown) & Read Count Lookup](./tools/wechat-article-export.md)
 - [WeChat Index Online Lookup: 30-Day Daily Trend & CSV / Excel Export](./tools/wechat-index.md)
 - [Xiaohongshu (RedNote) Comment Exporter (Free): Export CSV, Excel & Replies](./tools/xiaohongshu-comment-export.md)
@@ -137,7 +133,6 @@
 - [How can Claude or Cursor read TikTok videos, transcripts, comments, ads and TikTok Shop?](./answers/can-claude-read-tiktok.md)
 - [How do I let Claude or Cursor read Xiaohongshu notes, comments and PGY data?](./answers/can-claude-read-xiaohongshu.md)
 - [Do Chanmama, Qiangua or Newrank have public APIs? What can developers & AI use instead?](./answers/chanmama-qiangua-newrank-api-alternative.md)
-- [How do I connect Claude and ChatGPT to live Reddit, X (Twitter), YouTube and LinkedIn data via OAuth MCP without an API key?](./answers/chatgpt-claude-oauth-mcp-reddit-x-youtube.md)
 - [No API Key Needed: Connect ChatGPT or Claude to Xiaohongshu & Douyin via OAuth MCP (2026)](./answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin.md)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](./answers/connect-openclaw-antigravity-grok-to-social-media-mcp.md)
 - [What are Douyin a_bogus, msToken and sec_uid, and how do I avoid signing them?](./answers/douyin-a-bogus-mstoken-sec-uid.md)
@@ -189,22 +184,22 @@
 - [Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu](./apis/douyin.md)
 - [Facebook API: 4 endpoints, pay per call](./apis/facebook.md)
 - [Google Ads Transparency API: 3 endpoints, pay per call](./apis/google.md)
-- [Instagram Public Data API (2026): Search Reels, Hashtag Posts, Profiles, Comments & Transcripts](./apis/instagram.md)
+- [Instagram API: 9 endpoints, pay per call](./apis/instagram.md)
 - [Kuaishou API: 8 endpoints, pay per call](./apis/kuaishou.md)
-- [LinkedIn Public Data & Ad Library API (2026): Profiles, Company Posts & Keyword Search (No Login)](./apis/linkedin.md)
+- [LinkedIn API: 8 endpoints, pay per call](./apis/linkedin.md)
 - [Meta Ad Library API: 5 endpoints, pay per call](./apis/meta.md)
 - [Pinterest API: 3 endpoints, pay per call](./apis/pinterest.md)
-- [Reddit Data API (2026): Sitewide Keyword Search, Subreddit Hot/Rising Feeds, Comments & Video Transcripts](./apis/reddit.md)
+- [Reddit API: 6 endpoints, pay per call](./apis/reddit.md)
 - [Telegram API: 3 endpoints, pay per call](./apis/telegram.md)
 - [Threads API: 5 endpoints, pay per call](./apis/threads.md)
-- [Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads](./apis/tiktok.md)
+- [TikTok API: 15 endpoints, pay per call](./apis/tiktok.md)
 - [WeChat Search API: 3 endpoints, pay per call](./apis/wechat.md)
 - [WeChat Channels Data API (2026): Creator Videos, Comments & Live Replays](./apis/wechat_channels.md)
 - [WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments](./apis/wechat_mp.md)
 - [Weibo Data API (2026): Real-Time Keyword Search, Comments & Hot Search](./apis/weibo.md)
-- [X (Twitter) Data API (2026): Search, Full Threads, Quotes, Lists, Communities & X Articles From $0.0003](./apis/x.md)
+- [X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003](./apis/x.md)
 - [Xiaohongshu (RedNote) Data API (2026): Search Notes, Comments, Likes & PGY](./apis/xiaohongshu.md)
-- [YouTube Data API (2026): Search Videos, Channels, Nested Comment Replies & Public Transcripts ($0.002)](./apis/youtube.md)
+- [YouTube API: 8 endpoints, pay per call](./apis/youtube.md)
 - [Zhihu Data API (2026): Search Questions & Answers, Full Text, Comments & Hot List](./apis/zhihu.md)
 
 ### Bilibili Data API (2026): Video Search, Views/Coins/Favorites & Comments (8 endpoints)
@@ -267,7 +262,7 @@
 - [Google advertiser ads API: $0.004 a call](./apis/google/advertisers/ads/list.md)
 - [Google advertiser search API: $0.004 a call](./apis/google/advertisers/search.md)
 
-### Instagram Public Data API (2026): Search Reels, Hashtag Posts, Profiles, Comments & Transcripts (9 endpoints)
+### Instagram API: 9 endpoints, pay per call (9 endpoints)
 
 - **[Platform overview](./apis/instagram.md)** · **[MCP guide](./mcp/instagram.md)**
 - [Instagram hashtag posts API: $0.003 a call](./apis/instagram/hashtags/posts/list.md)
@@ -292,7 +287,7 @@
 - [Kuaishou video API: $0.002 a call](./apis/kuaishou/videos/get.md)
 - [Kuaishou video search API: $0.02 a call](./apis/kuaishou/videos/search.md)
 
-### LinkedIn Public Data & Ad Library API (2026): Profiles, Company Posts & Keyword Search (No Login) (8 endpoints)
+### LinkedIn API: 8 endpoints, pay per call (8 endpoints)
 
 - **[Platform overview](./apis/linkedin.md)** · **[MCP guide](./mcp/linkedin.md)**
 - [LinkedIn ad API: $0.004 a call](./apis/linkedin/ads/get.md)
@@ -320,7 +315,7 @@
 - [Pinterest pin API: $0.004 a call](./apis/pinterest/pins/get.md)
 - [Pinterest search API: $0.004 a call](./apis/pinterest/pins/search.md)
 
-### Reddit Data API (2026): Sitewide Keyword Search, Subreddit Hot/Rising Feeds, Comments & Video Transcripts (6 endpoints)
+### Reddit API: 6 endpoints, pay per call (6 endpoints)
 
 - **[Platform overview](./apis/reddit.md)** · **[MCP guide](./mcp/reddit.md)**
 - [Reddit post comments API: $0.004 a call](./apis/reddit/posts/comments/list.md)
@@ -346,7 +341,7 @@
 - [Threads profile API: $0.003 a call](./apis/threads/users/get.md)
 - [Threads user posts API: $0.004 a call](./apis/threads/users/posts/list.md)
 
-### Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads (15 endpoints)
+### TikTok API: 15 endpoints, pay per call (15 endpoints)
 
 - **[Platform overview](./apis/tiktok.md)** · **[MCP guide](./mcp/tiktok.md)**
 - [TikTok ad API: $0.004 a call](./apis/tiktok/ads/get.md)
@@ -407,7 +402,7 @@
 - [Weibo user posts API: $0.002 a call](./apis/weibo/users/posts/list.md)
 - [Weibo account search API: $0.002 a call](./apis/weibo/users/search.md)
 
-### X (Twitter) Data API (2026): Search, Full Threads, Quotes, Lists, Communities & X Articles From $0.0003 (21 endpoints)
+### X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003 (21 endpoints)
 
 - **[Platform overview](./apis/x.md)** · **[MCP guide](./mcp/x.md)**
 - [X community API: $0.002 a call](./apis/x/communities/get.md)
@@ -458,7 +453,7 @@
 - [Xiaohongshu creator notes API: $0.02 a call](./apis/xiaohongshu/users/notes/list.md)
 - [Xiaohongshu account search API: $0.02 a call](./apis/xiaohongshu/users/search.md)
 
-### YouTube Data API (2026): Search Videos, Channels, Nested Comment Replies & Public Transcripts ($0.002) (8 endpoints)
+### YouTube API: 8 endpoints, pay per call (8 endpoints)
 
 - **[Platform overview](./apis/youtube.md)** · **[MCP guide](./mcp/youtube.md)**
 - [YouTube channel API: $0.002 a call](./apis/youtube/channels/get.md)

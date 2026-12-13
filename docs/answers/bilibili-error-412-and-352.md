@@ -1,6 +1,6 @@
 ---
 title: "How do I fix Bilibili API error -412 or -352 anti-bot blocks? | FeedMCP"
-description: "Bilibili errors -412 (request blocked) and -352 (risk check failed) are triggered by missing WBI signatures, datacenter IPs or missing buvid3 cookies.…"
+description: "Bilibili errors -412 (request blocked) and -352 (risk check failed) are triggered by missing WBI signatures, datacenter IPs or missing buvid3 cookies. Feed"
 canonical: "https://feedmcp.com/answers/bilibili-error-412-and-352/"
 ---
 [Answers](../answers.md)
@@ -67,10 +67,10 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
-- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can a hosted MCP server unify Douyin, Xiaohongshu and X APIs?](https://feedmcp.com/answers/raw-social-apis-with-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI read Bilibili videos, comments, creator uploads and trending charts?](https://feedmcp.com/answers/can-ai-read-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I export Bilibili video comments and nested replies?](https://feedmcp.com/answers/export-bilibili-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I fix Xiaohongshu error 461 or missing xsec_token when fetching notes?](https://feedmcp.com/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [What are Douyin a_bogus, msToken and sec_uid, and how do I avoid signing them?](https://feedmcp.com/answers/douyin-a-bogus-mstoken-sec-uid/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
