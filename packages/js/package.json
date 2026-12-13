@@ -1,6 +1,6 @@
 {
   "name": "feedmcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official JavaScript/TypeScript SDK and CLI for FeedMCP — unified social media, creator marketing, ad library and e-commerce public data across 21 platforms (193 endpoints).",
   "type": "module",
   "license": "MIT",
@@ -41,10 +41,17 @@
     "youtube",
     "instagram",
     "twitter",
+    "reddit",
+    "linkedin",
+    "ad-library",
+    "meta-ad-library",
+    "social-listening",
+    "oauth",
     "xiaohongshu",
     "douyin",
     "wechat",
-    "ai-agent"
+    "ai-agent",
+    "ai-agents"
   ],
   "scripts": {
     "test": "node --test test/client.test.js"

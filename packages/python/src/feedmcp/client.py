@@ -12,7 +12,7 @@ import uuid
 from typing import Any, Dict, Iterator, Optional, Sequence, Union
 
 DEFAULT_BASE_URL = "https://api.feedmcp.com"
-VERSION = "0.2.2"
+VERSION = "0.2.3"
 
 # Platform groups accepted by search_posts(platforms=...).
 PLATFORM_GROUPS = ("cn", "global", "all")

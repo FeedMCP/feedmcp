@@ -32,7 +32,7 @@ export class FeedMCPClient {
 
     const headers = {
       Accept: "application/json",
-      "User-Agent": "feedmcp-js/0.1.0",
+      "User-Agent": "feedmcp-js/0.1.1",
     };
 
     if (auth) {
