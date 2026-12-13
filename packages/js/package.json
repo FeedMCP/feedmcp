@@ -7,11 +7,11 @@
   "homepage": "https://feedmcp.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/feedmcp/feedmcp.git",
+    "url": "git+https://github.com/FeedMCP/feedmcp.git",
     "directory": "packages/js"
   },
   "bugs": {
-    "url": "https://github.com/feedmcp/feedmcp/issues"
+    "url": "https://github.com/FeedMCP/feedmcp/issues"
   },
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
@@ -22,7 +22,7 @@
     }
   },
   "bin": {
-    "feedmcp": "./src/cli.js"
+    "feedmcp": "src/cli.js"
   },
   "files": [
     "src",
