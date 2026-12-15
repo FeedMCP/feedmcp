@@ -1,25 +1,25 @@
 ---
-title: "2026-12-13 X (Twitter) 热门趋势 | FeedMCP"
-description: "2026-12-13 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
+title: "2026-12-14 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-14 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
 
-# 2026-12-13 X (Twitter) 热门趋势 | FeedMCP
+# 2026-12-14 X (Twitter) 热门趋势 | FeedMCP
 
-抓取时间: 2026-12-13T04:00:42.028Z · API: `x.trends.list` ($0.002/call)
+抓取时间: 2026-12-14T04:00:53.624Z · API: `x.trends.list` ($0.002/call)
 
 | # | 热搜词 | 热度 |
 | --- | --- | --- |
-| 1 | #UFC335 | — |
-| 2 | Heisman | — |
-| 3 | Moreno | — |
-| 4 | Jeremiah Smith | — |
-| 5 | Charles Johnson | — |
-| 6 | Giannis | — |
-| 7 | Jared Gordon | — |
-| 8 | #NXTTLC | — |
-| 9 | Ewing | — |
-| 10 | Sixers | — |
+| 1 | Packers | — |
+| 2 | Bills | — |
+| 3 | Josh Allen | — |
+| 4 | Matt LaFleur | — |
+| 5 | Joe Brady | — |
+| 6 | Green Bay | — |
+| 7 | #GoPackGo | — |
+| 8 | James Cook | — |
+| 9 | #TheGildedAge | — |
+| 10 | #BUFvsGB | — |
 
 HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 

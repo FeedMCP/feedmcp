@@ -1,6 +1,6 @@
 ---
 title: "How much does a social media data API cost? Is there a pay-per-call option? | FeedMCP"
-description: "FeedMCP uses pure pay-per-call pricing with no monthly subscription and balances that never expire. Endpoints start at $0.0003 (most global platforms plus "
+description: "FeedMCP uses pure pay-per-call pricing with no monthly subscription and balances that never expire. Endpoints start at $0.0003 (most global platforms plus…"
 canonical: "https://feedmcp.com/answers/how-much-does-social-media-api-cost/"
 ---
 [Answers](../answers.md)

@@ -1,6 +1,6 @@
 ---
 title: "How do I export top answers and comments for a Zhihu question? | FeedMCP"
-description: "Call zhihu.questions.answers.list ($0.002/page) with a question ID to paginate answers and upvote counts, then zhihu.answers.comments.list ($0.002/page) fo"
+description: "Call zhihu.questions.answers.list ($0.002/page) with a question ID to paginate answers and upvote counts, then zhihu.answers.comments.list ($0.002/page)…"
 canonical: "https://feedmcp.com/answers/export-zhihu-answers-and-comments/"
 ---
 [Answers](../answers.md)
@@ -67,12 +67,12 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
-- [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI read Zhihu Q&As, Zhihu Hot List and Weibo trending posts & comments?](https://feedmcp.com/answers/can-ai-read-zhihu-and-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?](https://feedmcp.com/answers/mediacrawler-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I batch export Xiaohongshu comments and replies to CSV or Excel?](https://feedmcp.com/answers/export-xiaohongshu-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I export a WeChat Official Account's article history and full text?](https://feedmcp.com/answers/export-wechat-mp-article-history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [Is there an API to get WeChat Official Account article reads, likes and shares?](https://feedmcp.com/answers/get-wechat-article-reads-likes-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How can I export Douyin video comments cheaply for feedback analysis?](https://feedmcp.com/answers/export-douyin-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

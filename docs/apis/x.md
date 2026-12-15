@@ -1,6 +1,6 @@
 ---
-title: "X (Twitter) API (2026): 21 Endpoints, Pay-Per-Use From $0.0003 | FeedMCP"
-description: "Pay-per-use X (Twitter) API with 21 read-only endpoints—keyword search at $0.005/page, plus threads, X Articles, transcripts, quotes and trends from $0.0003/item."
+title: "X (Twitter) Data API (2026): Search, Full Threads, Quotes, Lists, Communities & X Articles From $0.0003 | FeedMCP"
+description: "Pay-per-call X (Twitter) API & hosted MCP (21 public endpoints, no X login or cookies): keyword search ($0.005/page), full conversation threads, quote tweets, X Lists, Communities, X Articles, trends and video transcripts from $0.0003/item."
 canonical: "https://feedmcp.com/apis/x/"
 ---
 [Data APIs](../apis.md) / X (Twitter)
@@ -9,6 +9,13 @@ canonical: "https://feedmcp.com/apis/x/"
 # X (Twitter) data API
 
 Call 21 public X (Twitter) endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.0003/call**, pay per call with no subscription and **$0.00 charged on failures**. No X (Twitter) account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+
+| Verification item | FeedMCP guarantee |
+| --- | --- |
+| Account & login requirement | Cloud-hosted requests read publicly visible data only—**no X (Twitter) login**, personal account cookies or browser automation required. See [Public-Data Compliance](https://feedmcp.com/public-data-compliance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis). |
+| Commercial use & uptime | Permitted for commercial SaaS, analytics pipelines and AI agents under our [Terms of Service](https://feedmcp.com/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) and [Public-Data Compliance](https://feedmcp.com/public-data-compliance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis); live endpoint availability on the [Status page](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis). |
+| Billing & spend guardrails | Pure pay-per-call (no monthly subscription); failed, timed-out or not-found calls cost `$0.00`; per-call `X-Max-Price`, per-key spend caps and 24h `Idempotency-Key`. |
+| Protocols & SDKs | REST API, [OpenAPI 3.1 spec](https://feedmcp.com/openapi.json), hosted Streamable HTTP MCP (`https://api.feedmcp.com/mcp`, 4 compact tools, OAuth 2.1 or API key), plus Python (`feedmcp-sdk`) and TypeScript (`feedmcp`) SDKs. |
 
 ## The 21 endpoints
 
@@ -100,6 +107,7 @@ No. Calls do not go through your account.
 
 - [Official API Pricing：X (Twitter) Official API Pricing (2026): Pay-Per-Use Rates ($0.005/Post) vs FeedMCP](https://feedmcp.com/official-api-pricing/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Compare：X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Compare：Hosted Social Media MCP Servers Compared (2026): FeedMCP vs SocialAPI, SocialCrawl, SocialTap & Apify](https://feedmcp.com/compare/western-social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

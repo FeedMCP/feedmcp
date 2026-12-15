@@ -1,6 +1,6 @@
 ---
 title: "How do I batch export transcripts and comments for a YouTube channel? | FeedMCP"
-description: "List a channel's video IDs with youtube.channels.videos.list ($0.002/page), then call youtube.videos.transcript.get ($0.006) and youtube.videos.comments.li"
+description: "List a channel's video IDs with youtube.channels.videos.list ($0.002/page), then call youtube.videos.transcript.get ($0.006) and…"
 canonical: "https://feedmcp.com/answers/export-youtube-comments-and-transcripts/"
 ---
 [Answers](../answers.md)
@@ -69,10 +69,10 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 - [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How can AI fetch YouTube video transcripts, comments and channel videos?](https://feedmcp.com/answers/can-ai-read-youtube-transcripts/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I batch export Xiaohongshu comments and replies to CSV or Excel?](https://feedmcp.com/answers/export-xiaohongshu-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I export a WeChat Official Account's article history and full text?](https://feedmcp.com/answers/export-wechat-mp-article-history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [Is there an API to get WeChat Official Account article reads, likes and shares?](https://feedmcp.com/answers/get-wechat-article-reads-likes-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How can I export Douyin video comments cheaply for feedback analysis?](https://feedmcp.com/answers/export-douyin-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](https://feedmcp.com/answers/youtube-transcript-api-ip-blocked/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?](https://feedmcp.com/answers/social-media-sentiment-analysis-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I connect Claude and ChatGPT to live Reddit, X (Twitter), YouTube and LinkedIn data via OAuth MCP without an API key?](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I export TikTok video comments to CSV for product research?](https://feedmcp.com/answers/export-tiktok-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

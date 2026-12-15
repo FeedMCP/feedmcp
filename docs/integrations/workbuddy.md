@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to WorkBuddy (Social Media Data MCP & API) | FeedMCP"
-description: "Add FeedMCP (`https://api.feedmcp.com/mcp`) to WorkBuddy or any MCP-enabled workspace agent to automate Xiaohongshu research, Douyin creator vetting, WeCha"
+description: "Add FeedMCP (https://api.feedmcp.com/mcp) to WorkBuddy or any MCP-enabled workspace agent to automate Xiaohongshu research, Douyin creator vetting, WeChat…"
 canonical: "https://feedmcp.com/integrations/workbuddy/"
 ---
 [Integrations](../integrations.md) / WorkBuddy

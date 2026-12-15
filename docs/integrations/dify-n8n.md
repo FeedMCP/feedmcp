@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to Dify & n8n Workflows (Social Media Data MCP & API) | FeedMCP"
-description: "Import `https://feedmcp.com/openapi.json` directly into Dify as a custom tool, or wire FeedMCP into n8n via HTTP Request or MCP Client nodes for scheduled "
+description: "Import https://feedmcp.com/openapi.json directly into Dify as a custom tool, or wire FeedMCP into n8n via HTTP Request or MCP Client nodes for scheduled…"
 canonical: "https://feedmcp.com/integrations/dify-n8n/"
 ---
 [Integrations](../integrations.md) / Dify & n8n Workflows

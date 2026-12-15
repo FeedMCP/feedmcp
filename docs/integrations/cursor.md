@@ -1,14 +1,14 @@
 ---
-title: "Connect FeedMCP to Cursor (Social Media Data MCP & API) | FeedMCP"
-description: "Add FeedMCP to `~/.cursor/mcp.json` so Cursor agents can query 21 social platforms directly inside your IDE, inspect live schemas and build data pipelines "
+title: "Connect Cursor to YouTube, X, Instagram, TikTok, LinkedIn & Reddit via Remote MCP | FeedMCP"
+description: "Add FeedMCP to ~/.cursor/mcp.json so Cursor agents query live YouTube, TikTok, Instagram, X, LinkedIn, Reddit and Ad Library data inside your IDE via 4…"
 canonical: "https://feedmcp.com/integrations/cursor/"
 ---
 [Integrations](../integrations.md) / Cursor
 
 
-# Connect FeedMCP to Cursor (Social Media Data MCP & API)
+# Connect Cursor to YouTube, X, Instagram, TikTok, LinkedIn & Reddit via Remote MCP
 
-Add FeedMCP to `~/.cursor/mcp.json` so Cursor agents can query 21 social platforms directly inside your IDE, inspect live schemas and build data pipelines with real responses.
+Add FeedMCP to `~/.cursor/mcp.json` so Cursor agents query live YouTube, TikTok, Instagram, X, LinkedIn, Reddit and Ad Library data inside your IDE via 4 compact tools without Docker or cookies.
 
 | Item | Value |
 | --- | --- |

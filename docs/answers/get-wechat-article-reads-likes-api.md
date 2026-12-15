@@ -1,6 +1,6 @@
 ---
 title: "Is there an API to get WeChat Official Account article reads, likes and shares? | FeedMCP"
-description: "Yes. Call FeedMCP's wechat_mp.articles.stats ($0.02/call) with a WeChat article URL to retrieve real-time reads, likes, wows, shares and comment counts wit"
+description: "Yes. Call FeedMCP's wechat_mp.articles.stats ($0.02/call) with a WeChat article URL to retrieve real-time reads, likes, wows, shares and comment counts…"
 canonical: "https://feedmcp.com/answers/get-wechat-article-reads-likes-api/"
 ---
 [Answers](../answers.md)
@@ -66,12 +66,12 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ## Related answers
 
+- [How do I export a WeChat Official Account's article history and full text?](https://feedmcp.com/answers/export-wechat-mp-article-history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 - [How do I let ChatGPT, Claude or other AI read WeChat Official Account articles, read counts and comments?](https://feedmcp.com/answers/can-ai-read-wechat-official-accounts/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I batch export Xiaohongshu comments and replies to CSV or Excel?](https://feedmcp.com/answers/export-xiaohongshu-comments-csv/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
-- [How do I export a WeChat Official Account's article history and full text?](https://feedmcp.com/answers/export-wechat-mp-article-history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [wewe-rss / we-mp-rss keeps breaking—what is a stable WeChat Official Account API alternative?](https://feedmcp.com/answers/wewe-rss-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
+- [How do I handle WeChat Official Account error 200013 (rate limit)?](https://feedmcp.com/answers/wechat-error-200013-rate-limit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers)
 
 ---
 

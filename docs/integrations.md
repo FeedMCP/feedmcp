@@ -1,6 +1,6 @@
 ---
-title: "Integrations: Claude, Cursor, Codex, ChatGPT, DeepSeek, WorkBuddy & n8n | FeedMCP"
-description: "Step-by-step setup guides to connect FeedMCP social media data to 12 AI clients and workflow tools including Claude Code, Cursor, Codex, ChatGPT, DeepSeek, WorkBuddy, Dify and n8n."
+title: "Social Media MCP Integrations: Connect Claude, ChatGPT, Cursor, Codex & n8n to YouTube, X, Reddit, TikTok, IG & LinkedIn | FeedMCP"
+description: "Step-by-step remote MCP and REST API setup guides to connect Claude, ChatGPT (OAuth 2.1, no key), Claude Code, Cursor, Codex, Windsurf, Dify and n8n to YouTube, X, Instagram, TikTok, LinkedIn, Reddit and 15 more platforms."
 canonical: "https://feedmcp.com/integrations/"
 ---
 # Connect FeedMCP to your AI client or workflow

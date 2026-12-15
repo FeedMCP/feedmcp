@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to DeepSeek (Social Media Data MCP & API) | FeedMCP"
-description: "Pair DeepSeek-V3 or DeepSeek API with FeedMCP via **Cherry Studio, Cline, Cursor or OpenAI-compatible Function Calling** to read all 21 social platforms at"
+description: "Pair DeepSeek-V3 or DeepSeek API with FeedMCP via Cherry Studio, Cline, Cursor or OpenAI-compatible Function Calling to read all 21 social platforms at…"
 canonical: "https://feedmcp.com/integrations/deepseek/"
 ---
 [Integrations](../integrations.md) / DeepSeek

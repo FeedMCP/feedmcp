@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to Qwen (Tongyi / Model Studio) (Social Media Data MCP & API) | FeedMCP"
-description: "Connect Qwen-Agent and MCP-compatible Qwen clients directly to `https://api.feedmcp.com/mcp`, or import `/openapi.json` into Alibaba Cloud Model Studio (Ba"
+description: "Connect Qwen-Agent and MCP-compatible Qwen clients directly to https://api.feedmcp.com/mcp, or import /openapi.json into Alibaba Cloud Model Studio…"
 canonical: "https://feedmcp.com/integrations/qwen/"
 ---
 [Integrations](../integrations.md) / Qwen (Tongyi / Model Studio)

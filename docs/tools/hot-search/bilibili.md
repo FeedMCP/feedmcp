@@ -1,35 +1,35 @@
 ---
-title: "2026-12-13 Bilibili Hot Search | FeedMCP"
-description: "2026-12-13 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-14 Bilibili Hot Search | FeedMCP"
+description: "2026-12-14 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-13 Bilibili Hot Search | FeedMCP
+# 2026-12-14 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-13T04:00:26.905Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-14T04:00:35.315Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 南京大屠杀死难者国家公祭日 | 3.7M |
-| 2 | 南京大屠杀最新实证 | 3.5M |
-| 3 | OpenAI击破沙努尔猜想等十二难题 | 3.3M |
-| 4 | 秦牧身世揭晓  | 1.6M |
-| 5 | UP主在年度梗藏品中挖出了奶龙 | 1.4M |
-| 6 | 体育课对我们的基础教育有多重要 | 1.1M |
-| 7 | 第十六届中国航展收官日 | 1.1M |
-| 8 | 武契奇称军工厂爆炸事件存疑 | 877.8K |
-| 9 | 专访航展首秀的歼20A飞行员 | 819.7K |
-| 10 | 现场直击塞尔维亚爆炸现场 | 611.1K |
-| 11 | 凡人大战前有哪些伏笔 | 609.1K |
-| 12 | 用日文讲述南京大屠杀真相 | 607.0K |
-| 13 | OpenAI公布三种新数学工具 | 606.0K |
-| 14 | 爆笑吐槽2026年度十大烂剧 | 602.8K |
-| 15 | 游戏画面如何设置能避免爆显存 | 593.0K |
-| 16 | 塔图姆21中5拿MVP合理吗 | 590.1K |
-| 17 | 100年来中国铁路有多大进步 | 585.1K |
-| 18 | 神奇数字马戏团番外上线 | 581.8K |
-| 19 | 内塔尼亚胡还会政治复活吗 | 576.4K |
-| 20 | 莫桑比克有资源为何还富不了 | 576.2K |
+| 1 | 习近平对甘肃会宁地震作出重要指示 | 8.7M |
+| 2 | 孙颖莎夺WTT女单冠军 | 8.6M |
+| 3 | 白银之城全球公测PV  | 8.0M |
+| 4 | 王楚淇锐评曼联输掉垫底大战 | 1.8M |
+| 5 | 随机抽盒3D热梗文物 | 1.5M |
+| 6 | 文班亚马三分线起步滑翔上篮 | 1.1M |
+| 7 | OpenAI数学团队该解散吗 | 431.5K |
+| 8 | 甘肃会宁地震已致39人遇难 | 419.0K |
+| 9 | 直击甘肃会宁地震救援 | 391.6K |
+| 10 | molodoy获新加坡Major MVP | 390.0K |
+| 11 | 秦牧身世揭晓  | 366.8K |
+| 12 | 世界第一棉仓为什么是新疆 | 363.1K |
+| 13 | 雨果获WTT男单冠军 | 357.3K |
+| 14 | 解读美国为何卡死英伟达 | 355.6K |
+| 15 | 曼联1-2水晶宫仍居倒二 | 354.1K |
+| 16 | 假如游乐王子说广西方言 | 343.3K |
+| 17 | 王楚钦3比4雨果输在哪里 | 342.7K |
+| 18 | 韩立vs云露谁的胜率更高 | 341.9K |
+| 19 | AI证明黎曼猜想的一题多解 | 341.3K |
+| 20 | 甲亢哥体验贵州高空栈道 | 337.2K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

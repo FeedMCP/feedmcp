@@ -8,63 +8,63 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-13)
+## Douyin Hot Search (2026-12-14)
 
-0. 共创发展繁荣的美好未来
-1. 习近平赴美国出席G20峰会 (12.1M)
-2. 盘点航展多国飞行队名场面 (11.5M)
-3. 一批重大工程进度条持续刷新 (11.3M)
-4. 吕德华英雄会S2冠军之争 (11.3M)
-5. 12日至15日多省迎大暴雪 (10.6M)
-6. 抖王杯S3投票开启 (10.5M)
-7. 中国航展秒变Livehouse (9.3M)
-8. 穿了和穿搭是两回事 (9.2M)
-9. 在中国航展看到了未来战争形态 (9.2M)
+0. 习近平抵达美国迈阿密
+1. 习近平对甘肃会宁地震作出重要指示 (12.2M)
+2. 一起秒懂G20 (11.0M)
+3. 提出倡议推动合作传递信心 (10.8M)
+4. 水晶宫2:1击败曼联 (10.7M)
+5. 俄外长拉夫罗夫抵达美国迈阿密 (9.2M)
+6. 甘肃会宁地震已致39人遇难 (7.8M)
+7. 三个维度读懂明年经济工作 (7.8M)
+8. 万能美萌围巾系法 (7.7M)
+9. 真的没有一个人要吗 (7.7M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-13)
+## Weibo Hot Search (2026-12-14)
 
-0. 习近平离京赴迈阿密
-1. 南京大屠杀 (1.2M)
-2. 今年国家公祭仪式没有幸存者到场 (820.1K)
-3. 9图了解G20知识点 (649.0K)
-4. 亲爱的热爱的豆瓣6.7分 (644.0K)
-5. 南京下半旗 (638.7K)
-6. 这是今日的南京 (632.6K)
-7. 国家公祭日 (623.3K)
-8. 坐飞机带充电宝要求再升级 (615.1K)
-9. 勇士vs骑士 (613.6K)
+0. 习近平会见科斯塔和冯德莱恩
+1. 习近平对甘肃会宁地震作出重要指示 (1.0M)
+2. 法拉第未来正式退出整车制造业务 (729.6K)
+3. 多方救援力量集结赶往震区 (729.3K)
+4. 贾跃亭不造车了 (726.3K)
+5. 贾跃亭称美国造车12年投近40亿美元 (721.0K)
+6. 甘肃会宁地震已致39人遇难 (718.5K)
+7. 家长群里一句精神疾病致孩子被迫休学 (714.4K)
+8. 特斯拉FSD遭俄罗斯车主破解 (711.3K)
+9. 云初令
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-13)
+## Bilibili Hot Search (2026-12-14)
 
-1. 南京大屠杀死难者国家公祭日 (3.7M)
-2. 南京大屠杀最新实证 (3.5M)
-3. OpenAI击破沙努尔猜想等十二难题 (3.3M)
-4. 秦牧身世揭晓  (1.6M)
-5. UP主在年度梗藏品中挖出了奶龙 (1.4M)
-6. 体育课对我们的基础教育有多重要 (1.1M)
-7. 第十六届中国航展收官日 (1.1M)
-8. 武契奇称军工厂爆炸事件存疑 (877.8K)
-9. 专访航展首秀的歼20A飞行员 (819.7K)
-10. 现场直击塞尔维亚爆炸现场 (611.1K)
+1. 习近平对甘肃会宁地震作出重要指示 (8.7M)
+2. 孙颖莎夺WTT女单冠军 (8.6M)
+3. 白银之城全球公测PV  (8.0M)
+4. 王楚淇锐评曼联输掉垫底大战 (1.8M)
+5. 随机抽盒3D热梗文物 (1.5M)
+6. 文班亚马三分线起步滑翔上篮 (1.1M)
+7. OpenAI数学团队该解散吗 (431.5K)
+8. 甘肃会宁地震已致39人遇难 (419.0K)
+9. 直击甘肃会宁地震救援 (391.6K)
+10. molodoy获新加坡Major MVP (390.0K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-13)
+## Zhihu Hot List (2026-12-14)
 
-1. 匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？ (5.5M)
-2. 民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？ (4.6M)
-3. 如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？ (2.4M)
-4. 野猪群和狼群交战时，小猪为什么不躲起来，反而会跟随大猪冲锋？ (2.1M)
-5. 为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？ (2.1M)
-6. 南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？ (2.1M)
-7. 金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？ (2.1M)
-8. 浙江一大学教师要求签到造假学生凭器官捐献登记截图恢复考试资格，校方称系个人不当行为，如何看待此事？ (2.0M)
-9. AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？ (1.9M)
-10. 母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？ (1.9M)
+1. 如何看待高中生买“i9级处理器”电脑，发现问题并起诉到法院，法院判商家退一并赔偿六千元？ (14.1M)
+2. 如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？ (4.1M)
+3. 李连江痛批‘非升即走’是毁灭人才：为什么国内的预聘制变成了1个坑招20个人？ (3.8M)
+4. 东北三省为何能成为低物价的天堂? (2.7M)
+5. 国泰海通一营业部总经理离世，曾称面临高压考核，有哪些信息值得关注？券商营业部的考核机制是怎样的？ (2.7M)
+6. 甘肃会宁5.8级地震已致39人遇难，目前救援进展如何？还有哪些信息值得关注？ (2.6M)
+7. 母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？ (2.6M)
+8. 为什么三国后期人才凋零？ (2.6M)
+9. 骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？ (2.2M)
+10. 2026的哪个瞬间，让你重新认识了世界，重新认识了自己？ (2.0M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
@@ -83,18 +83,18 @@ Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&ut
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-13)
+## X (Twitter) Trends (2026-12-14)
 
-1. #UFC335
-2. Heisman
-3. Moreno
-4. Jeremiah Smith
-5. Charles Johnson
-6. Giannis
-7. Jared Gordon
-8. #NXTTLC
-9. Ewing
-10. Sixers
+1. Packers
+2. Bills
+3. Josh Allen
+4. Matt LaFleur
+5. Joe Brady
+6. Green Bay
+7. #GoPackGo
+8. James Cook
+9. #TheGildedAge
+10. #BUFvsGB
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

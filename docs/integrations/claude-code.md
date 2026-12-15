@@ -1,14 +1,14 @@
 ---
-title: "Connect FeedMCP to Claude Code (Social Media Data MCP & API) | FeedMCP"
-description: "Add FeedMCP to Claude Code in one CLI command so your coding agent can query public data across 21 social platforms including TikTok, YouTube, X, Xiaohongs"
+title: "Connect Claude Code to YouTube, X, Instagram, TikTok, LinkedIn & Reddit via Remote MCP | FeedMCP"
+description: "Add FeedMCP (https://api.feedmcp.com/mcp) to Claude Code in one CLI command—no local Docker, Playwright or cookies—so your agent queries YouTube, X,…"
 canonical: "https://feedmcp.com/integrations/claude-code/"
 ---
 [Integrations](../integrations.md) / Claude Code
 
 
-# Connect FeedMCP to Claude Code (Social Media Data MCP & API)
+# Connect Claude Code to YouTube, X, Instagram, TikTok, LinkedIn & Reddit via Remote MCP
 
-Add FeedMCP to Claude Code in one CLI command so your coding agent can query public data across 21 social platforms including TikTok, YouTube, X, Xiaohongshu, Douyin and WeChat—pay per call, failures free.
+Add FeedMCP (`https://api.feedmcp.com/mcp`) to Claude Code in one CLI command—no local Docker, Playwright or cookies—so your agent queries YouTube, X, Instagram, TikTok, LinkedIn, Reddit and Ad Libraries via 4 compact tools.
 
 | Item | Value |
 | --- | --- |
