@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/wewe-rss-alternative/"
 
 # wewe-rss / we-mp-rss 经常失效或小号被封，有什么稳定的公众号数据替代方案？
 
-`wewe-rss` 和 `we-mp-rss` 依赖个人微信读书/公众平台登录态，容易过期或触发频控。**FeedMCP 提供免登录的微信公众号 API 和 MCP**：按账号查历史文章列表（`wechat_mp.accounts.articles.list`）、全文（`wechat_mp.articles.get`）、阅读点赞（`wechat_mp.articles.stats`）和文章搜索均为 **$0.02/次**，失败不收费。
+`wewe-rss` 和 `we-mp-rss` 依赖个人微信读书/公众平台登录态，容易过期或触发频控。**FeedMCP 提供免登录的微信公众号 API 和 MCP**：按账号查历史文章列表（`wechat_mp.accounts.articles.list`）、全文（`wechat_mp.articles.get`）、阅读点赞（`wechat_mp.articles.stats`）和文章搜索均为 **$0.03/次**，失败不收费。
 
 适合个人知识库同步、AI 每日行业简报和竞品监测，不用自己养号、挂机或续期 Cookie。对比其他方案见 [公众号数据接口对比](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,10 +16,10 @@ canonical: "https://feedmcp.com/zh/answers/wewe-rss-alternative/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.accounts.search` | $0.02 | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 |
-| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.articles.list` | $0.02 | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 |
-| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.get` | $0.02 | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 |
-| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.02 | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
+| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.accounts.search` | $0.03 | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 |
+| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.articles.list` | $0.03 | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 |
+| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.get` | $0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08） | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 |
+| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.03（自动选择备用线路时 $0.05） | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/wewe-rss-alternative/"
 ```bash
 curl "https://api.feedmcp.com/v1/wechat/accounts/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/wechat/accounts/search" \
 
 ### wewe-rss / we-mp-rss 经常失效或小号被封，有什么稳定的公众号数据替代方案？
 
-`wewe-rss` 和 `we-mp-rss` 依赖个人微信读书/公众平台登录态，容易过期或触发频控。**FeedMCP 提供免登录的微信公众号 API 和 MCP**：按账号查历史文章列表（`wechat_mp.accounts.articles.list`）、全文（`wechat_mp.articles.get`）、阅读点赞（`wechat_mp.articles.stats`）和文章搜索均为 **$0.02/次**，失败不收费。
+`wewe-rss` 和 `we-mp-rss` 依赖个人微信读书/公众平台登录态，容易过期或触发频控。**FeedMCP 提供免登录的微信公众号 API 和 MCP**：按账号查历史文章列表（`wechat_mp.accounts.articles.list`）、全文（`wechat_mp.articles.get`）、阅读点赞（`wechat_mp.articles.stats`）和文章搜索均为 **$0.03/次**，失败不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

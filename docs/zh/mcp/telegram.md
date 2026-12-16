@@ -1,6 +1,6 @@
 ---
 title: "Telegram MCP 服务：3 个接口，让 Claude、Cursor 读 Telegram | FeedMCP"
-description: "Telegram 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 3 个 Telegram 接口，每次 $0.002 起，免登录无封号风险。"
+description: "Telegram 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 3 个 Telegram 接口，每次 $0.003 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/telegram/"
 ---
 [MCP](../mcp.md) / [Telegram](../apis/telegram.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/telegram/"
 
 # Telegram MCP 服务：让 Claude、Cursor 与 AI 直接读 Telegram 数据
 
-一行配置把 **Telegram MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **3 个 Telegram 公开数据接口**。每次 **$0.002 起**，按次付费，失败不收费，无需 Telegram 账号或 Cookie。
+一行配置把 **Telegram MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **3 个 Telegram 公开数据接口**。每次 **$0.003 起**，按次付费，失败不收费，无需 Telegram 账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -40,21 +40,21 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
-| [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `telegram.channels.get` | 公开频道的名字、简介、头像、认证，以及订阅数和图片、视频、链接数 | $0.002 |
-| [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `telegram.channels.posts.list` | 公开频道的消息，从新到旧，带浏览量和表情回应数，可往前翻页 | $0.002 |
-| [Telegram 单条消息](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `telegram.posts.get` | 公开频道里的一条消息：正文、图片或视频、浏览量和表情回应 | $0.002 |
+| [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `telegram.channels.get` | 公开频道的名字、简介、头像、认证，以及订阅数和图片、视频、链接数 | $0.003 |
+| [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `telegram.channels.posts.list` | 公开频道的消息，从新到旧，带浏览量和表情回应数，可往前翻页 | $0.003 |
+| [Telegram 单条消息](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `telegram.posts.get` | 公开频道里的一条消息：正文、图片或视频、浏览量和表情回应 | $0.003 |
 
 ## 3. 装好后直接对 AI 这样说
 
 - 「用 FeedMCP 的 `find` 免费查一下有哪些 Telegram 接口和对应价格」（免费，不扣费）
-- 「调用 `telegram.channels.get` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.002」
+- 「调用 `telegram.channels.get` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.003」
 - 「查一下我当前的 FeedMCP 余额还剩多少」（调用 `account`，免费）
 
 ## 常见问题
 
 ### 怎么在 Claude Code 或 Cursor 中安装 Telegram MCP 服务？
 
-在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.002 起，失败不收费。
+在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.003 起，失败不收费。
 
 ### 使用 Telegram MCP 需要我自己的 Telegram 账号或 Cookie 吗？
 

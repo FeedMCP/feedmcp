@@ -1,6 +1,6 @@
 ---
 title: "How can I export Douyin video comments cheaply for feedback analysis? | FeedMCP"
-description: "FeedMCP's douyin.videos.comments.list costs $0.002 per page (~$0.01 for ~100 comments across 5 pages). Paginate via page.next_cursor straight into…"
+description: "FeedMCP's douyin.videos.comments.list costs $0.003 per page (~$0.01 for ~100 comments across 5 pages). Paginate via page.next_cursor straight into…"
 canonical: "https://feedmcp.com/answers/export-douyin-comments-csv/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/export-douyin-comments-csv/"
 
 # How can I export Douyin video comments cheaply for feedback analysis?
 
-FeedMCP's `douyin.videos.comments.list` costs **$0.002 per page** (~$0.01 for ~100 comments across 5 pages). Paginate via `page.next_cursor` straight into CSV/JSON, and pull nested replies with `douyin.videos.comments.replies.list` (**$0.002/page**).
+FeedMCP's `douyin.videos.comments.list` costs **$0.003 per page** (~$0.01 for ~100 comments across 5 pages). Paginate via `page.next_cursor` straight into CSV/JSON, and pull nested replies with `douyin.videos.comments.replies.list` (**$0.003/page**).
 
 No `a_bogus` signing or device emulation needed. Every comment carries normalized author, likes, reply count and timestamps. See the [Douyin Python guide](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,9 +16,9 @@ No `a_bogus` signing or device emulation needed. Every comment carries normalize
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Douyin comment replies](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.replies.list` | $0.002 | Replies under one Douyin comment: text, time, author and likes, page by page |
-| [Douyin video](https://feedmcp.com/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.get` | $0.002 | One video: caption, hashtags, cover, length, author, and its plays, likes, comments, shares and saves |
+| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Douyin comment replies](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.replies.list` | $0.003 | Replies under one Douyin comment: text, time, author and likes, page by page |
+| [Douyin video](https://feedmcp.com/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.get` | $0.003 | One video: caption, hashtags, cover, length, author, and its plays, likes, comments, shares and saves |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -37,14 +37,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/videos/comments/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/douyin/videos/comments/list" \
 
 ### How can I export Douyin video comments cheaply for feedback analysis?
 
-FeedMCP's `douyin.videos.comments.list` costs **$0.002 per page** (~$0.01 for ~100 comments across 5 pages). Paginate via `page.next_cursor` straight into CSV/JSON, and pull nested replies with `douyin.videos.comments.replies.list` (**$0.002/page**).
+FeedMCP's `douyin.videos.comments.list` costs **$0.003 per page** (~$0.01 for ~100 comments across 5 pages). Paginate via `page.next_cursor` straight into CSV/JSON, and pull nested replies with `douyin.videos.comments.replies.list` (**$0.003/page**).
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

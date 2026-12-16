@@ -1,6 +1,6 @@
 ---
 title: "怎么批量导出知乎某个问题下的高赞回答和评论？ | FeedMCP"
-description: "调用 FeedMCP 的 zhihu.questions.answers.list（$0.002/页）按问题 ID 翻页拉取回答正文和赞同数；若需继续读读者评论，调用 zhihu.answers.comments.list（$0.002/页），不需要知乎登录态或 x-zse-96 签名。"
+description: "调用 FeedMCP 的 zhihu.questions.answers.list（$0.003/页）按问题 ID 翻页拉取回答正文和赞同数；若需继续读读者评论，调用 zhihu.answers.comments.list（$0.003/页），不需要知乎登录态或 x-zse-96 签名。"
 canonical: "https://feedmcp.com/zh/answers/export-zhihu-answers-and-comments/"
 ---
 [问题解答](../answers.md)
@@ -8,18 +8,18 @@ canonical: "https://feedmcp.com/zh/answers/export-zhihu-answers-and-comments/"
 
 # 怎么批量导出知乎某个问题下的高赞回答和评论？
 
-调用 FeedMCP 的 `zhihu.questions.answers.list`（**$0.002/页**）按问题 ID 翻页拉取回答正文和赞同数；若需继续读读者评论，调用 `zhihu.answers.comments.list`（**$0.002/页**），不需要知乎登录态或 `x-zse-96` 签名。
+调用 FeedMCP 的 `zhihu.questions.answers.list`（**$0.003/页**）按问题 ID 翻页拉取回答正文和赞同数；若需继续读读者评论，调用 `zhihu.answers.comments.list`（**$0.003/页**），不需要知乎登录态或 `x-zse-96` 签名。
 
-还可以用 `zhihu.posts.search`（**$0.002/页**）先按品牌或品类词搜索相关问题，一次性沉淀行业深度评测语料。
+还可以用 `zhihu.posts.search`（**$0.003/页**）先按品牌或品类词搜索相关问题，一次性沉淀行业深度评测语料。
 
 ## 用到的接口与价格
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [知乎问题下的回答](https://feedmcp.com/zh/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.questions.answers.list` | $0.002 | 一个问题下的回答：全文、作者、赞同、评论和收藏数，可按默认或时间排序 |
-| [知乎回答详情](https://feedmcp.com/zh/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.answers.get` | $0.002 | 一个回答的全文、作者、所属问题、发布和更新时间 |
-| [知乎回答的评论](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.answers.comments.list` | $0.002 | 一个回答下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [知乎内容搜索](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.posts.search` | $0.002 | 按关键词搜知乎的回答和文章，带赞同和评论数 |
+| [知乎问题下的回答](https://feedmcp.com/zh/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.questions.answers.list` | $0.003 | 一个问题下的回答：全文、作者、赞同、评论和收藏数，可按默认或时间排序 |
+| [知乎回答详情](https://feedmcp.com/zh/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.answers.get` | $0.003 | 一个回答的全文、作者、所属问题、发布和更新时间 |
+| [知乎回答的评论](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.answers.comments.list` | $0.003 | 一个回答下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [知乎内容搜索](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `zhihu.posts.search` | $0.003 | 按关键词搜知乎的回答和文章，带赞同和评论数 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/export-zhihu-answers-and-comments/"
 ```bash
 curl "https://api.feedmcp.com/v1/zhihu/questions/answers/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/zhihu/questions/answers/list" \
 
 ### 怎么批量导出知乎某个问题下的高赞回答和评论？
 
-调用 FeedMCP 的 `zhihu.questions.answers.list`（**$0.002/页**）按问题 ID 翻页拉取回答正文和赞同数；若需继续读读者评论，调用 `zhihu.answers.comments.list`（**$0.002/页**），不需要知乎登录态或 `x-zse-96` 签名。
+调用 FeedMCP 的 `zhihu.questions.answers.list`（**$0.003/页**）按问题 ID 翻页拉取回答正文和赞同数；若需继续读读者评论，调用 `zhihu.answers.comments.list`（**$0.003/页**），不需要知乎登录态或 `x-zse-96` 签名。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

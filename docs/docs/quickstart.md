@@ -31,7 +31,7 @@ Or call it with the zero-dependency Python SDK (`pip install feedmcp-sdk`, [PyPI
 from feedmcp import FeedMCPClient
 
 client = FeedMCPClient()  # 读取环境变量 FEEDMCP_API_KEY
-res = client.call("douyin.trends.list", max_price="0.002")
+res = client.call("douyin.trends.list", max_price="0.003")
 print(res["data"]["items"][:5])
 ```
 

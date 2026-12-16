@@ -1,6 +1,6 @@
 ---
 title: "YouTube API：8 个接口，按次付费 | FeedMCP"
-description: "YouTube 数据接口：内容、评论、账号和搜索，每次 $0.002 起，失败不收费，不需要 YouTube 账号。"
+description: "YouTube 数据接口：内容、评论、账号和搜索，每次 $0.003 起，失败不收费，不需要 YouTube 账号。"
 canonical: "https://feedmcp.com/zh/apis/youtube/"
 ---
 [数据接口](../apis.md) / YouTube
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/youtube/"
 
 # YouTube 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 8 个 YouTube 公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要 YouTube 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 8 个 YouTube 公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要 YouTube 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 8 个接口
 
@@ -16,23 +16,23 @@ canonical: "https://feedmcp.com/zh/apis/youtube/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜视频，可限定上传时间、语言和国家 | $0.002 |
-| [YouTube 视频详情](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个视频的标题、简介、关键词、时长、频道，以及播放、点赞、评论数和发布时间 | $0.002 |
-| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个频道发过的视频，从新到旧，带播放量，可翻页 | $0.002 |
+| [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜视频，可限定上传时间、语言和国家 | $0.003 |
+| [YouTube 视频详情](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个视频的标题、简介、关键词、时长、频道，以及播放、点赞、评论数和发布时间 | $0.003 |
+| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个频道发过的视频，从新到旧，带播放量，可翻页 | $0.003 |
 
 ### 评论（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 | $0.002 |
-| [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条 YouTube 评论下面的回复：内容、时间、回复者和点赞数，可往后翻页 | $0.002 |
+| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 | $0.003 |
+| [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条 YouTube 评论下面的回复：内容、时间、回复者和点赞数，可往后翻页 | $0.003 |
 
 ### 账号（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [YouTube 频道资料](https://feedmcp.com/zh/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 频道的名字、简介、头像、国家、认证，以及订阅数、视频数和总播放量 | $0.002 |
-| [YouTube 频道搜索](https://feedmcp.com/zh/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找 YouTube 频道：UC 开头的频道 ID、名字、@用户名、简介、头像和订阅数，每页 20 个 | $0.002 |
+| [YouTube 频道资料](https://feedmcp.com/zh/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 频道的名字、简介、头像、国家、认证，以及订阅数、视频数和总播放量 | $0.003 |
+| [YouTube 频道搜索](https://feedmcp.com/zh/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找 YouTube 频道：UC 开头的频道 ID、名字、@用户名、简介、头像和订阅数，每页 20 个 | $0.003 |
 
 ### 字幕（1）
 
@@ -42,7 +42,7 @@ canonical: "https://feedmcp.com/zh/apis/youtube/"
 
 ## 一个典型用法和它的花费
 
-取一条 YouTube 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.002，翻几页付几次。
+取一条 YouTube 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.003，翻几页付几次。
 
 ## 在 AI 里用
 
@@ -56,7 +56,7 @@ canonical: "https://feedmcp.com/zh/apis/youtube/"
 
 ### YouTube 接口多少钱？
 
-每次 $0.002 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.003 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 YouTube 账号或者登录吗？
 

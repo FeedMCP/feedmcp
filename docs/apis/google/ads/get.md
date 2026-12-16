@@ -1,6 +1,6 @@
 ---
-title: "Google ad API: $0.004 a call | FeedMCP"
-description: "One ad in the Google Ads Transparency Center: headline, description, image, format, countries and first and last shown. $0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Google ad API: $0.006 a call | FeedMCP"
+description: "One ad in the Google Ads Transparency Center: headline, description, image, format, countries and first and last shown. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/google/ads/get/"
 ---
 [Data APIs](../../../apis.md) / [Google Ads Transparency](../../google.md)
@@ -14,7 +14,7 @@ One ad in the Google Ads Transparency Center: headline, description, image, form
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/google/ads/get` |
 | ID | `google.ads.get` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | One Ad object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -55,7 +55,7 @@ One ad in the Google Ads Transparency Center: headline, description, image, form
 
 ## When you are charged
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -103,7 +103,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "url": "https://adstransparency.google.com/advertiser/AR08171864262113755137/creative/CR05503456503366942721"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -152,10 +152,10 @@ The data below is made up; the shape is the real one.
     "platform": "google",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -167,14 +167,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Google Ads Transparency endpoints
 
-- [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Google advertiser search](https://feedmcp.com/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Google advertiser search](https://feedmcp.com/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Google ad endpoint cost?
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

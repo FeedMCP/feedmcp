@@ -1,6 +1,6 @@
 ---
-title: "Pinterest pin API: $0.004 a call | FeedMCP"
-description: "One pin: title, description, image, outbound link, pinner, saves, repins, comments and shares. $0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Pinterest pin API: $0.006 a call | FeedMCP"
+description: "One pin: title, description, image, outbound link, pinner, saves, repins, comments and shares. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/pinterest/pins/get/"
 ---
 [Data APIs](../../../apis.md) / [Pinterest](../../pinterest.md)
@@ -14,7 +14,7 @@ One pin: title, description, image, outbound link, pinner, saves, repins, commen
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/pinterest/pins/get` |
 | ID | `pinterest.pins.get` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | One Post object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ Use `view=full` to add reviewed platform business fields as `raw`, at the same p
 
 ## When you are charged
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -108,7 +108,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "url": "https://www.pinterest.com/pin/899664463194034393/"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -151,10 +151,10 @@ The data below is made up; the shape is the real one.
     "platform": "pinterest",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -166,14 +166,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Pinterest endpoints
 
-- [Pinterest search](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Pinterest board pins](https://feedmcp.com/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Pinterest search](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Pinterest board pins](https://feedmcp.com/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Pinterest pin endpoint cost?
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

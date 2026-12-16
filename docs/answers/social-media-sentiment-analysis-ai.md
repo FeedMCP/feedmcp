@@ -1,6 +1,6 @@
 ---
 title: "How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP? | FeedMCP"
-description: "Connect FeedMCP to Claude or Cursor to pull normalized comment objects across TikTok ($0.002), Douyin ($0.002), YouTube ($0.002), Reddit ($0.004) and…"
+description: "Connect FeedMCP to Claude or Cursor to pull normalized comment objects across TikTok ($0.003), Douyin ($0.003), YouTube ($0.003), Reddit ($0.006) and…"
 canonical: "https://feedmcp.com/answers/social-media-sentiment-analysis-ai/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/social-media-sentiment-analysis-ai/"
 
 # How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?
 
-Connect FeedMCP to Claude or Cursor to pull normalized `comment` objects across TikTok ($0.002), Douyin ($0.002), YouTube ($0.002), Reddit ($0.004) and Xiaohongshu ($0.02) in one prompt, then cluster sentiment, complaints and feature requests automatically.
+Connect FeedMCP to Claude or Cursor to pull normalized `comment` objects across TikTok ($0.003), Douyin ($0.003), YouTube ($0.003), Reddit ($0.006) and Xiaohongshu ($0.03) in one prompt, then cluster sentiment, complaints and feature requests automatically.
 
 Because every platform uses the exact same comment schema, one prompt or script covers both global and Chinese channels for Voice-of-Customer (VOC) analysis. See our [comment mining guide](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,11 +16,11 @@ Because every platform uses the exact same comment schema, one prompt or script 
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.02 | Comments under a note: text, time, commenter, likes and reply count, page by page |
-| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.posts.comments.list` | $0.004 | Top-level comments under a post: text, time, author and score, page by page |
-| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and replies, top or newest first |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.03 ($0.07 / $0.10 on automatic fallback) | Comments under a note: text, time, commenter, likes and reply count, page by page |
+| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.posts.comments.list` | $0.006 | Top-level comments under a post: text, time, author and score, page by page |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and replies, top or newest first |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -39,14 +39,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list" \
 
 ### How do I run cross-platform comment sentiment and pain-point analysis with AI and MCP?
 
-Connect FeedMCP to Claude or Cursor to pull normalized `comment` objects across TikTok ($0.002), Douyin ($0.002), YouTube ($0.002), Reddit ($0.004) and Xiaohongshu ($0.02) in one prompt, then cluster sentiment, complaints and feature requests automatically.
+Connect FeedMCP to Claude or Cursor to pull normalized `comment` objects across TikTok ($0.003), Douyin ($0.003), YouTube ($0.003), Reddit ($0.006) and Xiaohongshu ($0.03) in one prompt, then cluster sentiment, complaints and feature requests automatically.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

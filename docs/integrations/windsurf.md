@@ -16,7 +16,7 @@ Add FeedMCP to Windsurf's `mcp_config.json` so Cascade can query 21 social platf
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
+| Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -49,8 +49,8 @@ Refresh MCP servers in Windsurf and confirm all 4 FeedMCP tools appear.
 
 | Prompt | Estimated cost |
 | --- | --- |
-| Search LinkedIn Ad Library for this competitor and list active ad creatives | 1 call, $0.004 |
-| Fetch comments on this TikTok video and extract top buyer questions | 1 call, $0.002 |
+| Search LinkedIn Ad Library for this competitor and list active ad creatives | 1 call, $0.006 |
+| Fetch comments on this TikTok video and extract top buyer questions | 1 call, $0.003 |
 | Read this Xiaohongshu note and summarize the top comments | 2 calls, $0.04 |
 
 ## Tips & guardrails
@@ -61,7 +61,7 @@ Create a dedicated capped API key for Windsurf in the console to track spend cle
 
 ### How much does FeedMCP cost in Windsurf?
 
-Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
 ### How do I prevent Windsurf from overspending?
 

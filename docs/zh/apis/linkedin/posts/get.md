@@ -1,6 +1,6 @@
 ---
-title: "LinkedIn 帖子详情 API：每次 $0.004 | FeedMCP"
-description: "一条公开帖子的正文、作者、时间、点赞和评论数；视频帖带字幕。 成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "LinkedIn 帖子详情 API：每次 $0.006 | FeedMCP"
+description: "一条公开帖子的正文、作者、时间、点赞和评论数；视频帖带字幕。 成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/linkedin/posts/get/"
 ---
 [数据接口](../../../apis.md) / [LinkedIn](../../linkedin.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/linkedin/posts/get/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/linkedin/posts/get` |
 | ID | `linkedin.posts.get` |
-| 价格 | **$0.004** / 次 |
+| 价格 | **$0.006** / 次 |
 | 返回 | 一个 内容（帖子）对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -62,7 +62,7 @@ canonical: "https://feedmcp.com/zh/apis/linkedin/posts/get/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -110,7 +110,7 @@ console.log(await res.json());
   "params": {
     "url": "https://www.linkedin.com/posts/checkers-sixty60_its-rough-out-there-but-with-checkers-activity-7527770056236101632-4cKX"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -153,10 +153,10 @@ console.log(await res.json());
     "platform": "linkedin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -168,19 +168,19 @@ console.log(await res.json());
 
 ## LinkedIn的其他接口
 
-- [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [LinkedIn 个人资料](https://feedmcp.com/zh/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
+- [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [LinkedIn 个人资料](https://feedmcp.com/zh/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [LinkedIn 视频字幕](https://feedmcp.com/zh/apis/linkedin/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题
 
 ### LinkedIn 帖子详情接口多少钱？
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

@@ -1,6 +1,6 @@
 ---
 title: "微信搜一搜 MCP 服务：3 个接口，让 Claude、Cursor 读微信搜一搜 | FeedMCP"
-description: "微信搜一搜远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 3 个微信搜一搜接口，每次 $0.02 起，免登录无封号风险。"
+description: "微信搜一搜远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 3 个微信搜一搜接口，每次 $0.03 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/wechat/"
 ---
 [MCP](../mcp.md) / [微信搜一搜](../apis/wechat.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/wechat/"
 
 # 微信搜一搜 MCP 服务：让 Claude、Cursor 与 AI 直接读微信搜一搜数据
 
-一行配置把 **微信搜一搜 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **3 个微信搜一搜公开数据接口**。每次 **$0.02 起**，按次付费，失败不收费，无需微信搜一搜账号或 Cookie。
+一行配置把 **微信搜一搜 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **3 个微信搜一搜公开数据接口**。每次 **$0.03 起**，按次付费，失败不收费，无需微信搜一搜账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -40,21 +40,21 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
-| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.accounts.search` | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 | $0.02 |
-| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.index.history` | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） | $0.10 |
-| [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.keywords.related` | 在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序 | $0.10 |
+| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.accounts.search` | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 | $0.03 |
+| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.index.history` | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） | $0.22 |
+| [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.keywords.related` | 在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序 | $0.22 |
 
 ## 3. 装好后直接对 AI 这样说
 
 - 「用 FeedMCP 的 `find` 免费查一下有哪些微信搜一搜接口和对应价格」（免费，不扣费）
-- 「调用 `wechat.accounts.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.02」
+- 「调用 `wechat.accounts.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.03」
 - 「查一下我当前的 FeedMCP 余额还剩多少」（调用 `account`，免费）
 
 ## 常见问题
 
 ### 怎么在 Claude Code 或 Cursor 中安装微信搜一搜 MCP 服务？
 
-在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.02 起，失败不收费。
+在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.03 起，失败不收费。
 
 ### 使用微信搜一搜 MCP 需要我自己的微信搜一搜账号或 Cookie 吗？
 

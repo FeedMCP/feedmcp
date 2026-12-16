@@ -1,24 +1,24 @@
 ---
-title: "X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流 | FeedMCP"
+title: "X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流 | FeedMCP"
 description: "详解 FeedMCP X 接口的按条计费机制（引用、提及、对话串、账号搜索），告别每月 $200 订阅。"
 canonical: "https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/"
 ---
 [技术指南](../guides.md)
 
 
-# X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流
+# X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流
 
-FeedMCP 对 X 的引用（`x.posts.quotes.list`）、提及（`x.users.mentions.list`）、完整对话串（`x.posts.thread.list`）采用 **$0.0003/条** 按量计费，账号搜索（`x.users.search`）采用 **$0.0004/条**，返回几条只付几条的钱。
+FeedMCP 对 X 的引用（`x.posts.quotes.list`）、提及（`x.users.mentions.list`）、完整对话串（`x.posts.thread.list`）采用 **$0.0005/条** 按量计费，账号搜索（`x.users.search`）采用 **$0.0006/条**，返回几条只付几条的钱。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [X 帖子的引用](https://feedmcp.com/zh/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/posts/quotes/list` | $0.0003/条（每次 $0.0003–0.006） |
-| [X 账号被提及](https://feedmcp.com/zh/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/users/mentions/list` | $0.0003/条（每次 $0.0003–0.006） |
-| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/posts/thread/list` | $0.0003/条（每次 $0.0003–0.015） |
-| [X 账号搜索](https://feedmcp.com/zh/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/users/search` | $0.0004/条（每次 $0.0004–0.008） |
-| [X 长文](https://feedmcp.com/zh/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/posts/article/get` | $0.002 |
+| [X 帖子的引用](https://feedmcp.com/zh/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/posts/quotes/list` | $0.0005/条（每次 $0.0005–0.01） |
+| [X 账号被提及](https://feedmcp.com/zh/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/users/mentions/list` | $0.0005/条（每次 $0.0005–0.01） |
+| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/posts/thread/list` | $0.0005/条（每次 $0.0005–0.025） |
+| [X 账号搜索](https://feedmcp.com/zh/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/users/search` | $0.0006/条（每次 $0.0006–0.012） |
+| [X 长文](https://feedmcp.com/zh/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/x/posts/article/get` | $0.003 |
 
 ## 实现步骤
 
@@ -28,7 +28,7 @@ FeedMCP 对 X 的引用（`x.posts.quotes.list`）、提及（`x.users.mentions.
 
 ### 2. 配合 `X-Max-Price` 设保护
 
-`X-Max-Price` 与该接口单次上限比较（例如引用接口上限为 `0.006`，对话串上限为 `0.015`）。
+`X-Max-Price` 与该接口单次上限比较（例如引用接口上限为 `0.01`，对话串上限为 `0.025`）。
 
 ### 3. 读取 `meta.billing` 核对单次明细
 
@@ -37,28 +37,28 @@ FeedMCP 对 X 的引用（`x.posts.quotes.list`）、提及（`x.users.mentions.
 ## 完整代码示例
 
 ```bash
-# 抓取一条 X 推文的完整对话串（$0.0003/条，单次上限 $0.015）
+# 抓取一条 X 推文的完整对话串（$0.0005/条，单次上限 $0.025）
 curl "https://api.feedmcp.com/v1/x/posts/thread/list?id=1937965171194167625" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.015"
+  -H "X-Max-Price: 0.025"
 
-# 读取一篇 X 长文全文（固定 $0.002/次）
+# 读取一篇 X 长文全文（固定 $0.003/次）
 curl "https://api.feedmcp.com/v1/x/posts/article/get?id=1937965171194167625" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 > **更省代码的方式**：也可以直接安装官方零依赖 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）调用 `client.call()`、`client.paginate()` 与跨平台 `client.search_posts()`，或在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) / [GitHub 193 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) 中直接查阅和试调参数。
 
 ## 费用估算
 
-如果某条帖子只有 3 条引用转发，只扣 **$0.0009**；如果没有新提及，只按单次下限或免费规则处理，远低于按月付费的官方套餐。
+按基础价计算，3 条引用约 **$0.0015**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ## 常见问题
 
 ### 跑完这份教程大概要花多少钱？
 
-如果某条帖子只有 3 条引用转发，只扣 **$0.0009**；如果没有新提及，只按单次下限或免费规则处理，远低于按月付费的官方套餐。
+按基础价计算，3 条引用约 **$0.0015**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ### 没有代码基础，能在 AI 里直接完成同样的事吗？
 

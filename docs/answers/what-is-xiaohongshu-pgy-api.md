@@ -16,11 +16,11 @@ Vet creators before booking campaigns (follower quality, engagement consistency,
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.creators.search` | $0.04 | Find Xiaohongshu bloggers on PGY by note content or name: followers, picture and video rates, read and engagement medians, cost per read, video completion and follower growth, 20 a page |
-| [PGY blogger overview](https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.creators.metrics` | $0.04 | PGY’s core figures for a blogger: impression, read and engagement medians, expected CPM, CPE and cost per read for pictures and videos, 30-day follower growth and response rate |
-| [PGY blogger follower quality](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.creators.followers.metrics` | $0.04 | A blogger’s followers over 30 days: gained, active, engaged, reading and paying followers, with rates |
-| [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.keywords.metrics` | $0.04 | A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period |
-| [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.notes.trending` | $0.04 | PGY’s content square boards (Xiaohongshu hot, product seeding, e-commerce, PGY collaborations and more), over the last 3–30 days, with reads, likes, saves and comments |
+| [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.creators.search` | $0.06 | Find Xiaohongshu bloggers on PGY by note content or name: followers, picture and video rates, read and engagement medians, cost per read, video completion and follower growth, 20 a page |
+| [PGY blogger overview](https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.creators.metrics` | $0.06 | PGY’s core figures for a blogger: impression, read and engagement medians, expected CPM, CPE and cost per read for pictures and videos, 30-day follower growth and response rate |
+| [PGY blogger follower quality](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.creators.followers.metrics` | $0.06 | A blogger’s followers over 30 days: gained, active, engaged, reading and paying followers, with rates |
+| [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.keywords.metrics` | $0.06 | A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period |
+| [PGY trending notes](https://feedmcp.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.pgy.notes.trending` | $0.06 | PGY’s content square boards (Xiaohongshu hot, product seeding, e-commerce, PGY collaborations and more), over the last 3–30 days, with reads, likes, saves and comments |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -39,14 +39,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/pgy/creators/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.04"
+  -H "X-Max-Price: 0.06"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.04 and up (pay per call, no subscription) |
+| Starting price | $0.06 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -60,7 +60,7 @@ Xiaohongshu Pugongying (PGY) is Xiaohongshu's official creator collaboration pla
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.04 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.06 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

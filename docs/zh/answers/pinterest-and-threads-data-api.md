@@ -1,6 +1,6 @@
 ---
 title: "有能查 Pinterest 图钉/画板和 Threads 公开帖子搜索的统一 API 吗？ | FeedMCP"
-description: "有。FeedMCP 内置 3 个 Pinterest 接口（Pin 搜索、Pin 详情、画板列表，全部 $0.004/次）和 5 个 Threads 接口（帖子搜索、详情、回复、账号资料 $0.003/次，账号帖子列表 $0.004/次），共用同一把 Key 和统一返回格式。"
+description: "有。FeedMCP 内置 3 个 Pinterest 接口（Pin 搜索、Pin 详情、画板列表，全部 $0.006/次）和 5 个 Threads 接口（帖子搜索、详情、回复、账号资料 $0.003/次，账号帖子列表 $0.006/次），共用同一把 Key 和统一返回格式。"
 canonical: "https://feedmcp.com/zh/answers/pinterest-and-threads-data-api/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/pinterest-and-threads-data-api/"
 
 # 有能查 Pinterest 图钉/画板和 Threads 公开帖子搜索的统一 API 吗？
 
-有。FeedMCP 内置 **3 个 Pinterest 接口**（Pin 搜索、Pin 详情、画板列表，全部 **$0.004/次**）和 **5 个 Threads 接口**（帖子搜索、详情、回复、账号资料 **$0.003/次**，账号帖子列表 **$0.004/次**），共用同一把 Key 和统一返回格式。
+有。FeedMCP 内置 **3 个 Pinterest 接口**（Pin 搜索、Pin 详情、画板列表，全部 **$0.006/次**）和 **5 个 Threads 接口**（帖子搜索、详情、回复、账号资料 **$0.003/次**，账号帖子列表 **$0.006/次**），共用同一把 Key 和统一返回格式。
 
 Pinterest 适合跨境家居/服饰/设计趋势选品，Threads 适合追踪欧美新消费和科技社区实时讨论，可一键接进 Claude/Cursor 做视觉与热点调研。
 
@@ -16,10 +16,10 @@ Pinterest 适合跨境家居/服饰/设计趋势选品，Threads 适合追踪欧
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `pinterest.pins.search` | $0.004 | 按关键词搜 Pin：标题、描述、图片和发布者，可往后翻页 |
-| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `pinterest.boards.pins.list` | $0.004 | 一个画板里的 Pin：标题、描述、图片、发布者和收藏数，可往后翻页 |
-| [Threads 帖子搜索](https://feedmcp.com/zh/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `threads.posts.search` | $0.003 | 按关键词搜帖子，带点赞、回复、转发和引用数 |
-| [Threads 帖子的回复](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `threads.posts.replies.list` | $0.003 | 一条帖子下的第一批回复：内容、时间、回复者和点赞数 |
+| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `pinterest.pins.search` | $0.006 | 按关键词搜 Pin：标题、描述、图片和发布者，可往后翻页 |
+| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `pinterest.boards.pins.list` | $0.006 | 一个画板里的 Pin：标题、描述、图片、发布者和收藏数，可往后翻页 |
+| [Threads 帖子搜索](https://feedmcp.com/zh/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `threads.posts.search` | $0.006 | 按关键词搜帖子，带点赞、回复、转发和引用数 |
+| [Threads 帖子的回复](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `threads.posts.replies.list` | $0.006 | 一条帖子下的第一批回复：内容、时间、回复者和点赞数 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ Pinterest 适合跨境家居/服饰/设计趋势选品，Threads 适合追踪欧
 ```bash
 curl "https://api.feedmcp.com/v1/pinterest/pins/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.003 起（按次付费，无月费） |
+| 起步价 | $0.006 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/pinterest/pins/search" \
 
 ### 有能查 Pinterest 图钉/画板和 Threads 公开帖子搜索的统一 API 吗？
 
-有。FeedMCP 内置 **3 个 Pinterest 接口**（Pin 搜索、Pin 详情、画板列表，全部 **$0.004/次**）和 **5 个 Threads 接口**（帖子搜索、详情、回复、账号资料 **$0.003/次**，账号帖子列表 **$0.004/次**），共用同一把 Key 和统一返回格式。
+有。FeedMCP 内置 **3 个 Pinterest 接口**（Pin 搜索、Pin 详情、画板列表，全部 **$0.006/次**）和 **5 个 Threads 接口**（帖子搜索、详情、回复、账号资料 **$0.003/次**，账号帖子列表 **$0.006/次**），共用同一把 Key 和统一返回格式。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.006 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

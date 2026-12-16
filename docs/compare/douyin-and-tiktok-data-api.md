@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/compare/douyin-and-tiktok-data-api/"
 
 # Best Douyin data API in 2026: the official open platform, third-party APIs, DIY scrapers and FeedMCP compared
 
-**Short answer**: for Douyin videos, comments, accounts, search and creator data, a third-party pay-per-call API is the least work. Douyin's open platform is built around user authorization, so it mostly returns the authorizing account's own data, and video search needs a separate permission; a DIY scraper means maintaining `a_bogus` signatures, slider captchas and proxy pools forever. Among third parties, **TikHub** has about 330 Douyin endpoints (often several Web and App versions of one action) and charges per call; **JustOneAPI** documents 61 Douyin endpoints focused on Xingtu, live rooms and Douyin e-commerce, with prices shown only after sign-in; **FeedMCP** offers a curated set of 29 commonly used endpoints (12 Xingtu, 8 Ocean Engine Index), does not charge failed calls and lets every call carry a price cap; reviewing one creator (profile, latest 30 videos and the first page of comments on each) costs about $0.066, and watching 10 keywords for a month about $6.00. The same key and the same fields also cover TikTok, Xiaohongshu, YouTube and the rest of its 21 platforms, with one MCP address for AI agents.
+**Short answer**: for Douyin videos, comments, accounts, search and creator data, a third-party pay-per-call API is the least work. Douyin's open platform is built around user authorization, so it mostly returns the authorizing account's own data, and video search needs a separate permission; a DIY scraper means maintaining `a_bogus` signatures, slider captchas and proxy pools forever. Among third parties, **TikHub** has about 330 Douyin endpoints (often several Web and App versions of one action) and charges per call; **JustOneAPI** documents 61 Douyin endpoints focused on Xingtu, live rooms and Douyin e-commerce, with prices shown only after sign-in; **FeedMCP** offers a curated set of 29 commonly used endpoints (12 Xingtu, 8 Ocean Engine Index), does not charge failed calls and lets every call carry a price cap; reviewing one creator (profile, latest 30 videos and the first page of comments on each) costs about $0.099, and watching 10 keywords for a month about $9.00. The same key and the same fields also cover TikTok, Xiaohongshu, YouTube and the rest of its 21 platforms, with one MCP address for AI agents.
 
 ## Pick by need (the one-minute version)
 
@@ -22,7 +22,7 @@ canonical: "https://feedmcp.com/compare/douyin-and-tiktok-data-api/"
 
 | Option | Douyin coverage | Billing | Failed calls and spend control | Free trial | AI / MCP |
 | --- | --- | --- | --- | --- | --- |
-| **FeedMCP** | 29 endpoints: 9 core (videos, comments and replies, accounts, search, trending, daily account data), 12 Xingtu, 8 Ocean Engine Index | Per call, every endpoint's price published; reviewing one creator (33 calls) costs about $0.066 | Failed calls free; a price cap on every call and a spending limit per key | $0.10 on sign-up, no card | One address for all 21 platforms, 4 tools; OAuth supported |
+| **FeedMCP** | 29 endpoints: 9 core (videos, comments and replies, accounts, search, trending, daily account data), 12 Xingtu, 8 Ocean Engine Index | Per call, every endpoint's price published; reviewing one creator (33 calls) costs about $0.099 | Failed calls free; a price cap on every call and a spending limit per key | $0.10 on sign-up, no card | One address for all 21 platforms, 4 tools; OAuth supported |
 | **TikHub** | About 330 endpoints across Web, App V3, search, billboard, Xingtu, Ocean Engine Index, DOU+ and more, often several versions of one action | Per call (unit prices on its pricing page) | Failed-call billing not stated on the pricing page; no per-call cap documented | $0.05 on sign-up (about 50 calls); some endpoints excluded | One address per platform, 329 Douyin tools; API key |
 | **JustOneAPI** | 61 in its docs, covering core data, Xingtu, live rooms, e-commerce and Douyin Index | Prices shown after sign-in | Failed-call billing not stated on its site or docs | Free online trial after sign-up | One address; OAuth or API token |
 | Douyin open platform (official) | Built around user authorization: the authorizing account's profile, follower insights and video data; video and image-post search need separate permissions; no endpoint for comments on arbitrary videos or Xingtu rate cards | Developer registration, an app and review | — | — | None |
@@ -35,19 +35,19 @@ Unit prices alone do not tell you the bill; pricing the job does. The table is c
 
 | Task | Calls made | Calls | FeedMCP cost |
 | --- | --- | --- | --- |
-| Review one creator | 1 profile call + 2 pages of videos (the latest 30) + the first page of comments on each of the 30 videos | 33 | **$0.066** |
-| Review one creator with their Xingtu rate card | All of the above + 1 call to map the account to a Xingtu ID + 1 rate card call | 35 | **$0.108** |
-| Read 200 comments on one viral video | 10 pages of comments at 20 a page | 10 | **$0.02** |
-| Compare Xingtu rate cards for 30 candidate creators | 1 Xingtu ID lookup + 1 rate card call per creator | 60 | **$1.26** |
-| Watch 10 keywords for a month | One page of the newest videos per keyword per day, 10 × 30 days | 300 | **$6.00** |
+| Review one creator | 1 profile call + 2 pages of videos (the latest 30) + the first page of comments on each of the 30 videos | 33 | **$0.099** |
+| Review one creator with their Xingtu rate card | All of the above + 1 call to map the account to a Xingtu ID + 1 rate card call | 35 | **$0.162** |
+| Read 200 comments on one viral video | 10 pages of comments at 20 a page | 10 | **$0.03** |
+| Compare Xingtu rate cards for 30 candidate creators | 1 Xingtu ID lookup + 1 rate card call per creator | 60 | **$1.89** |
+| Watch 10 keywords for a month | One page of the newest videos per keyword per day, 10 × 30 days | 300 | **$9.00** |
 
-The $0.10 sign-up credit needs no card, covers the first row in full, and is enough for 50 comment pages or 5 video searches. Every call can carry a price cap (above it, nothing is called or charged), and every key can have a spending limit, so a looping script or agent cannot overspend. This request searches this week's most-liked camping videos with the call capped at $0.02:
+The $0.10 sign-up credit needs no card, covers the first row in full, and is enough for 33 comment pages or 3 video searches. Every call can carry a price cap (above it, nothing is called or charged), and every key can have a spending limit, so a looping script or agent cannot overspend. This request searches this week's most-liked camping videos with the call capped at $0.03:
 
 ```bash
 curl -G "https://api.feedmcp.com/v1/douyin/videos/search" \
   --data-urlencode "keyword=露营" -d sort=likes -d time=week \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## FeedMCP's Douyin endpoints, measured
@@ -111,7 +111,7 @@ Douyin has an open platform, but most of its endpoints are built on user authori
 
 ### How much does a Douyin data API cost?
 
-Third parties mostly charge per call, so it is easier to price the job. On FeedMCP, reviewing one creator's latest 30 videos plus the first page of comments on each costs about $0.066, adding their Xingtu rate card about $0.108, and watching 10 keywords for a month about $6.00; failed calls are free and every endpoint's price is published in the catalog. TikHub lists unit prices on its pricing page; JustOneAPI shows prices after sign-in.
+Third parties mostly charge per call, so it is easier to price the job. On FeedMCP, reviewing one creator's latest 30 videos plus the first page of comments on each costs about $0.099, adding their Xingtu rate card about $0.162, and watching 10 keywords for a month about $9.00; failed calls are free and every endpoint's price is published in the catalog. TikHub lists unit prices on its pricing page; JustOneAPI shows prices after sign-in.
 
 ### Am I charged for failed calls?
 
@@ -127,7 +127,7 @@ Yes. Add `https://api.feedmcp.com/mcp` as a remote MCP server, authorize with OA
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 

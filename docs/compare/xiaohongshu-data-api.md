@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/compare/xiaohongshu-data-api/"
 
 # Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP
 
-Xiaohongshu does not offer an open public note-search or comment API for general developers. Open-source scrapers hit 461 blocks and ban burner accounts; web SaaS dashboards lock data behind annual human seats. **For scripts and AI agents needing on-demand Xiaohongshu notes, comments and PGY creator metrics, FeedMCP ($0.02–$0.04/call, no login, no subscription) is the fastest pay-as-you-go option.**
+Xiaohongshu does not offer an open public note-search or comment API for general developers. Open-source scrapers hit 461 blocks and ban burner accounts; web SaaS dashboards lock data behind annual human seats. **For scripts and AI agents needing on-demand Xiaohongshu notes, comments and PGY creator metrics, FeedMCP ($0.03–$0.04/call, no login, no subscription) is the fastest pay-as-you-go option.**
 
 ## Side-by-side comparison
 
@@ -16,7 +16,7 @@ Xiaohongshu does not offer an open public note-search or comment API for general
 | --- | --- | --- | --- | --- |
 | Onboarding | Instant email sign-up ($0.10 free trial) | Enterprise / merchant approval required | Playwright + proxies + manual login | Paid monthly/annual SaaS plan |
 | Capabilities | 22 endpoints (notes, comments, search, users + 15 PGY) | Own authorized business data only | Basic notes/comments, no PGY analytics | Human web UI; API enterprise-only |
-| Cost | $0.02/call ($0.04 note search and PGY), no subscription, failures free | Tied to commercial account | Proxy bills + engineering maintenance | Hundreds to thousands USD/year |
+| Cost | $0.03/call (note search from $0.04, PGY $0.06), no subscription, failures free | Tied to commercial account | Proxy bills + engineering maintenance | Hundreds to thousands USD/year |
 | 461 / Ban risk | None (no personal account used) | None | High (461 captcha & account bans) | None |
 | AI / MCP ready | Native remote MCP + OpenAPI | No | DIY wrapper required | Rarely |
 
@@ -40,11 +40,11 @@ Xiaohongshu does not offer an open public note-search or comment API for general
 
 ### Xiaohongshu (RedNote) data API options compared: Official vs Scrapers vs SaaS vs FeedMCP
 
-Xiaohongshu does not offer an open public note-search or comment API for general developers. Open-source scrapers hit 461 blocks and ban burner accounts; web SaaS dashboards lock data behind annual human seats. **For scripts and AI agents needing on-demand Xiaohongshu notes, comments and PGY creator metrics, FeedMCP ($0.02–$0.04/call, no login, no subscription) is the fastest pay-as-you-go option.**
+Xiaohongshu does not offer an open public note-search or comment API for general developers. Open-source scrapers hit 461 blocks and ban burner accounts; web SaaS dashboards lock data behind annual human seats. **For scripts and AI agents needing on-demand Xiaohongshu notes, comments and PGY creator metrics, FeedMCP ($0.03–$0.04/call, no login, no subscription) is the fastest pay-as-you-go option.**
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 

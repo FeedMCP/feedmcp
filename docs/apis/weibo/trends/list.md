@@ -1,6 +1,6 @@
 ---
-title: "Weibo trending searches API: $0.002 a call | FeedMCP"
-description: "The top 50 Weibo trending searches right now: rank, heat and label, overall or by category. $0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
+title: "Weibo trending searches API: $0.003 a call | FeedMCP"
+description: "The top 50 Weibo trending searches right now: rank, heat and label, overall or by category. $0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
 canonical: "https://feedmcp.com/apis/weibo/trends/list/"
 ---
 [Data APIs](../../../apis.md) / [Weibo](../../weibo.md)
@@ -14,7 +14,7 @@ The top 50 Weibo trending searches right now: rank, heat and label, overall or b
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/weibo/trends/list` |
 | ID | `weibo.trends.list` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | A page of Trend objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -41,7 +41,7 @@ The top 50 Weibo trending searches right now: rank, heat and label, overall or b
 
 ## When you are charged
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -87,7 +87,7 @@ From an AI with FeedMCP installed, the `call` tool:
 {
   "endpoint": "weibo.trends.list",
   "params": {},
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -129,10 +129,10 @@ The data below is made up; the shape is the real one.
     "platform": "weibo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -144,19 +144,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Weibo endpoints
 
-- [Weibo post](https://feedmcp.com/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Weibo post](https://feedmcp.com/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
-- [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
 ## Questions
 
 ### How much does the Weibo trending searches endpoint cost?
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 ### Do I need a platform account?
 

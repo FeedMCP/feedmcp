@@ -1,6 +1,6 @@
 ---
 title: "How do I export a full X (Twitter) thread, quotes and replies? | FeedMCP"
-description: "Use x.posts.thread.list ($0.0003/item, $0.0003–$0.015 per call) to retrieve the full thread in one call, plus x.posts.quotes.list ($0.0003/item, max…"
+description: "Use x.posts.thread.list ($0.0005/item, $0.0005–$0.025 per call) to retrieve the full thread in one call, plus x.posts.quotes.list ($0.0005/item, max…"
 canonical: "https://feedmcp.com/answers/export-x-twitter-threads-and-replies/"
 ---
 [Answers](../answers.md)
@@ -8,18 +8,18 @@ canonical: "https://feedmcp.com/answers/export-x-twitter-threads-and-replies/"
 
 # How do I export a full X (Twitter) thread, quotes and replies?
 
-Use `x.posts.thread.list` (**$0.0003/item**, $0.0003–$0.015 per call) to retrieve the full thread in one call, plus `x.posts.quotes.list` (**$0.0003/item**, max $0.006) and `x.posts.replies.list` (**$0.002/page**) for reactions.
+Use `x.posts.thread.list` (**$0.0005/item**, $0.0005–$0.025 per call) to retrieve the full thread in one call, plus `x.posts.quotes.list` (**$0.0005/item**, max $0.01) and `x.posts.replies.list` (**$0.003/page**) for reactions.
 
-A 10-tweet thread costs just **$0.003**, making it practical to archive X research threads directly into your notes or LLM context. See the [X per-item guide](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
+A 10-tweet thread costs just **$0.005**, making it practical to archive X research threads directly into your notes or LLM context. See the [X per-item guide](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
 ## Endpoints and pricing
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.thread.list` | $0.0003 per item ($0.0003–0.015 a call) | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) |
-| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.quotes.list` | $0.0003 per item ($0.0003–0.006 a call) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first |
-| [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.replies.list` | $0.002 | Replies under a post: text, time, author, likes and reply count |
-| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.article.get` | $0.002 | The X Article (long-form post) a post shares: title, full text, cover, author, views, likes, replies and quotes |
+| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.thread.list` | $0.0005 per item ($0.0005–0.025 a call) | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) |
+| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.quotes.list` | $0.0005 per item ($0.0005–0.01 a call) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first |
+| [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.replies.list` | $0.003 | Replies under a post: text, time, author, likes and reply count |
+| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.article.get` | $0.003 | The X Article (long-form post) a post shares: title, full text, cover, author, views, likes, replies and quotes |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/x/posts/thread/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.015"
+  -H "X-Max-Price: 0.025"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.0003 and up (pay per call, no subscription) |
+| Starting price | $0.0005 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/x/posts/thread/list" \
 
 ### How do I export a full X (Twitter) thread, quotes and replies?
 
-Use `x.posts.thread.list` (**$0.0003/item**, $0.0003–$0.015 per call) to retrieve the full thread in one call, plus `x.posts.quotes.list` (**$0.0003/item**, max $0.006) and `x.posts.replies.list` (**$0.002/page**) for reactions.
+Use `x.posts.thread.list` (**$0.0005/item**, $0.0005–$0.025 per call) to retrieve the full thread in one call, plus `x.posts.quotes.list` (**$0.0005/item**, max $0.01) and `x.posts.replies.list` (**$0.003/page**) for reactions.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.0003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.0005 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

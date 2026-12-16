@@ -1,5 +1,5 @@
 ---
-title: "跨平台竞品广告库检索 API（Meta / Google / TikTok / LinkedIn）（12 个接口，$0.004 起） | FeedMCP"
+title: "跨平台竞品广告库检索 API（Meta / Google / TikTok / LinkedIn）（12 个接口，$0.006 起） | FeedMCP"
 description: "一把 Key 查询 Meta 广告资料库、Google 广告透明中心、TikTok 广告库与创意中心、LinkedIn 广告库中的在投素材、文案与广告主信息。"
 canonical: "https://feedmcp.com/zh/roles/ads/"
 ---
@@ -8,23 +8,23 @@ canonical: "https://feedmcp.com/zh/roles/ads/"
 
 # 跨平台竞品广告库检索 API（Meta / Google / TikTok / LinkedIn）
 
-不用手工翻四个广告后台：FeedMCP 把 Meta Ad Library、Google Ads Transparency、TikTok Ads / Creative Center 和 LinkedIn Ads 统一为相同的 `ad` 对象（含文案、落地页、投放状态、展示区间与媒体链接），每次调用 **$0.004**，支持按关键词或广告主批量监测竞品投放。
+不用手工翻四个广告后台：FeedMCP 把 Meta Ad Library、Google Ads Transparency、TikTok Ads / Creative Center 和 LinkedIn Ads 统一为相同的 `ad` 对象（含文案、落地页、投放状态、展示区间与媒体链接），每次调用 **$0.006**，支持按关键词或广告主批量监测竞品投放。
 
 ## 全部 12 个接口与价格
 
 | 平台 | 接口 | ID | 每次价格 |
 | --- | --- | --- | --- |
-| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.ads.search` | $0.004 |
-| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok 广告详情](https://feedmcp.com/zh/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.ads.get` | $0.004 |
-| [LinkedIn](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `linkedin.ads.search` | $0.004 |
-| [LinkedIn](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `linkedin.ads.get` | $0.004 |
-| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.ads.search` | $0.004 |
-| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.advertisers.ads.list` | $0.004 |
-| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.ads.get` | $0.004 |
-| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.advertisers.search` | $0.004 |
-| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google.advertisers.ads.list` | $0.004 |
-| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 广告详情](https://feedmcp.com/zh/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google.ads.get` | $0.004 |
-| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google.advertisers.search` | $0.004 |
+| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.ads.search` | $0.006 |
+| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok 广告详情](https://feedmcp.com/zh/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.ads.get` | $0.006 |
+| [LinkedIn](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `linkedin.ads.search` | $0.006 |
+| [LinkedIn](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `linkedin.ads.get` | $0.006 |
+| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.ads.search` | $0.006 |
+| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.advertisers.ads.list` | $0.006 |
+| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.ads.get` | $0.006 |
+| [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.advertisers.search` | $0.006 |
+| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google.advertisers.ads.list` | $0.006 |
+| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 广告详情](https://feedmcp.com/zh/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google.ads.get` | $0.006 |
+| [Google 广告透明中心](https://feedmcp.com/zh/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google.advertisers.search` | $0.006 |
 | [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告视频字幕](https://feedmcp.com/zh/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.ads.transcript.get` | $0.006 |
 
 ## 在 AI（MCP）里直接这样说
@@ -37,7 +37,7 @@ canonical: "https://feedmcp.com/zh/roles/ads/"
 
 ### 跨平台竞品广告库检索 API（Meta / Google / TikTok / LinkedIn）覆盖哪些平台？多少钱一次？
 
-共包含 **12 个跨平台统一接口**，单次调用 **$0.004 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
+共包含 **12 个跨平台统一接口**，单次调用 **$0.006 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
 
 ### 不同平台返回的字段格式一样吗？
 

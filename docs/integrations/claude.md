@@ -16,7 +16,7 @@ Connect FeedMCP to Claude Desktop or Claude.ai via OAuth 2.1 (no API key) so Cla
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
+| Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -55,8 +55,8 @@ Restart Claude Desktop and check the tool menu to confirm `find`, `describe`, `c
 
 | Prompt | Estimated cost |
 | --- | --- |
-| Read this X Article and summarize the 5 main arguments | 1 call, $0.002 |
-| Check Nike's active ads in the Meta Ad Library and summarize the top 10 copy hooks | 1 call, $0.004 |
+| Read this X Article and summarize the 5 main arguments | 1 call, $0.003 |
+| Check Nike's active ads in the Meta Ad Library and summarize the top 10 copy hooks | 1 call, $0.006 |
 | Check my remaining FeedMCP balance and key spend cap | Calls account (free) |
 
 ## Tips & guardrails
@@ -67,7 +67,7 @@ Never paste your live API key into chat messages; keep it strictly inside your l
 
 ### How much does FeedMCP cost in Claude (Desktop / Web)?
 
-Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
 ### How do I prevent Claude (Desktop / Web) from overspending?
 

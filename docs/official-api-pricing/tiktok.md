@@ -1,6 +1,6 @@
 ---
 title: "Is the TikTok API Free? (2026) Display, Research & Commercial API Limits | FeedMCP"
-description: "Official TikTok APIs cost $0, but Display API only reads opted-in users and Research API is strictly non-commercial academic (1,000 req/day). Compare with FeedMCP from $0.002/call."
+description: "Official TikTok APIs cost $0, but Display API only reads opted-in users and Research API is strictly non-commercial academic (1,000 req/day). Compare with FeedMCP from $0.003/call."
 canonical: "https://feedmcp.com/official-api-pricing/tiktok/"
 ---
 [Official API Pricing](../official-api-pricing.md) / TikTok
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/official-api-pricing/tiktok/"
 
 # Is the TikTok API Free? (2026) Display, Research & Commercial API Limits
 
-**Official TikTok APIs charge $0, but there is no official commercial API for searching public TikTok videos, comments, trends or TikTok Shop**: Display API only reads data for users who sign into your app via OAuth (600 req/min), Research API is restricted to vetted academic/non-profit researchers (1,000 req/day, strictly non-commercial), and Commercial Content API focuses on ad transparency data. With **FeedMCP**, 15 public TikTok endpoints require no app review or TikTok login: video search, details, comments, profiles and trends cost **$0.002/call**, Ad Library and TikTok Shop endpoints cost **$0.004/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit (up to 50 calls) and failed calls free.
+**Official TikTok APIs charge $0, but there is no official commercial API for searching public TikTok videos, comments, trends or TikTok Shop**: Display API only reads data for users who sign into your app via OAuth (600 req/min), Research API is restricted to vetted academic/non-profit researchers (1,000 req/day, strictly non-commercial), and Commercial Content API focuses on ad transparency data. With **FeedMCP**, 15 public TikTok endpoints require no app review or TikTok login: video search, details, comments, profiles and trends cost **$0.003/call**, Ad Library and TikTok Shop endpoints cost **$0.006/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit (up to 33 calls) and failed calls free.
 
-Verified 2026-12-14 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-15 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official TikTok API cost? Quotas & access rules
 
@@ -40,12 +40,12 @@ FeedMCP provides 15 normalized TikTok public data endpoints—including Ad Libra
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
-| Search public videos by keyword, region & time | [`tiktok.videos.search`](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ $0.10 per 1,000 videos | Failures free; empty search billed |
-| Paginated video comments & likes | [`tiktok.videos.comments.list`](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ $0.10 per 1,000 comments | Failures, timeouts & 404 free |
-| List a creator's public videos | [`tiktok.users.videos.list`](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ $0.10 per 1,000 videos | Failures, timeouts & 404 free |
-| Extract TikTok video transcript & timestamps | [`tiktok.videos.transcript.get`](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 videos = $6.00 (no transcript = free) | Failures, timeouts & 404 free |
-| Search TikTok Ad Library by keyword/country | [`tiktok.ads.search`](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.004** | ~50 pages ≈ $0.20 per 1,000 ads | Failures free; empty search billed |
-| Fetch TikTok Shop buyer reviews | [`tiktok.shop.products.reviews.list`](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.004** | Billed per page at $0.004/page | Failures, timeouts & 404 free |
+| Search public videos by keyword, region & time | [`tiktok.videos.search`](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures free; empty search billed |
+| Paginated video comments & likes | [`tiktok.videos.comments.list`](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| List a creator's public videos | [`tiktok.users.videos.list`](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| Extract TikTok video transcript & timestamps | [`tiktok.videos.transcript.get`](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures, timeouts & 404 free |
+| Search TikTok Ad Library by keyword/country | [`tiktok.ads.search`](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures free; empty search billed |
+| Fetch TikTok Shop buyer reviews | [`tiktok.shop.products.reviews.list`](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures, timeouts & 404 free |
 
 ## Call it in 3 lines or from your AI (MCP)
 
@@ -56,7 +56,7 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/videos/search?keyword=camping&region=US" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ### Ask your AI over MCP
@@ -78,11 +78,11 @@ All official TikTok APIs (Display, Research, Content Posting and Commercial Cont
 
 ### Can a commercial app use the TikTok Research API?
 
-No. TikTok restricts Research API access to vetted academic and non-profit researchers. Commercial teams needing public video search, comments, ads or TikTok Shop data can use FeedMCP starting at $0.002/call.
+No. TikTok restricts Research API access to vetted academic and non-profit researchers. Commercial teams needing public video search, comments, ads or TikTok Shop data can use FeedMCP starting at $0.003/call.
 
 ### Does FeedMCP support TikTok Shop and video transcripts too?
 
-Yes. FeedMCP covers TikTok Shop product search, details, seller catalogs and buyer reviews ($0.004/call) plus video transcripts ($0.006/call) under the same key.
+Yes. FeedMCP covers TikTok Shop product search, details, seller catalogs and buyer reviews ($0.006/call) plus video transcripts ($0.006/call) under the same key.
 
 ### Are failed TikTok calls charged on FeedMCP?
 
@@ -90,7 +90,7 @@ No. Timeouts, deleted videos, missing transcripts and upstream errors are always
 
 ## Official sources
 
-Official TikTok pricing and quota details verified on 2026-12-14 from:
+Official TikTok pricing and quota details verified on 2026-12-15 from:
 
 - [TikTok Display API overview](https://developers.tiktok.com/products/display-api/)
 - [TikTok Research API overview](https://developers.tiktok.com/products/research-api/)

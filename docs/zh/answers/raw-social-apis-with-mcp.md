@@ -8,18 +8,18 @@ canonical: "https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/"
 
 # 怎么用远程 MCP 统一调用抖音、小红书和 X API？
 
-直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 21 个平台清洗为 11 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.002–$0.04/次），且失败不扣费。
+直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 21 个平台清洗为 11 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.003–$0.04/次），且失败不扣费。
 
-除了抖音、小红书、微博、B 站和 TikTok，FeedMCP 在同一把 Key 里还补齐了单一上游没有的**微信指数、公众号认证主体、Meta/Google/LinkedIn 广告库以及 X 按条计费（$0.0003/条）接口**。若个别业务需要底层扩展字段，在已核对接口上传 `view=full` 即可免费附带 `raw` 字段。详见 [原始社媒 API 与 FeedMCP 对比](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
+除了抖音、小红书、微博、B 站和 TikTok，FeedMCP 在同一把 Key 里还补齐了单一上游没有的**微信指数、公众号认证主体、Meta/Google/LinkedIn 广告库以及 X 按条计费（$0.0005/条）接口**。若个别业务需要底层扩展字段，在已核对接口上传 `view=full` 即可免费附带 `raw` 字段。详见 [原始社媒 API 与 FeedMCP 对比](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
 ## 用到的接口与价格
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.get` | $0.002 | 一个作品的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02（主线路失败、改走备用线路时 $0.03） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
-| [TikTok 视频详情](https://feedmcp.com/zh/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.get` | $0.002 | 一条视频的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
-| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.index.history` | $0.10 | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） |
+| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.get` | $0.003 | 一个作品的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
+| [TikTok 视频详情](https://feedmcp.com/zh/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.get` | $0.003 | 一条视频的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
+| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.index.history` | $0.22 | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/"
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/videos/get?id=7372484719365098803" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/douyin/videos/get?id=7372484719365098803" \
 
 ### 怎么用远程 MCP 统一调用抖音、小红书和 X API？
 
-直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 21 个平台清洗为 11 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.002–$0.04/次），且失败不扣费。
+直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 21 个平台清洗为 11 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.003–$0.04/次），且失败不扣费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

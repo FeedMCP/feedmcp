@@ -1,6 +1,6 @@
 ---
 title: "怎么用 API 查微信指数、微信搜一搜联想词和公众号主体信息？ | FeedMCP"
-description: "FeedMCP 提供微信生态商业洞察接口：wechat.index.history（微信指数趋势，$0.10）、wechat.keywords.related（搜一搜下拉联想词，$0.10）、wechat.accounts.search（搜索公众号/服务号/视频号/小程序，$0.02）以及 wechat_mp"
+description: "FeedMCP 提供微信生态商业洞察接口：wechat.index.history（微信指数趋势，$0.22）、wechat.keywords.related（搜一搜下拉联想词，$0.22）、wechat.accounts.search（搜索公众号/服务号/视频号/小程序，$0.03）以及 wechat_mp"
 canonical: "https://feedmcp.com/zh/answers/wechat-index-and-search-api/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/wechat-index-and-search-api/"
 
 # 怎么用 API 查微信指数、微信搜一搜联想词和公众号主体信息？
 
-FeedMCP 提供微信生态商业洞察接口：`wechat.index.history`（微信指数趋势，**$0.10**）、`wechat.keywords.related`（搜一搜下拉联想词，**$0.10**）、`wechat.accounts.search`（搜索公众号/服务号/视频号/小程序，**$0.02**）以及 `wechat_mp.accounts.owner.get`（公众号认证主体，**$0.10**）。
+FeedMCP 提供微信生态商业洞察接口：`wechat.index.history`（微信指数趋势，**$0.22**）、`wechat.keywords.related`（搜一搜下拉联想词，**$0.22**）、`wechat.accounts.search`（搜索公众号/服务号/视频号/小程序，**$0.03**）以及 `wechat_mp.accounts.owner.get`（公众号认证主体，**$0.22**）。
 
 常用于品牌声量评估、微信搜一搜 SEO 拓词以及识别竞品矩阵号背后的注册主体公司。详见 [微信搜一搜 API](https://feedmcp.com/zh/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 和 [微信公众号 API](https://feedmcp.com/zh/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,10 +16,10 @@ FeedMCP 提供微信生态商业洞察接口：`wechat.index.history`（微信�
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.index.history` | $0.10 | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） |
-| [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.keywords.related` | $0.10 | 在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序 |
-| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.accounts.search` | $0.02 | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 |
-| [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.owner.get` | $0.10 | 一个公众号的注册主体：公司名、主体类型、注册国家、认证状态和日期、注册时间，以及授权的第三方服务 |
+| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.index.history` | $0.22 | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） |
+| [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.keywords.related` | $0.22 | 在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序 |
+| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat.accounts.search` | $0.03 | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 |
+| [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.owner.get` | $0.22 | 一个公众号的注册主体：公司名、主体类型、注册国家、认证状态和日期、注册时间，以及授权的第三方服务 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ FeedMCP 提供微信生态商业洞察接口：`wechat.index.history`（微信�
 ```bash
 curl "https://api.feedmcp.com/v1/wechat/index/history" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.10"
+  -H "X-Max-Price: 0.22"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/wechat/index/history" \
 
 ### 怎么用 API 查微信指数、微信搜一搜联想词和公众号主体信息？
 
-FeedMCP 提供微信生态商业洞察接口：`wechat.index.history`（微信指数趋势，**$0.10**）、`wechat.keywords.related`（搜一搜下拉联想词，**$0.10**）、`wechat.accounts.search`（搜索公众号/服务号/视频号/小程序，**$0.02**）以及 `wechat_mp.accounts.owner.get`（公众号认证主体，**$0.10**）。
+FeedMCP 提供微信生态商业洞察接口：`wechat.index.history`（微信指数趋势，**$0.22**）、`wechat.keywords.related`（搜一搜下拉联想词，**$0.22**）、`wechat.accounts.search`（搜索公众号/服务号/视频号/小程序，**$0.03**）以及 `wechat_mp.accounts.owner.get`（公众号认证主体，**$0.22**）。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

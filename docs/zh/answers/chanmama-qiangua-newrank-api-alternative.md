@@ -1,6 +1,6 @@
 ---
 title: "蝉妈妈、千瓜、新榜有公开 API 吗？开发或接 AI 有什么替代方案？ | FeedMCP"
-description: "蝉妈妈、千瓜、新榜主要面向人工网页端查看，公开开发者 API 往往需要高昂的企业年费商务定制。如果你需要给程序或 AI Agent 按需查抖音星图、小红书蒲公英和微信公众号数据，FeedMCP 提供免年费、按次计费（$0.002–$0.04/次）的公开 REST API 和 MCP，注册即用。"
+description: "蝉妈妈、千瓜、新榜主要面向人工网页端查看，公开开发者 API 往往需要高昂的企业年费商务定制。如果你需要给程序或 AI Agent 按需查抖音星图、小红书蒲公英和微信公众号数据，FeedMCP 提供免年费、按次计费（$0.003–$0.04/次）的公开 REST API 和 MCP，注册即用。"
 canonical: "https://feedmcp.com/zh/answers/chanmama-qiangua-newrank-api-alternative/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/chanmama-qiangua-newrank-api-alternat
 
 # 蝉妈妈、千瓜、新榜有公开 API 吗？开发或接 AI 有什么替代方案？
 
-蝉妈妈、千瓜、新榜主要面向人工网页端查看，公开开发者 API 往往需要高昂的企业年费商务定制。如果你需要给程序或 AI Agent 按需查抖音星图、小红书蒲公英和微信公众号数据，**FeedMCP 提供免年费、按次计费（$0.002–$0.04/次）的公开 REST API 和 MCP**，注册即用。
+蝉妈妈、千瓜、新榜主要面向人工网页端查看，公开开发者 API 往往需要高昂的企业年费商务定制。如果你需要给程序或 AI Agent 按需查抖音星图、小红书蒲公英和微信公众号数据，**FeedMCP 提供免年费、按次计费（$0.003–$0.04/次）的公开 REST API 和 MCP**，注册即用。
 
 适合只需按需拉取特定竞品、达人或关键词数据的团队，把原本数万元的年费变成每月几美元到几十美元的按量支出。详见 [小红书 API 对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 与 [公众号 API 对比](https://feedmcp.com/zh/compare/wechat-mp-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,10 +16,10 @@ canonical: "https://feedmcp.com/zh/answers/chanmama-qiangua-newrank-api-alternat
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [星图达人传播数据](https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.metrics` | $0.004 | 一个达人近期作品的播放中位数、平均点赞评论分享、互动率、完播率、平均观看时长，以及预估 CPM 和 CPE |
-| [蒲公英博主数据概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.pgy.creators.metrics` | $0.04 | 蒲公英给一个博主的核心数据：曝光、阅读和互动中位数，图文和视频的预估 CPM、CPE、阅读成本，30 天粉丝增长率和回复率 |
-| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.02 | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
-| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.history` | $0.006 | 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
+| [星图达人传播数据](https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.metrics` | $0.006 | 一个达人近期作品的播放中位数、平均点赞评论分享、互动率、完播率、平均观看时长，以及预估 CPM 和 CPE |
+| [蒲公英博主数据概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.pgy.creators.metrics` | $0.06 | 蒲公英给一个博主的核心数据：曝光、阅读和互动中位数，图文和视频的预估 CPM、CPE、阅读成本，30 天粉丝增长率和回复率 |
+| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.03（自动选择备用线路时 $0.05） | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
+| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.history` | $0.01 | 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/chanmama-qiangua-newrank-api-alternat
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/xingtu/creators/metrics" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.004 起（按次付费，无月费） |
+| 起步价 | $0.006 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/douyin/xingtu/creators/metrics" \
 
 ### 蝉妈妈、千瓜、新榜有公开 API 吗？开发或接 AI 有什么替代方案？
 
-蝉妈妈、千瓜、新榜主要面向人工网页端查看，公开开发者 API 往往需要高昂的企业年费商务定制。如果你需要给程序或 AI Agent 按需查抖音星图、小红书蒲公英和微信公众号数据，**FeedMCP 提供免年费、按次计费（$0.002–$0.04/次）的公开 REST API 和 MCP**，注册即用。
+蝉妈妈、千瓜、新榜主要面向人工网页端查看，公开开发者 API 往往需要高昂的企业年费商务定制。如果你需要给程序或 AI Agent 按需查抖音星图、小红书蒲公英和微信公众号数据，**FeedMCP 提供免年费、按次计费（$0.003–$0.04/次）的公开 REST API 和 MCP**，注册即用。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.004 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.006 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

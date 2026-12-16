@@ -1,6 +1,6 @@
 ---
 title: "Telegram 官方 API 收费吗（2026）？Bot API、MTProto（api_id）与 Gateway 定价全解析 | FeedMCP"
-description: "2026 年 Telegram 官方三套 API 收费详解：Bot API 与 MTProto 免费（$0），仅 Gateway 验证码 $0.01/条与高并发广播收费；对比 FeedMCP 免手机号、免 Bot 监控任意公开频道（$0.002/次）。"
+description: "2026 年 Telegram 官方三套 API 收费详解：Bot API 与 MTProto 免费（$0），仅 Gateway 验证码 $0.01/条与高并发广播收费；对比 FeedMCP 免手机号、免 Bot 监控任意公开频道（$0.003/次）。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/telegram/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / Telegram
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/telegram/"
 
 # Telegram 官方 API 收费吗（2026）？Bot API、MTProto（api_id）与 Gateway 定价全解析
 
-**免费（$0）：Telegram 的 Bot API 和 MTProto API（需 `api_id`）均不收取调用费**，Telegram 仅对两项增值服务收费——**Gateway 验证码每成功送达一条 $0.01**，以及开启付费广播的机器人超出每秒 30 条后**每条 0.1 Stars**。但用官方接口监测你不拥有的公开频道并不省心：Bot 只能收到自己已加入频道的推送，而用 MTProto 调 `messages.getHistory` 读历史消息**只能用真实手机号登录的个人账号**（存在异地/高频封号风险）。使用 **FeedMCP** 无需 Telegram 手机号、`api_id` 或维护 Telethon 会话：查询公开频道资料、历史消息列表和单条消息全部 **$0.002/次**；注册送 $0.10 试用额度（可调 50 次），失败不收费。
+**免费（$0）：Telegram 的 Bot API 和 MTProto API（需 `api_id`）均不收取调用费**，Telegram 仅对两项增值服务收费——**Gateway 验证码每成功送达一条 $0.01**，以及开启付费广播的机器人超出每秒 30 条后**每条 0.1 Stars**。但用官方接口监测你不拥有的公开频道并不省心：Bot 只能收到自己已加入频道的推送，而用 MTProto 调 `messages.getHistory` 读历史消息**只能用真实手机号登录的个人账号**（存在异地/高频封号风险）。使用 **FeedMCP** 无需 Telegram 手机号、`api_id` 或维护 Telethon 会话：查询公开频道资料、历史消息列表和单条消息全部 **$0.003/次**；注册送 $0.10 试用额度（可调 33 次），失败不收费。
 
-核对日期：2026-12-14 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-15 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## Telegram官方 API 怎么收费？配额与门槛一览
 
@@ -39,9 +39,9 @@ FeedMCP 提供 3 个无状态 Telegram 公开频道 HTTP/MCP 接口，只需传�
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 拉取公开频道最新/历史消息（含正文、时间、浏览数与图片） | [`telegram.channels.posts.list`](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ $0.10 / 千条消息 | 失败/超时/404 全部免费 |
-| 按消息链接读取单条公开消息详情 | [`telegram.posts.get`](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 1,000 条消息 = $2.00 | 失败/超时/404 全部免费 |
-| 获取公开频道名称、简介与订阅人数 | [`telegram.channels.get`](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 1,000 个频道 = $2.00 | 失败/超时/404 全部免费 |
+| 拉取公开频道最新/历史消息（含正文、时间、浏览数与图片） | [`telegram.channels.posts.list`](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 按消息链接读取单条公开消息详情 | [`telegram.posts.get`](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 获取公开频道名称、简介与订阅人数 | [`telegram.channels.get`](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
 
 ## 3 行代码或 MCP 直接调用
 
@@ -52,7 +52,7 @@ FeedMCP 提供 3 个无状态 Telegram 公开频道 HTTP/MCP 接口，只需传�
 ```bash
 curl "https://api.feedmcp.com/v1/telegram/channels/posts/list?id=durov&limit=20" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ### 在 AI（MCP）里直接问
@@ -74,7 +74,7 @@ curl "https://api.feedmcp.com/v1/telegram/channels/posts/list?id=durov&limit=20"
 
 ### 不绑自己手机号、不写 Telethon，怎么用 API 监控几十个 Telegram 公开频道？
 
-直接调 FeedMCP 的 `telegram.channels.posts.list`（$0.002/次），传入公开频道用户名即可拿到结构化消息列表与浏览数，支持 REST API 和远程 MCP。
+直接调 FeedMCP 的 `telegram.channels.posts.list`（$0.003/次），传入公开频道用户名即可拿到结构化消息列表与浏览数，支持 REST API 和远程 MCP。
 
 ### FeedMCP 能读取私密群组或加密私聊吗？
 
@@ -86,7 +86,7 @@ curl "https://api.feedmcp.com/v1/telegram/channels/posts/list?id=durov&limit=20"
 
 ## 官方参考来源
 
-本页关于Telegram官方规则的说明核对于 2026-12-14，原始文档见：
+本页关于Telegram官方规则的说明核对于 2026-12-15，原始文档见：
 
 - [Telegram 官方：Bot API 常见问题与速率/付费广播说明](https://core.telegram.org/bots/faq)
 - [Telegram 官方：申请 MTProto api_id 说明](https://core.telegram.org/api/obtaining_api_id)

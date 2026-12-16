@@ -1,6 +1,6 @@
 ---
 title: "怎么用 API 导出 Meta、Google、LinkedIn 和 TikTok 广告库素材？ | FeedMCP"
-description: "FeedMCP 把 Meta 广告库、Google 广告透明中心、LinkedIn 广告库和 TikTok 广告库（共 11 个接口）统一成同一种 ad 返回结构，全部 $0.004/次，还支持直接提取 Meta 广告的视频字幕（meta.ads.transcript.get，$0.006）。"
+description: "FeedMCP 把 Meta 广告库、Google 广告透明中心、LinkedIn 广告库和 TikTok 广告库（共 11 个接口）统一成同一种 ad 返回结构，全部 $0.006/次，还支持直接提取 Meta 广告的视频字幕（meta.ads.transcript.get，$0.006）。"
 canonical: "https://feedmcp.com/zh/answers/export-meta-and-tiktok-ad-library/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/export-meta-and-tiktok-ad-library/"
 
 # 怎么用 API 导出 Meta、Google、LinkedIn 和 TikTok 广告库素材？
 
-FeedMCP 把 **Meta 广告库、Google 广告透明中心、LinkedIn 广告库和 TikTok 广告库**（共 11 个接口）统一成同一种 `ad` 返回结构，全部 **$0.004/次**，还支持直接提取 Meta 广告的视频字幕（`meta.ads.transcript.get`，**$0.006**）。
+FeedMCP 把 **Meta 广告库、Google 广告透明中心、LinkedIn 广告库和 TikTok 广告库**（共 11 个接口）统一成同一种 `ad` 返回结构，全部 **$0.006/次**，还支持直接提取 Meta 广告的视频字幕（`meta.ads.transcript.get`，**$0.006**）。
 
 无需折腾 Meta 广告库复杂的身份验证或写四套爬虫，一把 Key 就能跨 4 大广告平台盯竞品文案、投放时长和创意脚本。完整自动化脚本见 [跨平台竞品广告监控指南](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,11 +16,11 @@ FeedMCP 把 **Meta 广告库、Google 广告透明中心、LinkedIn 广告库和
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `meta.ads.search` | $0.004 | 按关键词搜 Meta 广告库（Facebook、Instagram 等）里的广告：广告主、文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条 |
+| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `meta.ads.search` | $0.006 | 按关键词搜 Meta 广告库（Facebook、Instagram 等）里的广告：广告主、文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条 |
 | [Meta 广告视频字幕](https://feedmcp.com/zh/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `meta.ads.transcript.get` | $0.006 | Meta 广告库里一条视频广告说了什么，全文；先用平台字幕，没有就 AI 转写（2 分钟以内的视频） |
-| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `google.advertisers.ads.list` | $0.004 | Google 广告透明中心里一个广告主的广告：格式（文字、图片、视频）、首次和最近投放时间、预览图，每页 40 条；可按国家和格式筛选 |
-| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `linkedin.ads.search` | $0.004 | 按关键词或公司搜 LinkedIn 广告库：广告主、文案、标题、图片视频、广告类型和出资方，每页 24 条；可按国家筛选 |
-| [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.ads.search` | $0.004 | 按关键词或广告主名字搜 TikTok 公开广告库（在欧洲投放的广告）：广告主、文案、视频、首次和最近投放日期、触达人数区间，每页 12 条 |
+| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `google.advertisers.ads.list` | $0.006 | Google 广告透明中心里一个广告主的广告：格式（文字、图片、视频）、首次和最近投放时间、预览图，每页 40 条；可按国家和格式筛选 |
+| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `linkedin.ads.search` | $0.006 | 按关键词或公司搜 LinkedIn 广告库：广告主、文案、标题、图片视频、广告类型和出资方，每页 24 条；可按国家筛选 |
+| [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.ads.search` | $0.006 | 按关键词或广告主名字搜 TikTok 公开广告库（在欧洲投放的广告）：广告主、文案、视频、首次和最近投放日期、触达人数区间，每页 12 条 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -39,14 +39,14 @@ FeedMCP 把 **Meta 广告库、Google 广告透明中心、LinkedIn 广告库和
 ```bash
 curl "https://api.feedmcp.com/v1/meta/ads/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.004 起（按次付费，无月费） |
+| 起步价 | $0.006 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/meta/ads/search" \
 
 ### 怎么用 API 导出 Meta、Google、LinkedIn 和 TikTok 广告库素材？
 
-FeedMCP 把 **Meta 广告库、Google 广告透明中心、LinkedIn 广告库和 TikTok 广告库**（共 11 个接口）统一成同一种 `ad` 返回结构，全部 **$0.004/次**，还支持直接提取 Meta 广告的视频字幕（`meta.ads.transcript.get`，**$0.006**）。
+FeedMCP 把 **Meta 广告库、Google 广告透明中心、LinkedIn 广告库和 TikTok 广告库**（共 11 个接口）统一成同一种 `ad` 返回结构，全部 **$0.006/次**，还支持直接提取 Meta 广告的视频字幕（`meta.ads.transcript.get`，**$0.006**）。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.004 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.006 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

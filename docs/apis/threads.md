@@ -1,6 +1,6 @@
 ---
 title: "Threads API: 5 endpoints, pay per call | FeedMCP"
-description: "Threads data API: posts, comments, accounts and search, from $0.003 a call."
+description: "Threads data API: posts, comments, accounts and search, from $0.006 a call."
 canonical: "https://feedmcp.com/apis/threads/"
 ---
 [Data APIs](../apis.md) / Threads
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/threads/"
 
 # Threads data API
 
-Call 5 public Threads endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Threads account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 5 public Threads endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Threads account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 5 endpoints
 
@@ -16,25 +16,25 @@ Call 5 public Threads endpoints over one unified REST API and hosted MCP server 
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Threads post search](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts by keyword, with likes, replies, reposts and quotes | $0.003 |
-| [Threads post](https://feedmcp.com/apis/threads/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post: text, image, author, likes, replies, reposts and quotes | $0.003 |
-| [Threads user posts](https://feedmcp.com/apis/threads/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's latest posts (one batch, usually 15–30), with likes, replies, reposts and quotes | $0.004 |
+| [Threads post search](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts by keyword, with likes, replies, reposts and quotes | $0.006 |
+| [Threads post](https://feedmcp.com/apis/threads/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post: text, image, author, likes, replies, reposts and quotes | $0.006 |
+| [Threads user posts](https://feedmcp.com/apis/threads/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's latest posts (one batch, usually 15–30), with likes, replies, reposts and quotes | $0.006 |
 
 ### Comments (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Threads post replies](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The first batch of replies under a post: text, time, author and likes | $0.003 |
+| [Threads post replies](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The first batch of replies under a post: text, time, author and likes | $0.006 |
 
 ### Accounts (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Threads profile](https://feedmcp.com/apis/threads/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, verification and followers | $0.003 |
+| [Threads profile](https://feedmcp.com/apis/threads/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, verification and followers | $0.006 |
 
 ## A typical use and its bill
 
-One page of comments under a Threads post (the platform decides how many, usually 10–40): $0.003 a page, billed per page.
+One page of comments under a Threads post (the platform decides how many, usually 10–40): $0.006 a page, billed per page.
 
 ## Use it in your AI
 
@@ -48,7 +48,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Threads API cost?
 
-From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Threads account?
 

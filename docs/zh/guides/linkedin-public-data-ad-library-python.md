@@ -1,6 +1,6 @@
 ---
 title: "LinkedIn 公开数据与广告库 API Python 教程（2026）：免登录、免 Cookie 合规采集 | FeedMCP"
-description: "免 LinkedIn 账号、免 Cookie、零封号风险：用 Python 读取公开公司主页、公司动态、公开帖子搜索与 LinkedIn 广告库素材（$0.004/次），支持商业 SaaS 与 AI Agent。"
+description: "免 LinkedIn 账号、免 Cookie、零封号风险：用 Python 读取公开公司主页、公司动态、公开帖子搜索与 LinkedIn 广告库素材（$0.006/次），支持商业 SaaS 与 AI Agent。"
 canonical: "https://feedmcp.com/zh/guides/linkedin-public-data-ad-library-python/"
 ---
 [技术指南](../guides.md)
@@ -8,16 +8,16 @@ canonical: "https://feedmcp.com/zh/guides/linkedin-public-data-ad-library-python
 
 # LinkedIn 公开数据与广告库 API Python 教程（2026）：免登录、免 Cookie 合规采集
 
-在浏览器里挂个人 LinkedIn Cookie 抓数据极易触发封号。FeedMCP 只读取公开可见页面与公开广告库——**完全不需要 LinkedIn 登录、个人 Cookie 或无头浏览器**。本指南演示如何用 Python 以 $0.004/次抓取目标公司公开主页、近期动态以及 LinkedIn Ad Library 在投广告，适合 B2B 竞品情报与销售线索研究。详见[免登录公开数据合规说明](https://feedmcp.com/zh/public-data-compliance/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)与[全部 8 个 LinkedIn 接口](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+在浏览器里挂个人 LinkedIn Cookie 抓数据极易触发封号。FeedMCP 只读取公开可见页面与公开广告库——**完全不需要 LinkedIn 登录、个人 Cookie 或无头浏览器**。本指南演示如何用 Python 以 $0.006/次抓取目标公司公开主页、近期动态以及 LinkedIn Ad Library 在投广告，适合 B2B 竞品情报与销售线索研究。详见[免登录公开数据合规说明](https://feedmcp.com/zh/public-data-compliance/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)与[全部 8 个 LinkedIn 接口](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/companies/get` | $0.004 |
-| [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/companies/posts/list` | $0.004 |
-| [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/posts/search` | $0.004 |
-| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/ads/search` | $0.004 |
+| [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/companies/get` | $0.006 |
+| [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/companies/posts/list` | $0.006 |
+| [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/posts/search` | $0.006 |
+| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/ads/search` | $0.006 |
 | [LinkedIn 视频字幕](https://feedmcp.com/zh/apis/linkedin/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/posts/transcript/get` | $0.006 |
 
 ## 实现步骤
@@ -28,11 +28,11 @@ canonical: "https://feedmcp.com/zh/guides/linkedin-public-data-ad-library-python
 
 ### 2. 拉取目标公司主页与近期动态
 
-依次调用 `/v1/linkedin/companies/get` 与 `/v1/linkedin/companies/posts/list`（各 $0.004/次）获取公司规模、简介与最新发帖。
+依次调用 `/v1/linkedin/companies/get` 与 `/v1/linkedin/companies/posts/list`（各 $0.006/次）获取公司规模、简介与最新发帖。
 
 ### 3. 同步监控 LinkedIn 广告库在投素材
 
-调用 `/v1/linkedin/ads/search`（$0.004/次）按 `company` 或 `keyword` 与 `country` 拉取竞品广告文案、标题、素材链接与出资方。
+调用 `/v1/linkedin/ads/search`（$0.006/次）按 `company` 或 `keyword` 与 `country` 拉取竞品广告文案、标题、素材链接与出资方。
 
 ## 完整代码示例
 
@@ -42,7 +42,7 @@ import os, uuid, requests
 API = "https://api.feedmcp.com"
 HEADERS = {
     "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
-    "X-Max-Price": "0.004",
+    "X-Max-Price": "0.006",
 }
 
 def li_get(path: str, params: dict):
@@ -59,10 +59,10 @@ def li_get(path: str, params: dict):
 company = li_get("/v1/linkedin/companies/get", {"id": "stripe"})["item"]
 posts = li_get("/v1/linkedin/companies/posts/list", {"id": "stripe"})["items"]
 
-# 2. Active creatives in the LinkedIn Ad Library ($0.004/call)
+# 2. Active creatives in the LinkedIn Ad Library ($0.006/call)
 ads = li_get("/v1/linkedin/ads/search", {"company": "Stripe", "country": "US"})["items"]
 
-# 3. Public LinkedIn posts mentioning a keyword ($0.004/call)
+# 3. Public LinkedIn posts mentioning a keyword ($0.006/call)
 mentions = li_get("/v1/linkedin/posts/search", {"keyword": "usage-based billing", "time": "week"})["items"]
 
 print(f"{company.get('name')}: {len(posts)} company posts | {len(ads)} active ads | {len(mentions)} keyword mentions")
@@ -72,13 +72,13 @@ print(f"{company.get('name')}: {len(posts)} company posts | {len(ads)} active ad
 
 ## 费用估算
 
-1 次公司详情 + 1 页公司动态 + 1 次广告库搜索 + 1 次关键词搜帖 = 4 次调用 × $0.004 = **$0.016 / 竞品**；注册赠送的 $0.10 可完整调研 6 家 B2B 竞品。
+按基础价计算，示例一轮约 **$0.024**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ## 常见问题
 
 ### 跑完这份教程大概要花多少钱？
 
-1 次公司详情 + 1 页公司动态 + 1 次广告库搜索 + 1 次关键词搜帖 = 4 次调用 × $0.004 = **$0.016 / 竞品**；注册赠送的 $0.10 可完整调研 6 家 B2B 竞品。
+按基础价计算，示例一轮约 **$0.024**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ### FeedMCP 需要我的 LinkedIn 账号、密码或 li_at Cookie 吗？
 
@@ -100,7 +100,7 @@ print(f"{company.get('name')}: {len(posts)} company posts | {len(ads)} active ad
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](https://feedmcp.com/zh/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

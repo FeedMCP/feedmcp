@@ -1,6 +1,6 @@
 ---
-title: "TikTok Shop product reviews API: $0.004 a call | FeedMCP"
-description: "A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page. $0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "TikTok Shop product reviews API: $0.006 a call | FeedMCP"
+description: "A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/tiktok/shop/products/reviews/list/"
 ---
 [Data APIs](../../../../../apis.md) / [TikTok](../../../../tiktok.md)
@@ -14,7 +14,7 @@ A product's buyer reviews: text, stars, time, variant bought, images and verifie
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/tiktok/shop/products/reviews/list` |
 | ID | `tiktok.shop.products.reviews.list` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | A page of Comment objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -51,7 +51,7 @@ A product's buyer reviews: text, stars, time, variant bought, images and verifie
 
 ## When you are charged
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -99,7 +99,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "1729479847458018113"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -157,10 +157,10 @@ The data below is made up; the shape is the real one.
     "platform": "tiktok",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -172,26 +172,26 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other TikTok endpoints
 
-- [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [TikTok profile](https://feedmcp.com/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [TikTok account videos](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [TikTok trending searches](https://feedmcp.com/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [TikTok ad](https://feedmcp.com/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [TikTok profile](https://feedmcp.com/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [TikTok account videos](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [TikTok trending searches](https://feedmcp.com/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [TikTok ad](https://feedmcp.com/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the TikTok Shop product reviews endpoint cost?
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

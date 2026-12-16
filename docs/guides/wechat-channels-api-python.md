@@ -1,6 +1,6 @@
 ---
 title: "WeChat Channels API in Python (2026): Track Creator Videos, Comments & Live Replays | FeedMCP"
-description: "Python tutorial for the WeChat Channels API (no WeChat login): locate channels ($0.02), track creator videos & comments ($0.02/page), fetch replies ($0.015) and list live replays ($0.05)."
+description: "Python tutorial for the WeChat Channels API (no WeChat login): locate channels ($0.03), track creator videos & comments ($0.03/page), fetch replies ($0.025) and list live replays ($0.09)."
 canonical: "https://feedmcp.com/guides/wechat-channels-api-python/"
 ---
 [Guides](../guides.md)
@@ -8,32 +8,32 @@ canonical: "https://feedmcp.com/guides/wechat-channels-api-python/"
 
 # WeChat Channels API in Python (2026): Track Creator Videos, Comments & Live Replays
 
-WeChat's official Channels documentation only covers a merchant's own store and creator tools, with no public endpoints to track other accounts' videos, comments or live replays. This Python script uses FeedMCP's **7 public WeChat Channels endpoints** to **find accounts ($0.02) → poll new videos ($0.02/page) → export comments & replies ($0.02 / $0.015) → list live replays ($0.05/page)** with $0.00 charged on failure and $0.10 free trial credit. See all [7 WeChat Channels endpoints](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+WeChat's official Channels documentation only covers a merchant's own store and creator tools, with no public endpoints to track other accounts' videos, comments or live replays. This Python script uses FeedMCP's **7 public WeChat Channels endpoints** to **find accounts ($0.03) → poll new videos ($0.03/page) → export comments & replies ($0.03 / $0.025) → list live replays ($0.09/page)** with $0.00 charged on failure and $0.10 free trial credit. See all [7 WeChat Channels endpoints](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat/accounts/search` | $0.02 |
-| [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/users/videos/list` | $0.02 |
-| [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/videos/comments/list` | $0.02 |
-| [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/videos/comments/replies/list` | $0.015 |
-| [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/users/live_replays/list` | $0.05 |
-| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/videos/search` | $0.02 |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat/accounts/search` | $0.03 |
+| [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/users/videos/list` | $0.03 |
+| [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/videos/comments/list` | $0.03 |
+| [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/videos/comments/replies/list` | $0.025 |
+| [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/users/live_replays/list` | $0.09 |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_channels/videos/search` | $0.03 |
 
 ## Steps
 
 ### 1. Resolve the target WeChat Channels account ID
 
-Call `GET /v1/wechat/accounts/search` ($0.02, `type=channels`) to look up the account and get its stable `id`.
+Call `GET /v1/wechat/accounts/search` ($0.03, `type=channels`) to look up the account and get its stable `id`.
 
 ### 2. Poll recent videos and live replays on a schedule
 
-Call `wechat_channels.users.videos.list` ($0.02/page) for new uploads and `wechat_channels.users.live_replays.list` ($0.05/page) for replay title, start time, duration and engagement metrics.
+Call `wechat_channels.users.videos.list` ($0.03/page) for new uploads and `wechat_channels.users.live_replays.list` ($0.09/page) for replay title, start time, duration and engagement metrics.
 
 ### 3. Export comments and replies for newly published videos
 
-Paginate `wechat_channels.videos.comments.list` ($0.02/page) into CSV and optionally pull nested replies via `wechat_channels.videos.comments.replies.list` ($0.015/page).
+Paginate `wechat_channels.videos.comments.list` ($0.03/page) into CSV and optionally pull nested replies via `wechat_channels.videos.comments.replies.list` ($0.025/page).
 
 ## Complete code
 
@@ -47,7 +47,7 @@ def find_channel_id(name: str) -> str:
     r = requests.get(
         f"{API}/v1/wechat/accounts/search",
         params={"keyword": name, "type": "channels"},
-        headers={**AUTH, "X-Max-Price": "0.02"},
+        headers={**AUTH, "X-Max-Price": "0.03"},
         timeout=30,
     )
     r.raise_for_status()
@@ -57,13 +57,13 @@ def fetch_channel_snapshot(channel_id: str):
     videos = requests.get(
         f"{API}/v1/wechat_channels/users/videos/list",
         params={"id": channel_id},
-        headers={**AUTH, "X-Max-Price": "0.02"},
+        headers={**AUTH, "X-Max-Price": "0.03"},
         timeout=30,
     ).json()["data"]["items"]
     replays = requests.get(
         f"{API}/v1/wechat_channels/users/live_replays/list",
         params={"id": channel_id},
-        headers={**AUTH, "X-Max-Price": "0.05"},
+        headers={**AUTH, "X-Max-Price": "0.09"},
         timeout=30,
     ).json()["data"]["items"]
     return videos, replays
@@ -72,7 +72,7 @@ def export_video_comments(video_id: str, max_pages: int = 2, out_csv: str = "cha
     cursor, rows = None, []
     for _ in range(max_pages):
         params = {"id": video_id, **({"cursor": cursor} if cursor else {})}
-        headers = {**AUTH, "X-Max-Price": "0.02", "Idempotency-Key": str(uuid.uuid4())}
+        headers = {**AUTH, "X-Max-Price": "0.03", "Idempotency-Key": str(uuid.uuid4())}
         body = requests.get(f"{API}/v1/wechat_channels/videos/comments/list", params=params, headers=headers, timeout=30).json()
         if body.get("code") != "ok":
             break
@@ -99,21 +99,21 @@ if __name__ == "__main__":
 
 ## Cost estimate
 
-One snapshot of a known channel (1 page of videos `$0.02` + 1 comment page `$0.02` + 1 live replay page `$0.05`) costs **$0.09**, fully covered by the `$0.10` free trial credit; tracking 5 accounts weekly costs ~$0.35/week.
+At base rates, one sample run costs about **$0.15**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Recurring tracking cost estimates
 
 | Schedule & scope | Endpoints | Calls/run | Cost/run |
 | --- | --- | --- | --- |
-| Daily new video check across 5 channels | `users.videos.list` ($0.02/page) | 5 calls | **$0.10 / day** |
-| Weekly live replay tracking across 5 channels | `users.live_replays.list` ($0.05/page) | 5 calls | **$0.25 / week** |
-| Keyword video search + 2 pages of comments | `videos.search` + `videos.comments.list` | 3 calls | **$0.06** |
+| Daily new video check across 5 channels | `users.videos.list` ($0.03/page) | 5 calls | **$0.15 / day** |
+| Weekly live replay tracking across 5 channels | `users.live_replays.list` ($0.09/page) | 5 calls | **$0.45 / week** |
+| Keyword video search + 2 pages of comments | `videos.search` + `videos.comments.list` | 3 calls | **$0.09** |
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-One snapshot of a known channel (1 page of videos `$0.02` + 1 comment page `$0.02` + 1 live replay page `$0.05`) costs **$0.09**, fully covered by the `$0.10` free trial credit; tracking 5 accounts weekly costs ~$0.35/week.
+At base rates, one sample run costs about **$0.15**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### What fields does the WeChat Channels live replay endpoint return?
 
@@ -121,7 +121,7 @@ A paginated list of normalized `Post` objects containing title, start timestamp 
 
 ### Can I also search WeChat Channels videos by keyword?
 
-Yes. `wechat_channels.videos.search` ($0.02/call) supports keyword search with sort (`relevance`/`latest`/`hot`), time range and duration filters.
+Yes. `wechat_channels.videos.search` ($0.03/call) supports keyword search with sort (`relevance`/`latest`/`hot`), time range and duration filters.
 
 ### Can I do this without writing code?
 
@@ -136,7 +136,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

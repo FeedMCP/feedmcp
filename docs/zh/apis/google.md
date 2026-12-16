@@ -1,6 +1,6 @@
 ---
 title: "Google 广告透明中心 API：3 个接口，按次付费 | FeedMCP"
-description: "Google 广告透明中心数据接口：广告主、广告和搜索，每次 $0.004 起，失败不收费，不需要 Google 广告透明中心账号。"
+description: "Google 广告透明中心数据接口：广告主、广告和搜索，每次 $0.006 起，失败不收费，不需要 Google 广告透明中心账号。"
 canonical: "https://feedmcp.com/zh/apis/google/"
 ---
 [数据接口](../apis.md) / Google 广告透明中心
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/google/"
 
 # Google 广告透明中心数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 3 个 Google 广告透明中心公开数据接口，覆盖广告主、广告和搜索，每次 **$0.004 起**，纯按次付费（无月费）、**失败不收费**。不需要 Google 广告透明中心账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 3 个 Google 广告透明中心公开数据接口，覆盖广告主、广告和搜索，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Google 广告透明中心账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 3 个接口
 
@@ -16,14 +16,14 @@ canonical: "https://feedmcp.com/zh/apis/google/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按名字找 Google 广告透明中心里的广告主：广告主 ID、名字、所在国家和大约有多少条广告，每次最多 10 个 | $0.004 |
+| [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按名字找 Google 广告透明中心里的广告主：广告主 ID、名字、所在国家和大约有多少条广告，每次最多 10 个 | $0.006 |
 
 ### 广告（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Google 广告透明中心里一个广告主的广告：格式（文字、图片、视频）、首次和最近投放时间、预览图，每页 40 条；可按国家和格式筛选 | $0.004 |
-| [Google 广告详情](https://feedmcp.com/zh/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Google 广告透明中心里的一条广告：标题、描述、图片、格式、投放的国家，以及首次和最近投放时间 | $0.004 |
+| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Google 广告透明中心里一个广告主的广告：格式（文字、图片、视频）、首次和最近投放时间、预览图，每页 40 条；可按国家和格式筛选 | $0.006 |
+| [Google 广告详情](https://feedmcp.com/zh/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Google 广告透明中心里的一条广告：标题、描述、图片、格式、投放的国家，以及首次和最近投放时间 | $0.006 |
 
 ## 在 AI 里用
 
@@ -37,7 +37,7 @@ canonical: "https://feedmcp.com/zh/apis/google/"
 
 ### Google 广告透明中心接口多少钱？
 
-每次 $0.004 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.006 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Google 广告透明中心账号或者登录吗？
 

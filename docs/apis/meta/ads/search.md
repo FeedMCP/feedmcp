@@ -1,6 +1,6 @@
 ---
-title: "Meta ad search API: $0.004 a call | FeedMCP"
-description: "Search the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keyword: advertiser, copy, images and videos, landing page, run dates and placements, 30 a page. $0.004 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "Meta ad search API: $0.006 a call | FeedMCP"
+description: "Search the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keyword: advertiser, copy, images and videos, landing page, run dates and placements, 30 a page. $0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/meta/ads/search/"
 ---
 [Data APIs](../../../apis.md) / [Meta Ad Library](../../meta.md)
@@ -14,7 +14,7 @@ Search the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keywor
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/meta/ads/search` |
 | ID | `meta.ads.search` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | A page of Ad objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -59,7 +59,7 @@ Search the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keywor
 
 ## When you are charged
 
-$0.004 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -107,7 +107,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "camping tent"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -193,10 +193,10 @@ The data below is made up; the shape is the real one.
     "platform": "meta",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -208,16 +208,16 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Meta Ad Library endpoints
 
-- [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Meta ad](https://feedmcp.com/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Meta ad](https://feedmcp.com/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Meta ad transcript](https://feedmcp.com/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Meta ad search endpoint cost?
 
-$0.004 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

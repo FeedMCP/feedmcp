@@ -1,6 +1,6 @@
 ---
 title: "快手 API：8 个接口，按次付费 | FeedMCP"
-description: "快手数据接口：内容、评论、账号、搜索和热榜，每次 $0.002 起，失败不收费，不需要快手账号。"
+description: "快手数据接口：内容、评论、账号、搜索和热榜，每次 $0.003 起，失败不收费，不需要快手账号。"
 canonical: "https://feedmcp.com/zh/apis/kuaishou/"
 ---
 [数据接口](../apis.md) / 快手
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/kuaishou/"
 
 # 快手数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 8 个快手公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要快手账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 8 个快手公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要快手账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 8 个接口
 
@@ -16,33 +16,33 @@ canonical: "https://feedmcp.com/zh/apis/kuaishou/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [快手作品搜索](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜快手作品，带播放、点赞和评论数 | $0.02 |
-| [快手作品详情](https://feedmcp.com/zh/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条作品的文案、封面、时长、作者，以及播放、点赞、评论、分享和收藏数 | $0.002 |
-| [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个账号发过的作品，从新到旧，带播放量，可翻页 | $0.02 |
+| [快手作品搜索](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜快手作品，带播放、点赞和评论数 | $0.03 |
+| [快手作品详情](https://feedmcp.com/zh/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条作品的文案、封面、时长、作者，以及播放、点赞、评论、分享和收藏数 | $0.003 |
+| [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个账号发过的作品，从新到旧，带播放量，可翻页 | $0.03 |
 
 ### 评论（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [快手作品评论](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 | $0.002 |
-| [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条快手评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.002 |
+| [快手作品评论](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 | $0.003 |
+| [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条快手评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.003 |
 
 ### 账号（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [快手账号资料](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 账号的昵称、快手号、简介、头像、认证，以及粉丝、关注、作品和获赞数 | $0.02 |
-| [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找快手账号：数字用户 ID、昵称、头像、简介、认证，以及粉丝和作品数，每页 20 个 | $0.02 |
+| [快手账号资料](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 账号的昵称、快手号、简介、头像、认证，以及粉丝、关注、作品和获赞数 | $0.03 |
+| [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找快手账号：数字用户 ID、昵称、头像、简介、认证，以及粉丝和作品数，每页 20 个 | $0.03 |
 
 ### 热榜（1）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 快手此刻的热榜词和热度 | $0.002 |
+| [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 快手此刻的热榜词和热度 | $0.003 |
 
 ## 一个典型用法和它的花费
 
-取一条快手内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.002，翻几页付几次。
+取一条快手内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.003，翻几页付几次。
 
 ## 在 AI 里用
 
@@ -56,7 +56,7 @@ canonical: "https://feedmcp.com/zh/apis/kuaishou/"
 
 ### 快手接口多少钱？
 
-每次 $0.002 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.003 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要快手账号或者登录吗？
 

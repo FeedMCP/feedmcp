@@ -1,6 +1,6 @@
 ---
 title: "Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script | FeedMCP"
-description: "Build an automated competitor ad tracker across Meta, Google, LinkedIn and TikTok Ad Libraries at $0.004 per call."
+description: "Build an automated competitor ad tracker across Meta, Google, LinkedIn and TikTok Ad Libraries at $0.006 per call."
 canonical: "https://feedmcp.com/guides/competitor-ad-library-monitor/"
 ---
 [Guides](../guides.md)
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/guides/competitor-ad-library-monitor/"
 
 # Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script
 
-Growth teams can monitor active ad creatives across Meta, Google, LinkedIn and TikTok behind one unified `ad` schema at **$0.004 per call**.
+Growth teams can monitor active ad creatives across Meta, Google, LinkedIn and TikTok behind one unified `ad` schema at **$0.006 per call**.
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/meta/ads/search` | $0.004 |
-| [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/meta/advertisers/ads/list` | $0.004 |
-| [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/google/advertisers/ads/list` | $0.004 |
-| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/ads/search` | $0.004 |
-| [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/ads/search` | $0.004 |
+| [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/meta/ads/search` | $0.006 |
+| [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/meta/advertisers/ads/list` | $0.006 |
+| [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/google/advertisers/ads/list` | $0.006 |
+| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/ads/search` | $0.006 |
+| [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/ads/search` | $0.006 |
 
 ## Steps
 
@@ -40,7 +40,7 @@ Call `meta.ads.transcript.get` ($0.006) on top Meta video ads to extract spoken 
 import os, requests
 
 API = "https://api.feedmcp.com"
-HEADERS = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}", "X-Max-Price": "0.004"}
+HEADERS = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}", "X-Max-Price": "0.006"}
 
 queries = [
     ("meta", "/v1/meta/ads/search", {"query": "notion"}),
@@ -58,13 +58,13 @@ for platform, path, params in queries:
 
 ## Cost estimate
 
-Sweeping 3 platforms daily for a brand keyword costs under **$0.40/month**.
+Use the rates above with the number of pages requested and results returned.
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-Sweeping 3 platforms daily for a brand keyword costs under **$0.40/month**.
+Use the rates above with the number of pages requested and results returned.
 
 ### Can I do this without writing code?
 
@@ -78,7 +78,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Instagram Reels & TikTok Shop API in Python (2026): AI Transcripts, Hashtags & Verified Buyer Reviews](https://feedmcp.com/guides/instagram-tiktok-shop-reels-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

@@ -1,6 +1,6 @@
 ---
 title: "X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP | FeedMCP"
-description: "Compare the current X API credit-based rates with FeedMCP. Official post reads cost $0.005 per resource, while FeedMCP search costs $0.005 per page."
+description: "Compare the current X API credit-based rates with FeedMCP. Official post reads cost $0.005 per resource, while FeedMCP search costs $0.01 per page."
 canonical: "https://feedmcp.com/compare/x-twitter-data-api/"
 ---
 [Comparisons](../compare.md)
@@ -8,30 +8,30 @@ canonical: "https://feedmcp.com/compare/x-twitter-data-api/"
 
 # X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP
 
-X uses prepaid credits and charges $0.005 per post and $0.010 per user read. FeedMCP focuses on public read workloads, with $0.005 search pages and per-item billing for quotes, mentions and full threads. Effective costs depend on pagination, result counts and deduplicated reads.
+X uses prepaid credits and charges $0.005 per post and $0.010 per user read. FeedMCP focuses on public read workloads, with $0.01 search pages and per-item billing for quotes, mentions and full threads. Effective costs depend on pagination, result counts and deduplicated reads.
 
-## Try pay-per-use X API in 3 lines ($0.005/call)
+## Try pay-per-use X API in 3 lines ($0.01/call)
 
-Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) for **$0.10 free trial credit** (no card—enough for 20 X keyword searches), or connect `https://api.feedmcp.com/mcp` directly to Claude, Cursor, ChatGPT or Codex:
+Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) for **$0.10 free trial credit** (no card—enough for 10 X keyword searches), or connect `https://api.feedmcp.com/mcp` directly to Claude, Cursor, ChatGPT or Codex:
 
 ```bash
-# Search X posts ($0.005/call, failures are free)
+# Search X posts ($0.01/call, failures are free)
 curl "https://api.feedmcp.com/v1/x/posts/search?keyword=openai+api" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.005"
+  -H "X-Max-Price: 0.01"
 
-# Read a full thread ($0.0003/item, capped at $0.015/call)
+# Read a full thread ($0.0005/item, capped at $0.025/call)
 curl "https://api.feedmcp.com/v1/x/posts/thread/list?id=1937965171194167625" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.015"
+  -H "X-Max-Price: 0.025"
 ```
 
 ## Side-by-side comparison
 
 | Workload | Official X API | FeedMCP |
 | --- | --- | --- |
-| Search 1,000 different posts | $5.00 ($0.005 per post) | ~$0.25 at 20 results per page across 50 pages |
-| Read 1,000 quote or thread items | $5.00 for billable post resources | $0.30 ($0.0003 per item) |
+| Search 1,000 different posts | $5.00 ($0.005 per post) | ~$0.50 at 20 results per page across 50 pages |
+| Read 1,000 quote or thread items | $5.00 for billable post resources | $0.50 ($0.0005 per item) |
 | Publish a regular post | $0.015 per request | Public reads only |
 
 ## When FeedMCP is the right fit
@@ -57,11 +57,11 @@ X uses prepaid credits charged per resource read or write request. Ordinary Post
 
 ### How much does it cost to read 1,000 posts on FeedMCP?
 
-At $0.005 and 20 results per search page, 1,000 posts cost about $0.25. Quotes, mentions and threads cost $0.0003 per item.
+At $0.01 and 20 results per search page, 1,000 posts cost about $0.50. Quotes, mentions and threads cost $0.0005 per item.
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 

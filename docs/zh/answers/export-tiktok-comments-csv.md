@@ -1,6 +1,6 @@
 ---
 title: "怎么批量导出 TikTok 视频评论成 CSV，用来找跨境选品痛点？ | FeedMCP"
-description: "使用 FeedMCP 的 tiktok.videos.comments.list（$0.002/页，每页 20 条，抓 100 条评论仅 $0.01）按 cursor 翻页即可轻松导出 CSV，并可用 tiktok.videos.comments.replies.list（$0.002/页）抓取楼中楼追问，失"
+description: "使用 FeedMCP 的 tiktok.videos.comments.list（$0.003/页，每页 20 条，抓 100 条评论仅 $0.01）按 cursor 翻页即可轻松导出 CSV，并可用 tiktok.videos.comments.replies.list（$0.003/页）抓取楼中楼追问，失"
 canonical: "https://feedmcp.com/zh/answers/export-tiktok-comments-csv/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/export-tiktok-comments-csv/"
 
 # 怎么批量导出 TikTok 视频评论成 CSV，用来找跨境选品痛点？
 
-使用 FeedMCP 的 `tiktok.videos.comments.list`（**$0.002/页**，每页 20 条，抓 100 条评论仅 **$0.01**）按 `cursor` 翻页即可轻松导出 CSV，并可用 `tiktok.videos.comments.replies.list`（**$0.002/页**）抓取楼中楼追问，失败不收费。
+使用 FeedMCP 的 `tiktok.videos.comments.list`（**$0.003/页**，每页 20 条，抓 100 条评论仅 **$0.01**）按 `cursor` 翻页即可轻松导出 CSV，并可用 `tiktok.videos.comments.replies.list`（**$0.003/页**）抓取楼中楼追问，失败不收费。
 
 跨境卖家常用来挖掘爆款视频下面买家问得最多的「在哪买」「有没有更大号」「能不能运到 XX 国家」等购买意图评论。你还可以把 `tiktok.shop.products.reviews.list` 的商品评价一起导出来交叉验证。
 
@@ -16,9 +16,9 @@ canonical: "https://feedmcp.com/zh/answers/export-tiktok-comments-csv/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.comments.list` | $0.002 | 一条视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [TikTok 评论的回复](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.comments.replies.list` | $0.002 | 一条 TikTok 评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
-| [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.reviews.list` | $0.004 | 一个商品的买家评价：内容、星级、时间、买的规格、图片，以及是否已验证购买，每页约 10 条，可往后翻页 |
+| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.comments.list` | $0.003 | 一条视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [TikTok 评论的回复](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.comments.replies.list` | $0.003 | 一条 TikTok 评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
+| [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.reviews.list` | $0.006 | 一个商品的买家评价：内容、星级、时间、买的规格、图片，以及是否已验证购买，每页约 10 条，可往后翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -37,14 +37,14 @@ canonical: "https://feedmcp.com/zh/answers/export-tiktok-comments-csv/"
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559006" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559
 
 ### 怎么批量导出 TikTok 视频评论成 CSV，用来找跨境选品痛点？
 
-使用 FeedMCP 的 `tiktok.videos.comments.list`（**$0.002/页**，每页 20 条，抓 100 条评论仅 **$0.01**）按 `cursor` 翻页即可轻松导出 CSV，并可用 `tiktok.videos.comments.replies.list`（**$0.002/页**）抓取楼中楼追问，失败不收费。
+使用 FeedMCP 的 `tiktok.videos.comments.list`（**$0.003/页**，每页 20 条，抓 100 条评论仅 **$0.01**）按 `cursor` 翻页即可轻松导出 CSV，并可用 `tiktok.videos.comments.replies.list`（**$0.003/页**）抓取楼中楼追问，失败不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

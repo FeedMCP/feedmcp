@@ -1,24 +1,24 @@
 ---
-title: "Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item) | FeedMCP"
-description: "Build an affordable X monitoring pipeline using FeedMCP's $0.0003/item pricing on quotes, mentions, threads and user search."
+title: "Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item) | FeedMCP"
+description: "Build an affordable X monitoring pipeline using FeedMCP's $0.0005/item for quotes, mentions and threads, and $0.0006/item for user search."
 canonical: "https://feedmcp.com/guides/x-twitter-pay-per-item-guide/"
 ---
 [Guides](../guides.md)
 
 
-# Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)
+# Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)
 
-FeedMCP prices X quotes, mentions and full threads at **$0.0003 per item** (and user search at **$0.0004 per item**), with automatic refund of unused pre-authorized cap funds immediately after every call.
+FeedMCP prices X quotes, mentions and full threads at **$0.0005 per item** (and user search at **$0.0006 per item**), with automatic refund of unused pre-authorized cap funds immediately after every call.
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/posts/quotes/list` | $0.0003 per item ($0.0003–0.006 a call) |
-| [X user mentions](https://feedmcp.com/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/users/mentions/list` | $0.0003 per item ($0.0003–0.006 a call) |
-| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/posts/thread/list` | $0.0003 per item ($0.0003–0.015 a call) |
-| [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/users/search` | $0.0004 per item ($0.0004–0.008 a call) |
-| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/posts/article/get` | $0.002 |
+| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/posts/quotes/list` | $0.0005 per item ($0.0005–0.01 a call) |
+| [X user mentions](https://feedmcp.com/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/users/mentions/list` | $0.0005 per item ($0.0005–0.01 a call) |
+| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/posts/thread/list` | $0.0005 per item ($0.0005–0.025 a call) |
+| [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/users/search` | $0.0006 per item ($0.0006–0.012 a call) |
+| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/x/posts/article/get` | $0.003 |
 
 ## Steps
 
@@ -28,7 +28,7 @@ Each per-item call holds the per-call cap, settles strictly on actual items retu
 
 ### 2. Set `X-Max-Price` against the per-call cap
 
-For example, pass `X-Max-Price: 0.006` for quotes/mentions or `0.015` for full threads.
+For example, pass `X-Max-Price: 0.01` for quotes/mentions or `0.025` for full threads.
 
 ### 3. Inspect `meta.billing`
 
@@ -37,28 +37,28 @@ Each response reports `unit: "item"`, exact `items` count and final USD `amount`
 ## Complete code
 
 ```bash
-# 抓取一条 X 推文的完整对话串（$0.0003/条，单次上限 $0.015）
+# 抓取一条 X 推文的完整对话串（$0.0005/条，单次上限 $0.025）
 curl "https://api.feedmcp.com/v1/x/posts/thread/list?id=1937965171194167625" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.015"
+  -H "X-Max-Price: 0.025"
 
-# 读取一篇 X 长文全文（固定 $0.002/次）
+# 读取一篇 X 长文全文（固定 $0.003/次）
 curl "https://api.feedmcp.com/v1/x/posts/article/get?id=1937965171194167625" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 > **Prefer an SDK, MCP or Agent Skill?** Install the zero-dependency Python SDK (`pip install feedmcp-sdk` on [PyPI](https://pypi.org/project/feedmcp-sdk/)) or TypeScript SDK (`npm install feedmcp`), connect the [4-tool OAuth MCP server](https://feedmcp.com/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) ([GitHub setup](https://github.com/FeedMCP/social-media-mcp)), install our [Agent Skills on skills.sh](https://skills.sh/feedmcp/skills), or inspect the [OpenAPI 3.1 spec](https://feedmcp.com/openapi.json).
 
 ## Cost estimate
 
-A post with 3 quotes costs just **$0.0009**—orders of magnitude cheaper than fixed monthly X API tiers for bursty workloads.
+At base rates, three quotes cost about **$0.0015**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-A post with 3 quotes costs just **$0.0009**—orders of magnitude cheaper than fixed monthly X API tiers for bursty workloads.
+At base rates, three quotes cost about **$0.0015**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Can I do this without writing code?
 

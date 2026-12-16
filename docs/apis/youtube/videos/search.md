@@ -1,6 +1,6 @@
 ---
-title: "YouTube video search API: $0.002 a call | FeedMCP"
-description: "Search videos by keyword, within an upload window, language and country. $0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "YouTube video search API: $0.003 a call | FeedMCP"
+description: "Search videos by keyword, within an upload window, language and country. $0.003 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/youtube/videos/search/"
 ---
 [Data APIs](../../../apis.md) / [YouTube](../../youtube.md)
@@ -14,7 +14,7 @@ Search videos by keyword, within an upload window, language and country.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/youtube/videos/search` |
 | ID | `youtube.videos.search` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -63,7 +63,7 @@ Search videos by keyword, within an upload window, language and country.
 
 ## When you are charged
 
-$0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.003 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -111,7 +111,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "camping"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -132,7 +132,7 @@ The data below is made up; the shape is the real one.
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn1",
         "title": "Watch this before you buy camping gear 1",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-12T12:08:17.552Z",
+        "created_at": "2026-12-13T12:34:58.566Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -153,7 +153,7 @@ The data below is made up; the shape is the real one.
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn2",
         "title": "Watch this before you buy camping gear 2",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-12T12:08:17.552Z",
+        "created_at": "2026-12-13T12:34:58.567Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -179,10 +179,10 @@ The data below is made up; the shape is the real one.
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -194,19 +194,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other YouTube endpoints
 
-- [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the YouTube video search endpoint cost?
 
-$0.002 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.003 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

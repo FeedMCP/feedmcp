@@ -1,6 +1,6 @@
 ---
 title: "Reddit API：6 个接口，按次付费 | FeedMCP"
-description: "Reddit 数据接口：内容、评论、账号和搜索，每次 $0.004 起，失败不收费，不需要 Reddit 账号。"
+description: "Reddit 数据接口：内容、评论、账号和搜索，每次 $0.006 起，失败不收费，不需要 Reddit 账号。"
 canonical: "https://feedmcp.com/zh/apis/reddit/"
 ---
 [数据接口](../apis.md) / Reddit
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/reddit/"
 
 # Reddit 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 6 个 Reddit 公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.004 起**，纯按次付费（无月费）、**失败不收费**。不需要 Reddit 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 6 个 Reddit 公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Reddit 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 6 个接口
 
@@ -16,21 +16,21 @@ canonical: "https://feedmcp.com/zh/apis/reddit/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 全站按关键词搜帖子，带得分、评论数和所在版块，可按时间和热度排序 | $0.004 |
-| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个版块的帖子，可按热门、最新、得分和上升排序，带得分和评论数 | $0.004 |
-| [Reddit 帖子详情](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子的标题、正文、作者、版块、得分、点赞比例和评论数 | $0.004 |
+| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 全站按关键词搜帖子，带得分、评论数和所在版块，可按时间和热度排序 | $0.006 |
+| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个版块的帖子，可按热门、最新、得分和上升排序，带得分和评论数 | $0.006 |
+| [Reddit 帖子详情](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子的标题、正文、作者、版块、得分、点赞比例和评论数 | $0.006 |
 
 ### 评论（1）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子下的一级评论：内容、时间、作者和得分，可往后翻页 | $0.004 |
+| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子下的一级评论：内容、时间、作者和得分，可往后翻页 | $0.006 |
 
 ### 账号（1）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Reddit 版块资料](https://feedmcp.com/zh/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个版块的介绍、图标、创建时间和每周活跃人数 | $0.004 |
+| [Reddit 版块资料](https://feedmcp.com/zh/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个版块的介绍、图标、创建时间和每周活跃人数 | $0.006 |
 
 ### 字幕（1）
 
@@ -40,7 +40,7 @@ canonical: "https://feedmcp.com/zh/apis/reddit/"
 
 ## 一个典型用法和它的花费
 
-取一条 Reddit 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.004，翻几页付几次。
+取一条 Reddit 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.006，翻几页付几次。
 
 ## 在 AI 里用
 
@@ -54,7 +54,7 @@ canonical: "https://feedmcp.com/zh/apis/reddit/"
 
 ### Reddit 接口多少钱？
 
-每次 $0.004 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.006 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Reddit 账号或者登录吗？
 

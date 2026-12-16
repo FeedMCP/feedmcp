@@ -1,6 +1,6 @@
 ---
-title: "WeChat Official Account articles API: $0.02 a call | FeedMCP"
-description: "An Official Account's articles: title, link, cover, digest and time, newest first, page by page. $0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "WeChat Official Account articles API: $0.03 a call | FeedMCP"
+description: "An Official Account's articles: title, link, cover, digest and time, newest first, page by page. $0.03 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/wechat_mp/accounts/articles/list/"
 ---
 [Data APIs](../../../../apis.md) / [WeChat Official Accounts](../../../wechat_mp.md)
@@ -14,7 +14,7 @@ An Official Account's articles: title, link, cover, digest and time, newest firs
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat_mp/accounts/articles/list` |
 | ID | `wechat_mp.accounts.articles.list` |
-| Price | **$0.02** / call |
+| Price | **$0.03** / call |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ An Official Account's articles: title, link, cover, digest and time, newest firs
 
 ## When you are charged
 
-$0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.03 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -108,7 +108,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "gh_xxxxxxxxxxxx"
   },
-  "max_price": "0.02"
+  "max_price": "0.03"
 }
 ```
 
@@ -123,36 +123,36 @@ The data below is made up; the shape is the real one.
   "data": {
     "items": [
       {
-        "id": "100000001",
+        "id": "10000000",
+        "platform": "wechat_mp",
+        "type": "article",
+        "url": "https://mp.weixin.qq.com/s/mock0",
+        "title": "周末露营，怎样选到合适的营地",
+        "text": null,
+        "created_at": "2025-11-18T21:06:40.000Z",
+        "author": {
+          "id": null,
+          "name": "轻露营"
+        },
+        "metrics": {},
+        "cover": null,
+        "digest": "本地示例 · 周末露营，怎样选到合适的营地"
+      },
+      {
+        "id": "10000001",
         "platform": "wechat_mp",
         "type": "article",
         "url": "https://mp.weixin.qq.com/s/mock1",
-        "title": "露营攻略第 1 篇",
+        "title": "两天一夜轻量装备清单",
         "text": null,
         "created_at": "2025-11-17T21:06:40.000Z",
         "author": {
           "id": null,
-          "name": null
+          "name": "轻露营"
         },
         "metrics": {},
-        "cover": "https://mmbiz.qpic.cn/c.jpg",
-        "digest": "摘要"
-      },
-      {
-        "id": "100000002",
-        "platform": "wechat_mp",
-        "type": "article",
-        "url": "https://mp.weixin.qq.com/s/mock2",
-        "title": "露营攻略第 2 篇",
-        "text": null,
-        "created_at": "2025-11-16T21:06:40.000Z",
-        "author": {
-          "id": null,
-          "name": null
-        },
-        "metrics": {},
-        "cover": "https://mmbiz.qpic.cn/c.jpg",
-        "digest": "摘要"
+        "cover": null,
+        "digest": "本地示例 · 两天一夜轻量装备清单"
       }
     ]
   },
@@ -166,10 +166,10 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.02",
+      "amount": "0.03",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -181,19 +181,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other WeChat Official Accounts endpoints
 
-- [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.10
+- [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.05 / $0.06 / $0.08 on automatic fallback)
+- [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.05 on automatic fallback)
+- [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.11 on automatic fallback)
+- [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.22
 
 ## Questions
 
 ### How much does the WeChat Official Account articles endpoint cost?
 
-$0.02 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.03 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

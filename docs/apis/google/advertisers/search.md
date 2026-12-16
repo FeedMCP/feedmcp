@@ -1,6 +1,6 @@
 ---
-title: "Google advertiser search API: $0.004 a call | FeedMCP"
-description: "Find advertisers in the Google Ads Transparency Center by name: advertiser ID, name, country and roughly how many ads, up to 10. $0.004 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "Google advertiser search API: $0.006 a call | FeedMCP"
+description: "Find advertisers in the Google Ads Transparency Center by name: advertiser ID, name, country and roughly how many ads, up to 10. $0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/google/advertisers/search/"
 ---
 [Data APIs](../../../apis.md) / [Google Ads Transparency](../../google.md)
@@ -14,7 +14,7 @@ Find advertisers in the Google Ads Transparency Center by name: advertiser ID, n
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/google/advertisers/search` |
 | ID | `google.advertisers.search` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | A page of Account objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -61,7 +61,7 @@ Find advertisers in the Google Ads Transparency Center by name: advertiser ID, n
 
 ## When you are charged
 
-$0.004 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -109,7 +109,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "REI"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -149,10 +149,10 @@ The data below is made up; the shape is the real one.
     "platform": "google",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -164,14 +164,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Google Ads Transparency endpoints
 
-- [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Google ad](https://feedmcp.com/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Google ad](https://feedmcp.com/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Google advertiser search endpoint cost?
 
-$0.004 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.006 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

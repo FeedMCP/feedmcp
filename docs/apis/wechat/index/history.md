@@ -1,6 +1,6 @@
 ---
-title: "WeChat Index API: $0.10 a call | FeedMCP"
-description: "A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more). $0.10 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "WeChat Index API: $0.22 a call | FeedMCP"
+description: "A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more). $0.22 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/wechat/index/history/"
 ---
 [Data APIs](../../../apis.md) / [WeChat Search](../../wechat.md)
@@ -14,7 +14,7 @@ A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of att
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat/index/history` |
 | ID | `wechat.index.history` |
-| Price | **$0.10** / call |
+| Price | **$0.22** / call |
 | Returns | A page of Stats objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -39,7 +39,7 @@ A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of att
 
 ## When you are charged
 
-$0.10 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.22 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -87,7 +87,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "露营"
   },
-  "max_price": "0.10"
+  "max_price": "0.22"
 }
 ```
 
@@ -129,10 +129,10 @@ The data below is made up; the shape is the real one.
     "platform": "wechat",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.10",
+      "amount": "0.22",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -144,14 +144,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other WeChat Search endpoints
 
-- [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.10
+- [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.22
 
 ## Questions
 
 ### How much does the WeChat Index endpoint cost?
 
-$0.10 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.22 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

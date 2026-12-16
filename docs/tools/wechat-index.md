@@ -1,22 +1,22 @@
 ---
 title: "WeChat Index Online Lookup: 30-Day Daily Trend & CSV / Excel Export | FeedMCP"
-description: "Look up 30-day daily WeChat Index scores on desktop with average, peak and low metrics plus one-click CSV/Excel export. $0.10/query ($0.10 free sign-up credit), failed calls free."
+description: "Look up 30-day daily WeChat Index scores on desktop with average, peak and low metrics plus one-click CSV/Excel export. $0.22/query ($0.10 free sign-up credit), failed calls free."
 canonical: "https://feedmcp.com/tools/wechat-index/"
 ---
 # WeChat Index Online Lookup (30-Day Daily History)
 
-Look up 30-day daily WeChat Index scores on desktop with average, peak and low metrics plus one-click CSV/Excel export. $0.10/query ($0.10 free sign-up credit), failed calls free.
+Look up 30-day daily WeChat Index scores on desktop with average, peak and low metrics plus one-click CSV/Excel export. $0.22/query ($0.10 free sign-up credit), failed calls free.
 
 ## Features & pricing
 
 - Query any brand, product or topic keyword for its last 30 daily WeChat Index scores
 - Automatic 30-day average, peak/low dates and 7-day trend delta
 - One-click **CSV / Excel** export or Markdown copy for AI brand reports
-- Billed at **$0.10/query** from your balance (failed calls free; **$0.10** free trial on sign-up covers 1 live query)
+- Billed at **$0.22/query** from your balance (failed calls free; a top-up is required for live queries)
 
 ## Underlying API
 
-- [WeChat Index API docs](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)（`wechat.index.history`，每次 $0.10）
+- [WeChat Index API docs](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)（`wechat.index.history`，每次 $0.22）
 
 - [Brand share-of-voice report guide](https://feedmcp.com/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
 
@@ -28,7 +28,7 @@ No. WeChat Index is WeChat’s composite attention score combining Search, Offic
 
 ### How much does a query cost? Is there a free trial?
 
-Each keyword query (last 30 daily points) costs $0.10—the exact same rate as the API. Failed calls are free, and new accounts receive $0.10 free trial credit (no card required) to run a live lookup immediately.
+Each keyword query (last 30 daily points) costs $0.22—the exact same rate as the API. Failed calls are free, and new accounts receive $0.10 free trial credit (no card required) and need a top-up for this endpoint.
 
 ### Why use this web tool or API instead of the WeChat mini-program?
 

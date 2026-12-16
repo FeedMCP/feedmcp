@@ -1,6 +1,6 @@
 ---
-title: "Subreddit API: $0.004 a call | FeedMCP"
-description: "A subreddit: description, icon, creation date and weekly active users. $0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Subreddit API: $0.006 a call | FeedMCP"
+description: "A subreddit: description, icon, creation date and weekly active users. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/reddit/subreddits/get/"
 ---
 [Data APIs](../../../apis.md) / [Reddit](../../reddit.md)
@@ -14,7 +14,7 @@ A subreddit: description, icon, creation date and weekly active users.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/reddit/subreddits/get` |
 | ID | `reddit.subreddits.get` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | One Account object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -64,7 +64,7 @@ Use `view=full` to add reviewed platform business fields as `raw`, at the same p
 
 ## When you are charged
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -112,7 +112,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "camping"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -148,10 +148,10 @@ The data below is made up; the shape is the real one.
     "platform": "reddit",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -163,17 +163,17 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Reddit endpoints
 
-- [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Reddit video transcript](https://feedmcp.com/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Subreddit endpoint cost?
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

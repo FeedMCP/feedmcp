@@ -1,6 +1,6 @@
 ---
 title: "Instagram 官方 API 收费吗（2026）？Graph API 限流与 30 标签上限详解 | FeedMCP"
-description: "2026 年 Instagram Graph API 费用与限流规则：Meta 不收费（$0），但强制专业号 + App Review，应用级限流随活跃用户数变化、7 天内最多查 30 个独立话题标签，对比 FeedMCP 免登录 $0.002–$0.003/次方案。"
+description: "2026 年 Instagram Graph API 费用与限流规则：Meta 不收费（$0），但强制专业号 + App Review，应用级限流随活跃用户数变化、7 天内最多查 30 个独立话题标签，对比 FeedMCP 免登录 $0.003–$0.003/次方案。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/instagram/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / Instagram
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/instagram/"
 
 # Instagram 官方 API 收费吗（2026）？Graph API 限流与 30 标签上限详解
 
-**Instagram Graph API 本身免费（$0），Meta 不按次收钱，但访问门槛和限流非常严**：只面向 Instagram 专业号（Business / Creator），对外服务需通过 Meta App Review 与企业验证；Hashtag Search 和 Business Discovery 受平台级限流（按应用合计，额度随活跃用户数变化），**7 天滚动窗口内最多查询 30 个独立话题标签**，且无法读取非专业号的公开主页或外部帖子的完整评论。使用 **FeedMCP** 无需 Meta 开发者应用、Facebook Page 绑定或审核：Instagram 账号资料 **$0.002/次**，帖子、评论、Reels 搜索与话题标签帖子均为 **$0.003/次**，视频逐字稿 **$0.006/次**；注册送 $0.10 试用额度，失败不收费。
+**Instagram Graph API 本身免费（$0），Meta 不按次收钱，但访问门槛和限流非常严**：只面向 Instagram 专业号（Business / Creator），对外服务需通过 Meta App Review 与企业验证；Hashtag Search 和 Business Discovery 受平台级限流（按应用合计，额度随活跃用户数变化），**7 天滚动窗口内最多查询 30 个独立话题标签**，且无法读取非专业号的公开主页或外部帖子的完整评论。使用 **FeedMCP** 无需 Meta 开发者应用、Facebook Page 绑定或审核：Instagram 账号资料 **$0.003/次**，帖子、评论、Reels 搜索与话题标签帖子均为 **$0.006/次**，视频逐字稿 **$0.006/次**；注册送 $0.10 试用额度，失败不收费。
 
-核对日期：2026-12-14 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-15 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## Instagram官方 API 怎么收费？配额与门槛一览
 
@@ -40,12 +40,12 @@ FeedMCP 提供 9 个 Instagram 公开数据接口（另外还内置 Meta 广告�
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 查询任意公开账号资料、粉丝数与简介 | [`instagram.users.get`](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 1,000 个账号 = $2.00 | 失败/超时/404 全部免费 |
-| 拉取公开账号帖子与 Reels 列表 | [`instagram.users.posts.list`](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 约 84 页 ≈ $0.25 / 千条帖子 | 失败/超时/404 全部免费 |
-| 分页获取任意公开帖子评论列表 | [`instagram.posts.comments.list`](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 约 50 页 ≈ $0.15 / 千条评论 | 失败/超时/404 全部免费 |
-| 按话题标签查帖子（无 7 天 30 标签上限） | [`instagram.hashtags.posts.list`](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | $0.003 / 页，不限标签数量 | 失败/超时免费；空搜索计 1 次 |
-| 按关键词搜索公开 Reels 短视频 | [`instagram.reels.search`](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | $0.003 / 页 | 失败/超时免费；空搜索计 1 次 |
-| 提取公开 Reels / 视频字幕逐字稿 | [`instagram.posts.transcript.get`](https://feedmcp.com/zh/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 条视频 = $6.00（无字幕免费） | 失败/超时/404 全部免费 |
+| 查询任意公开账号资料、粉丝数与简介 | [`instagram.users.get`](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 拉取公开账号帖子与 Reels 列表 | [`instagram.users.posts.list`](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 分页获取任意公开帖子评论列表 | [`instagram.posts.comments.list`](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 按话题标签查帖子（无 7 天 30 标签上限） | [`instagram.hashtags.posts.list`](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时免费；空搜索计 1 次 |
+| 按关键词搜索公开 Reels 短视频 | [`instagram.reels.search`](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时免费；空搜索计 1 次 |
+| 提取公开 Reels / 视频字幕逐字稿 | [`instagram.posts.transcript.get`](https://feedmcp.com/zh/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
 
 ## 3 行代码或 MCP 直接调用
 
@@ -56,7 +56,7 @@ FeedMCP 提供 9 个 Instagram 公开数据接口（另外还内置 Meta 广告�
 ```bash
 curl "https://api.feedmcp.com/v1/instagram/hashtags/posts/list?keyword=camping" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.003"
+  -H "X-Max-Price: 0.006"
 ```
 
 ### 在 AI（MCP）里直接问
@@ -78,11 +78,11 @@ Meta 对 Instagram Graph API 不收调用费（$0）。真正限制开发者的�
 
 ### 官方 Instagram API 能获取竞品帖子下面的评论吗？
 
-不能。官方评论接口仅限你拥有权限的自有专业号帖子。要读取任意公开 Instagram 帖子的评论和回复，可使用 FeedMCP 的 `instagram.posts.comments.list`（$0.003/页，无需登录）。
+不能。官方评论接口仅限你拥有权限的自有专业号帖子。要读取任意公开 Instagram 帖子的评论和回复，可使用 FeedMCP 的 `instagram.posts.comments.list`（$0.006/页，无需登录）。
 
 ### 怎么绕开 Instagram 官方 7 天只能查 30 个标签的限制？
 
-FeedMCP 的 `instagram.hashtags.posts.list`（$0.003/页）和 `instagram.reels.search`（$0.003/页）没有 7 天 30 个标签的配额墙，也不需要绑定 Facebook Page。
+FeedMCP 的 `instagram.hashtags.posts.list`（$0.006/页）和 `instagram.reels.search`（$0.006/页）没有 7 天 30 个标签的配额墙，也不需要绑定 Facebook Page。
 
 ### FeedMCP 查 Instagram 需要我的 IG 账号或 Cookie 吗？
 
@@ -90,7 +90,7 @@ FeedMCP 的 `instagram.hashtags.posts.list`（$0.003/页）和 `instagram.reels.
 
 ## 官方参考来源
 
-本页关于Instagram官方规则的说明核对于 2026-12-14，原始文档见：
+本页关于Instagram官方规则的说明核对于 2026-12-15，原始文档见：
 
 - [Meta：Instagram Platform 官方文档](https://developers.facebook.com/docs/instagram-platform/)
 - [Meta：Business Discovery 接口文档](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/business_discovery)

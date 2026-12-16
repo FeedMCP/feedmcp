@@ -1,6 +1,6 @@
 ---
 title: "Is the Instagram Graph API Free? (2026) Rate Limits, 30-Hashtag Cap & Pricing | FeedMCP"
-description: "Meta charges $0 for the Instagram Graph API, but enforces Professional accounts, App Review, application-level rate limits and a strict 30 unique hashtags per 7-day cap. Compare with FeedMCP from $0.002/call."
+description: "Meta charges $0 for the Instagram Graph API, but enforces Professional accounts, App Review, application-level rate limits and a strict 30 unique hashtags per 7-day cap. Compare with FeedMCP from $0.003/call."
 canonical: "https://feedmcp.com/official-api-pricing/instagram/"
 ---
 [Official API Pricing](../official-api-pricing.md) / Instagram
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/official-api-pricing/instagram/"
 
 # Is the Instagram Graph API Free? (2026) Rate Limits, 30-Hashtag Cap & Pricing
 
-**The Instagram Graph API is free ($0) from Meta, with no per-call fees, but access is tightly gated**: it requires an Instagram Professional account (Business or Creator), Meta App Review and Business Verification for external users, caps Hashtag Search and Business Discovery at platform rate limits (typically 200 calls/user/hour) and **at most 30 unique hashtags per rolling 7-day window**, and cannot read personal public accounts or external post comments. With **FeedMCP**, you skip Meta App Review and Facebook Page linking: profiles cost **$0.002/call**, posts, comments, Reels search and hashtag posts cost **$0.003/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit and failed calls free.
+**The Instagram Graph API is free ($0) from Meta, with no per-call fees, but access is tightly gated**: it requires an Instagram Professional account (Business or Creator), Meta App Review and Business Verification for external users, caps Hashtag Search and Business Discovery at platform rate limits (typically 200 calls/user/hour) and **at most 30 unique hashtags per rolling 7-day window**, and cannot read personal public accounts or external post comments. With **FeedMCP**, you skip Meta App Review and Facebook Page linking: profiles cost **$0.003/call**, posts, comments, Reels search and hashtag posts cost **$0.006/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-14 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-15 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Instagram API cost? Quotas & access rules
 
@@ -40,12 +40,12 @@ FeedMCP provides 9 normalized Instagram public endpoints (plus Meta Ad Library e
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
-| Any public Instagram profile & follower stats | [`instagram.users.get`](https://feedmcp.com/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | 1,000 profiles = $2.00 | Failures, timeouts & 404 free |
-| List a public account's posts & Reels | [`instagram.users.posts.list`](https://feedmcp.com/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | ~84 pages ≈ $0.25 per 1,000 posts | Failures, timeouts & 404 free |
-| Paginated comments on any public post | [`instagram.posts.comments.list`](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | ~50 pages ≈ $0.15 per 1,000 comments | Failures, timeouts & 404 free |
-| Posts by hashtag (no 30-hashtag/7-day cap) | [`instagram.hashtags.posts.list`](https://feedmcp.com/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | $0.003 / page, unlimited hashtags | Failures free; empty search billed |
-| Search public Reels by keyword | [`instagram.reels.search`](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | $0.003 / page | Failures free; empty search billed |
-| Extract public Reel / video transcript | [`instagram.posts.transcript.get`](https://feedmcp.com/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 videos = $6.00 (no transcript = free) | Failures, timeouts & 404 free |
+| Any public Instagram profile & follower stats | [`instagram.users.get`](https://feedmcp.com/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| List a public account's posts & Reels | [`instagram.users.posts.list`](https://feedmcp.com/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures, timeouts & 404 free |
+| Paginated comments on any public post | [`instagram.posts.comments.list`](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures, timeouts & 404 free |
+| Posts by hashtag (no 30-hashtag/7-day cap) | [`instagram.hashtags.posts.list`](https://feedmcp.com/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures free; empty search billed |
+| Search public Reels by keyword | [`instagram.reels.search`](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures free; empty search billed |
+| Extract public Reel / video transcript | [`instagram.posts.transcript.get`](https://feedmcp.com/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures, timeouts & 404 free |
 
 ## Call it in 3 lines or from your AI (MCP)
 
@@ -56,7 +56,7 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 ```bash
 curl "https://api.feedmcp.com/v1/instagram/hashtags/posts/list?keyword=camping" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.003"
+  -H "X-Max-Price: 0.006"
 ```
 
 ### Ask your AI over MCP
@@ -78,11 +78,11 @@ Yes—Meta charges $0 per call. The real hurdles are Professional-account requir
 
 ### Can the official Instagram API read comments on another account's public post?
 
-No. Official comment endpoints are restricted to accounts you manage. FeedMCP's `instagram.posts.comments.list` reads comments on public posts at $0.003/page with no Meta app setup.
+No. Official comment endpoints are restricted to accounts you manage. FeedMCP's `instagram.posts.comments.list` reads comments on public posts at $0.006/page with no Meta app setup.
 
 ### How do I search more than 30 Instagram hashtags per week?
 
-FeedMCP's `instagram.hashtags.posts.list` ($0.003/page) and `instagram.reels.search` ($0.003/page) have no 30-hashtag rolling cap and require no Facebook Page linkage.
+FeedMCP's `instagram.hashtags.posts.list` ($0.006/page) and `instagram.reels.search` ($0.006/page) have no 30-hashtag rolling cap and require no Facebook Page linkage.
 
 ### Do I need an Instagram login or Meta developer app to use FeedMCP?
 
@@ -90,7 +90,7 @@ No. FeedMCP reads public data only—sign up with an email for $0.10 free trial 
 
 ## Official sources
 
-Official Instagram pricing and quota details verified on 2026-12-14 from:
+Official Instagram pricing and quota details verified on 2026-12-15 from:
 
 - [Meta: Instagram Platform overview](https://developers.facebook.com/docs/instagram-platform/)
 - [Meta: Instagram Business Discovery reference](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/business_discovery)

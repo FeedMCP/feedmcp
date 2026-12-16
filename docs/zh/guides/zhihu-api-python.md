@@ -1,6 +1,6 @@
 ---
 title: "知乎有 API 吗？用 Python 搜问题回答、读回答全文与采集评论（2026） | FeedMCP"
-description: "免登录的 Python 知乎 API 教程（全接口 $0.002/次）：按关键词搜索问题和回答、读取回答全文、分页采集评论及楼中楼回复、拉知乎热榜，注册送 $0.10 可调 50 次。"
+description: "免登录的 Python 知乎 API 教程（全接口 $0.003/次）：按关键词搜索问题和回答、读取回答全文、分页采集评论及楼中楼回复、拉知乎热榜，注册送 $0.10 可调 33 次。"
 canonical: "https://feedmcp.com/zh/guides/zhihu-api-python/"
 ---
 [技术指南](../guides.md)
@@ -8,31 +8,31 @@ canonical: "https://feedmcp.com/zh/guides/zhihu-api-python/"
 
 # 知乎有 API 吗？用 Python 搜问题回答、读回答全文与采集评论（2026）
 
-知乎官方数据开放平台的全文与评论接口主要限于「我的创作」，无法按关键词批量获取公开回答全文和评论区讨论。使用 FeedMCP 的 **10 个知乎公开接口（全部统一 $0.002/次）**，下面不到 55 行 Python 就能跑通 **关键词搜问题与回答 → 读回答全文 → 分页导出评论 CSV**，注册免绑卡送 $0.10 试用额度（整整 50 次调用），失败扣费 $0.00。查看[全部 10 个知乎接口](https://feedmcp.com/zh/apis/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+知乎官方数据开放平台的全文与评论接口主要限于「我的创作」，无法按关键词批量获取公开回答全文和评论区讨论。使用 FeedMCP 的 **10 个知乎公开接口（全部统一 $0.003/次）**，下面不到 55 行 Python 就能跑通 **关键词搜问题与回答 → 读回答全文 → 分页导出评论 CSV**，注册免绑卡送 $0.10 试用额度（整整 33 次调用），失败扣费 $0.00。查看[全部 10 个知乎接口](https://feedmcp.com/zh/apis/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [知乎内容搜索](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/posts/search` | $0.002 |
-| [知乎回答详情](https://feedmcp.com/zh/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/answers/get` | $0.002 |
-| [知乎回答的评论](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/answers/comments/list` | $0.002 |
-| [知乎问题下的回答](https://feedmcp.com/zh/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/questions/answers/list` | $0.002 |
-| [知乎热榜](https://feedmcp.com/zh/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/trends/list` | $0.002 |
+| [知乎内容搜索](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/posts/search` | $0.003 |
+| [知乎回答详情](https://feedmcp.com/zh/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/answers/get` | $0.003 |
+| [知乎回答的评论](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/answers/comments/list` | $0.003 |
+| [知乎问题下的回答](https://feedmcp.com/zh/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/questions/answers/list` | $0.003 |
+| [知乎热榜](https://feedmcp.com/zh/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/zhihu/trends/list` | $0.003 |
 
 ## 实现步骤
 
-### 1. 导出 API Key（$0.10 试用金 = 50 次知乎调用）
+### 1. 导出 API Key（$0.10 试用金 = 33 次知乎调用）
 
 在[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)注册并新建 API Key，执行 `export FEEDMCP_API_KEY="fmk_live_…"`。
 
 ### 2. 按关键词搜索知乎问题与回答
 
-调用 `GET /v1/zhihu/posts/search`（$0.002）拿到匹配的回答或问题 ID；如果已有问题链接，可直接调 `zhihu.questions.answers.list`（$0.002）按默认或最新排序拉该问题下的全部高赞回答。
+调用 `GET /v1/zhihu/posts/search`（$0.003）拿到匹配的回答或问题 ID；如果已有问题链接，可直接调 `zhihu.questions.answers.list`（$0.003）按默认或最新排序拉该问题下的全部高赞回答。
 
 ### 3. 读取回答全文并分页导出评论到 CSV
 
-调用 `GET /v1/zhihu/answers/get`（$0.002，支持 `id` 或 `url`）获取干净的回答正文，再循环 `GET /v1/zhihu/answers/comments/list`（$0.002/页）把评论写入 CSV。
+调用 `GET /v1/zhihu/answers/get`（$0.003，支持 `id` 或 `url`）获取干净的回答正文，再循环 `GET /v1/zhihu/answers/comments/list`（$0.003/页）把评论写入 CSV。
 
 ## 完整代码示例
 
@@ -42,7 +42,7 @@ import csv, os, uuid, requests
 API = "https://api.feedmcp.com"
 HEADERS = {
     "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
-    "X-Max-Price": "0.002",
+    "X-Max-Price": "0.003",
 }
 
 def search_zhihu(keyword: str):
@@ -86,15 +86,15 @@ if __name__ == "__main__":
 
 ## 费用估算
 
-全部 10 个知乎接口均只需 **$0.002/次**：跑完上面整套流程（1 次搜索 + 1 次回答全文 + 3 页评论 = 5 次调用）只需 **$0.01**；新用户注册送的 `$0.10` 免费额度可跑 **10 轮**（50 次调用）。
+按基础价计算，示例一轮约 **$0.015**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ## 知乎批量采集费用参考
 
 | 场景 | 使用接口 | 预估调用数 | 预估费用 |
 | --- | --- | --- | --- |
-| 关键词搜问题回答 + 10 篇回答全文 + 每篇 2 页评论 | `posts.search` + `answers.get` + `answers.comments.list` | 31 次 | **$0.062**（免费额度内） |
-| 采集 1 个高热问题下前 5 页回答 | `zhihu.questions.answers.list`（$0.002/页） | 5 页 | **$0.01** |
-| 每天定时获取知乎热榜（30 天） | `zhihu.trends.list`（$0.002/次） | 30 次 | **$0.06 / 月** |
+| 关键词搜问题回答 + 10 篇回答全文 + 每篇 2 页评论 | `posts.search` + `answers.get` + `answers.comments.list` | 31 次 | **$0.093**（免费额度内） |
+| 采集 1 个高热问题下前 5 页回答 | `zhihu.questions.answers.list`（$0.003/页） | 5 页 | **$0.015** |
+| 每天定时获取知乎热榜（30 天） | `zhihu.trends.list`（$0.003/次） | 30 次 | **$0.09 / 月** |
 
 查看免费知乎热榜每日归档：[知乎热榜存档](https://feedmcp.com/zh/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)，或阅读 [批量导出知乎回答与评论](https://feedmcp.com/zh/answers/export-zhihu-answers-and-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
@@ -102,15 +102,15 @@ if __name__ == "__main__":
 
 ### 跑完这份教程大概要花多少钱？
 
-全部 10 个知乎接口均只需 **$0.002/次**：跑完上面整套流程（1 次搜索 + 1 次回答全文 + 3 页评论 = 5 次调用）只需 **$0.01**；新用户注册送的 `$0.10` 免费额度可跑 **10 轮**（50 次调用）。
+按基础价计算，示例一轮约 **$0.015**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ### 支持同时获取一级评论和评论区回复（楼中楼）吗？
 
-支持。一级评论用 `zhihu.answers.comments.list`（$0.002/页），需要展开回复时调用 `zhihu.comments.replies.list`（$0.002/页）。
+支持。一级评论用 `zhihu.answers.comments.list`（$0.003/页），需要展开回复时调用 `zhihu.comments.replies.list`（$0.003/页）。
 
 ### 已知知乎问题链接，怎么直接拉下面所有回答？
 
-直接把问题 ID 或完整 URL 传给 `GET /v1/zhihu/questions/answers/list`（$0.002/页），支持 `sort=default`（默认高赞）或 `sort=latest`（最新）。
+直接把问题 ID 或完整 URL 传给 `GET /v1/zhihu/questions/answers/list`（$0.003/页），支持 `sort=default`（默认高赞）或 `sort=latest`（最新）。
 
 ### 没有代码基础，能在 AI 里直接完成同样的事吗？
 
@@ -127,7 +127,7 @@ if __name__ == "__main__":
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](https://feedmcp.com/zh/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

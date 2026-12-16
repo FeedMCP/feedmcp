@@ -1,6 +1,6 @@
 ---
 title: "Kuaishou API: 8 endpoints, pay per call | FeedMCP"
-description: "Kuaishou data API: posts, comments, accounts, search and trending, from $0.002 a call."
+description: "Kuaishou data API: posts, comments, accounts, search and trending, from $0.003 a call."
 canonical: "https://feedmcp.com/apis/kuaishou/"
 ---
 [Data APIs](../apis.md) / Kuaishou
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/kuaishou/"
 
 # Kuaishou data API
 
-Call 8 public Kuaishou endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Kuaishou account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 8 public Kuaishou endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Kuaishou account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 
@@ -16,33 +16,33 @@ Call 8 public Kuaishou endpoints over one unified REST API and hosted MCP server
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Kuaishou video search](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Kuaishou videos by keyword, with plays, likes and comments | $0.02 |
-| [Kuaishou video](https://feedmcp.com/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, cover, duration, author, plays, likes, comments, shares and saves | $0.002 |
-| [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, with plays, page by page | $0.02 |
+| [Kuaishou video search](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Kuaishou videos by keyword, with plays, likes and comments | $0.03 |
+| [Kuaishou video](https://feedmcp.com/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, cover, duration, author, plays, likes, comments, shares and saves | $0.003 |
+| [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, with plays, page by page | $0.03 |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Kuaishou video comments](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and replies, page by page | $0.002 |
-| [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Kuaishou comment: text, time, author and likes, page by page | $0.002 |
+| [Kuaishou video comments](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and replies, page by page | $0.003 |
+| [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Kuaishou comment: text, time, author and likes, page by page | $0.003 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, Kuaishou ID, bio, avatar, verification, followers, following, videos and likes | $0.02 |
-| [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Kuaishou accounts by keyword: numeric user ID, name, avatar, bio, verification, followers and videos, 20 a page | $0.02 |
+| [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, Kuaishou ID, bio, avatar, verification, followers, following, videos and likes | $0.03 |
+| [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Kuaishou accounts by keyword: numeric user ID, name, avatar, bio, verification, followers and videos, 20 a page | $0.03 |
 
 ### Trending (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Kuaishou trending](https://feedmcp.com/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Kuaishou trending terms and their heat right now | $0.002 |
+| [Kuaishou trending](https://feedmcp.com/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Kuaishou trending terms and their heat right now | $0.003 |
 
 ## A typical use and its bill
 
-One page of comments under a Kuaishou post (the platform decides how many, usually 10–40): $0.002 a page, billed per page.
+One page of comments under a Kuaishou post (the platform decides how many, usually 10–40): $0.003 a page, billed per page.
 
 ## Use it in your AI
 
@@ -56,7 +56,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Kuaishou API cost?
 
-From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Kuaishou account?
 

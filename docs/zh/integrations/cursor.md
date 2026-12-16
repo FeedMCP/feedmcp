@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/cursor/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
+| 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 
@@ -50,8 +50,8 @@ canonical: "https://feedmcp.com/zh/integrations/cursor/"
 | 可以直接复制的问题 | 预计花费 |
 | --- | --- |
 | 用 FeedMCP 的 describe 查看 douyin.videos.comments.list 的参数和返回字段，然后帮我写一个 Python CSV 导出脚本 | describe 免费 |
-| 查一下 Reddit 上 r/SaaS 最近热门的 10 篇帖子，帮我梳理用户痛点 | 1 次调用，$0.004 |
-| 帮我查一下 Meta 广告库里「AI video editor」在投广告的文案风格 | 1 次调用，$0.004 |
+| 查一下 Reddit 上 r/SaaS 最近热门的 10 篇帖子，帮我梳理用户痛点 | 1 次调用，$0.006 |
+| 帮我查一下 Meta 广告库里「AI video editor」在投广告的文案风格 | 1 次调用，$0.006 |
 
 ## 注意事项
 
@@ -61,7 +61,7 @@ canonical: "https://feedmcp.com/zh/integrations/cursor/"
 
 ### Cursor 接 FeedMCP 要多少钱？
 
-按次付费、没有月费，每次 $0.0003 起（大多数平台 $0.002/次，小红书和微信 $0.02/次），失败调用不收费。注册送 $0.10 试用额度。
+按次付费、没有月费，每次 $0.0005 起（大多数平台 $0.003/次，小红书和微信 $0.03/次），失败调用不收费。注册送 $0.10 试用额度。
 
 ### 怎么防止 Cursor 自动调用把余额花超？
 

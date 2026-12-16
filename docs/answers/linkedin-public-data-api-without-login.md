@@ -1,6 +1,6 @@
 ---
 title: "How can I fetch public LinkedIn posts, company pages and ads without logging in? | FeedMCP"
-description: "Fetch public LinkedIn profiles, company posts, keyword-searched posts and LinkedIn Ad Library ads at $0.004/call via REST API or MCP—no LinkedIn login."
+description: "Fetch public LinkedIn profiles, company posts, keyword-searched posts and LinkedIn Ad Library ads at $0.006/call via REST API or MCP—no LinkedIn login."
 canonical: "https://feedmcp.com/answers/linkedin-public-data-api-without-login/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/linkedin-public-data-api-without-login/"
 
 # How can I fetch public LinkedIn posts, company pages and ads without logging in?
 
-**FeedMCP offers 8 public LinkedIn endpoints** (failures free): post search, posts, public profiles, company pages, company posts and **LinkedIn Ad Library search and details** at **$0.004 per call**, plus video transcripts at **$0.006 per call**—with no LinkedIn login or browser extension.
+**FeedMCP offers 8 public LinkedIn endpoints** (failures free): post search, posts, public profiles, company pages, company posts and **LinkedIn Ad Library search and details** at **$0.006 per call**, plus video transcripts at **$0.006 per call**—with no LinkedIn login or browser extension.
 
 Designed for B2B GTM teams tracking competitor company updates, thought-leadership topics and active LinkedIn ad creatives. See [LinkedIn APIs](https://feedmcp.com/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,10 +16,10 @@ Designed for B2B GTM teams tracking competitor company updates, thought-leadersh
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.posts.search` | $0.004 | Find public posts by keyword, with author, time, likes and comments; results come from a search engine index of LinkedIn |
-| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.companies.get` | $0.004 | A company: description, industry, size, headquarters, website, followers and employees |
-| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.companies.posts.list` | $0.004 | A company page's latest posts: text, time and link, 10 a page, page by page |
-| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.ads.search` | $0.004 | Search the LinkedIn Ad Library by keyword or company: advertiser, copy, headline, images and videos, ad type and payer, 24 a page; filter by country |
+| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.posts.search` | $0.006 | Find public posts by keyword, with author, time, likes and comments; results come from a search engine index of LinkedIn |
+| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.companies.get` | $0.006 | A company: description, industry, size, headquarters, website, followers and employees |
+| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.companies.posts.list` | $0.006 | A company page's latest posts: text, time and link, 10 a page, page by page |
+| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `linkedin.ads.search` | $0.006 | Search the LinkedIn Ad Library by keyword or company: advertiser, copy, headline, images and videos, ad type and payer, 24 a page; filter by country |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/linkedin/posts/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.004 and up (pay per call, no subscription) |
+| Starting price | $0.006 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/linkedin/posts/search" \
 
 ### How can I fetch public LinkedIn posts, company pages and ads without logging in?
 
-**FeedMCP offers 8 public LinkedIn endpoints** (failures free): post search, posts, public profiles, company pages, company posts and **LinkedIn Ad Library search and details** at **$0.004 per call**, plus video transcripts at **$0.006 per call**—with no LinkedIn login or browser extension.
+**FeedMCP offers 8 public LinkedIn endpoints** (failures free): post search, posts, public profiles, company pages, company posts and **LinkedIn Ad Library search and details** at **$0.006 per call**, plus video transcripts at **$0.006 per call**—with no LinkedIn login or browser extension.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.004 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.006 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

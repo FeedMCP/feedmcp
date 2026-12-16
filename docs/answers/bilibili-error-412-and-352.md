@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/bilibili-error-412-and-352/"
 
 # How do I fix Bilibili API error -412 or -352 anti-bot blocks?
 
-Bilibili errors **`-412`** (request blocked) and **`-352`** (risk check failed) are triggered by missing WBI signatures, datacenter IPs or missing `buvid3` cookies. **FeedMCP** handles all Bilibili access server-side at **$0.002/call** (search **$0.003**), with zero charge on failures.
+Bilibili errors **`-412`** (request blocked) and **`-352`** (risk check failed) are triggered by missing WBI signatures, datacenter IPs or missing `buvid3` cookies. **FeedMCP** handles all Bilibili access server-side at **$0.003/call** (search **$0.003**), with zero charge on failures.
 
 Works cleanly from cloud hosts (Cloudflare Workers, AWS, Vercel) and AI agents without datacenter IP blocks. See [Bilibili APIs](https://feedmcp.com/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,10 +16,10 @@ Works cleanly from cloud hosts (Cloudflare Workers, AWS, Vercel) and AI agents w
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Bilibili video](https://feedmcp.com/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.videos.get` | $0.002 | One video: title, description, cover, length, uploader, plays, likes, coins, favorites, danmaku and comments |
-| [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Bilibili video](https://feedmcp.com/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.videos.get` | $0.003 | One video: title, description, cover, length, uploader, plays, likes, coins, favorites, danmaku and comments |
+| [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
 | [Bilibili video search](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.videos.search` | $0.003 | Search videos by keyword, ordered by relevance, most played or newest |
-| [Bilibili uploader videos](https://feedmcp.com/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.users.videos.list` | $0.002 | An uploader's videos, newest first, page by page |
+| [Bilibili uploader videos](https://feedmcp.com/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `bilibili.users.videos.list` | $0.003 | An uploader's videos, newest first, page by page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/bilibili/videos/get" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/bilibili/videos/get" \
 
 ### How do I fix Bilibili API error -412 or -352 anti-bot blocks?
 
-Bilibili errors **`-412`** (request blocked) and **`-352`** (risk check failed) are triggered by missing WBI signatures, datacenter IPs or missing `buvid3` cookies. **FeedMCP** handles all Bilibili access server-side at **$0.002/call** (search **$0.003**), with zero charge on failures.
+Bilibili errors **`-412`** (request blocked) and **`-352`** (risk check failed) are triggered by missing WBI signatures, datacenter IPs or missing `buvid3` cookies. **FeedMCP** handles all Bilibili access server-side at **$0.003/call** (search **$0.003**), with zero charge on failures.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

@@ -14,25 +14,25 @@ Track competitor WeChat Official Accounts on a schedule—fetching new articles,
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat/accounts/search` | $0.02 |
-| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/accounts/articles/list` | $0.02 |
-| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/get` | $0.02 |
-| [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/stats` | $0.02 |
-| [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/comments/list` | $0.02 |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat/accounts/search` | $0.03 |
+| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/accounts/articles/list` | $0.03 |
+| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/get` | $0.03 ($0.05 / $0.06 / $0.08 on automatic fallback) |
+| [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/stats` | $0.03 ($0.05 on automatic fallback) |
+| [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/comments/list` | $0.03 |
 
 ## Steps
 
 ### 1. Locate the Official Account
 
-Call `GET /v1/wechat/accounts/search` ($0.02) to find the account identifier.
+Call `GET /v1/wechat/accounts/search` ($0.03) to find the account identifier.
 
 ### 2. List recent published articles
 
-Call `GET /v1/wechat_mp/accounts/articles/list` ($0.02/page) to get article URLs and timestamps.
+Call `GET /v1/wechat_mp/accounts/articles/list` ($0.03/page) to get article URLs and timestamps.
 
 ### 3. Fetch full text & stats for new URLs
 
-Call `wechat_mp.articles.get` ($0.02) and `wechat_mp.articles.stats` ($0.02) only on newly seen articles.
+Call `wechat_mp.articles.get` ($0.03) and `wechat_mp.articles.stats` ($0.03) only on newly seen articles.
 
 ## Complete code
 
@@ -40,7 +40,7 @@ Call `wechat_mp.articles.get` ($0.02) and `wechat_mp.articles.stats` ($0.02) onl
 import os, requests
 
 API = "https://api.feedmcp.com"
-HEADERS = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}", "X-Max-Price": "0.02"}
+HEADERS = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}", "X-Max-Price": "0.03"}
 
 article_url = "https://mp.weixin.qq.com/s/EXAMPLE_ARTICLE"
 article = requests.get(f"{API}/v1/wechat_mp/articles/get", params={"url": article_url}, headers=HEADERS, timeout=30).json()
@@ -54,13 +54,13 @@ print("Stats:", stats["data"]["item"])
 
 ## Cost estimate
 
-Fetching full text plus read/like stats for one article costs **$0.04**; deleted articles return `not_found` at no charge.
+At base rates, one sample run costs about **$0.06**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-Fetching full text plus read/like stats for one article costs **$0.04**; deleted articles return `not_found` at no charge.
+At base rates, one sample run costs about **$0.06**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Can I do this without writing code?
 
@@ -75,7 +75,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

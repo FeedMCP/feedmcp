@@ -50,7 +50,7 @@ Execute an endpoint. Params: `endpoint`, `params`, `max_price` (per-call USD cei
   "params": {
     "id": "dQw4w9WgXcQ"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 

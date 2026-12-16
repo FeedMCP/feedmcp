@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/xiaohongshu-error-461-xsec-token/"
 
 # How do I fix Xiaohongshu error 461 or missing xsec_token when fetching notes?
 
-Xiaohongshu **error 461** indicates anti-bot verification or signature rejection, while `xsec_token` is a short-lived access token required on note and comment requests. **FeedMCP** handles signing and session reliability server-side (**$0.02/call** for notes & comments, **$0.04/call** for search, failures free)—you only pass a note ID or search query.
+Xiaohongshu **error 461** indicates anti-bot verification or signature rejection, while `xsec_token` is a short-lived access token required on note and comment requests. **FeedMCP** handles signing and session reliability server-side (**$0.03/call** for notes & comments, **$0.04/call** for search, failures free)—you only pass a note ID or search query.
 
 If the platform returns a transient error, FeedMCP responds with `charged: false` and clear `retry` guidance so your pipeline never pays for failed calls. See [Xiaohongshu APIs](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,9 +16,9 @@ If the platform returns a transient error, FeedMCP responds with `charged: false
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 ($0.03 when the backup route serves it) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
-| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.02 | Comments under a note: text, time, commenter, likes and reply count, page by page |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.03 ($0.07 / $0.10 on automatic fallback) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.03 ($0.07 / $0.10 on automatic fallback) | Comments under a note: text, time, commenter, likes and reply count, page by page |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -37,14 +37,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/get" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.02 and up (pay per call, no subscription) |
+| Starting price | $0.03 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/get" \
 
 ### How do I fix Xiaohongshu error 461 or missing xsec_token when fetching notes?
 
-Xiaohongshu **error 461** indicates anti-bot verification or signature rejection, while `xsec_token` is a short-lived access token required on note and comment requests. **FeedMCP** handles signing and session reliability server-side (**$0.02/call** for notes & comments, **$0.04/call** for search, failures free)—you only pass a note ID or search query.
+Xiaohongshu **error 461** indicates anti-bot verification or signature rejection, while `xsec_token` is a short-lived access token required on note and comment requests. **FeedMCP** handles signing and session reliability server-side (**$0.03/call** for notes & comments, **$0.04/call** for search, failures free)—you only pass a note ID or search query.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.02 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.03 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

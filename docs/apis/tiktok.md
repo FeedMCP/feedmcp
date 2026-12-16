@@ -1,6 +1,6 @@
 ---
 title: "Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads | FeedMCP"
-description: "Commercial-use TikTok API & hosted MCP (15 endpoints from $0.002/call, alternative to academic-only Research API): regional keyword video search, creator discovery, trending searches, comments & replies, transcripts, TikTok Shop reviews and EU Ads Library."
+description: "Commercial-use TikTok API & hosted MCP (15 endpoints from $0.003/call, alternative to academic-only Research API): regional keyword video search, creator discovery, trending searches, comments & replies, transcripts, TikTok Shop reviews and EU Ads Library."
 canonical: "https://feedmcp.com/apis/tiktok/"
 ---
 [Data APIs](../apis.md) / TikTok
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/tiktok/"
 
 # TikTok data API
 
-Call 15 public TikTok endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, ads, shop products, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No TikTok account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 15 public TikTok endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, ads, shop products, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No TikTok account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -23,30 +23,30 @@ Call 15 public TikTok endpoints over one unified REST API and hosted MCP server 
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search videos by keyword, by relevance or most liked, within a time range and region | $0.002 |
-| [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, hashtags, cover, duration, author, and its views, likes, comments, shares and saves | $0.002 |
-| [TikTok account videos](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, page by page | $0.002 |
+| [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search videos by keyword, by relevance or most liked, within a time range and region | $0.003 |
+| [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, hashtags, cover, duration, author, and its views, likes, comments, shares and saves | $0.003 |
+| [TikTok account videos](https://feedmcp.com/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, page by page | $0.003 |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and reply count, page by page | $0.002 |
-| [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one TikTok comment: text, time, author and likes, page by page | $0.002 |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and reply count, page by page | $0.003 |
+| [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one TikTok comment: text, time, author and likes, page by page | $0.003 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [TikTok profile](https://feedmcp.com/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, verification, followers, following, videos and likes received | $0.002 |
-| [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find TikTok accounts by keyword: username, name, bio, avatar, verification, followers, following, videos and likes, 20 a page | $0.002 |
+| [TikTok profile](https://feedmcp.com/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, verification, followers, following, videos and likes received | $0.003 |
+| [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find TikTok accounts by keyword: username, name, bio, avatar, verification, followers, following, videos and likes, 20 a page | $0.003 |
 
 ### Ads (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search TikTok's public Ads Library (ads shown in Europe) by keyword or advertiser: advertiser, copy, video, first and last shown, reach range, 12 a page | $0.004 |
-| [TikTok ad](https://feedmcp.com/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the TikTok Ads Library: advertiser, video, cover, countries, first and last shown and reach range | $0.004 |
+| [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search TikTok's public Ads Library (ads shown in Europe) by keyword or advertiser: advertiser, copy, video, first and last shown, reach range, 12 a page | $0.006 |
+| [TikTok ad](https://feedmcp.com/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the TikTok Ads Library: advertiser, video, cover, countries, first and last shown and reach range | $0.006 |
 
 ### Transcripts (1)
 
@@ -58,20 +58,20 @@ Call 15 public TikTok endpoints over one unified REST API and hosted MCP server 
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page | $0.004 |
-| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales | $0.004 |
-| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page | $0.004 |
-| [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page | $0.004 |
+| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page | $0.006 |
+| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales | $0.006 |
+| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page | $0.006 |
+| [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page | $0.006 |
 
 ### Trending (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [TikTok trending searches](https://feedmcp.com/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Today's trending search terms on TikTok | $0.002 |
+| [TikTok trending searches](https://feedmcp.com/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Today's trending search terms on TikTok | $0.003 |
 
 ## A typical use and its bill
 
-The first 100 comments under one TikTok post: 20 a page, 5 pages, 5 × $0.002 = **$0.01**.
+The first 100 comments under one TikTok post: 20 a page, 5 pages, 5 × $0.003 = **$0.015**.
 
 ## Use it in your AI
 
@@ -85,7 +85,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the TikTok API cost?
 
-From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a TikTok account?
 

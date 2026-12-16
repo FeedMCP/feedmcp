@@ -1,6 +1,6 @@
 ---
 title: "Meta Ad Library API: 5 endpoints, pay per call | FeedMCP"
-description: "Meta Ad Library data API: advertisers, ads and search, from $0.004 a call."
+description: "Meta Ad Library data API: advertisers, ads and search, from $0.006 a call."
 canonical: "https://feedmcp.com/apis/meta/"
 ---
 [Data APIs](../apis.md) / Meta Ad Library
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/meta/"
 
 # Meta Ad Library data API
 
-Call 5 public Meta Ad Library endpoints over one unified REST API and hosted MCP server — covering advertisers, ads and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Meta Ad Library account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 5 public Meta Ad Library endpoints over one unified REST API and hosted MCP server — covering advertisers, ads and search from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Meta Ad Library account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 5 endpoints
 
@@ -16,15 +16,15 @@ Call 5 public Meta Ad Library endpoints over one unified REST API and hosted MCP
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find advertisers (Facebook pages) by name: page ID, name, category, likes, verification and linked Instagram, up to 15 | $0.004 |
+| [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find advertisers (Facebook pages) by name: page ID, name, category, likes, verification and linked Instagram, up to 15 | $0.006 |
 
 ### Ads (3)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keyword: advertiser, copy, images and videos, landing page, run dates and placements, 30 a page | $0.004 |
-| [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An advertiser's (a Facebook page's) ads in the Meta Ad Library: copy, images and videos, landing page, run dates and placements, 30 a page | $0.004 |
-| [Meta ad](https://feedmcp.com/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the Meta Ad Library: advertiser, copy, headline, images and videos, landing page, run dates, placements and whether it is still running | $0.004 |
+| [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keyword: advertiser, copy, images and videos, landing page, run dates and placements, 30 a page | $0.006 |
+| [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An advertiser's (a Facebook page's) ads in the Meta Ad Library: copy, images and videos, landing page, run dates and placements, 30 a page | $0.006 |
+| [Meta ad](https://feedmcp.com/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the Meta Ad Library: advertiser, copy, headline, images and videos, landing page, run dates, placements and whether it is still running | $0.006 |
 
 ### Transcripts (1)
 
@@ -44,7 +44,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Meta Ad Library API cost?
 
-From $0.004 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Meta Ad Library account?
 

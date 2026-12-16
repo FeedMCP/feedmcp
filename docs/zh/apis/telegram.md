@@ -1,6 +1,6 @@
 ---
 title: "Telegram API：3 个接口，按次付费 | FeedMCP"
-description: "Telegram 数据接口：内容和账号，每次 $0.002 起，失败不收费，不需要 Telegram 账号。"
+description: "Telegram 数据接口：内容和账号，每次 $0.003 起，失败不收费，不需要 Telegram 账号。"
 canonical: "https://feedmcp.com/zh/apis/telegram/"
 ---
 [数据接口](../apis.md) / Telegram
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/telegram/"
 
 # Telegram 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 3 个 Telegram 公开数据接口，覆盖内容和账号，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要 Telegram 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 3 个 Telegram 公开数据接口，覆盖内容和账号，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要 Telegram 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 3 个接口
 
@@ -16,14 +16,14 @@ canonical: "https://feedmcp.com/zh/apis/telegram/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开频道的消息，从新到旧，带浏览量和表情回应数，可往前翻页 | $0.002 |
-| [Telegram 单条消息](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开频道里的一条消息：正文、图片或视频、浏览量和表情回应 | $0.002 |
+| [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开频道的消息，从新到旧，带浏览量和表情回应数，可往前翻页 | $0.003 |
+| [Telegram 单条消息](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开频道里的一条消息：正文、图片或视频、浏览量和表情回应 | $0.003 |
 
 ### 账号（1）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开频道的名字、简介、头像、认证，以及订阅数和图片、视频、链接数 | $0.002 |
+| [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开频道的名字、简介、头像、认证，以及订阅数和图片、视频、链接数 | $0.003 |
 
 ## 在 AI 里用
 
@@ -37,7 +37,7 @@ canonical: "https://feedmcp.com/zh/apis/telegram/"
 
 ### Telegram 接口多少钱？
 
-每次 $0.002 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.003 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Telegram 账号或者登录吗？
 

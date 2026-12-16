@@ -1,6 +1,6 @@
 ---
 title: "Is the YouTube Data API Free? (2026) Quota Costs, 100-Search Limit & Pricing | FeedMCP"
-description: "YouTube Data API v3 costs $0, but defaults to 100 searches, 100 uploads and 10,000 units for other methods per day, with edit rights required for caption downloads. Compare with FeedMCP pay-per-call from $0.002."
+description: "YouTube Data API v3 costs $0, but defaults to 100 searches, 100 uploads and 10,000 units for other methods per day, with edit rights required for caption downloads. Compare with FeedMCP pay-per-call from $0.003."
 canonical: "https://feedmcp.com/official-api-pricing/youtube/"
 ---
 [Official API Pricing](../official-api-pricing.md) / YouTube
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/official-api-pricing/youtube/"
 
 # Is the YouTube Data API Free? (2026) Quota Costs, 100-Search Limit & Pricing
 
-**The YouTube Data API v3 is free ($0)**. Each project defaults to 100 `search.list` calls, 100 `videos.insert` calls and 10,000 shared units for other methods daily, resetting at midnight Pacific Time. Caption downloads cost 200 units and require edit access. Extra quota requires a compliance audit. With **FeedMCP**, YouTube search, video details, channel lists and comments cost **$0.002/call**, and public video transcripts cost **$0.006/call** with no daily quota and no Google Cloud setup—new accounts get $0.10 free trial credit (up to 50 calls) and failed calls are free.
+**The YouTube Data API v3 is free ($0)**. Each project defaults to 100 `search.list` calls, 100 `videos.insert` calls and 10,000 shared units for other methods daily, resetting at midnight Pacific Time. Caption downloads cost 200 units and require edit access. Extra quota requires a compliance audit. With **FeedMCP**, YouTube search, video details, channel lists and comments cost **$0.003/call**, and public video transcripts cost **$0.006/call** with no daily quota and no Google Cloud setup—new accounts get $0.10 free trial credit (up to 33 calls) and failed calls are free.
 
-Verified 2026-12-14 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-15 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official YouTube API cost? Quotas & access rules
 
@@ -42,12 +42,12 @@ FeedMCP exposes 8 normalized YouTube public data endpoints with no daily quota, 
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
-| Search videos by keyword (~20 per page) | [`youtube.videos.search`](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ $0.10 per 1,000 videos | Failures free; empty search billed |
-| Video metadata, views, likes & stats | [`youtube.videos.get`](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | 1,000 videos = $2.00 | Failures, timeouts & 404 free |
-| List comments on a video (paginated) | [`youtube.videos.comments.list`](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ $0.10 per 1,000 comments | Failures, timeouts & 404 free |
-| Extract public video transcript & timestamps | [`youtube.videos.transcript.get`](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 videos = $6.00 (no transcript = free) | Failures, timeouts & 404 free |
-| List a channel's videos or Shorts | [`youtube.channels.videos.list`](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~34 pages ≈ $0.068 per 1,000 videos | Failures, timeouts & 404 free |
-| Channel profile & subscriber count | [`youtube.channels.get`](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | 1,000 channels = $2.00 | Failures, timeouts & 404 free |
+| Search videos by keyword (~20 per page) | [`youtube.videos.search`](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures free; empty search billed |
+| Video metadata, views, likes & stats | [`youtube.videos.get`](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| List comments on a video (paginated) | [`youtube.videos.comments.list`](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| Extract public video transcript & timestamps | [`youtube.videos.transcript.get`](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.006** | 1,000 base calls $6.00 | Failures, timeouts & 404 free |
+| List a channel's videos or Shorts | [`youtube.channels.videos.list`](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| Channel profile & subscriber count | [`youtube.channels.get`](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
 
 ## Call it in 3 lines or from your AI (MCP)
 
@@ -84,7 +84,7 @@ No. `captions.download` costs 200 units and requires edit permissions on the vid
 
 ### How do I go beyond YouTube's 100 searches per day limit?
 
-You can either apply for a quota extension through Google's compliance audit form, or call FeedMCP's `youtube.videos.search` at $0.002/call with no daily cap and no Google Cloud project.
+You can either apply for a quota extension through Google's compliance audit form, or call FeedMCP's `youtube.videos.search` at $0.003/call with no daily cap and no Google Cloud project.
 
 ### Are failed YouTube calls or missing transcripts charged on FeedMCP?
 
@@ -92,7 +92,7 @@ Never. Errors, timeouts, deleted videos and videos without captions return `char
 
 ## Official sources
 
-Official YouTube pricing and quota details verified on 2026-12-14 from:
+Official YouTube pricing and quota details verified on 2026-12-15 from:
 
 - [YouTube Data API: Getting started & quota usage](https://developers.google.com/youtube/v3/getting-started)
 - [YouTube Data API: Quota cost calculator](https://developers.google.com/youtube/v3/determine_quota_cost)

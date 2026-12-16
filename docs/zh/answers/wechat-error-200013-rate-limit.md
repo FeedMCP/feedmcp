@@ -1,6 +1,6 @@
 ---
 title: "抓取微信公众号遇到错误码 200013（频率限制）怎么办？ | FeedMCP"
-description: "微信公众号后台接口报 200013（freq control） 表示你的公众号 Cookie/Token 在短时间内请求文章列表过频，已被微信临时限流（通常要等数小时甚至 24 小时解封）。切换到 FeedMCP 的公众号接口（$0.02/次）无需使用你自己的微信后台账号，并内置幂等键与失败免费机制。"
+description: "微信公众号后台接口报 200013（freq control） 表示你的公众号 Cookie/Token 在短时间内请求文章列表过频，已被微信临时限流（通常要等数小时甚至 24 小时解封）。切换到 FeedMCP 的公众号接口（$0.03/次）无需使用你自己的微信后台账号，并内置幂等键与失败免费机制。"
 canonical: "https://feedmcp.com/zh/answers/wechat-error-200013-rate-limit/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/wechat-error-200013-rate-limit/"
 
 # 抓取微信公众号遇到错误码 200013（频率限制）怎么办？
 
-微信公众号后台接口报 **`200013`（freq control）** 表示你的公众号 Cookie/Token 在短时间内请求文章列表过频，已被微信临时限流（通常要等数小时甚至 24 小时解封）。切换到 **FeedMCP 的公众号接口**（**$0.02/次**）无需使用你自己的微信后台账号，并内置幂等键与失败免费机制。
+微信公众号后台接口报 **`200013`（freq control）** 表示你的公众号 Cookie/Token 在短时间内请求文章列表过频，已被微信临时限流（通常要等数小时甚至 24 小时解封）。切换到 **FeedMCP 的公众号接口**（**$0.03/次**）无需使用你自己的微信后台账号，并内置幂等键与失败免费机制。
 
 如果业务上只需定时抓取少量竞品公众号的历史推文和阅读数，直接按次调用 FeedMCP 比维护多账号 Cookie 池省心且稳定得多。
 
@@ -16,9 +16,9 @@ canonical: "https://feedmcp.com/zh/answers/wechat-error-200013-rate-limit/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.articles.list` | $0.02 | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 |
-| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.get` | $0.02 | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 |
-| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.02 | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
+| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.articles.list` | $0.03 | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 |
+| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.get` | $0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08） | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 |
+| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.03（自动选择备用线路时 $0.05） | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -37,14 +37,14 @@ canonical: "https://feedmcp.com/zh/answers/wechat-error-200013-rate-limit/"
 ```bash
 curl "https://api.feedmcp.com/v1/wechat_mp/accounts/articles/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/wechat_mp/accounts/articles/list" \
 
 ### 抓取微信公众号遇到错误码 200013（频率限制）怎么办？
 
-微信公众号后台接口报 **`200013`（freq control）** 表示你的公众号 Cookie/Token 在短时间内请求文章列表过频，已被微信临时限流（通常要等数小时甚至 24 小时解封）。切换到 **FeedMCP 的公众号接口**（**$0.02/次**）无需使用你自己的微信后台账号，并内置幂等键与失败免费机制。
+微信公众号后台接口报 **`200013`（freq control）** 表示你的公众号 Cookie/Token 在短时间内请求文章列表过频，已被微信临时限流（通常要等数小时甚至 24 小时解封）。切换到 **FeedMCP 的公众号接口**（**$0.03/次**）无需使用你自己的微信后台账号，并内置幂等键与失败免费机制。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

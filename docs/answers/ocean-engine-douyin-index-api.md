@@ -1,6 +1,6 @@
 ---
 title: "How can I query Douyin Ocean Engine (Juliang Suanshu) keyword index & audience data via API? | FeedMCP"
-description: "FeedMCP provides 8 Ocean Engine index endpoints: daily keyword trend history ($0.006/call), plus related keywords, keyword audience demographics (with…"
+description: "FeedMCP provides 8 Ocean Engine index endpoints: daily keyword trend history ($0.01/call), plus related keywords, keyword audience demographics (with…"
 canonical: "https://feedmcp.com/answers/ocean-engine-douyin-index-api/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/ocean-engine-douyin-index-api/"
 
 # How can I query Douyin Ocean Engine (Juliang Suanshu) keyword index & audience data via API?
 
-FeedMCP provides **8 Ocean Engine index endpoints**: daily keyword trend history (**$0.006/call**), plus related keywords, keyword audience demographics (with TGI), live topics, high-index videos and creator index metrics at **$0.002/call** each.
+FeedMCP provides **8 Ocean Engine index endpoints**: daily keyword trend history (**$0.01/call**), plus related keywords, keyword audience demographics (with TGI), live topics, high-index videos and creator index metrics at **$0.003/call** each.
 
 Useful for seasonal demand forecasting, product trend validation and TGI audience targeting—returned as normalized series and breakdown objects.
 
@@ -16,10 +16,10 @@ Useful for seasonal demand forecasting, product trend validation and TGI audienc
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.keywords.history` | $0.006 | Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province. Only keywords Douyin Index tracks have data; rare long-tail words have none |
-| [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.keywords.related` | $0.002 | The words most related to a keyword on Douyin for a week: rank, search index and change in relevance. Only keywords Douyin Index tracks have data; rare long-tail words have none |
-| [Douyin keyword audience](https://feedmcp.com/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.keywords.audience.get` | $0.002 | Who searches and watches a keyword on Douyin: age, gender, province, city, city tier and interests, with share and TGI |
-| [Douyin live topics](https://feedmcp.com/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.trends.list` | $0.002 | Ocean Engine’s live topic board or fastest-rising board, about 30 entries: topic, heat index and category |
+| [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.keywords.history` | $0.01 | Daily composite and search index of 1–5 keywords on Douyin, the last 30 days by default, optionally by province. Only keywords Douyin Index tracks have data; rare long-tail words have none |
+| [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.keywords.related` | $0.003 | The words most related to a keyword on Douyin for a week: rank, search index and change in relevance. Only keywords Douyin Index tracks have data; rare long-tail words have none |
+| [Douyin keyword audience](https://feedmcp.com/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.keywords.audience.get` | $0.003 | Who searches and watches a keyword on Douyin: age, gender, province, city, city tier and interests, with share and TGI |
+| [Douyin live topics](https://feedmcp.com/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.index.trends.list` | $0.003 | Ocean Engine’s live topic board or fastest-rising board, about 30 entries: topic, heat index and category |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/index/keywords/history" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.006"
+  -H "X-Max-Price: 0.01"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/douyin/index/keywords/history" \
 
 ### How can I query Douyin Ocean Engine (Juliang Suanshu) keyword index & audience data via API?
 
-FeedMCP provides **8 Ocean Engine index endpoints**: daily keyword trend history (**$0.006/call**), plus related keywords, keyword audience demographics (with TGI), live topics, high-index videos and creator index metrics at **$0.002/call** each.
+FeedMCP provides **8 Ocean Engine index endpoints**: daily keyword trend history (**$0.01/call**), plus related keywords, keyword audience demographics (with TGI), live topics, high-index videos and creator index metrics at **$0.003/call** each.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

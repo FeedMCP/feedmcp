@@ -1,6 +1,6 @@
 ---
-title: "WeChat account owner API: $0.10 a call | FeedMCP"
-description: "Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services. $0.10 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "WeChat account owner API: $0.22 a call | FeedMCP"
+description: "Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services. $0.22 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/wechat_mp/accounts/owner/get/"
 ---
 [Data APIs](../../../../apis.md) / [WeChat Official Accounts](../../../wechat_mp.md)
@@ -14,7 +14,7 @@ Who a WeChat Official Account is registered to: company, owner type, country, ve
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat_mp/accounts/owner/get` |
 | ID | `wechat_mp.accounts.owner.get` |
-| Price | **$0.10** / call |
+| Price | **$0.22** / call |
 | Returns | One Account object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -65,7 +65,7 @@ Use `view=full` to add reviewed platform business fields as `raw`, at the same p
 
 ## When you are charged
 
-$0.10 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.22 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -113,7 +113,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "rmrbwx"
   },
-  "max_price": "0.10"
+  "max_price": "0.22"
 }
 ```
 
@@ -157,10 +157,10 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.10",
+      "amount": "0.22",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -172,19 +172,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other WeChat Official Accounts endpoints
 
-- [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.05 / $0.06 / $0.08 on automatic fallback)
+- [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.05 on automatic fallback)
+- [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.11 on automatic fallback)
 
 ## Questions
 
 ### How much does the WeChat account owner endpoint cost?
 
-$0.10 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.22 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

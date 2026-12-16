@@ -13,7 +13,7 @@ Errors look like this:
 ```json
 {
   "code": "insufficient_balance",
-  "message": "This call costs 0.02 USD",
+  "message": "This call costs 0.03 USD",
   "message_zh": "余额不足",
   "request_id": "req_…",
   "charged": false,

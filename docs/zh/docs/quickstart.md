@@ -31,7 +31,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 from feedmcp import FeedMCPClient
 
 client = FeedMCPClient()  # 读取环境变量 FEEDMCP_API_KEY
-res = client.call("douyin.trends.list", max_price="0.002")
+res = client.call("douyin.trends.list", max_price="0.003")
 print(res["data"]["items"][:5])
 ```
 

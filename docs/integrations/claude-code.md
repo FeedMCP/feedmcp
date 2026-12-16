@@ -16,7 +16,7 @@ Add FeedMCP (`https://api.feedmcp.com/mcp`) to Claude Code in one CLI command—
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
+| Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -41,9 +41,9 @@ Run `claude mcp list` to verify `feedmcp` is connected, then ask "Use FeedMCP fi
 
 | Prompt | Estimated cost |
 | --- | --- |
-| Use FeedMCP to pull today's trending lists on X and TikTok and compare top topics | 2 calls, $0.011 total |
-| Fetch the transcript and first 3 pages of comments for this YouTube video and write a Markdown summary | 4 calls, $0.012 total |
-| Search Reddit and Xiaohongshu for user complaints about portable monitors | 2 calls, $0.044 total |
+| Use FeedMCP to pull today's trending lists on X and TikTok and compare top topics | 2 calls, $0.013 total |
+| Fetch the transcript and first 3 pages of comments for this YouTube video and write a Markdown summary | 4 calls, $0.015 total |
+| Search Reddit and Xiaohongshu for user complaints about portable monitors | 2 calls, $0.046 total |
 
 ## Tips & guardrails
 
@@ -53,7 +53,7 @@ Create a dedicated API key with a spend cap (e.g., $5) for Claude Code, and remi
 
 ### How much does FeedMCP cost in Claude Code?
 
-Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
 ### How do I prevent Claude Code from overspending?
 

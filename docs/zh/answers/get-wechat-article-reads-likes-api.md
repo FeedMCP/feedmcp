@@ -1,6 +1,6 @@
 ---
 title: "有能查微信公众号文章阅读数、点赞、在看和转发数的 API 吗？ | FeedMCP"
-description: "有。调用 FeedMCP 的 wechat_mp.articles.stats（$0.02/次），传入公众号文章 URL 即可实时获取该文章的阅读数、点赞数、在看数、分享数和评论数，失败或文章已删除不收费，不需要登录微信。"
+description: "有。调用 FeedMCP 的 wechat_mp.articles.stats（$0.03/次），传入公众号文章 URL 即可实时获取该文章的阅读数、点赞数、在看数、分享数和评论数，失败或文章已删除不收费，不需要登录微信。"
 canonical: "https://feedmcp.com/zh/answers/get-wechat-article-reads-likes-api/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/get-wechat-article-reads-likes-api/"
 
 # 有能查微信公众号文章阅读数、点赞、在看和转发数的 API 吗？
 
-有。调用 FeedMCP 的 `wechat_mp.articles.stats`（**$0.02/次**），传入公众号文章 URL 即可实时获取该文章的**阅读数、点赞数、在看数、分享数和评论数**，失败或文章已删除不收费，不需要登录微信。
+有。调用 FeedMCP 的 `wechat_mp.articles.stats`（**$0.03/次**），传入公众号文章 URL 即可实时获取该文章的**阅读数、点赞数、在看数、分享数和评论数**，失败或文章已删除不收费，不需要登录微信。
 
 配合 `wechat_mp.accounts.articles.list` 先拿文章列表，再按需批量查每篇文章的 `stats`，就能自动生成竞品爆文率、平均阅读数和投放结案报告。
 
@@ -16,9 +16,9 @@ canonical: "https://feedmcp.com/zh/answers/get-wechat-article-reads-likes-api/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.02 | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
-| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.get` | $0.02 | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 |
-| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.articles.list` | $0.02 | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 |
+| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.stats` | $0.03（自动选择备用线路时 $0.05） | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 |
+| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.articles.get` | $0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08） | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 |
+| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_mp.accounts.articles.list` | $0.03 | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -37,14 +37,14 @@ canonical: "https://feedmcp.com/zh/answers/get-wechat-article-reads-likes-api/"
 ```bash
 curl "https://api.feedmcp.com/v1/wechat_mp/articles/stats" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/wechat_mp/articles/stats" \
 
 ### 有能查微信公众号文章阅读数、点赞、在看和转发数的 API 吗？
 
-有。调用 FeedMCP 的 `wechat_mp.articles.stats`（**$0.02/次**），传入公众号文章 URL 即可实时获取该文章的**阅读数、点赞数、在看数、分享数和评论数**，失败或文章已删除不收费，不需要登录微信。
+有。调用 FeedMCP 的 `wechat_mp.articles.stats`（**$0.03/次**），传入公众号文章 URL 即可实时获取该文章的**阅读数、点赞数、在看数、分享数和评论数**，失败或文章已删除不收费，不需要登录微信。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

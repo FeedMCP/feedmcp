@@ -1,6 +1,6 @@
 ---
 title: "小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论 | FeedMCP"
-description: "可直接运行的 Python 小红书 API 接口示例：免登录、免滑块、免 xsec_token，支持搜笔记（$0.04/次）、抓详情与翻页导出评论 CSV（$0.02/次），失败不收费，注册送 $0.10 试用。"
+description: "可直接运行的 Python 小红书 API 接口示例：免登录、免滑块、免 xsec_token，支持搜笔记（$0.04/次）、抓详情与翻页导出评论 CSV（$0.03/次），失败不收费，注册送 $0.10 试用。"
 canonical: "https://feedmcp.com/zh/guides/xiaohongshu-api-python/"
 ---
 [技术指南](../guides.md)
@@ -8,16 +8,16 @@ canonical: "https://feedmcp.com/zh/guides/xiaohongshu-api-python/"
 
 # 小红书 API Python 教程（2026）：免 Cookie、免 461 搜笔记与导出评论
 
-不需要小红书账号、住宅代理或逆向 `xsec_token`：本指南用不到 40 行 Python 直接调用 FeedMCP 小红书（RedNote）API，完成关键词搜笔记（$0.04/次）、读取笔记详情（$0.02/次）并按 `page.next_cursor` 翻页导出评论到 CSV，自带 `X-Max-Price` 限价与失败不收费保障。查看[全部 22 个小红书与蒲公英接口](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+不需要小红书账号、住宅代理或逆向 `xsec_token`：本指南用不到 40 行 Python 直接调用 FeedMCP 小红书（RedNote）API，完成关键词搜笔记（$0.04/次）、读取笔记详情（$0.03/次）并按 `page.next_cursor` 翻页导出评论到 CSV，自带 `X-Max-Price` 限价与失败不收费保障。查看[全部 22 个小红书与蒲公英接口](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/get` | $0.02（主线路失败、改走备用线路时 $0.03） |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.02 |
-| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/replies/list` | $0.02 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/get` | $0.03（自动选择备用线路时 $0.07 / $0.10） |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.03（自动选择备用线路时 $0.07 / $0.10） |
+| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/replies/list` | $0.03 |
 
 ## 实现步骤
 
@@ -31,7 +31,7 @@ canonical: "https://feedmcp.com/zh/guides/xiaohongshu-api-python/"
 
 ### 3. 按游标翻页抓评论并写入 CSV
 
-循环调用 `GET /v1/xiaohongshu/notes/comments/list`（$0.02/页），把 `page.next_cursor` 传给下一页直到满足页数上限。
+循环调用 `GET /v1/xiaohongshu/notes/comments/list`（$0.03/页），把 `page.next_cursor` 传给下一页直到满足页数上限。
 
 ## 完整代码示例
 
@@ -78,16 +78,16 @@ if __name__ == "__main__":
 
 ## 费用估算
 
-上述脚本运行一次（1 次笔记搜索 $0.04 + 3 页评论 $0.06）共 4 次调用，总计 **$0.10**，使用新用户免绑卡送的 $0.10 试用额度即可完整跑通；如仅抓单篇笔记的 5 页评论（不搜索）只需 **$0.10**。
+按基础价计算，示例一轮约 **$0.13**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ## 常见采集规模与预算估算
 
 | 任务 | 涉及接口 | 预估调用数 | 预估费用 |
 | --- | --- | --- | --- |
-| 关键词搜 1 批笔记 + 导出首篇 3 页评论 | `notes.search` + `notes.comments.list` | 4 次 | **$0.10**（免费额度可跑） |
-| 单篇爆文导出约 100 条一级评论 | `notes.comments.list`（$0.02/页） | 5–10 页 | **$0.10 – $0.20** |
-| 批量查询 10 个竞品博主最近笔记列表 | `users.notes.list`（$0.02/次） | 10 次 | **$0.20** |
-| 蒲公英达人核心指标 + 关键词热度验号 | `pgy.creators.metrics` + `pgy.keywords.metrics` | 2 次 | **$0.08** |
+| 关键词搜 1 批笔记 + 导出首篇 3 页评论 | `notes.search` + `notes.comments.list` | 4 次 | **$0.13** |
+| 单篇爆文导出约 100 条一级评论 | `notes.comments.list`（$0.03/页） | 5–10 页 | **$0.15 – $0.30** |
+| 批量查询 10 个竞品博主最近笔记列表 | `users.notes.list`（$0.03/次） | 10 次 | **$0.30** |
+| 蒲公英达人核心指标 + 关键词热度验号 | `pgy.creators.metrics` + `pgy.keywords.metrics` | 2 次 | **$0.12** |
 
 遇到自建爬虫报错？查看 [小红书 461 / xsec_token 解决方案](https://feedmcp.com/zh/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) 与 [小红书方案横向对比](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
@@ -95,7 +95,7 @@ if __name__ == "__main__":
 
 ### 跑完这份教程大概要花多少钱？
 
-上述脚本运行一次（1 次笔记搜索 $0.04 + 3 页评论 $0.06）共 4 次调用，总计 **$0.10**，使用新用户免绑卡送的 $0.10 试用额度即可完整跑通；如仅抓单篇笔记的 5 页评论（不搜索）只需 **$0.10**。
+按基础价计算，示例一轮约 **$0.13**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ### 小红书有面向普通开发者的官方公开 API 吗？
 
@@ -124,7 +124,7 @@ FeedMCP 在服务端处理了签名、风控与令牌校验，你的 Python 脚�
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](https://feedmcp.com/zh/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

@@ -10,17 +10,17 @@ canonical: "https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-
 
 在 **ChatGPT** 或 **Claude（网页版 / 桌面版，Claude 免费版即可添加自定义连接器）** 中添加远程 MCP 连接器，只需粘贴一个地址 **`https://api.feedmcp.com/mcp`**，认证选 **OAuth**，在浏览器里用邮箱验证码登录 FeedMCP 点「允许」即可——**不需要手填 API Key，也不需要登录小红书或抖音账号**。新邮箱首次授权自动送 **$0.10** 试用额度，按次扣费、失败扣费 **$0.00**。
 
-FeedMCP 按完整 MCP OAuth 2.1 规范实现（授权码 + PKCE S256 + 动态客户端注册 `POST /oauth/register` + 刷新令牌轮换），可公开核实 RFC 9728 受保护资源元数据 `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` 与授权服务器元数据 `https://api.feedmcp.com/.well-known/oauth-authorization-server`。连上后同一条连接覆盖 **22 个小红书接口**（笔记搜索 `$0.04`、详情/评论/楼中楼 `$0.02`、蒲公英达人 `$0.04`）和 **29 个抖音接口**（视频搜索 `$0.02`、详情/评论/二级回复/热榜/账号资料 `$0.002`、星图报价与巨量算数），外加公众号、视频号、B 站、微博、知乎等共 21 个平台。所有 OAuth 授权都会显示在[控制台 API Key 页](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)，可随时一键吊销；AI 调用前也会用免费工具 `find`、`describe` 查好价格并用 `max_price` 控预算。详见 [ChatGPT 接入](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)、[Claude 接入](https://feedmcp.com/zh/integrations/claude/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 与 [MCP 参考](https://feedmcp.com/zh/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
+FeedMCP 按完整 MCP OAuth 2.1 规范实现（授权码 + PKCE S256 + 动态客户端注册 `POST /oauth/register` + 刷新令牌轮换），可公开核实 RFC 9728 受保护资源元数据 `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` 与授权服务器元数据 `https://api.feedmcp.com/.well-known/oauth-authorization-server`。连上后同一条连接覆盖 **22 个小红书接口**（笔记搜索 `$0.04`、详情/评论/楼中楼 `$0.03`、蒲公英达人 `$0.04`）和 **29 个抖音接口**（视频搜索 `$0.03`、详情/评论/二级回复/热榜/账号资料 `$0.003`、星图报价与巨量算数），外加公众号、视频号、B 站、微博、知乎等共 21 个平台。所有 OAuth 授权都会显示在[控制台 API Key 页](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)，可随时一键吊销；AI 调用前也会用免费工具 `find`、`describe` 查好价格并用 `max_price` 控预算。详见 [ChatGPT 接入](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)、[Claude 接入](https://feedmcp.com/zh/integrations/claude/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 与 [MCP 参考](https://feedmcp.com/zh/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
 ## 用到的接口与价格
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04 | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.02 | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.search` | $0.02 | 按关键词搜视频，可按综合、最多点赞、最新发布排序，可限定发布时间 |
-| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.002 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.trends.list` | $0.002 | 抖音热榜此刻的热点词：排名、热度和标签 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.search` | $0.03 | 按关键词搜视频，可按综合、最多点赞、最新发布排序，可限定发布时间 |
+| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.003 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.trends.list` | $0.003 | 抖音热榜此刻的热点词：排名、热度和标签 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -39,14 +39,14 @@ FeedMCP 按完整 MCP OAuth 2.1 规范实现（授权码 + PKCE S256 + 动态客
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/videos/search?keyword=敏感肌防晒" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -60,7 +60,7 @@ curl "https://api.feedmcp.com/v1/douyin/videos/search?keyword=敏感肌防晒" \
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 
@@ -72,7 +72,7 @@ Claude 网页版/桌面版：设置 → 连接器（Connectors）→ 添加自�
 
 ### 支持同时读小红书和抖音的笔记、视频和评论（含二级回复）吗？
 
-支持。一条 OAuth 连接同时覆盖小红书笔记搜索（$0.04）、笔记详情/评论/楼中楼回复（$0.02），以及抖音视频搜索（$0.02）、视频详情/评论/楼中楼回复（$0.002），两者返回字段完全统一。
+支持。一条 OAuth 连接同时覆盖小红书笔记搜索（$0.04）、笔记详情/评论/楼中楼回复（$0.03），以及抖音视频搜索（$0.03）、视频详情/评论/楼中楼回复（$0.003），两者返回字段完全统一。
 
 ### 怎么确认 FeedMCP 的 OAuth 授权安全可控、不会花超？
 

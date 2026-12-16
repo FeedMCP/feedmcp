@@ -45,7 +45,7 @@ canonical: "https://feedmcp.com/zh/docs/mcp/"
     "id": "7372484719365098803",
     "limit": 20
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 

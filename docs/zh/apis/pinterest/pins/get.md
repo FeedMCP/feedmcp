@@ -1,6 +1,6 @@
 ---
-title: "Pinterest Pin 详情 API：每次 $0.004 | FeedMCP"
-description: "一个 Pin 的标题、描述、图片、外链、发布者，以及收藏、转存、评论和分享数。 成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "Pinterest Pin 详情 API：每次 $0.006 | FeedMCP"
+description: "一个 Pin 的标题、描述、图片、外链、发布者，以及收藏、转存、评论和分享数。 成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/pinterest/pins/get/"
 ---
 [数据接口](../../../apis.md) / [Pinterest](../../pinterest.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/pinterest/pins/get/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/pinterest/pins/get` |
 | ID | `pinterest.pins.get` |
-| 价格 | **$0.004** / 次 |
+| 价格 | **$0.006** / 次 |
 | 返回 | 一个 内容（帖子）对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ canonical: "https://feedmcp.com/zh/apis/pinterest/pins/get/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -108,7 +108,7 @@ console.log(await res.json());
   "params": {
     "url": "https://www.pinterest.com/pin/899664463194034393/"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -151,10 +151,10 @@ console.log(await res.json());
     "platform": "pinterest",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -166,14 +166,14 @@ console.log(await res.json());
 
 ## Pinterest的其他接口
 
-- [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
+- [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题
 
 ### Pinterest Pin 详情接口多少钱？
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

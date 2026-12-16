@@ -41,7 +41,7 @@ canonical: "https://feedmcp.com/zh/compare/mcp-vs-rest-api-for-social-data/"
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

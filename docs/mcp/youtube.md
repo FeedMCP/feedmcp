@@ -1,6 +1,6 @@
 ---
 title: "YouTube MCP Server (Hosted OAuth 2.1, No Login): 8 Public Data Endpoints for Claude, ChatGPT & Cursor | FeedMCP"
-description: "Hosted Streamable HTTP YouTube MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 8 public endpoints from $0.002/call via 4 compact tools. OAuth 2.1 or API key, no YouTube login or cookies, failed calls free."
+description: "Hosted Streamable HTTP YouTube MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 8 public endpoints from $0.003/call via 4 compact tools. OAuth 2.1 or API key, no YouTube login or cookies, failed calls free."
 canonical: "https://feedmcp.com/mcp/youtube/"
 ---
 [MCP](../mcp.md) / [YouTube](../apis/youtube.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/youtube/"
 
 # YouTube MCP Server: Let Claude, Cursor & AI Agents Read YouTube Data
 
-Connect the **YouTube MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 YouTube public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.002/call**, failed calls free, no YouTube login or cookies needed.
+Connect the **YouTube MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 YouTube public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no YouTube login or cookies needed.
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -47,26 +47,26 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.search` | Search videos by keyword, within an upload window, language and country | $0.002 |
-| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.get` | One video: title, description, keywords, duration, channel, views, likes, comments and publish time | $0.002 |
-| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.comments.list` | Comments under a video: text, time, commenter, likes and replies, top or newest first | $0.002 |
-| [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.channels.get` | A channel: name, description, avatar, country, verification, subscribers, videos and total views | $0.002 |
-| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.channels.videos.list` | A channel's videos, newest first, with view counts, page by page | $0.002 |
-| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.comments.replies.list` | Replies under one YouTube comment: text, time, author and likes, page by page | $0.002 |
-| [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.channels.search` | Find YouTube channels by keyword: UC… channel ID, name, @handle, description, avatar and subscribers, 20 a page | $0.002 |
+| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.search` | Search videos by keyword, within an upload window, language and country | $0.003 |
+| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.get` | One video: title, description, keywords, duration, channel, views, likes, comments and publish time | $0.003 |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.comments.list` | Comments under a video: text, time, commenter, likes and replies, top or newest first | $0.003 |
+| [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.channels.get` | A channel: name, description, avatar, country, verification, subscribers, videos and total views | $0.003 |
+| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.channels.videos.list` | A channel's videos, newest first, with view counts, page by page | $0.003 |
+| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.comments.replies.list` | Replies under one YouTube comment: text, time, author and likes, page by page | $0.003 |
+| [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.channels.search` | Find YouTube channels by keyword: UC… channel ID, name, @handle, description, avatar and subscribers, 20 a page | $0.003 |
 | [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `youtube.videos.transcript.get` | The full transcript of a YouTube video with timed segments, in a language of your choice; uses YouTube captions, any length | $0.006 |
 
 ## 3. Example prompts to try
 
 - "Use FeedMCP `find` to list all YouTube endpoints and their prices" (free)
-- "Call `youtube.videos.search` and summarize the results in a Markdown table, capping max_price at $0.002"
+- "Call `youtube.videos.search` and summarize the results in a Markdown table, capping max_price at $0.003"
 - "Check my remaining FeedMCP balance" (calls `account`, free)
 
 ## Questions
 
 ### How do I add the YouTube MCP server to Claude Code or Cursor?
 
-Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.002/call with failed calls free.
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.003/call with failed calls free.
 
 ### Does the YouTube MCP server require my own YouTube login or cookies?
 

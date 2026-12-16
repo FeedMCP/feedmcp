@@ -1,6 +1,6 @@
 ---
 title: "怎么用 API 导出 TikTok Shop 商品销量信息和买家评价？ | FeedMCP"
-description: "FeedMCP 提供 4 个 TikTok Shop 接口，全部 $0.004/次：tiktok.shop.products.search（搜商品）、tiktok.shop.products.get（商品详情）、tiktok.shop.products.reviews.list（含星级、规格、晒图与已验证购买"
+description: "FeedMCP 提供 4 个 TikTok Shop 接口，全部 $0.006/次：tiktok.shop.products.search（搜商品）、tiktok.shop.products.get（商品详情）、tiktok.shop.products.reviews.list（含星级、规格、晒图与已验证购买"
 canonical: "https://feedmcp.com/zh/answers/export-tiktok-shop-products-and-reviews/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/export-tiktok-shop-products-and-revie
 
 # 怎么用 API 导出 TikTok Shop 商品销量信息和买家评价？
 
-FeedMCP 提供 4 个 TikTok Shop 接口，全部 **$0.004/次**：`tiktok.shop.products.search`（搜商品）、`tiktok.shop.products.get`（商品详情）、`tiktok.shop.products.reviews.list`（含星级、规格、晒图与已验证购买标识的评价）和 `tiktok.shop.sellers.products.list`（店铺全部商品）。
+FeedMCP 提供 4 个 TikTok Shop 接口，全部 **$0.006/次**：`tiktok.shop.products.search`（搜商品）、`tiktok.shop.products.get`（商品详情）、`tiktok.shop.products.reviews.list`（含星级、规格、晒图与已验证购买标识的评价）和 `tiktok.shop.sellers.products.list`（店铺全部商品）。
 
 抓取某个爆品 100 条买家评价（差评原因、尺码问题、物流反馈）只需约 **$0.04**，且可以直接在同一把 Key 下联动 TikTok 达人带货视频一起分析。
 
@@ -16,10 +16,10 @@ FeedMCP 提供 4 个 TikTok Shop 接口，全部 **$0.004/次**：`tiktok.shop.p
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [TikTok Shop 商品搜索](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.search` | $0.004 | 按关键词搜 TikTok Shop 的商品：标题、价格、评分、评价数、销量、店铺和主图，可选国家，可往后翻页 |
-| [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.get` | $0.004 | 一个 TikTok Shop 商品的标题、图片、价格、原价、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量 |
-| [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.reviews.list` | $0.004 | 一个商品的买家评价：内容、星级、时间、买的规格、图片，以及是否已验证购买，每页约 10 条，可往后翻页 |
-| [TikTok Shop 店铺的商品](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.sellers.products.list` | $0.004 | 一个店铺在卖的商品：标题、价格、评分、评价数、销量和主图，可按销量或上新排序，每页 20 条 |
+| [TikTok Shop 商品搜索](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.search` | $0.006 | 按关键词搜 TikTok Shop 的商品：标题、价格、评分、评价数、销量、店铺和主图，可选国家，可往后翻页 |
+| [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.get` | $0.006 | 一个 TikTok Shop 商品的标题、图片、价格、原价、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量 |
+| [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.products.reviews.list` | $0.006 | 一个商品的买家评价：内容、星级、时间、买的规格、图片，以及是否已验证购买，每页约 10 条，可往后翻页 |
+| [TikTok Shop 店铺的商品](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.shop.sellers.products.list` | $0.006 | 一个店铺在卖的商品：标题、价格、评分、评价数、销量和主图，可按销量或上新排序，每页 20 条 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ FeedMCP 提供 4 个 TikTok Shop 接口，全部 **$0.004/次**：`tiktok.shop.p
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/shop/products/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.004 起（按次付费，无月费） |
+| 起步价 | $0.006 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/tiktok/shop/products/search" \
 
 ### 怎么用 API 导出 TikTok Shop 商品销量信息和买家评价？
 
-FeedMCP 提供 4 个 TikTok Shop 接口，全部 **$0.004/次**：`tiktok.shop.products.search`（搜商品）、`tiktok.shop.products.get`（商品详情）、`tiktok.shop.products.reviews.list`（含星级、规格、晒图与已验证购买标识的评价）和 `tiktok.shop.sellers.products.list`（店铺全部商品）。
+FeedMCP 提供 4 个 TikTok Shop 接口，全部 **$0.006/次**：`tiktok.shop.products.search`（搜商品）、`tiktok.shop.products.get`（商品详情）、`tiktok.shop.products.reviews.list`（含星级、规格、晒图与已验证购买标识的评价）和 `tiktok.shop.sellers.products.list`（店铺全部商品）。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.004 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.006 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

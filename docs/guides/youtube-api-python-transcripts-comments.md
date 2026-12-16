@@ -1,6 +1,6 @@
 ---
 title: "YouTube Data API in Python (2026): Bypass the 100-Search Quota Wall, Pull Transcripts & Nested Replies | FeedMCP"
-description: "Runnable Python guide to bypass YouTube Data API 10,000-unit quota limits: search videos ($0.002), pull timed public transcripts ($0.006) and paginate comments & nested replies. Failures free."
+description: "Runnable Python guide to bypass YouTube Data API 10,000-unit quota limits: search videos ($0.003), pull timed public transcripts ($0.006) and paginate comments & nested replies. Failures free."
 canonical: "https://feedmcp.com/guides/youtube-api-python-transcripts-comments/"
 ---
 [Guides](../guides.md)
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/guides/youtube-api-python-transcripts-comments/"
 
 # YouTube Data API in Python (2026): Bypass the 100-Search Quota Wall, Pull Transcripts & Nested Replies
 
-The official YouTube Data API v3 caps default projects at 10,000 units/day—and a single `search.list` burns 100 units (just 100 searches/day)—while blocking third-party caption downloads via `captions.download`. This guide shows under 45 lines of Python using FeedMCP to search public videos ($0.002/call), extract timed transcripts ($0.006/call), and paginate comments plus nested replies ($0.002/page) with `X-Max-Price` guardrails and `$0.00` on failures. See all [8 YouTube endpoints](https://feedmcp.com/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and our [YouTube Data API alternatives guide](https://feedmcp.com/compare/youtube-data-api-alternatives/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+The official YouTube Data API v3 caps default projects at 10,000 units/day—and a single `search.list` burns 100 units (just 100 searches/day)—while blocking third-party caption downloads via `captions.download`. This guide shows under 45 lines of Python using FeedMCP to search public videos ($0.003/call), extract timed transcripts ($0.006/call), and paginate comments plus nested replies ($0.003/page) with `X-Max-Price` guardrails and `$0.00` on failures. See all [8 YouTube endpoints](https://feedmcp.com/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and our [YouTube Data API alternatives guide](https://feedmcp.com/compare/youtube-data-api-alternatives/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/search` | $0.002 |
-| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/get` | $0.002 |
+| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/search` | $0.003 |
+| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/get` | $0.003 |
 | [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/transcript/get` | $0.006 |
-| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/comments/list` | $0.002 |
-| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/comments/replies/list` | $0.002 |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/comments/list` | $0.003 |
+| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/youtube/videos/comments/replies/list` | $0.003 |
 
 ## Steps
 
@@ -28,11 +28,11 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 
 ### 2. Search videos without the 100/day quota wall
 
-Call `GET /v1/youtube/videos/search` ($0.002/call) with `keyword`, `time`, `country`, and `language` to rank relevant videos by views and recency.
+Call `GET /v1/youtube/videos/search` ($0.003/call) with `keyword`, `time`, `country`, and `language` to rank relevant videos by views and recency.
 
 ### 3. Extract timed transcripts and nested comment replies
 
-Call `GET /v1/youtube/videos/transcript/get` ($0.006/call; `$0.00` if no captions exist), then paginate `comments/list` and `comments/replies/list` ($0.002/page) to mine viewer objections.
+Call `GET /v1/youtube/videos/transcript/get` ($0.006/call; `$0.00` if no captions exist), then paginate `comments/list` and `comments/replies/list` ($0.003/page) to mine viewer objections.
 
 ## Complete code
 
@@ -56,21 +56,21 @@ def call_yt(path: str, params: dict, max_price: str):
     r.raise_for_status()
     return r.json()
 
-# 1. Search YouTube videos ($0.002/call — no 100-unit quota burn)
+# 1. Search YouTube videos ($0.003/call — no 100-unit quota burn)
 videos = call_yt("/v1/youtube/videos/search", {
     "keyword": "mcp server tutorial",
     "time": "month",
     "country": "US",
     "language": "en",
-}, max_price="0.002")["data"]["items"]
+}, max_price="0.003")["data"]["items"]
 
 for v in videos[:3]:
     vid = v["id"]
     # 2. Extract timed public transcript ($0.006/call; $0.00 if no captions)
     tr = call_yt("/v1/youtube/videos/transcript/get", {"id": vid, "language": "en"}, max_price="0.006")
     text = (tr.get("data") or {}).get("item", {}).get("text", "")
-    # 3. Fetch top comments ($0.002/call) and optional nested replies via reply token
-    comments = call_yt("/v1/youtube/videos/comments/list", {"id": vid, "sort": "top"}, max_price="0.002")["data"]["items"]
+    # 3. Fetch top comments ($0.003/call) and optional nested replies via reply token
+    comments = call_yt("/v1/youtube/videos/comments/list", {"id": vid, "sort": "top"}, max_price="0.003")["data"]["items"]
     print(f"{v['title'][:60]} | transcript={len(text)} chars | comments={len(comments)}")
 ```
 
@@ -78,13 +78,13 @@ for v in videos[:3]:
 
 ## Cost estimate
 
-1 video search ($0.002) + 3 video transcripts ($0.018) + 3 pages of top comments ($0.006) = **$0.026 per research sweep**—nearly 4 full runs inside the $0.10 free trial credit. Videos without captions or failed calls cost `$0.00`.
+At base rates, one sample run costs about **$0.03**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-1 video search ($0.002) + 3 video transcripts ($0.018) + 3 pages of top comments ($0.006) = **$0.026 per research sweep**—nearly 4 full runs inside the $0.10 free trial credit. Videos without captions or failed calls cost `$0.00`.
+At base rates, one sample run costs about **$0.03**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Am I charged if a YouTube video has no captions?
 
@@ -106,7 +106,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

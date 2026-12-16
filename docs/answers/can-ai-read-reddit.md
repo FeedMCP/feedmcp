@@ -1,6 +1,6 @@
 ---
 title: "How can AI read Reddit subreddit posts, comments and transcripts for market research? | FeedMCP"
-description: "FeedMCP offers 6 public Reddit endpoints (failures free): post search, subreddit feeds, post details, comment trees and subreddit info at $0.004/call,…"
+description: "FeedMCP offers 6 public Reddit endpoints (failures free): post search, subreddit feeds, post details, comment trees and subreddit info at $0.006/call,…"
 canonical: "https://feedmcp.com/answers/can-ai-read-reddit/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/can-ai-read-reddit/"
 
 # How can AI read Reddit subreddit posts, comments and transcripts for market research?
 
-FeedMCP offers **6 public Reddit endpoints** (failures free): post search, subreddit feeds, post details, comment trees and subreddit info at **$0.004/call**, plus video transcripts at **$0.006/call**. No Reddit OAuth app registration required—ideal for mining pain points straight from Claude or Cursor.
+FeedMCP offers **6 public Reddit endpoints** (failures free): post search, subreddit feeds, post details, comment trees and subreddit info at **$0.006/call**, plus video transcripts at **$0.006/call**. No Reddit OAuth app registration required—ideal for mining pain points straight from Claude or Cursor.
 
 Running a keyword search plus reading comments on 5 top threads costs roughly $0.024 total, without monthly SaaS lock-in. See [Reddit APIs](https://feedmcp.com/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,10 +16,10 @@ Running a keyword search plus reading comments on 5 top threads costs roughly $0
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.posts.search` | $0.004 | Search posts across Reddit by keyword, with score, comment count and subreddit, sorted by relevance, time or score |
-| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.subreddits.posts.list` | $0.004 | A subreddit's posts, hot, new, top or rising, with score and comment count |
-| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.posts.comments.list` | $0.004 | Top-level comments under a post: text, time, author and score, page by page |
-| [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.subreddits.get` | $0.004 | A subreddit: description, icon, creation date and weekly active users |
+| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.posts.search` | $0.006 | Search posts across Reddit by keyword, with score, comment count and subreddit, sorted by relevance, time or score |
+| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.subreddits.posts.list` | $0.006 | A subreddit's posts, hot, new, top or rising, with score and comment count |
+| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.posts.comments.list` | $0.006 | Top-level comments under a post: text, time, author and score, page by page |
+| [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `reddit.subreddits.get` | $0.006 | A subreddit: description, icon, creation date and weekly active users |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/reddit/posts/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.004 and up (pay per call, no subscription) |
+| Starting price | $0.006 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/reddit/posts/search" \
 
 ### How can AI read Reddit subreddit posts, comments and transcripts for market research?
 
-FeedMCP offers **6 public Reddit endpoints** (failures free): post search, subreddit feeds, post details, comment trees and subreddit info at **$0.004/call**, plus video transcripts at **$0.006/call**. No Reddit OAuth app registration required—ideal for mining pain points straight from Claude or Cursor.
+FeedMCP offers **6 public Reddit endpoints** (failures free): post search, subreddit feeds, post details, comment trees and subreddit info at **$0.006/call**, plus video transcripts at **$0.006/call**. No Reddit OAuth app registration required—ideal for mining pain points straight from Claude or Cursor.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.004 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.006 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

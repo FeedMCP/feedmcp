@@ -1,6 +1,6 @@
 ---
 title: "Reddit MCP Server (Hosted OAuth 2.1, No Login): 6 Public Data Endpoints for Claude, ChatGPT & Cursor | FeedMCP"
-description: "Hosted Streamable HTTP Reddit MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 6 public endpoints from $0.004/call via 4 compact tools. OAuth 2.1 or API key, no Reddit login or cookies, failed calls free."
+description: "Hosted Streamable HTTP Reddit MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 6 public endpoints from $0.006/call via 4 compact tools. OAuth 2.1 or API key, no Reddit login or cookies, failed calls free."
 canonical: "https://feedmcp.com/mcp/reddit/"
 ---
 [MCP](../mcp.md) / [Reddit](../apis/reddit.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/reddit/"
 
 # Reddit MCP Server: Let Claude, Cursor & AI Agents Read Reddit Data
 
-Connect the **Reddit MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **6 Reddit public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.004/call**, failed calls free, no Reddit login or cookies needed.
+Connect the **Reddit MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **6 Reddit public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.006/call**, failed calls free, no Reddit login or cookies needed.
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -47,24 +47,24 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.posts.search` | Search posts across Reddit by keyword, with score, comment count and subreddit, sorted by relevance, time or score | $0.004 |
-| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.subreddits.posts.list` | A subreddit's posts, hot, new, top or rising, with score and comment count | $0.004 |
-| [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.posts.get` | One post: title, body, author, subreddit, score, upvote ratio and comment count | $0.004 |
-| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.posts.comments.list` | Top-level comments under a post: text, time, author and score, page by page | $0.004 |
-| [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.subreddits.get` | A subreddit: description, icon, creation date and weekly active users | $0.004 |
+| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.posts.search` | Search posts across Reddit by keyword, with score, comment count and subreddit, sorted by relevance, time or score | $0.006 |
+| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.subreddits.posts.list` | A subreddit's posts, hot, new, top or rising, with score and comment count | $0.006 |
+| [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.posts.get` | One post: title, body, author, subreddit, score, upvote ratio and comment count | $0.006 |
+| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.posts.comments.list` | Top-level comments under a post: text, time, author and score, page by page | $0.006 |
+| [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.subreddits.get` | A subreddit: description, icon, creation date and weekly active users | $0.006 |
 | [Reddit video transcript](https://feedmcp.com/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `reddit.posts.transcript.get` | What is said in the video of a Reddit post, as one text; uses the captions Reddit makes for videos it hosts | $0.006 |
 
 ## 3. Example prompts to try
 
 - "Use FeedMCP `find` to list all Reddit endpoints and their prices" (free)
-- "Call `reddit.posts.search` and summarize the results in a Markdown table, capping max_price at $0.004"
+- "Call `reddit.posts.search` and summarize the results in a Markdown table, capping max_price at $0.006"
 - "Check my remaining FeedMCP balance" (calls `account`, free)
 
 ## Questions
 
 ### How do I add the Reddit MCP server to Claude Code or Cursor?
 
-Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.004/call with failed calls free.
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.006/call with failed calls free.
 
 ### Does the Reddit MCP server require my own Reddit login or cookies?
 

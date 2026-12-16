@@ -1,6 +1,6 @@
 ---
 title: "Zhihu Data API (2026): Search Questions & Answers, Full Text, Comments & Hot List | FeedMCP"
-description: "10 public Zhihu API endpoints ($0.002/call each, no login): search questions & answers, read full answers, paginate comments & replies, list question answers and Zhihu Hot List. Failures free; $0.10 trial (50 calls)."
+description: "10 public Zhihu API endpoints ($0.003/call each, no login): search questions & answers, read full answers, paginate comments & replies, list question answers and Zhihu Hot List. Failures free; $0.10 trial (33 calls)."
 canonical: "https://feedmcp.com/apis/zhihu/"
 ---
 [Data APIs](../apis.md) / Zhihu
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/zhihu/"
 
 # Zhihu data API
 
-Call 10 public Zhihu endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Zhihu account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 10 public Zhihu endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Zhihu account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 10 endpoints
 
@@ -16,35 +16,35 @@ Call 10 public Zhihu endpoints over one unified REST API and hosted MCP server �
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Zhihu search](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Zhihu answers and articles by keyword, with upvotes and comments | $0.002 |
-| [Zhihu question](https://feedmcp.com/apis/zhihu/questions/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One question: title, description, topics, answers, followers, views and comments | $0.002 |
-| [Zhihu question answers](https://feedmcp.com/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Answers to a question: full text, author, upvotes, comments and saves, default or newest order | $0.002 |
-| [Zhihu answer](https://feedmcp.com/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One answer: full text, author, its question, and when it was posted and edited | $0.002 |
-| [Zhihu user answers](https://feedmcp.com/apis/zhihu/users/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user's answers, newest first, with upvotes and comments, page by page | $0.002 |
+| [Zhihu search](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Zhihu answers and articles by keyword, with upvotes and comments | $0.003 |
+| [Zhihu question](https://feedmcp.com/apis/zhihu/questions/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One question: title, description, topics, answers, followers, views and comments | $0.003 |
+| [Zhihu question answers](https://feedmcp.com/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Answers to a question: full text, author, upvotes, comments and saves, default or newest order | $0.003 |
+| [Zhihu answer](https://feedmcp.com/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One answer: full text, author, its question, and when it was posted and edited | $0.003 |
+| [Zhihu user answers](https://feedmcp.com/apis/zhihu/users/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user's answers, newest first, with upvotes and comments, page by page | $0.003 |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Zhihu answer comments](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under an answer: text, time, commenter, likes and replies, page by page | $0.002 |
-| [Zhihu comment replies](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Zhihu comment: text, time, author and likes, page by page | $0.002 |
+| [Zhihu answer comments](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under an answer: text, time, commenter, likes and replies, page by page | $0.003 |
+| [Zhihu comment replies](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Zhihu comment: text, time, author and likes, page by page | $0.003 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Zhihu profile](https://feedmcp.com/apis/zhihu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user: name, headline, avatar, badges, followers, answers, articles and upvotes received | $0.002 |
-| [Zhihu account search](https://feedmcp.com/apis/zhihu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Zhihu accounts by keyword: user token, name, headline, avatar, followers, upvotes, answers and articles, 20 a page | $0.002 |
+| [Zhihu profile](https://feedmcp.com/apis/zhihu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user: name, headline, avatar, badges, followers, answers, articles and upvotes received | $0.003 |
+| [Zhihu account search](https://feedmcp.com/apis/zhihu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Zhihu accounts by keyword: user token, name, headline, avatar, followers, upvotes, answers and articles, 20 a page | $0.003 |
 
 ### Trending (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Zhihu hot list](https://feedmcp.com/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The questions on the Zhihu hot list right now, with heat | $0.002 |
+| [Zhihu hot list](https://feedmcp.com/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The questions on the Zhihu hot list right now, with heat | $0.003 |
 
 ## A typical use and its bill
 
-The first 100 comments under one Zhihu post: 20 a page, 5 pages, 5 × $0.002 = **$0.01**.
+The first 100 comments under one Zhihu post: 20 a page, 5 pages, 5 × $0.003 = **$0.015**.
 
 ## Use it in your AI
 
@@ -58,7 +58,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Zhihu API cost?
 
-From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Zhihu account?
 

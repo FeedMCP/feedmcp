@@ -12,14 +12,14 @@ canonical: "https://feedmcp.com/zh/compare/feedmcp-vs-justoneapi/"
 
 ## 一次查国内和海外平台
 
-同一个品牌，国内用户在微博、小红书、抖音上讨论，海外用户在 TikTok、Reddit、X 上讨论。FeedMCP 的跨平台搜索把 `platforms` 设成 `all` 就能一次搜全部 16 个平台，按当前价格 $0.106；只搜国内 8 个 $0.0865，只搜海外 8 个 $0.0195。
+同一个品牌，国内用户在微博、小红书、抖音上讨论，海外用户在 TikTok、Reddit、X 上讨论。FeedMCP 的跨平台搜索把 `platforms` 设成 `all` 就能一次搜全部 16 个平台，按当前价格 $0.215；只搜国内 8 个 $0.169，只搜海外 8 个 $0.046。
 
 ```bash
 # 瑞幸咖啡: weibo, xiaohongshu, douyin, kuaishou, bilibili, zhihu, wechat_mp, wechat_channels
 curl -G "https://api.feedmcp.com/v1/search/posts" \
   --data-urlencode "keyword=瑞幸咖啡" -d platforms=cn \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.0865"
+  -H "X-Max-Price: 0.169"
 ```
 
 ## 核心维度对比
@@ -31,7 +31,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 | 海外社媒 | TikTok、YouTube、Instagram、X、Threads、Reddit、LinkedIn、Facebook、Pinterest、Telegram | TikTok、YouTube、Instagram、X、Reddit、LinkedIn、Facebook |
 | 广告库 | Meta 广告库、Google 广告透明中心、TikTok 与 LinkedIn 广告 | 文档未列出海外广告库 |
 | 跨平台关键词搜索 | ✅ 一次最多 16 个平台：国内 8 个 + 海外 8 个，结果合并成一个列表 | ✅ 新闻、微博、微信、知乎、抖音、小红书、B 站、快手（国内） |
-| 价格是否公开 | ✅ 每个接口单价公开，$0.002–$0.10/次；跨平台搜索按平台分别计价 | 官网说明登录后在后台查看 |
+| 价格是否公开 | ✅ 每个接口单价公开，$0.003–$0.22/次；跨平台搜索按平台分别计价 | 官网说明登录后在后台查看 |
 | 失败计费 | 调用失败不收费；跨平台搜索只收成功的平台 | 官网与文档未写明 |
 | 花费控制 | 单次限价 `X-Max-Price`、24 小时 `Idempotency-Key`、单个 Key 限额 | 文档未列出单次限价 |
 | MCP 与 SDK | 远程 MCP（OAuth 登录）+ Python / JS SDK（`pip install feedmcp-sdk`） | 远程 MCP（OAuth 登录）+ Python SDK（`pip install justoneapi`） |
@@ -65,7 +65,7 @@ JustOneAPI 的跨平台搜索覆盖新闻和国内 7 个内容平台；FeedMCP �
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

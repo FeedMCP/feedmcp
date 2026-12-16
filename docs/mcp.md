@@ -98,27 +98,27 @@ Full details in the [MCP reference](https://feedmcp.com/docs/mcp/?utm_source=git
 
 | Platform MCP guide | Endpoints | From |
 | --- | --- | --- |
-| [TikTok MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 15 | $0.002 |
-| [YouTube MCP](https://feedmcp.com/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.002 |
-| [Instagram MCP](https://feedmcp.com/mcp/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 9 | $0.002 |
-| [X (Twitter) MCP](https://feedmcp.com/mcp/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 21 | $0.0003 |
-| [Threads MCP](https://feedmcp.com/mcp/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | $0.003 |
-| [Telegram MCP](https://feedmcp.com/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.002 |
-| [Reddit MCP](https://feedmcp.com/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 6 | $0.004 |
-| [LinkedIn MCP](https://feedmcp.com/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.004 |
-| [Facebook MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 4 | $0.004 |
-| [Pinterest MCP](https://feedmcp.com/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.004 |
-| [Meta Ad Library MCP](https://feedmcp.com/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | $0.004 |
-| [Google Ads Transparency MCP](https://feedmcp.com/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.004 |
-| [Xiaohongshu (RedNote) MCP](https://feedmcp.com/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 22 | $0.02 |
-| [Douyin MCP](https://feedmcp.com/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 29 | $0.002 |
-| [Kuaishou MCP](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.002 |
-| [WeChat Official Accounts MCP](https://feedmcp.com/mcp/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.02 |
-| [WeChat Channels MCP](https://feedmcp.com/mcp/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 7 | $0.015 |
-| [WeChat Search MCP](https://feedmcp.com/mcp/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.02 |
-| [Weibo MCP](https://feedmcp.com/mcp/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.002 |
-| [Zhihu MCP](https://feedmcp.com/mcp/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 10 | $0.002 |
-| [Bilibili MCP](https://feedmcp.com/mcp/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.002 |
+| [TikTok MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 15 | $0.003 |
+| [YouTube MCP](https://feedmcp.com/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.003 |
+| [Instagram MCP](https://feedmcp.com/mcp/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 9 | $0.003 |
+| [X (Twitter) MCP](https://feedmcp.com/mcp/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 21 | $0.0005 |
+| [Threads MCP](https://feedmcp.com/mcp/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | $0.006 |
+| [Telegram MCP](https://feedmcp.com/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.003 |
+| [Reddit MCP](https://feedmcp.com/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 6 | $0.006 |
+| [LinkedIn MCP](https://feedmcp.com/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.006 |
+| [Facebook MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 4 | $0.006 |
+| [Pinterest MCP](https://feedmcp.com/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.006 |
+| [Meta Ad Library MCP](https://feedmcp.com/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | $0.006 |
+| [Google Ads Transparency MCP](https://feedmcp.com/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.006 |
+| [Xiaohongshu (RedNote) MCP](https://feedmcp.com/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 22 | $0.03 |
+| [Douyin MCP](https://feedmcp.com/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 29 | $0.003 |
+| [Kuaishou MCP](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.003 |
+| [WeChat Official Accounts MCP](https://feedmcp.com/mcp/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.03 |
+| [WeChat Channels MCP](https://feedmcp.com/mcp/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 7 | $0.025 |
+| [WeChat Search MCP](https://feedmcp.com/mcp/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.03 |
+| [Weibo MCP](https://feedmcp.com/mcp/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.003 |
+| [Zhihu MCP](https://feedmcp.com/mcp/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 10 | $0.003 |
+| [Bilibili MCP](https://feedmcp.com/mcp/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.003 |
 
 ## Questions
 

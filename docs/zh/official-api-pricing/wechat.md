@@ -1,6 +1,6 @@
 ---
 title: "微信公众号官方 API 收费吗（2026）？¥300 认证费、频控与外部文章/阅读数限制全解析 | FeedMCP"
-description: "2026 年微信公众号官方 API 费用与权限解析：接口免费但企业认证 ¥300/年且仅能管理自有公众号，无法读取外部公众号文章、阅读点赞数、评论或微信指数；对比 FeedMCP 免登录 $0.02/次方案。"
+description: "2026 年微信公众号官方 API 费用与权限解析：接口免费但企业认证 ¥300/年且仅能管理自有公众号，无法读取外部公众号文章、阅读点赞数、评论或微信指数；对比 FeedMCP 免登录 $0.03/次方案。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/wechat/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / 微信公众号
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/wechat/"
 
 # 微信公众号官方 API 收费吗（2026）？¥300 认证费、频控与外部文章/阅读数限制全解析
 
-**微信公众号官方服务端 API 本身不按调用次数收费（$0），企业/个体工商户主体通常需缴纳 ¥300/年的微信认证审核费以开通高级接口，但官方 API 严格只允许操作你自己的公众号**——**完全无法**搜索外部公众号、拉取别人的历史文章列表、获取他人文章的阅读数/点赞/在看/精选留言或查微信指数，且自有接口受每日调用次数限制（超限报 `45009`）。使用 **FeedMCP** 无需微信扫码、无需公众号主体认证：任意公开公众号文章全文、阅读点赞在看数据、精选评论、账号资料、历史文章列表与搜一搜全部 **$0.02/次**（主体核验与微信指数 **$0.10/次**）；注册送 $0.10 试用额度（可调 5 次），失败不收费。
+**微信公众号官方服务端 API 本身不按调用次数收费（$0），企业/个体工商户主体通常需缴纳 ¥300/年的微信认证审核费以开通高级接口，但官方 API 严格只允许操作你自己的公众号**——**完全无法**搜索外部公众号、拉取别人的历史文章列表、获取他人文章的阅读数/点赞/在看/精选留言或查微信指数，且自有接口受每日调用次数限制（超限报 `45009`）。使用 **FeedMCP** 无需微信扫码、无需公众号主体认证：任意公开公众号文章全文、阅读点赞在看数据、精选评论、账号资料、历史文章列表与搜一搜全部 **$0.03/次**（主体核验与微信指数 **$0.22/次**）；注册送 $0.10 试用额度（可调 3 次），失败不收费。
 
-核对日期：2026-12-14 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-15 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## 微信公众号官方 API 怎么收费？配额与门槛一览
 
@@ -40,13 +40,13 @@ FeedMCP 提供 8 个微信公众号接口 + 3 个微信搜一搜/微信指数接
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 按文章链接提取公众号全文、标题、封面与发布时间 | [`wechat_mp.articles.get`](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.02** | 1,000 篇文章 = $20.00（单篇 $0.02） | 失败/超时/404 全部免费 |
-| 获取文章阅读数、点赞、在看、转发、收藏与评论数 | [`wechat_mp.articles.stats`](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.02** | 1,000 篇统计 = $20.00（单篇 $0.02） | 失败/超时/404 全部免费 |
-| 分页获取指定公众号历史文章列表 | [`wechat_mp.accounts.articles.list`](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.02** | 约 100 页 ≈ $2.00 / 千篇文章 | 失败/超时/404 全部免费 |
-| 获取文章下方读者精选留言列表 | [`wechat_mp.articles.comments.list`](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.02** | $0.02 / 页 | 失败/超时/404 全部免费 |
-| 按关键词全网搜索公众号公开文章 | [`wechat_mp.articles.search`](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.02** | $0.02 / 页 | 失败/超时免费；空搜索计 1 次 |
-| 查询公众号认证企业主体信息 | [`wechat_mp.accounts.owner.get`](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.10** | $0.10 / 次 | 失败/超时/404 全部免费 |
-| 查询关键词历史微信指数热度趋势 | [`wechat.index.history`](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.10** | $0.10 / 次 | 失败/超时免费；空搜索计 1 次 |
+| 按文章链接提取公众号全文、标题、封面与发布时间 | [`wechat_mp.articles.get`](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08）** | 1,000 次基础调用 $30.00 | 失败/超时/404 全部免费 |
+| 获取文章阅读数、点赞、在看、转发、收藏与评论数 | [`wechat_mp.articles.stats`](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03（自动选择备用线路时 $0.05）** | 1,000 次基础调用 $30.00 | 失败/超时/404 全部免费 |
+| 分页获取指定公众号历史文章列表 | [`wechat_mp.accounts.articles.list`](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03** | 1,000 次基础调用 $30.00 | 失败/超时/404 全部免费 |
+| 获取文章下方读者精选留言列表 | [`wechat_mp.articles.comments.list`](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03** | 1,000 次基础调用 $30.00 | 失败/超时/404 全部免费 |
+| 按关键词全网搜索公众号公开文章 | [`wechat_mp.articles.search`](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03（自动选择备用线路时 $0.11）** | 1,000 次基础调用 $30.00 | 失败/超时免费；空搜索计 1 次 |
+| 查询公众号认证企业主体信息 | [`wechat_mp.accounts.owner.get`](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.22** | 1,000 次基础调用 $220.00 | 失败/超时/404 全部免费 |
+| 查询关键词历史微信指数热度趋势 | [`wechat.index.history`](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.22** | 1,000 次基础调用 $220.00 | 失败/超时免费；空搜索计 1 次 |
 
 ## 3 行代码或 MCP 直接调用
 
@@ -57,7 +57,7 @@ FeedMCP 提供 8 个微信公众号接口 + 3 个微信搜一搜/微信指数接
 ```bash
 curl "https://api.feedmcp.com/v1/wechat_mp/articles/search?keyword=%E9%9C%B2%E8%90%A5" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ### 在 AI（MCP）里直接问
@@ -79,7 +79,7 @@ curl "https://api.feedmcp.com/v1/wechat_mp/articles/search?keyword=%E9%9C%B2%E8%
 
 ### 为什么微信官方 API 拿不到别人的文章阅读数和历史发文？
 
-出于平台封闭生态与数据保护，微信公众平台 DataCube 和内容接口仅向账号管理员本人开放。如果需要给 AI 或数据分析读取任意公开公众号正文、阅读点赞和精选留言，可使用 FeedMCP（$0.02/次，免登录）。
+出于平台封闭生态与数据保护，微信公众平台 DataCube 和内容接口仅向账号管理员本人开放。如果需要给 AI 或数据分析读取任意公开公众号正文、阅读点赞和精选留言，可使用 FeedMCP（$0.03/次，免登录）。
 
 ### 跟开源的 wewe-rss 比，FeedMCP 有什么区别？
 
@@ -91,7 +91,7 @@ wewe-rss 依赖个人微信读书/登录态，容易遇到 `200013` 频控掉线
 
 ## 官方参考来源
 
-本页关于微信公众号官方规则的说明核对于 2026-12-14，原始文档见：
+本页关于微信公众号官方规则的说明核对于 2026-12-15，原始文档见：
 
 - [微信公众平台：开发者文档总览](https://developers.weixin.qq.com/doc/offiaccount/Getting_Started/Overview.html)
 - [微信公众平台：接口调用频次限制与 45009 说明](https://developers.weixin.qq.com/doc/offiaccount/Message_Management/API_Call_Limits.html)

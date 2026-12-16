@@ -1,6 +1,6 @@
 ---
-title: "Facebook page API: $0.004 a call | FeedMCP"
-description: "A public page: name, photo, intro, category, website, followers and likes. $0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Facebook page API: $0.006 a call | FeedMCP"
+description: "A public page: name, photo, intro, category, website, followers and likes. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/facebook/pages/get/"
 ---
 [Data APIs](../../../apis.md) / [Facebook](../../facebook.md)
@@ -14,7 +14,7 @@ A public page: name, photo, intro, category, website, followers and likes.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/facebook/pages/get` |
 | ID | `facebook.pages.get` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | One Account object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -62,7 +62,7 @@ Use `view=full` to add reviewed platform business fields as `raw`, at the same p
 
 ## When you are charged
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -110,7 +110,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "NASA"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -148,10 +148,10 @@ The data below is made up; the shape is the real one.
     "platform": "facebook",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -163,15 +163,15 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Facebook endpoints
 
-- [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Facebook page endpoint cost?
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

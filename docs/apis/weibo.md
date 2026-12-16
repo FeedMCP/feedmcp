@@ -1,6 +1,6 @@
 ---
 title: "Weibo Data API (2026): Real-Time Keyword Search, Comments & Hot Search | FeedMCP"
-description: "Third-party Weibo API (8 endpoints, no Weibo account or cookies): real-time keyword search ($0.003), post comments & replies, Weibo Hot Search, user profiles and posts ($0.002). Unified JSON & MCP; $0.10 free trial."
+description: "Third-party Weibo API (8 endpoints, no Weibo account or cookies): real-time keyword search ($0.003), post comments & replies, Weibo Hot Search, user profiles and posts ($0.003). Unified JSON & MCP; $0.10 free trial."
 canonical: "https://feedmcp.com/apis/weibo/"
 ---
 [Data APIs](../apis.md) / Weibo
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/weibo/"
 
 # Weibo data API
 
-Call 8 public Weibo endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Weibo account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 8 public Weibo endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Weibo account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 
@@ -16,33 +16,33 @@ Call 8 public Weibo endpoints over one unified REST API and hosted MCP server �
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Weibo post](https://feedmcp.com/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One Weibo post: full text, time, author, reposts, comments and likes | $0.002 |
-| [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user's posts, newest first, page by page | $0.002 |
+| [Weibo post](https://feedmcp.com/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One Weibo post: full text, time, author, reposts, comments and likes | $0.003 |
+| [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user's posts, newest first, page by page | $0.003 |
 | [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search the latest Weibo posts by keyword, page by page | $0.003 |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a Weibo post: text, time, commenter and likes, page by page | $0.002 |
-| [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Weibo comment: text, time, author and likes, page by page | $0.002 |
+| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a Weibo post: text, time, commenter and likes, page by page | $0.003 |
+| [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Weibo comment: text, time, author and likes, page by page | $0.003 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user: name, bio, avatar, verification, followers, following and posts | $0.002 |
-| [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Weibo accounts by keyword: UID, name, avatar, profile link and followers, 20 a page | $0.002 |
+| [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A user: name, bio, avatar, verification, followers, following and posts | $0.003 |
+| [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Weibo accounts by keyword: UID, name, avatar, profile link and followers, 20 a page | $0.003 |
 
 ### Trending (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The top 50 Weibo trending searches right now: rank, heat and label, overall or by category | $0.002 |
+| [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The top 50 Weibo trending searches right now: rank, heat and label, overall or by category | $0.003 |
 
 ## A typical use and its bill
 
-The first 100 comments under one Weibo post: 20 a page, 5 pages, 5 × $0.002 = **$0.01**.
+The first 100 comments under one Weibo post: 20 a page, 5 pages, 5 × $0.003 = **$0.015**.
 
 ## Use it in your AI
 
@@ -56,7 +56,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Weibo API cost?
 
-From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Weibo account?
 

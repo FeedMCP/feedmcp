@@ -1,6 +1,6 @@
 ---
-title: "微信搜一搜联想词 API：每次 $0.10 | FeedMCP"
-description: "在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序。 成功取到榜单一次 $0.10。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。"
+title: "微信搜一搜联想词 API：每次 $0.22 | FeedMCP"
+description: "在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序。 成功取到榜单一次 $0.22。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。"
 canonical: "https://feedmcp.com/zh/apis/wechat/keywords/related/"
 ---
 [数据接口](../../../apis.md) / [微信搜一搜](../../wechat.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat/keywords/related/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/wechat/keywords/related` |
 | ID | `wechat.keywords.related` |
-| 价格 | **$0.10** / 次 |
+| 价格 | **$0.22** / 次 |
 | 返回 | 一页 热榜条目对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -39,7 +39,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat/keywords/related/"
 
 ## 什么时候扣费
 
-成功取到榜单一次 $0.10。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。
+成功取到榜单一次 $0.22。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -87,7 +87,7 @@ console.log(await res.json());
   "params": {
     "keyword": "露营"
   },
-  "max_price": "0.10"
+  "max_price": "0.22"
 }
 ```
 
@@ -129,10 +129,10 @@ console.log(await res.json());
     "platform": "wechat",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.10",
+      "amount": "0.22",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -144,14 +144,14 @@ console.log(await res.json());
 
 ## 微信搜一搜的其他接口
 
-- [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.10
+- [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.22
 
 ## 常见问题
 
 ### 微信搜一搜联想词接口多少钱？
 
-成功取到榜单一次 $0.10。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。
+成功取到榜单一次 $0.22。榜单是空的（平台这次没答上来）、平台出错、超时都不收费，可以直接重试。
 
 ### 需要平台账号吗？
 

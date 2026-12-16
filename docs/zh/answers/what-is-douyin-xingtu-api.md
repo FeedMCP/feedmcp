@@ -1,6 +1,6 @@
 ---
 title: "什么是抖音星图数据？有能查星图达人报价、粉丝画像和性价比的 API 吗？ | FeedMCP"
-description: "抖音星图（Xingtu）是抖音官方达人撮合平台。FeedMCP 提供 12 个星图数据接口：通过抖音账号换星图 ID（$0.002）、达人搜索/资料/粉丝画像/观众画像/传播指标/内容分布/作品/视频报告（$0.004）、性价比指标（$0.006）以及达人刊例报价（$0.04），按次计费无需开通昂贵 MCN "
+description: "抖音星图（Xingtu）是抖音官方达人撮合平台。FeedMCP 提供 12 个星图数据接口：通过抖音账号换星图 ID（$0.003）、达人搜索/资料/粉丝画像/观众画像/传播指标/内容分布/作品/视频报告（$0.006）、性价比指标（$0.006）以及达人刊例报价（$0.04），按次计费无需开通昂贵 MCN "
 canonical: "https://feedmcp.com/zh/answers/what-is-douyin-xingtu-api/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/what-is-douyin-xingtu-api/"
 
 # 什么是抖音星图数据？有能查星图达人报价、粉丝画像和性价比的 API 吗？
 
-抖音星图（Xingtu）是抖音官方达人撮合平台。**FeedMCP 提供 12 个星图数据接口**：通过抖音账号换星图 ID（**$0.002**）、达人搜索/资料/粉丝画像/观众画像/传播指标/内容分布/作品/视频报告（**$0.004**）、性价比指标（**$0.006**）以及**达人刊例报价（`$0.04`）**，按次计费无需开通昂贵 MCN 商业系统。
+抖音星图（Xingtu）是抖音官方达人撮合平台。**FeedMCP 提供 12 个星图数据接口**：通过抖音账号换星图 ID（**$0.003**）、达人搜索/资料/粉丝画像/观众画像/传播指标/内容分布/作品/视频报告（**$0.006**）、性价比指标（**$0.006**）以及**达人刊例报价（`$0.04`）**，按次计费无需开通昂贵 MCN 商业系统。
 
 品牌和代理商可以把这 12 个接口直接接进 AI 助手，一句话完成「搜 20 个美妆达人 → 筛粉丝画像和 CPE → 查报价 → 导出建联清单」。详见 [抖音 API 页面](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,11 +16,11 @@ canonical: "https://feedmcp.com/zh/answers/what-is-douyin-xingtu-api/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.lookup` | $0.002 | 用抖音账号的 sec_user_id（或主页链接）查它在星图上的达人 ID，星图类接口都要这个 ID |
-| [星图达人搜索](https://feedmcp.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.search` | $0.004 | 在星图达人广场按昵称或内容找达人：粉丝数、报价、预期播放、互动率、完播率、CPM 和星图指数，每页 20 个，可按粉丝数筛选 |
-| [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.rates.get` | $0.04 | 一个达人在星图上每种合作的报价：植入视频、定制视频、短剧、共创等，含原价和结算方式（人民币） |
-| [星图达人观众画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.audience.get` | $0.004 | 看过这个达人作品的观众分布：性别、年龄、地域、城市等级、设备、兴趣和八大人群 |
-| [星图达人性价比](https://feedmcp.com/zh/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.costs.get` | $0.006 | 星图对一个达人的预估播放量和预估 CPM、CPE（21-60 秒和 60 秒以上视频，人民币） |
+| [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.lookup` | $0.003 | 用抖音账号的 sec_user_id（或主页链接）查它在星图上的达人 ID，星图类接口都要这个 ID |
+| [星图达人搜索](https://feedmcp.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.search` | $0.006 | 在星图达人广场按昵称或内容找达人：粉丝数、报价、预期播放、互动率、完播率、CPM 和星图指数，每页 20 个，可按粉丝数筛选 |
+| [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.rates.get` | $0.06 | 一个达人在星图上每种合作的报价：植入视频、定制视频、短剧、共创等，含原价和结算方式（人民币） |
+| [星图达人观众画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.audience.get` | $0.006 | 看过这个达人作品的观众分布：性别、年龄、地域、城市等级、设备、兴趣和八大人群 |
+| [星图达人性价比](https://feedmcp.com/zh/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.costs.get` | $0.01 | 星图对一个达人的预估播放量和预估 CPM、CPE（21-60 秒和 60 秒以上视频，人民币） |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -39,14 +39,14 @@ canonical: "https://feedmcp.com/zh/answers/what-is-douyin-xingtu-api/"
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/xingtu/creators/lookup" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/douyin/xingtu/creators/lookup" \
 
 ### 什么是抖音星图数据？有能查星图达人报价、粉丝画像和性价比的 API 吗？
 
-抖音星图（Xingtu）是抖音官方达人撮合平台。**FeedMCP 提供 12 个星图数据接口**：通过抖音账号换星图 ID（**$0.002**）、达人搜索/资料/粉丝画像/观众画像/传播指标/内容分布/作品/视频报告（**$0.004**）、性价比指标（**$0.006**）以及**达人刊例报价（`$0.04`）**，按次计费无需开通昂贵 MCN 商业系统。
+抖音星图（Xingtu）是抖音官方达人撮合平台。**FeedMCP 提供 12 个星图数据接口**：通过抖音账号换星图 ID（**$0.003**）、达人搜索/资料/粉丝画像/观众画像/传播指标/内容分布/作品/视频报告（**$0.006**）、性价比指标（**$0.006**）以及**达人刊例报价（`$0.04`）**，按次计费无需开通昂贵 MCN 商业系统。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

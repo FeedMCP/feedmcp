@@ -1,6 +1,6 @@
 ---
 title: "LinkedIn Public Data & Ad Library API (2026): Profiles, Company Posts & Keyword Search (No Login) | FeedMCP"
-description: "Public-data LinkedIn API & hosted MCP (8 endpoints at $0.004–$0.006/call, no LinkedIn login, cookies or browser automation): public profiles, company pages & posts, keyword post search, LinkedIn Ad Library search and video transcripts. Failures free."
+description: "Public-data LinkedIn API & hosted MCP (8 endpoints at $0.006/call, no LinkedIn login, cookies or browser automation): public profiles, company pages & posts, keyword post search, LinkedIn Ad Library search and video transcripts. Failures free."
 canonical: "https://feedmcp.com/apis/linkedin/"
 ---
 [Data APIs](../apis.md) / LinkedIn
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/linkedin/"
 
 # LinkedIn data API
 
-Call 8 public LinkedIn endpoints over one unified REST API and hosted MCP server — covering posts, accounts, ads and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No LinkedIn account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 8 public LinkedIn endpoints over one unified REST API and hosted MCP server — covering posts, accounts, ads and search from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No LinkedIn account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -23,23 +23,23 @@ Call 8 public LinkedIn endpoints over one unified REST API and hosted MCP server
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find public posts by keyword, with author, time, likes and comments; results come from a search engine index of LinkedIn | $0.004 |
-| [LinkedIn post](https://feedmcp.com/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One public post: text, author, time, likes and comments; video posts include the transcript | $0.004 |
-| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A company page's latest posts: text, time and link, 10 a page, page by page | $0.004 |
+| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find public posts by keyword, with author, time, likes and comments; results come from a search engine index of LinkedIn | $0.006 |
+| [LinkedIn post](https://feedmcp.com/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One public post: text, author, time, likes and comments; video posts include the transcript | $0.006 |
+| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A company page's latest posts: text, time and link, 10 a page, page by page | $0.006 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [LinkedIn profile](https://feedmcp.com/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A person's public profile: name, photo, location, about, followers, experience and education | $0.004 |
-| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A company: description, industry, size, headquarters, website, followers and employees | $0.004 |
+| [LinkedIn profile](https://feedmcp.com/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A person's public profile: name, photo, location, about, followers, experience and education | $0.006 |
+| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A company: description, industry, size, headquarters, website, followers and employees | $0.006 |
 
 ### Ads (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search the LinkedIn Ad Library by keyword or company: advertiser, copy, headline, images and videos, ad type and payer, 24 a page; filter by country | $0.004 |
-| [LinkedIn ad](https://feedmcp.com/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the LinkedIn Ad Library: advertiser, copy, headline, images and videos, landing page, ad type, payer, and run dates and impressions where shown | $0.004 |
+| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search the LinkedIn Ad Library by keyword or company: advertiser, copy, headline, images and videos, ad type and payer, 24 a page; filter by country | $0.006 |
+| [LinkedIn ad](https://feedmcp.com/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the LinkedIn Ad Library: advertiser, copy, headline, images and videos, landing page, ad type, payer, and run dates and impressions where shown | $0.006 |
 
 ### Transcripts (1)
 
@@ -59,7 +59,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the LinkedIn API cost?
 
-From $0.004 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a LinkedIn account?
 

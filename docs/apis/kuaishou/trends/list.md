@@ -1,6 +1,6 @@
 ---
-title: "Kuaishou trending API: $0.002 a call | FeedMCP"
-description: "Kuaishou trending terms and their heat right now. $0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
+title: "Kuaishou trending API: $0.003 a call | FeedMCP"
+description: "Kuaishou trending terms and their heat right now. $0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
 canonical: "https://feedmcp.com/apis/kuaishou/trends/list/"
 ---
 [Data APIs](../../../apis.md) / [Kuaishou](../../kuaishou.md)
@@ -14,7 +14,7 @@ Kuaishou trending terms and their heat right now.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/kuaishou/trends/list` |
 | ID | `kuaishou.trends.list` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | A page of Trend objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -37,7 +37,7 @@ No parameters.
 
 ## When you are charged
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -83,7 +83,7 @@ From an AI with FeedMCP installed, the `call` tool:
 {
   "endpoint": "kuaishou.trends.list",
   "params": {},
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -125,10 +125,10 @@ The data below is made up; the shape is the real one.
     "platform": "kuaishou",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -140,19 +140,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Kuaishou endpoints
 
-- [Kuaishou video search](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [Kuaishou video](https://feedmcp.com/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Kuaishou video comments](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
+- [Kuaishou video search](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [Kuaishou video](https://feedmcp.com/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Kuaishou video comments](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
 
 ## Questions
 
 ### How much does the Kuaishou trending endpoint cost?
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 ### Do I need a platform account?
 

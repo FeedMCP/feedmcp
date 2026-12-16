@@ -1,6 +1,6 @@
 ---
 title: "怎么批量导出 B 站视频评论区和楼中楼回复？ | FeedMCP"
-description: "调用 FeedMCP 的 bilibili.videos.comments.list（$0.002/页）并按 page.next_cursor 翻页，即可稳定导出 B 站公开评论，不再遇到 -412 拦截；需要二级楼中楼时调 bilibili.videos.comments.replies.list（$0.0"
+description: "调用 FeedMCP 的 bilibili.videos.comments.list（$0.003/页）并按 page.next_cursor 翻页，即可稳定导出 B 站公开评论，不再遇到 -412 拦截；需要二级楼中楼时调 bilibili.videos.comments.replies.list（$0.0"
 canonical: "https://feedmcp.com/zh/answers/export-bilibili-comments/"
 ---
 [问题解答](../answers.md)
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/zh/answers/export-bilibili-comments/"
 
 # 怎么批量导出 B 站视频评论区和楼中楼回复？
 
-调用 FeedMCP 的 `bilibili.videos.comments.list`（**$0.002/页**）并按 `page.next_cursor` 翻页，即可稳定导出 B 站公开评论，不再遇到 `-412` 拦截；需要二级楼中楼时调 `bilibili.videos.comments.replies.list`（**$0.002/页**）。
+调用 FeedMCP 的 `bilibili.videos.comments.list`（**$0.003/页**）并按 `page.next_cursor` 翻页，即可稳定导出 B 站公开评论，不再遇到 `-412` 拦截；需要二级楼中楼时调 `bilibili.videos.comments.replies.list`（**$0.003/页**）。
 
-支持用 BV 号直接请求，返回标准化评论对象（含评论文本、点赞数、回复数、发布时间与作者昵称），抓 200 条评论约只需 **$0.02**。
+支持用 BV 号直接请求，返回标准化评论对象（含评论文本、点赞数、回复数、发布时间与作者昵称），抓 200 条评论约只需 **$0.03**。
 
 ## 用到的接口与价格
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.comments.list` | $0.002 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [B 站评论的回复](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.comments.replies.list` | $0.002 | 一条B 站评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
-| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.get` | $0.002 | 一个视频的标题、简介、封面、时长、UP 主，以及播放、点赞、投币、收藏、弹幕、评论数 |
+| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.comments.list` | $0.003 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [B 站评论的回复](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.comments.replies.list` | $0.003 | 一条B 站评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
+| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.get` | $0.003 | 一个视频的标题、简介、封面、时长、UP 主，以及播放、点赞、投币、收藏、弹幕、评论数 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -37,14 +37,14 @@ canonical: "https://feedmcp.com/zh/answers/export-bilibili-comments/"
 ```bash
 curl "https://api.feedmcp.com/v1/bilibili/videos/comments/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/bilibili/videos/comments/list" \
 
 ### 怎么批量导出 B 站视频评论区和楼中楼回复？
 
-调用 FeedMCP 的 `bilibili.videos.comments.list`（**$0.002/页**）并按 `page.next_cursor` 翻页，即可稳定导出 B 站公开评论，不再遇到 `-412` 拦截；需要二级楼中楼时调 `bilibili.videos.comments.replies.list`（**$0.002/页**）。
+调用 FeedMCP 的 `bilibili.videos.comments.list`（**$0.003/页**）并按 `page.next_cursor` 翻页，即可稳定导出 B 站公开评论，不再遇到 `-412` 拦截；需要二级楼中楼时调 `bilibili.videos.comments.replies.list`（**$0.003/页**）。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

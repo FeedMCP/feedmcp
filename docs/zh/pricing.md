@@ -1,31 +1,37 @@
 ---
-title: "社媒数据 API 定价：$0.0003 起、注册送 $0.10（最高 50 次）、$10 起充支持支付宝、失败不收费 | FeedMCP"
-description: "FeedMCP 纯按次付费、无月费、余额永不过期、失败不收费。单次 $0.0003 起（抖音/微博/知乎/B 站基础接口 $0.002，小红书/公众号 $0.02–$0.04）；注册免绑卡送 $0.10（最多 50 次），$10 起充支持支付宝，首充满 $25 送 $5。"
+title: "社媒数据 API 定价：$0.0005 起、注册送 $0.10、$10 起充支持支付宝、失败不收费 | FeedMCP"
+description: "FeedMCP 纯按次付费、无月费、余额永不过期、失败不收费。单次 $0.0005 起（抖音/微博/知乎/B 站基础接口 $0.003，小红书/公众号 $0.03–$0.04）；注册免绑卡送 $0.10（最多 33 次），$10 起充支持支付宝，首充满 $25 送 $5。"
 canonical: "https://feedmcp.com/zh/pricing/"
 ---
 # 社媒数据 API 定价
 
-纯按次付费，单次 **$0.0003 起**，无月费、余额永不过期、**失败调用扣费 $0.00**。新用户邮箱注册即送 **$0.10 免费试用额度**（免绑卡，最多可调 50 次 `$0.002` 接口）；在线自助 **$10 起充**（支持支付宝、信用卡、Apple Pay），单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。
+纯按次付费，单次 **$0.0005 起**，无月费、余额永不过期、**失败调用扣费 $0.00**。新用户邮箱注册即送 **$0.10 免费试用额度**（免绑卡，最多可调 33 次 `$0.003` 接口）；在线自助 **$10 起充**（支持支付宝、信用卡、Apple Pay），单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。
+
+> **第 11 版价格** · 下方示例按基础价计算。部分接口会自动切换到更高的备用价，试用账户可能优先使用稳定线路。设置 X-Max-Price 或 MCP 的 max_price 可限制费用。未设置时，按余额和 Key 上限允许的档位自动切换，实际扣费见 meta.billing。
 
 ## 计费与免费额度速览
 
 | 项目 | 规则与价格 |
 | --- | --- |
-| 免费试用 | 注册送 **$0.10**（免绑卡）：可调 50 次 `$0.002` 接口（抖音评论/热榜、微博、知乎、B 站、TikTok、YouTube），或 5 次 `$0.02` 接口（小红书评论、公众号、视频号、抖音搜索） |
+| 按次基础价 | $0.003 / $0.006 / $0.01 / $0.025 / $0.03 / $0.04 / $0.06 / $0.09 / $0.22 |
+| 按条单价 | $0.0005 / $0.0006 |
+| 备用价 | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12（各接口适用档位见下表） |
+| 跨平台搜索 | 16 个平台全部成功，基础价合计 $0.215，含自动备用最高 $0.375。只收成功分项。 |
+| 免费试用 | 注册送 **$0.10**（免绑卡）：可调 33 次 `$0.003` 接口（抖音评论/热榜、微博、知乎、B 站、TikTok、YouTube），或 3 次 `$0.03` 接口（小红书评论、公众号、视频号、抖音搜索） |
 | 最低起充与支付 | **$10 起充**（余额永不过期，无月费），支持支付宝、信用卡、Apple Pay、Google Pay，付款后数秒自动到账 |
 | 充值赠送 | 第一次单笔充 $25 以上额外送 **$5**；单笔 $25 起再享 **5%–20%** 阶梯赠送（如首充 $25 到账 $31.25） |
-| 热门国内平台单价 | 抖音评论/热榜/资料 **$0.002**、搜索 **$0.02**；小红书评论 **$0.02**、搜索 **$0.04**；微博/B 站基础 **$0.002**、搜索 **$0.003**；知乎全接口 **$0.002**；公众号/视频号 **$0.02** |
+| 热门国内平台基础价 | 抖音评论/热榜/资料 **$0.003**、搜索 **$0.03**；小红书评论 **$0.03**、搜索 **$0.04**；微博/B 站基础 **$0.003**、搜索 **$0.003**；知乎全接口 **$0.003**；公众号/视频号 **$0.03** |
 | 失败与空结果 | 平台报错、超时、对象不存在均 **$0.00**；支持单 Key 花费上限、`X-Max-Price` 单次限价、24 小时 `Idempotency-Key` 防重扣 |
 
 ## 典型任务要花多少钱
 
 | 常见场景 | 调用组合 | 预估花费 |
 | --- | --- | --- |
-| 每天自动拉 4 大热榜（微博+知乎+B 站+抖音） | `*.trends.list` × 4 | **$0.008 / 轮**（30 天约 **$0.24**） |
-| 抖音关键词搜视频 + 抓 5 页评论 | `douyin.videos.search` + `comments.list` × 5 | **$0.03** |
-| 小红书关键词搜笔记 + 导 3 页评论 | `xiaohongshu.notes.search` + `comments.list` × 3 | **$0.10**（注册免费额度即可跑通） |
-| 公众号搜文章 + 读全文 + 查阅读点赞 + 读留言 | `articles.search` + `get` + `stats` + `comments.list` | **$0.08** |
-| B 站/微博关键词搜 1 次 + 抓 10 页评论 | `search` ($0.003) + `comments.list` × 10 | **$0.023** |
+| 每天自动拉 4 大热榜（微博+知乎+B 站+抖音） | `*.trends.list` × 4 | **$0.012 / 轮**（30 天约 **$0.36**） |
+| 抖音关键词搜视频 + 抓 5 页评论 | `douyin.videos.search` + `comments.list` × 5 | **$0.045** |
+| 小红书关键词搜笔记 + 导 3 页评论 | `xiaohongshu.notes.search` + `comments.list` × 3 | **$0.13** |
+| 公众号搜文章 + 读全文 + 查阅读点赞 + 读留言 | `articles.search` + `get` + `stats` + `comments.list` | **$0.12** |
+| B 站/微博关键词搜 1 次 + 抓 10 页评论 | `search` ($0.003) + `comments.list` × 10 | **$0.033** |
 
 ## 充值与满赠阶梯
 
@@ -33,7 +39,9 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 按单笔金额多送额度，单价不变。第一次单笔充值 $25 以上再送 **$5**。赠送额度永不过期，所有接口都能用，不能提现或转让。
 
-| 单笔充值 | 多送 | 常规到账（首充再 +$5） |
+历史实付跨订单累计，每满 $100 再送 $5，可重复获得。超出部分计入下一轮，试用金和赠送不计入实付。可与单笔赠送、首充奖励叠加。例如已实付 $25，再充 $75，单笔送 $6，累计送 $5，本次到账 $86。退款后按净实付重算。
+
+| 单笔充值 | 多送 | 仅含单笔赠送 |
 | --- | --- | --- |
 | $10 – $24 | 不送 | $10 → $10 |
 | $25 – $49 | +5% | $25 → $26.25 |
@@ -62,299 +70,299 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [TikTok 视频搜索](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.search` | $0.002 |
-| [TikTok 视频详情](https://feedmcp.com/zh/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.get` | $0.002 |
-| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.comments.list` | $0.002 |
-| [TikTok 账号资料](https://feedmcp.com/zh/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.users.get` | $0.002 |
-| [TikTok 账号的视频](https://feedmcp.com/zh/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.users.videos.list` | $0.002 |
-| [TikTok 热门搜索](https://feedmcp.com/zh/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.trends.list` | $0.002 |
-| [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.ads.search` | $0.004 |
-| [TikTok 广告详情](https://feedmcp.com/zh/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.ads.get` | $0.004 |
-| [TikTok Shop 商品搜索](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.search` | $0.004 |
-| [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.get` | $0.004 |
-| [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.reviews.list` | $0.004 |
-| [TikTok Shop 店铺的商品](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.sellers.products.list` | $0.004 |
-| [TikTok 评论的回复](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.comments.replies.list` | $0.002 |
-| [TikTok 账号搜索](https://feedmcp.com/zh/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.users.search` | $0.002 |
+| [TikTok 视频搜索](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.search` | $0.003 |
+| [TikTok 视频详情](https://feedmcp.com/zh/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.get` | $0.003 |
+| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.comments.list` | $0.003 |
+| [TikTok 账号资料](https://feedmcp.com/zh/apis/tiktok/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.users.get` | $0.003 |
+| [TikTok 账号的视频](https://feedmcp.com/zh/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.users.videos.list` | $0.003 |
+| [TikTok 热门搜索](https://feedmcp.com/zh/apis/tiktok/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.trends.list` | $0.003 |
+| [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.ads.search` | $0.006 |
+| [TikTok 广告详情](https://feedmcp.com/zh/apis/tiktok/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.ads.get` | $0.006 |
+| [TikTok Shop 商品搜索](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.search` | $0.006 |
+| [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.get` | $0.006 |
+| [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.reviews.list` | $0.006 |
+| [TikTok Shop 店铺的商品](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.sellers.products.list` | $0.006 |
+| [TikTok 评论的回复](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.comments.replies.list` | $0.003 |
+| [TikTok 账号搜索](https://feedmcp.com/zh/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.users.search` | $0.003 |
 | [TikTok 视频字幕](https://feedmcp.com/zh/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.transcript.get` | $0.006 |
 
 ### YouTube
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.search` | $0.002 |
-| [YouTube 视频详情](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.get` | $0.002 |
-| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.comments.list` | $0.002 |
-| [YouTube 频道资料](https://feedmcp.com/zh/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.channels.get` | $0.002 |
-| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.channels.videos.list` | $0.002 |
-| [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.comments.replies.list` | $0.002 |
-| [YouTube 频道搜索](https://feedmcp.com/zh/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.channels.search` | $0.002 |
+| [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.search` | $0.003 |
+| [YouTube 视频详情](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.get` | $0.003 |
+| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.comments.list` | $0.003 |
+| [YouTube 频道资料](https://feedmcp.com/zh/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.channels.get` | $0.003 |
+| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.channels.videos.list` | $0.003 |
+| [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.comments.replies.list` | $0.003 |
+| [YouTube 频道搜索](https://feedmcp.com/zh/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.channels.search` | $0.003 |
 | [YouTube 视频字幕](https://feedmcp.com/zh/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `youtube.videos.transcript.get` | $0.006 |
 
 ### Instagram
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.users.get` | $0.002 |
-| [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.users.posts.list` | $0.003 |
-| [Instagram 帖子详情](https://feedmcp.com/zh/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.posts.get` | $0.003 |
-| [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.posts.comments.list` | $0.003 |
-| [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.hashtags.posts.list` | $0.003 |
-| [Instagram Reels 搜索](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.reels.search` | $0.003 |
-| [Instagram 评论的回复](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.posts.comments.replies.list` | $0.003 |
-| [Instagram 账号搜索](https://feedmcp.com/zh/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.users.search` | $0.004 |
+| [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.users.get` | $0.003 |
+| [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.users.posts.list` | $0.006 |
+| [Instagram 帖子详情](https://feedmcp.com/zh/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.posts.get` | $0.006 |
+| [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.posts.comments.list` | $0.006 |
+| [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.hashtags.posts.list` | $0.006 |
+| [Instagram Reels 搜索](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.reels.search` | $0.006 |
+| [Instagram 评论的回复](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.posts.comments.replies.list` | $0.006 |
+| [Instagram 账号搜索](https://feedmcp.com/zh/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.users.search` | $0.006 |
 | [Instagram 视频字幕](https://feedmcp.com/zh/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `instagram.posts.transcript.get` | $0.006 |
 
 ### X（Twitter）
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.search` | $0.005 |
-| [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.get` | $0.002 |
-| [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.replies.list` | $0.002 |
-| [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.get` | $0.002 |
-| [X 账号的帖子](https://feedmcp.com/zh/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.posts.list` | $0.002 |
-| [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.trends.list` | $0.009 |
-| [X 账号的粉丝](https://feedmcp.com/zh/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.followers.list` | $0.002 |
-| [X 账号的关注](https://feedmcp.com/zh/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.following.list` | $0.002 |
-| [X 帖子的转发者](https://feedmcp.com/zh/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.retweeters.list` | $0.002 |
-| [X 社区资料](https://feedmcp.com/zh/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.communities.get` | $0.002 |
-| [X 社区成员](https://feedmcp.com/zh/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.communities.members.list` | $0.002 |
-| [X 社区的帖子](https://feedmcp.com/zh/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.communities.posts.list` | $0.002 |
-| [X 列表的帖子](https://feedmcp.com/zh/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.lists.posts.list` | $0.002 |
-| [X 列表的成员](https://feedmcp.com/zh/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.lists.members.list` | $0.002 |
-| [X 列表的关注者](https://feedmcp.com/zh/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.lists.followers.list` | $0.002 |
-| [X 帖子的引用](https://feedmcp.com/zh/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.quotes.list` | $0.0003/条（每次 $0.0003–0.006） |
-| [X 账号被提及](https://feedmcp.com/zh/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.mentions.list` | $0.0003/条（每次 $0.0003–0.006） |
-| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.thread.list` | $0.0003/条（每次 $0.0003–0.015） |
-| [X 长文](https://feedmcp.com/zh/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.article.get` | $0.002 |
-| [X 账号搜索](https://feedmcp.com/zh/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.search` | $0.0004/条（每次 $0.0004–0.008） |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.search` | $0.01 |
+| [X 帖子详情](https://feedmcp.com/zh/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.get` | $0.003 |
+| [X 帖子的回复](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.replies.list` | $0.003 |
+| [X 账号资料](https://feedmcp.com/zh/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.get` | $0.003 |
+| [X 账号的帖子](https://feedmcp.com/zh/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.posts.list` | $0.003 |
+| [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.trends.list` | $0.01 |
+| [X 账号的粉丝](https://feedmcp.com/zh/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.followers.list` | $0.003 |
+| [X 账号的关注](https://feedmcp.com/zh/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.following.list` | $0.003 |
+| [X 帖子的转发者](https://feedmcp.com/zh/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.retweeters.list` | $0.003 |
+| [X 社区资料](https://feedmcp.com/zh/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.communities.get` | $0.003 |
+| [X 社区成员](https://feedmcp.com/zh/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.communities.members.list` | $0.003 |
+| [X 社区的帖子](https://feedmcp.com/zh/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.communities.posts.list` | $0.003 |
+| [X 列表的帖子](https://feedmcp.com/zh/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.lists.posts.list` | $0.003 |
+| [X 列表的成员](https://feedmcp.com/zh/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.lists.members.list` | $0.003 |
+| [X 列表的关注者](https://feedmcp.com/zh/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.lists.followers.list` | $0.003 |
+| [X 帖子的引用](https://feedmcp.com/zh/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.quotes.list` | $0.0005/条（每次 $0.0005–0.01） |
+| [X 账号被提及](https://feedmcp.com/zh/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.mentions.list` | $0.0005/条（每次 $0.0005–0.01） |
+| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.thread.list` | $0.0005/条（每次 $0.0005–0.025） |
+| [X 长文](https://feedmcp.com/zh/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.article.get` | $0.003 |
+| [X 账号搜索](https://feedmcp.com/zh/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.users.search` | $0.0006/条（每次 $0.0006–0.012） |
 | [X 视频字幕](https://feedmcp.com/zh/apis/x/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `x.posts.transcript.get` | $0.006 |
 
 ### Threads
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Threads 帖子搜索](https://feedmcp.com/zh/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.posts.search` | $0.003 |
-| [Threads 帖子详情](https://feedmcp.com/zh/apis/threads/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.posts.get` | $0.003 |
-| [Threads 帖子的回复](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.posts.replies.list` | $0.003 |
-| [Threads 账号资料](https://feedmcp.com/zh/apis/threads/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.users.get` | $0.003 |
-| [Threads 账号的帖子](https://feedmcp.com/zh/apis/threads/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.users.posts.list` | $0.004 |
+| [Threads 帖子搜索](https://feedmcp.com/zh/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.posts.search` | $0.006 |
+| [Threads 帖子详情](https://feedmcp.com/zh/apis/threads/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.posts.get` | $0.006 |
+| [Threads 帖子的回复](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.posts.replies.list` | $0.006 |
+| [Threads 账号资料](https://feedmcp.com/zh/apis/threads/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.users.get` | $0.006 |
+| [Threads 账号的帖子](https://feedmcp.com/zh/apis/threads/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `threads.users.posts.list` | $0.006 |
 
 ### Telegram
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `telegram.channels.get` | $0.002 |
-| [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `telegram.channels.posts.list` | $0.002 |
-| [Telegram 单条消息](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `telegram.posts.get` | $0.002 |
+| [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `telegram.channels.get` | $0.003 |
+| [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `telegram.channels.posts.list` | $0.003 |
+| [Telegram 单条消息](https://feedmcp.com/zh/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `telegram.posts.get` | $0.003 |
 
 ### Reddit
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.posts.search` | $0.004 |
-| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.subreddits.posts.list` | $0.004 |
-| [Reddit 帖子详情](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.posts.get` | $0.004 |
-| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.posts.comments.list` | $0.004 |
-| [Reddit 版块资料](https://feedmcp.com/zh/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.subreddits.get` | $0.004 |
+| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.posts.search` | $0.006 |
+| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.subreddits.posts.list` | $0.006 |
+| [Reddit 帖子详情](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.posts.get` | $0.006 |
+| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.posts.comments.list` | $0.006 |
+| [Reddit 版块资料](https://feedmcp.com/zh/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.subreddits.get` | $0.006 |
 | [Reddit 视频字幕](https://feedmcp.com/zh/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `reddit.posts.transcript.get` | $0.006 |
 
 ### LinkedIn
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.posts.search` | $0.004 |
-| [LinkedIn 帖子详情](https://feedmcp.com/zh/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.posts.get` | $0.004 |
-| [LinkedIn 个人资料](https://feedmcp.com/zh/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.users.get` | $0.004 |
-| [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.companies.get` | $0.004 |
-| [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.companies.posts.list` | $0.004 |
-| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.ads.search` | $0.004 |
-| [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.ads.get` | $0.004 |
+| [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.posts.search` | $0.006 |
+| [LinkedIn 帖子详情](https://feedmcp.com/zh/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.posts.get` | $0.006 |
+| [LinkedIn 个人资料](https://feedmcp.com/zh/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.users.get` | $0.006 |
+| [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.companies.get` | $0.006 |
+| [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.companies.posts.list` | $0.006 |
+| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.ads.search` | $0.006 |
+| [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.ads.get` | $0.006 |
 | [LinkedIn 视频字幕](https://feedmcp.com/zh/apis/linkedin/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `linkedin.posts.transcript.get` | $0.006 |
 
 ### Facebook
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Facebook 公开主页](https://feedmcp.com/zh/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.pages.get` | $0.004 |
-| [Facebook 主页的帖子](https://feedmcp.com/zh/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.pages.posts.list` | $0.004 |
-| [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.posts.get` | $0.004 |
-| [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.posts.comments.list` | $0.004 |
+| [Facebook 公开主页](https://feedmcp.com/zh/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.pages.get` | $0.006 |
+| [Facebook 主页的帖子](https://feedmcp.com/zh/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.pages.posts.list` | $0.006 |
+| [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.posts.get` | $0.006 |
+| [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.posts.comments.list` | $0.006 |
 
 ### Pinterest
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinterest.pins.search` | $0.004 |
-| [Pinterest Pin 详情](https://feedmcp.com/zh/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinterest.pins.get` | $0.004 |
-| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinterest.boards.pins.list` | $0.004 |
+| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinterest.pins.search` | $0.006 |
+| [Pinterest Pin 详情](https://feedmcp.com/zh/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinterest.pins.get` | $0.006 |
+| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinterest.boards.pins.list` | $0.006 |
 
 ### Meta 广告库
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.ads.search` | $0.004 |
-| [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.advertisers.ads.list` | $0.004 |
-| [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.ads.get` | $0.004 |
-| [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.advertisers.search` | $0.004 |
+| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.ads.search` | $0.006 |
+| [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.advertisers.ads.list` | $0.006 |
+| [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.ads.get` | $0.006 |
+| [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.advertisers.search` | $0.006 |
 | [Meta 广告视频字幕](https://feedmcp.com/zh/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `meta.ads.transcript.get` | $0.006 |
 
 ### Google 广告透明中心
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google.advertisers.ads.list` | $0.004 |
-| [Google 广告详情](https://feedmcp.com/zh/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google.ads.get` | $0.004 |
-| [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google.advertisers.search` | $0.004 |
+| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google.advertisers.ads.list` | $0.006 |
+| [Google 广告详情](https://feedmcp.com/zh/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google.ads.get` | $0.006 |
+| [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google.advertisers.search` | $0.006 |
 
 ### 小红书
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.get` | $0.02（主线路失败、改走备用线路时 $0.03） |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.comments.list` | $0.02 |
-| [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.get` | $0.02 |
-| [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.notes.list` | $0.02 |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.search` | $0.04 |
-| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.comments.replies.list` | $0.02 |
-| [小红书账号搜索](https://feedmcp.com/zh/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.search` | $0.02 |
-| [蒲公英博主搜索](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.search` | $0.04 |
-| [蒲公英博主资料](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.get` | $0.04 |
-| [蒲公英博主数据概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.metrics` | $0.04 |
-| [蒲公英博主笔记表现](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.performance` | $0.04 |
-| [蒲公英博主每日数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.costs.history` | $0.04 |
-| [蒲公英博主粉丝画像](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.followers.get` | $0.04 |
-| [蒲公英博主粉丝质量](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.followers.metrics` | $0.04 |
-| [蒲公英博主粉丝趋势](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.followers.history` | $0.04 |
-| [蒲公英博主笔记案例](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.notes.list` | $0.04 |
-| [蒲公英相似博主](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.similar.list` | $0.04 |
-| [蒲公英笔记数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.notes.get` | $0.04 |
-| [蒲公英内容广场热门笔记](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.notes.trending` | $0.04 |
-| [蒲公英关键词概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.keywords.metrics` | $0.04 |
-| [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.keywords.history` | $0.04 |
-| [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.keywords.related` | $0.04 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.get` | $0.03（自动选择备用线路时 $0.07 / $0.10） |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.comments.list` | $0.03（自动选择备用线路时 $0.07 / $0.10） |
+| [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.get` | $0.03 |
+| [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.notes.list` | $0.03 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.search` | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） |
+| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.notes.comments.replies.list` | $0.03 |
+| [小红书账号搜索](https://feedmcp.com/zh/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.users.search` | $0.03 |
+| [蒲公英博主搜索](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.search` | $0.06 |
+| [蒲公英博主资料](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.get` | $0.06 |
+| [蒲公英博主数据概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.metrics` | $0.06 |
+| [蒲公英博主笔记表现](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.performance` | $0.06 |
+| [蒲公英博主每日数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.costs.history` | $0.06 |
+| [蒲公英博主粉丝画像](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.followers.get` | $0.06 |
+| [蒲公英博主粉丝质量](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.followers.metrics` | $0.06 |
+| [蒲公英博主粉丝趋势](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.followers.history` | $0.06 |
+| [蒲公英博主笔记案例](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.notes.list` | $0.06 |
+| [蒲公英相似博主](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.creators.similar.list` | $0.06 |
+| [蒲公英笔记数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.notes.get` | $0.06 |
+| [蒲公英内容广场热门笔记](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.notes.trending` | $0.06 |
+| [蒲公英关键词概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.keywords.metrics` | $0.06 |
+| [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.keywords.history` | $0.06 |
+| [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.keywords.related` | $0.06 |
 
 ### 抖音
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.get` | $0.002 |
-| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.comments.list` | $0.002 |
-| [抖音账号资料](https://feedmcp.com/zh/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.get` | $0.002 |
-| [抖音账号的作品](https://feedmcp.com/zh/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.videos.list` | $0.002 |
-| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.trends.list` | $0.002 |
-| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.search` | $0.02 |
-| [抖音评论的回复](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.comments.replies.list` | $0.002 |
-| [抖音账号搜索](https://feedmcp.com/zh/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.search` | $0.002 |
-| [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.lookup` | $0.002 |
-| [星图达人搜索](https://feedmcp.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.search` | $0.004 |
-| [星图达人资料](https://feedmcp.com/zh/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.get` | $0.004 |
-| [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.rates.get` | $0.04 |
-| [星图达人粉丝画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.followers.get` | $0.004 |
-| [星图达人观众画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.audience.get` | $0.004 |
-| [星图达人传播数据](https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.metrics` | $0.004 |
-| [星图达人性价比](https://feedmcp.com/zh/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.costs.get` | $0.006 |
-| [星图达人内容分布](https://feedmcp.com/zh/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.content_mix.get` | $0.004 |
-| [星图达人的作品](https://feedmcp.com/zh/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.videos.list` | $0.004 |
-| [星图相似达人](https://feedmcp.com/zh/apis/douyin/xingtu/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.similar.list` | $0.002 |
-| [星图视频数据报告](https://feedmcp.com/zh/apis/douyin/xingtu/videos/report/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.videos.report.get` | $0.004 |
-| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.keywords.history` | $0.006 |
-| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.keywords.related` | $0.002 |
-| [巨量算数关键词人群画像](https://feedmcp.com/zh/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.keywords.audience.get` | $0.002 |
-| [巨量算数实时热点](https://feedmcp.com/zh/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.trends.list` | $0.002 |
-| [巨量算数高指数视频](https://feedmcp.com/zh/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.videos.search` | $0.002 |
-| [巨量算数达人核心指标](https://feedmcp.com/zh/apis/douyin/index/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.creators.metrics` | $0.002 |
-| [巨量算数达人粉丝画像](https://feedmcp.com/zh/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.creators.audience.get` | $0.002 |
-| [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.creators.videos.list` | $0.002 |
-| [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.history` | $0.002 |
+| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.get` | $0.003 |
+| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.comments.list` | $0.003 |
+| [抖音账号资料](https://feedmcp.com/zh/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.get` | $0.003 |
+| [抖音账号的作品](https://feedmcp.com/zh/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.videos.list` | $0.003 |
+| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.trends.list` | $0.003 |
+| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.search` | $0.03 |
+| [抖音评论的回复](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.videos.comments.replies.list` | $0.003 |
+| [抖音账号搜索](https://feedmcp.com/zh/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.search` | $0.003 |
+| [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.lookup` | $0.003 |
+| [星图达人搜索](https://feedmcp.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.search` | $0.006 |
+| [星图达人资料](https://feedmcp.com/zh/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.get` | $0.006 |
+| [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.rates.get` | $0.06 |
+| [星图达人粉丝画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.followers.get` | $0.006 |
+| [星图达人观众画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.audience.get` | $0.006 |
+| [星图达人传播数据](https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.metrics` | $0.006 |
+| [星图达人性价比](https://feedmcp.com/zh/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.costs.get` | $0.01 |
+| [星图达人内容分布](https://feedmcp.com/zh/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.content_mix.get` | $0.006 |
+| [星图达人的作品](https://feedmcp.com/zh/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.videos.list` | $0.006 |
+| [星图相似达人](https://feedmcp.com/zh/apis/douyin/xingtu/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.similar.list` | $0.003 |
+| [星图视频数据报告](https://feedmcp.com/zh/apis/douyin/xingtu/videos/report/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.videos.report.get` | $0.006 |
+| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.keywords.history` | $0.01 |
+| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.keywords.related` | $0.003 |
+| [巨量算数关键词人群画像](https://feedmcp.com/zh/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.keywords.audience.get` | $0.003 |
+| [巨量算数实时热点](https://feedmcp.com/zh/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.trends.list` | $0.003 |
+| [巨量算数高指数视频](https://feedmcp.com/zh/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.videos.search` | $0.003 |
+| [巨量算数达人核心指标](https://feedmcp.com/zh/apis/douyin/index/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.creators.metrics` | $0.003 |
+| [巨量算数达人粉丝画像](https://feedmcp.com/zh/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.creators.audience.get` | $0.003 |
+| [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.creators.videos.list` | $0.003 |
+| [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.history` | $0.003 |
 
 ### 快手
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [快手作品搜索](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.search` | $0.02 |
-| [快手作品详情](https://feedmcp.com/zh/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.get` | $0.002 |
-| [快手作品评论](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.comments.list` | $0.002 |
-| [快手账号资料](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.get` | $0.02 |
-| [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.videos.list` | $0.02 |
-| [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.trends.list` | $0.002 |
-| [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.comments.replies.list` | $0.002 |
-| [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.search` | $0.02 |
+| [快手作品搜索](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.search` | $0.03 |
+| [快手作品详情](https://feedmcp.com/zh/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.get` | $0.003 |
+| [快手作品评论](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.comments.list` | $0.003 |
+| [快手账号资料](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.get` | $0.03 |
+| [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.videos.list` | $0.03 |
+| [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.trends.list` | $0.003 |
+| [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.comments.replies.list` | $0.003 |
+| [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.search` | $0.03 |
 
 ### 微信公众号
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.get` | $0.02 |
-| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.stats` | $0.02 |
-| [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.comments.list` | $0.02 |
-| [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.get` | $0.02 |
-| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.articles.list` | $0.02 |
-| [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.comments.replies.list` | $0.02 |
-| [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.search` | $0.02 |
-| [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.owner.get` | $0.10 |
+| [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.get` | $0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08） |
+| [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.stats` | $0.03（自动选择备用线路时 $0.05） |
+| [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.comments.list` | $0.03 |
+| [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.get` | $0.03 |
+| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.articles.list` | $0.03 |
+| [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.comments.replies.list` | $0.03 |
+| [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.search` | $0.03（自动选择备用线路时 $0.11） |
+| [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.owner.get` | $0.22 |
 
 ### 视频号
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [视频号账号资料](https://feedmcp.com/zh/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.get` | $0.02 |
-| [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.videos.list` | $0.02 |
-| [视频号作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.get` | $0.02 |
-| [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.comments.list` | $0.02 |
-| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.search` | $0.02 |
-| [视频号评论的回复](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.comments.replies.list` | $0.015 |
-| [视频号直播回放](https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.live_replays.list` | $0.05 |
+| [视频号账号资料](https://feedmcp.com/zh/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.get` | $0.03 |
+| [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.videos.list` | $0.03 |
+| [视频号作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.get` | $0.03 |
+| [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.comments.list` | $0.03 |
+| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.search` | $0.03 |
+| [视频号评论的回复](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.comments.replies.list` | $0.025 |
+| [视频号直播回放](https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.live_replays.list` | $0.09 |
 
 ### 微信搜一搜
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.accounts.search` | $0.02 |
-| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.index.history` | $0.10 |
-| [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.keywords.related` | $0.10 |
+| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.accounts.search` | $0.03 |
+| [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.index.history` | $0.22 |
+| [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.keywords.related` | $0.22 |
 
 ### 微博
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [微博热搜榜](https://feedmcp.com/zh/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.trends.list` | $0.002 |
-| [单条微博](https://feedmcp.com/zh/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.posts.get` | $0.002 |
-| [微博评论](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.posts.comments.list` | $0.002 |
-| [微博用户资料](https://feedmcp.com/zh/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.users.get` | $0.002 |
-| [微博用户发的微博](https://feedmcp.com/zh/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.users.posts.list` | $0.002 |
+| [微博热搜榜](https://feedmcp.com/zh/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.trends.list` | $0.003 |
+| [单条微博](https://feedmcp.com/zh/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.posts.get` | $0.003 |
+| [微博评论](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.posts.comments.list` | $0.003 |
+| [微博用户资料](https://feedmcp.com/zh/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.users.get` | $0.003 |
+| [微博用户发的微博](https://feedmcp.com/zh/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.users.posts.list` | $0.003 |
 | [微博实时搜索](https://feedmcp.com/zh/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.posts.search` | $0.003 |
-| [微博评论的回复](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.comments.replies.list` | $0.002 |
-| [微博账号搜索](https://feedmcp.com/zh/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.users.search` | $0.002 |
+| [微博评论的回复](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.comments.replies.list` | $0.003 |
+| [微博账号搜索](https://feedmcp.com/zh/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `weibo.users.search` | $0.003 |
 
 ### 知乎
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [知乎内容搜索](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.posts.search` | $0.002 |
-| [知乎热榜](https://feedmcp.com/zh/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.trends.list` | $0.002 |
-| [知乎问题详情](https://feedmcp.com/zh/apis/zhihu/questions/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.questions.get` | $0.002 |
-| [知乎问题下的回答](https://feedmcp.com/zh/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.questions.answers.list` | $0.002 |
-| [知乎回答详情](https://feedmcp.com/zh/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.answers.get` | $0.002 |
-| [知乎回答的评论](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.answers.comments.list` | $0.002 |
-| [知乎用户资料](https://feedmcp.com/zh/apis/zhihu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.users.get` | $0.002 |
-| [知乎用户的回答](https://feedmcp.com/zh/apis/zhihu/users/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.users.answers.list` | $0.002 |
-| [知乎评论的回复](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.comments.replies.list` | $0.002 |
-| [知乎账号搜索](https://feedmcp.com/zh/apis/zhihu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.users.search` | $0.002 |
+| [知乎内容搜索](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.posts.search` | $0.003 |
+| [知乎热榜](https://feedmcp.com/zh/apis/zhihu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.trends.list` | $0.003 |
+| [知乎问题详情](https://feedmcp.com/zh/apis/zhihu/questions/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.questions.get` | $0.003 |
+| [知乎问题下的回答](https://feedmcp.com/zh/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.questions.answers.list` | $0.003 |
+| [知乎回答详情](https://feedmcp.com/zh/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.answers.get` | $0.003 |
+| [知乎回答的评论](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.answers.comments.list` | $0.003 |
+| [知乎用户资料](https://feedmcp.com/zh/apis/zhihu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.users.get` | $0.003 |
+| [知乎用户的回答](https://feedmcp.com/zh/apis/zhihu/users/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.users.answers.list` | $0.003 |
+| [知乎评论的回复](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.comments.replies.list` | $0.003 |
+| [知乎账号搜索](https://feedmcp.com/zh/apis/zhihu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `zhihu.users.search` | $0.003 |
 
 ### B 站
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.videos.get` | $0.002 |
-| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.videos.comments.list` | $0.002 |
-| [B 站 UP 主资料](https://feedmcp.com/zh/apis/bilibili/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.users.get` | $0.002 |
-| [B 站 UP 主的视频](https://feedmcp.com/zh/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.users.videos.list` | $0.002 |
+| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.videos.get` | $0.003 |
+| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.videos.comments.list` | $0.003 |
+| [B 站 UP 主资料](https://feedmcp.com/zh/apis/bilibili/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.users.get` | $0.003 |
+| [B 站 UP 主的视频](https://feedmcp.com/zh/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.users.videos.list` | $0.003 |
 | [B 站视频搜索](https://feedmcp.com/zh/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.videos.search` | $0.003 |
-| [B 站热搜](https://feedmcp.com/zh/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.trends.list` | $0.002 |
-| [B 站评论的回复](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.videos.comments.replies.list` | $0.002 |
-| [B 站账号搜索](https://feedmcp.com/zh/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.users.search` | $0.002 |
+| [B 站热搜](https://feedmcp.com/zh/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.trends.list` | $0.003 |
+| [B 站评论的回复](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.videos.comments.replies.list` | $0.003 |
+| [B 站账号搜索](https://feedmcp.com/zh/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `bilibili.users.search` | $0.003 |
 
 机器可读的价格表：[prices.json](https://feedmcp.com/prices.json)，或者调用 `GET https://api.feedmcp.com/v1/catalog/prices`（免费，不要 Key）。
 
@@ -362,7 +370,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 ### 有免费试用吗？
 
-有。注册就送 $0.10 试用额度，不用绑卡：$0.002 的接口（TikTok/YouTube/X 基础接口、Telegram、抖音、知乎、微博、B 站等）能调 50 次，$0.004 接口（Reddit、LinkedIn、Facebook、Pinterest 及四大广告库等）能调 25 次，小红书基础接口、公众号、视频号和快手搜索类接口能调 5 次。
+注册送 $0.10，无需绑卡。按基础价可调用 33 次 $0.003 接口，或 3 次 $0.03 接口。
 
 ### 失败了收钱吗？
 
@@ -374,11 +382,11 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 ### 怎么充值？
 
-在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)可以直接在线自助充值（最低 $10 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账，余额永不过期）。单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。如需大额对公或开票，也可以在同页留言或写信到 support@feedmcp.com。
+在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)可以直接在线自助充值（最低 $10 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账，余额永不过期）。单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。如需大额对公或开票，也可以在同页留言或写信到 support@feedmcp.com。
 
 ### 充得多有优惠吗？
 
-有，按单笔金额多送额度，单价不变：单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。赠送额度和余额一样永不过期、所有接口都能用。
+有，按单笔金额多送额度，单价不变：单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。赠送额度和余额一样永不过期、所有接口都能用。
 
 ### 怎么防止花超？
 
@@ -391,7 +399,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 ## 热门成本对比
 
 - [2026 主流社媒官方 API 收费标准、免费配额与限制总览（8 大平台对比）](https://feedmcp.com/zh/official-api-pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
-- [X（Twitter）API 定价详解：官方 $200/月 Basic 套餐 vs FeedMCP $0.002 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+- [X（Twitter）API 定价详解：官方 $200/月 Basic 套餐 vs FeedMCP $0.003 按次方案](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 - [小红书 API 方案对比：官方、爬虫、SaaS 与 FeedMCP](https://feedmcp.com/zh/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 - [小红书 API Python 实战教程（免 Cookie 导出评论 CSV）](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 - [2026 社媒数据 API 与 MCP 横向对比](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)

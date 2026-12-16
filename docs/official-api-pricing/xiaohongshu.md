@@ -1,6 +1,6 @@
 ---
 title: "Is There an Official Xiaohongshu (RedNote) API? (2026) Open Platform, PGY & Pricing | FeedMCP"
-description: "Xiaohongshu's official open platform has no per-call fee but is strictly for verified merchants, Spotlight ad accounts and corporate PGY partners—offering zero public note-search or comment API. Compare with FeedMCP ($0.02–$0.04/call)."
+description: "Xiaohongshu's official open platform has no per-call fee but is strictly for verified merchants, Spotlight ad accounts and corporate PGY partners—offering zero public note-search or comment API. Compare with FeedMCP ($0.03–$0.04/call)."
 canonical: "https://feedmcp.com/official-api-pricing/xiaohongshu/"
 ---
 [Official API Pricing](../official-api-pricing.md) / Xiaohongshu (RedNote)
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/official-api-pricing/xiaohongshu/"
 
 # Is There an Official Xiaohongshu (RedNote) API? (2026) Open Platform, PGY & Pricing
 
-**Xiaohongshu (RedNote) does not charge per-call API fees ($0), but its official open platform offers zero public note-search, external post or comment APIs for general developers**: `open.xiaohongshu.com` is built strictly for verified merchants (shop/ERP orders), while Spotlight (Juguang) and Pugongying (PGY) commercial APIs require verified Chinese corporate accounts, active ad spend or agency approval and only expose your own authorized data. With **FeedMCP**, you skip enterprise onboarding, personal cookies and 461 captcha blocks: across 22 Xiaohongshu endpoints, note details, comments, replies, user profiles and user notes cost **$0.02/call** (note details cost $0.03 when the backup route serves them), while note search (with multi-upstream auto-fallback) and 15 PGY creator/keyword endpoints cost **$0.04/call**—with $0.10 free trial credit and failed calls free.
+**Xiaohongshu (RedNote) does not charge per-call API fees ($0), but its official open platform offers zero public note-search, external post or comment APIs for general developers**: `open.xiaohongshu.com` is built strictly for verified merchants (shop/ERP orders), while Spotlight (Juguang) and Pugongying (PGY) commercial APIs require verified Chinese corporate accounts, active ad spend or agency approval and only expose your own authorized data. With **FeedMCP**, you skip enterprise onboarding, personal cookies and 461 captcha blocks: across 22 Xiaohongshu endpoints, note details, comments, replies, user profiles and user notes cost **$0.03/call** (note details cost $0.10 when the backup route serves them), while note search (with multi-upstream auto-fallback) and 15 PGY creator/keyword endpoints cost **$0.04/call**—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-14 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-15 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Xiaohongshu (RedNote) API cost? Quotas & access rules
 
@@ -40,12 +40,12 @@ FeedMCP exposes 22 normalized Xiaohongshu & PGY endpoints with no login, no subs
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
-| Search public notes by keyword (multi-upstream fallback) | [`xiaohongshu.notes.search`](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.04** | ~50 pages ≈ $2.00 per 1,000 notes ($0.04/page) | Failures free; empty search billed |
-| Note text, images, tags & engagement metrics | [`xiaohongshu.notes.get`](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.02 ($0.03 when the backup route serves it)** | 1,000 notes from $20.00 ($0.02/note, $0.03 via the backup route) | Failures, timeouts & 404 free |
-| Paginated comments on a public note | [`xiaohongshu.notes.comments.list`](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.02** | $0.02 / page (no cookies or 461) | Failures, timeouts & 404 free |
-| List a creator's public notes | [`xiaohongshu.users.notes.list`](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.02** | $0.02 / page | Failures, timeouts & 404 free |
-| Search PGY creators by niche/keyword | [`xiaohongshu.pgy.creators.search`](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.04** | $0.04 / page (no PGY portal login) | Failures free; empty search billed |
-| PGY creator profile, rate cards & performance | [`xiaohongshu.pgy.creators.get`](https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.04** | $0.04 / call | Failures, timeouts & 404 free |
+| Search public notes by keyword (multi-upstream fallback) | [`xiaohongshu.notes.search`](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback)** | 1,000 base calls $40.00 | Failures free; empty search billed |
+| Note text, images, tags & engagement metrics | [`xiaohongshu.notes.get`](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.07 / $0.10 on automatic fallback)** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
+| Paginated comments on a public note | [`xiaohongshu.notes.comments.list`](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.07 / $0.10 on automatic fallback)** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
+| List a creator's public notes | [`xiaohongshu.users.notes.list`](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
+| Search PGY creators by niche/keyword | [`xiaohongshu.pgy.creators.search`](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.06** | 1,000 base calls $60.00 | Failures free; empty search billed |
+| PGY creator profile, rate cards & performance | [`xiaohongshu.pgy.creators.get`](https://feedmcp.com/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.06** | 1,000 base calls $60.00 | Failures, timeouts & 404 free |
 
 ## Call it in 3 lines or from your AI (MCP)
 
@@ -56,7 +56,7 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list?id=69edd938000000001b0222be" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ### Ask your AI over MCP
@@ -78,9 +78,9 @@ No. Xiaohongshu's official open platform is strictly for verified e-commerce sto
 
 ### How much do Xiaohongshu endpoints cost on FeedMCP?
 
-Note details, comments, replies, user profiles and user notes are **$0.02/call** (note details cost $0.03 when the backup route serves them); note search (with multi-upstream auto-fallback) and 15 PGY creator analytics endpoints are **$0.04/call**, with no monthly fee and failed calls free.
+Note details, comments, replies, user profiles and user notes are **$0.03/call** (note details cost $0.10 when the backup route serves them); note search (with multi-upstream auto-fallback) and 15 PGY creator analytics endpoints are **$0.04/call**, with no monthly fee and failed calls free.
 
-### Why is Xiaohongshu note search $0.04/call while note details and comments are $0.02/call?
+### Why is Xiaohongshu note search $0.04/call while note details and comments are $0.03/call?
 
 Search faces the strictest anti-bot defenses on Xiaohongshu, so FeedMCP routes `xiaohongshu.notes.search` across automatic multi-upstream fallbacks for reliability—while still charging $0 on any failure or timeout.
 
@@ -90,7 +90,7 @@ No. Calls never touch your personal account, eliminating cookie expiration, 461 
 
 ## Official sources
 
-Official Xiaohongshu (RedNote) pricing and quota details verified on 2026-12-14 from:
+Official Xiaohongshu (RedNote) pricing and quota details verified on 2026-12-15 from:
 
 - [Xiaohongshu Open Platform (Merchants & ISVs)](https://open.xiaohongshu.com/)
 - [Xiaohongshu Spotlight Marketing Platform](https://ad-market.xiaohongshu.com/)

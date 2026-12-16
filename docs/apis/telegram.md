@@ -1,6 +1,6 @@
 ---
 title: "Telegram API: 3 endpoints, pay per call | FeedMCP"
-description: "Telegram data API: posts and accounts, from $0.002 a call."
+description: "Telegram data API: posts and accounts, from $0.003 a call."
 canonical: "https://feedmcp.com/apis/telegram/"
 ---
 [Data APIs](../apis.md) / Telegram
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/telegram/"
 
 # Telegram data API
 
-Call 3 public Telegram endpoints over one unified REST API and hosted MCP server — covering posts and accounts from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Telegram account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 3 public Telegram endpoints over one unified REST API and hosted MCP server — covering posts and accounts from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Telegram account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 3 endpoints
 
@@ -16,14 +16,14 @@ Call 3 public Telegram endpoints over one unified REST API and hosted MCP server
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Telegram channel messages](https://feedmcp.com/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public channel's messages, newest first, with views and reactions, page by page | $0.002 |
-| [Telegram message](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One message in a public channel: text, media, views and reactions | $0.002 |
+| [Telegram channel messages](https://feedmcp.com/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public channel's messages, newest first, with views and reactions, page by page | $0.003 |
+| [Telegram message](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One message in a public channel: text, media, views and reactions | $0.003 |
 
 ### Accounts (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Telegram channel](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public channel: title, description, photo, verification, subscribers and media counts | $0.002 |
+| [Telegram channel](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public channel: title, description, photo, verification, subscribers and media counts | $0.003 |
 
 ## Use it in your AI
 
@@ -37,7 +37,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Telegram API cost?
 
-From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Telegram account?
 

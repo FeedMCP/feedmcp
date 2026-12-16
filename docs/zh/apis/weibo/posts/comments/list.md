@@ -1,6 +1,6 @@
 ---
-title: "微博评论 API：每次 $0.002 | FeedMCP"
-description: "一条微博下的评论：内容、时间、评论者、点赞数，可翻页。 成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
+title: "微博评论 API：每次 $0.003 | FeedMCP"
+description: "一条微博下的评论：内容、时间、评论者、点赞数，可翻页。 成功调用一次 $0.003，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/weibo/posts/comments/list/"
 ---
 [数据接口](../../../../apis.md) / [微博](../../../weibo.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/weibo/posts/comments/list/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/weibo/posts/comments/list` |
 | ID | `weibo.posts.comments.list` |
-| 价格 | **$0.002** / 次 |
+| 价格 | **$0.003** / 次 |
 | 返回 | 一页 评论对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -48,7 +48,7 @@ canonical: "https://feedmcp.com/zh/apis/weibo/posts/comments/list/"
 
 ## 什么时候扣费
 
-成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.003，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -96,7 +96,7 @@ console.log(await res.json());
   "params": {
     "id": "5112345678901234"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -146,10 +146,10 @@ console.log(await res.json());
     "platform": "weibo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -161,19 +161,19 @@ console.log(await res.json());
 
 ## 微博的其他接口
 
-- [微博热搜榜](https://feedmcp.com/zh/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [单条微博](https://feedmcp.com/zh/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [微博用户资料](https://feedmcp.com/zh/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [微博用户发的微博](https://feedmcp.com/zh/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [微博热搜榜](https://feedmcp.com/zh/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [单条微博](https://feedmcp.com/zh/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [微博用户资料](https://feedmcp.com/zh/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [微博用户发的微博](https://feedmcp.com/zh/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [微博实时搜索](https://feedmcp.com/zh/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
-- [微博评论的回复](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [微博账号搜索](https://feedmcp.com/zh/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [微博评论的回复](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [微博账号搜索](https://feedmcp.com/zh/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 
 ## 常见问题
 
 ### 微博评论接口多少钱？
 
-成功调用一次 $0.002，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.003，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

@@ -12,14 +12,14 @@ canonical: "https://feedmcp.com/zh/compare/feedmcp-vs-tikhub/"
 
 ## 输入品牌名，一次查国内 8 个平台
 
-下面这一个请求会同时搜微博、小红书、抖音、快手、B 站、知乎、公众号和视频号，结果按发布时间合并。按当前价格一次 $0.0865；海外 8 个平台 $0.0195，全部 16 个平台 $0.106。没返回结果的平台照常计费，失败或超时的平台不收费。
+下面这一个请求会同时搜微博、小红书、抖音、快手、B 站、知乎、公众号和视频号，结果按发布时间合并。按当前价格一次 $0.169；海外 8 个平台 $0.046，全部 16 个平台 $0.215。没返回结果的平台照常计费，失败或超时的平台不收费。
 
 ```bash
 # 瑞幸咖啡: weibo, xiaohongshu, douyin, kuaishou, bilibili, zhihu, wechat_mp, wechat_channels
 curl -G "https://api.feedmcp.com/v1/search/posts" \
   --data-urlencode "keyword=瑞幸咖啡" -d platforms=cn \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.0865"
+  -H "X-Max-Price: 0.169"
 ```
 
 ## 核心维度对比
@@ -30,11 +30,11 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 | 独有平台 | Telegram、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、微信搜一搜与微信指数 | 西瓜视频、Lemon8，另有数据集和抖音 / TikTok 直播间 WebSocket |
 | 返回字段 | 所有平台统一成帖子、评论、账号等对象，字段名一致 | 外层统一 `code / message / data`，`data` 里的字段随平台和接口系列不同 |
 | 跨平台关键词搜索 | ✅ `search.posts` 一次搜最多 16 个平台，结果合并成一个列表 | 官网未列出跨平台合并搜索接口，需要按平台分别调用 |
-| 计费方式 | 按次计费，每个接口标价公开；一次请求搜国内 8 个平台 $0.0865 | 按次计费（单价见其价格页） |
+| 计费方式 | 按次计费，每个接口标价公开；一次请求搜国内 8 个平台 $0.169 | 按次计费（单价见其价格页） |
 | 失败计费 | 调用失败不收费；跨平台搜索只收成功的平台 | 价格页写明每次请求独立计费，未写明失败请求是否收费 |
 | 花费控制 | 单次限价 `X-Max-Price`、24 小时 `Idempotency-Key` 防重复扣费、单个 Key 限额 | 默认每个接口 10 RPS，可按月购买更高 RPS |
 | MCP 接入 | 一个地址 `api.feedmcp.com/mcp` 覆盖全部平台，4 个工具（`find` / `describe` / `call` / `account`） | 每个平台一个 MCP 地址（`mcp.tikhub.io/{platform}/mcp`），共 990+ 个工具 |
-| 免费试用 | 注册送 $0.10，不用绑卡 | 注册送 $0.05（约 50 次），部分接口不能用免费额度 |
+| 免费试用 | 注册送 $0.10，不用绑卡 | 注册送 $0.05（约 33 次），部分接口不能用免费额度 |
 | 付款方式 | 支付宝、银行卡、Apple Pay、Google Pay，最低充值 $10 | PayPal、支付宝（单日上限 $250）、USDT |
 
 ## 资料来源
@@ -57,7 +57,7 @@ TikHub 的信息来自它的官网价格页（tikhub.io/zh/pricing）和 tikhub.
 
 ### 用 FeedMCP 查多个平台要花多少钱？
 
-按要做的事算：一次请求搜国内 8 个平台 $0.0865，海外 8 个 $0.0195，全部 16 个 $0.106，失败的平台不收费，结果已经合并好；让 AI 分析一位抖音达人最近 30 条作品和评论区约 $0.066。每个接口的标价都公开在价格页，TikHub 的单价见其价格页。
+按要做的事算：一次请求搜国内 8 个平台 $0.169，海外 8 个 $0.046，全部 16 个 $0.215，失败的平台不收费，结果已经合并好；让 AI 分析一位抖音达人最近 30 条作品和评论区约 $0.099。每个接口的标价都公开在价格页，TikHub 的单价见其价格页。
 
 ### TikHub 能一次搜多个平台吗？
 
@@ -69,7 +69,7 @@ TikHub 每个平台一个 MCP 地址，要接几个平台就加几个；FeedMCP 
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

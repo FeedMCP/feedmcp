@@ -8,16 +8,16 @@ canonical: "https://feedmcp.com/compare/wechat-mp-data-api/"
 
 # WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP
 
-WeChat's official MP API only manages your own account and cannot read external publications or read counts. Open-source tools like `wewe-rss` rely on fragile personal sessions and lack read/like stats. **FeedMCP provides login-free article text, history, reads/likes and comments at $0.02/call over REST and MCP.**
+WeChat's official MP API only manages your own account and cannot read external publications or read counts. Open-source tools like `wewe-rss` rely on fragile personal sessions and lack read/like stats. **FeedMCP provides login-free article text, history, reads/likes and comments at $0.03/call over REST and MCP.**
 
 ## Side-by-side comparison
 
 | Criteria | FeedMCP | Official WeChat MP API | wewe-rss / we-mp-rss | Third-party Web SaaS |
 | --- | --- | --- | --- | --- |
 | External competitor accounts | Yes (public history & search) | No (own account only) | Yes (via personal session) | Yes (web UI focused) |
-| Reads / likes / shares | Yes (`wechat_mp.articles.stats`, $0.02) | Own account only | No | Paid tiers |
+| Reads / likes / shares | Yes (`wechat_mp.articles.stats`, $0.03) | Own account only | No | Paid tiers |
 | Session / 200013 risk | None (no WeChat login) | None | Medium (expiring tokens / 200013) | None |
-| Cost | $0.02/call ($0.10 owner/index), no subscription | Free (own account) | Self-hosting + maintenance | Annual SaaS / enterprise API |
+| Cost | $0.03/call ($0.22 owner/index), no subscription | Free (own account) | Self-hosting + maintenance | Annual SaaS / enterprise API |
 | AI / MCP ready | Native MCP + OpenAPI | No | RSS output only | No |
 
 ## When FeedMCP is the right fit
@@ -40,11 +40,11 @@ WeChat's official MP API only manages your own account and cannot read external 
 
 ### WeChat Official Account API comparison: Official MP vs wewe-rss vs SaaS vs FeedMCP
 
-WeChat's official MP API only manages your own account and cannot read external publications or read counts. Open-source tools like `wewe-rss` rely on fragile personal sessions and lack read/like stats. **FeedMCP provides login-free article text, history, reads/likes and comments at $0.02/call over REST and MCP.**
+WeChat's official MP API only manages your own account and cannot read external publications or read counts. Open-source tools like `wewe-rss` rely on fragile personal sessions and lack read/like stats. **FeedMCP provides login-free article text, history, reads/likes and comments at $0.03/call over REST and MCP.**
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 

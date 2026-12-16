@@ -16,12 +16,12 @@ canonical: "https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-reddit-x-you
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.posts.search` | $0.004 | 全站按关键词搜帖子，带得分、评论数和所在版块，可按时间和热度排序 |
-| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.subreddits.posts.list` | $0.004 | 一个版块的帖子，可按热门、最新、得分和上升排序，带得分和评论数 |
-| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.thread.list` | $0.0003/条（每次 $0.0003–0.015） | 一条帖子所在的整个对话：它回复的上文和下面的回复，每页条数由 X 决定（常见 20–40 条，最多 50 条） |
-| [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.trends.list` | $0.009 | 一个国家（或全球）此刻的 X 热门趋势，按排名返回最多 10 条 |
+| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.posts.search` | $0.006 | 全站按关键词搜帖子，带得分、评论数和所在版块，可按时间和热度排序 |
+| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.subreddits.posts.list` | $0.006 | 一个版块的帖子，可按热门、最新、得分和上升排序，带得分和评论数 |
+| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.thread.list` | $0.0005/条（每次 $0.0005–0.025） | 一条帖子所在的整个对话：它回复的上文和下面的回复，每页条数由 X 决定（常见 20–40 条，最多 50 条） |
+| [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.trends.list` | $0.01 | 一个国家（或全球）此刻的 X 热门趋势，按排名返回最多 10 条 |
 | [YouTube 视频字幕](https://feedmcp.com/zh/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.transcript.get` | $0.006 | YouTube 视频的字幕全文和带时间的分段，可选语言；用平台自带字幕，不限视频长度 |
-| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `linkedin.ads.search` | $0.004 | 按关键词或公司搜 LinkedIn 广告库：广告主、文案、标题、图片视频、广告类型和出资方，每页 24 条；可按国家筛选 |
+| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `linkedin.ads.search` | $0.006 | 按关键词或公司搜 LinkedIn 广告库：广告主、文案、标题、图片视频、广告类型和出资方，每页 24 条；可按国家筛选 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -40,14 +40,14 @@ canonical: "https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-reddit-x-you
 ```bash
 curl "https://api.feedmcp.com/v1/reddit/posts/search?keyword=mcp+server" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.0003 起（按次付费，无月费） |
+| 起步价 | $0.0005 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -61,7 +61,7 @@ curl "https://api.feedmcp.com/v1/reddit/posts/search?keyword=mcp+server" \
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.0003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.0005 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

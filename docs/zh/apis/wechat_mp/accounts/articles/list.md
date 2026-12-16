@@ -1,6 +1,6 @@
 ---
-title: "公众号历史文章 API：每次 $0.02 | FeedMCP"
-description: "一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页。 成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "公众号历史文章 API：每次 $0.03 | FeedMCP"
+description: "一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页。 成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/"
 ---
 [数据接口](../../../../apis.md) / [微信公众号](../../../wechat_mp.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/wechat_mp/accounts/articles/list` |
 | ID | `wechat_mp.accounts.articles.list` |
-| 价格 | **$0.02** / 次 |
+| 价格 | **$0.03** / 次 |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -108,7 +108,7 @@ console.log(await res.json());
   "params": {
     "id": "gh_xxxxxxxxxxxx"
   },
-  "max_price": "0.02"
+  "max_price": "0.03"
 }
 ```
 
@@ -123,36 +123,36 @@ console.log(await res.json());
   "data": {
     "items": [
       {
-        "id": "100000001",
+        "id": "10000000",
+        "platform": "wechat_mp",
+        "type": "article",
+        "url": "https://mp.weixin.qq.com/s/mock0",
+        "title": "周末露营，怎样选到合适的营地",
+        "text": null,
+        "created_at": "2025-11-18T21:06:40.000Z",
+        "author": {
+          "id": null,
+          "name": "轻露营"
+        },
+        "metrics": {},
+        "cover": null,
+        "digest": "本地示例 · 周末露营，怎样选到合适的营地"
+      },
+      {
+        "id": "10000001",
         "platform": "wechat_mp",
         "type": "article",
         "url": "https://mp.weixin.qq.com/s/mock1",
-        "title": "露营攻略第 1 篇",
+        "title": "两天一夜轻量装备清单",
         "text": null,
         "created_at": "2025-11-17T21:06:40.000Z",
         "author": {
           "id": null,
-          "name": null
+          "name": "轻露营"
         },
         "metrics": {},
-        "cover": "https://mmbiz.qpic.cn/c.jpg",
-        "digest": "摘要"
-      },
-      {
-        "id": "100000002",
-        "platform": "wechat_mp",
-        "type": "article",
-        "url": "https://mp.weixin.qq.com/s/mock2",
-        "title": "露营攻略第 2 篇",
-        "text": null,
-        "created_at": "2025-11-16T21:06:40.000Z",
-        "author": {
-          "id": null,
-          "name": null
-        },
-        "metrics": {},
-        "cover": "https://mmbiz.qpic.cn/c.jpg",
-        "digest": "摘要"
+        "cover": null,
+        "digest": "本地示例 · 两天一夜轻量装备清单"
       }
     ]
   },
@@ -166,10 +166,10 @@ console.log(await res.json());
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.02",
+      "amount": "0.03",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -181,19 +181,19 @@ console.log(await res.json());
 
 ## 微信公众号的其他接口
 
-- [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.10
+- [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08）
+- [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.05）
+- [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.11）
+- [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.22
 
 ## 常见问题
 
 ### 公众号历史文章接口多少钱？
 
-成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

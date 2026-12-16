@@ -1,6 +1,6 @@
 ---
 title: "How do I export TikTok Shop product listings and buyer reviews via API? | FeedMCP"
-description: "FeedMCP includes 4 TikTok Shop endpoints at $0.004/call each: tiktok.shop.products.search, tiktok.shop.products.get, tiktok.shop.products.reviews.list…"
+description: "FeedMCP includes 4 TikTok Shop endpoints at $0.006/call each: tiktok.shop.products.search, tiktok.shop.products.get, tiktok.shop.products.reviews.list…"
 canonical: "https://feedmcp.com/answers/export-tiktok-shop-products-and-reviews/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/export-tiktok-shop-products-and-reviews/
 
 # How do I export TikTok Shop product listings and buyer reviews via API?
 
-FeedMCP includes 4 TikTok Shop endpoints at **$0.004/call** each: `tiktok.shop.products.search`, `tiktok.shop.products.get`, `tiktok.shop.products.reviews.list` (with star rating, variant, photos and verified purchase flag), and `tiktok.shop.sellers.products.list`.
+FeedMCP includes 4 TikTok Shop endpoints at **$0.006/call** each: `tiktok.shop.products.search`, `tiktok.shop.products.get`, `tiktok.shop.products.reviews.list` (with star rating, variant, photos and verified purchase flag), and `tiktok.shop.sellers.products.list`.
 
 Pulling 100 buyer reviews to analyze sizing issues, defects and shipping complaints costs roughly $0.04, and pairs directly with TikTok video & creator endpoints under the same key.
 
@@ -16,10 +16,10 @@ Pulling 100 buyer reviews to analyze sizing issues, defects and shipping complai
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.search` | $0.004 | Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page |
-| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.get` | $0.004 | One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales |
-| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.reviews.list` | $0.004 | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page |
-| [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.sellers.products.list` | $0.004 | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page |
+| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.search` | $0.006 | Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page |
+| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.get` | $0.006 | One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales |
+| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.reviews.list` | $0.006 | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page |
+| [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.sellers.products.list` | $0.006 | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/shop/products/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.004 and up (pay per call, no subscription) |
+| Starting price | $0.006 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/tiktok/shop/products/search" \
 
 ### How do I export TikTok Shop product listings and buyer reviews via API?
 
-FeedMCP includes 4 TikTok Shop endpoints at **$0.004/call** each: `tiktok.shop.products.search`, `tiktok.shop.products.get`, `tiktok.shop.products.reviews.list` (with star rating, variant, photos and verified purchase flag), and `tiktok.shop.sellers.products.list`.
+FeedMCP includes 4 TikTok Shop endpoints at **$0.006/call** each: `tiktok.shop.products.search`, `tiktok.shop.products.get`, `tiktok.shop.products.reviews.list` (with star rating, variant, photos and verified purchase flag), and `tiktok.shop.sellers.products.list`.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.004 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.006 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

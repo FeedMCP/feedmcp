@@ -1,35 +1,35 @@
 ---
 title: "社媒舆情 API：一把 Key 搜 16 个平台的公开内容，采集评论和二级回复 | FeedMCP"
-description: "给舆情看板和社媒监测用的数据 API：16 个平台按关键词搜公开内容，15 个平台取评论，11 个平台取二级回复。统一字段、统一翻页，$0.002/次起，失败不收费，也能用 MCP 接给 AI。"
+description: "给舆情看板和社媒监测用的数据 API：16 个平台按关键词搜公开内容，15 个平台取评论，11 个平台取二级回复。统一字段、统一翻页，$0.003/次起，失败不收费，也能用 MCP 接给 AI。"
 canonical: "https://feedmcp.com/zh/social-listening-api/"
 ---
 # 社媒舆情 API：一把 Key 搜 16 个平台的公开内容，采集评论和二级回复
 
-**FeedMCP 是一个按次付费的社媒数据 API，适合小团队搭舆情看板：用一把 Key 按关键词搜索 16 个平台的公开内容，对感兴趣的内容采集评论（15 个平台）和二级回复（11 个平台）。** 所有平台返回同一套字段，翻页统一用 cursor，$0.002/次起，失败不收费；同一把 Key 也能通过 MCP 让 AI 直接取数据。
+**FeedMCP 是一个按次付费的社媒数据 API，适合小团队搭舆情看板：用一把 Key 按关键词搜索 16 个平台的公开内容，对感兴趣的内容采集评论（15 个平台）和二级回复（11 个平台）。** 所有平台返回同一套字段，翻页统一用 cursor，$0.003/次起，失败不收费；同一把 Key 也能通过 MCP 让 AI 直接取数据。
 
 ## 每个平台能做什么
 
-下表按接口目录自动生成，价格是实时价格（2026-12-14），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
+下表按接口目录自动生成，价格是实时价格（2026-12-15），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
 
 | 平台 | 关键词搜索内容 | 只看新内容 | 评论 | 二级回复 |
 | --- | --- | --- | --- | --- |
-| **微博** | [✓ $0.003](https://feedmcp.com/zh/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 实时搜索，默认按最新 | [✓ $0.002](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **小红书** | [✓ $0.04](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.02](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.02](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **抖音** | [✓ $0.02](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.002](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **快手** | [✓ $0.02](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.002](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **B 站** | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.002](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **知乎** | [✓ $0.002](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.002](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **微信公众号** | [✓ $0.02](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.02](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.02](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **视频号** | [✓ $0.02](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.02](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.015](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **TikTok** | [✓ $0.002](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.002](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **YouTube** | [✓ $0.002](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.002](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.002](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **Instagram** | [✓ $0.003](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **X** | [✓ $0.005](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.002](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
-| **Threads** | [✓ $0.003](https://feedmcp.com/zh/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
-| **Reddit** | [✓ $0.004](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=new · 时间范围 | [✓ $0.004](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
-| **LinkedIn** | [✓ $0.004](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | — | — |
-| **Facebook** | — | — | [✓ $0.004](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
-| **Pinterest** | [✓ $0.004](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | — | — |
+| **微博** | [✓ $0.003](https://feedmcp.com/zh/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 实时搜索，默认按最新 | [✓ $0.003](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **小红书** | [✓ $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03（自动选择备用线路时 $0.07 / $0.10）](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.03](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **抖音** | [✓ $0.03](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **快手** | [✓ $0.03](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **B 站** | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **知乎** | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **微信公众号** | [✓ $0.03（自动选择备用线路时 $0.11）](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **视频号** | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.025](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **TikTok** | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **YouTube** | [✓ $0.003](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **Instagram** | [✓ $0.006](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.006](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.006](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **X** | [✓ $0.01](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.003](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
+| **Threads** | [✓ $0.006](https://feedmcp.com/zh/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.006](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
+| **Reddit** | [✓ $0.006](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=new · 时间范围 | [✓ $0.006](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
+| **LinkedIn** | [✓ $0.006](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | — | — |
+| **Facebook** | — | — | [✓ $0.006](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — |
+| **Pinterest** | [✓ $0.006](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | — | — |
 
 另外还有账号资料、账号发布列表、帖子详情、热搜榜和视频字幕等接口，见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
@@ -43,29 +43,29 @@ canonical: "https://feedmcp.com/zh/social-listening-api/"
 curl "https://api.feedmcp.com/v1/search/posts?keyword=iPhone%2017&platforms=weibo,douyin,bilibili" -H "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
-每个平台在跨平台搜索里的单价，比单独调这个平台的搜索更低：
+各平台基础价与单独调用相同。小红书和公众号可能自动切换至备用档位。可用 X-Max-Price 或 max_price 限制整次请求费用。
 
-| 平台 | 跨平台搜索里 | 单独调这个平台的搜索 |
+| 平台 | 基础价 | 含备用最高价 |
 | --- | --- | --- |
-| 微博 | $0.0015 | $0.003 |
-| 小红书 | $0.034 | $0.04 |
-| 抖音 | $0.012 | $0.02 |
-| 快手 | $0.012 | $0.02 |
-| B 站 | $0.0015 | $0.003 |
-| 知乎 | $0.0015 | $0.002 |
-| 微信公众号 | $0.012 | $0.02 |
-| 视频号 | $0.012 | $0.02 |
-| TikTok | $0.0015 | $0.002 |
-| YouTube | $0.0015 | $0.002 |
-| Instagram | $0.0025 | $0.003 |
-| X | $0.004 | $0.005 |
-| Threads | $0.0025 | $0.003 |
-| Reddit | $0.0025 | $0.004 |
-| LinkedIn | $0.0025 | $0.004 |
-| Pinterest | $0.0025 | $0.004 |
-| **cn（国内 8 个）** | **$0.0865** | $0.128 |
-| **global（海外 8 个）** | **$0.0195** | $0.027 |
-| **all（全部 16 个）** | **$0.106** | $0.155 |
+| 微博 | $0.003 | $0.003 |
+| 小红书 | $0.04 | $0.12 |
+| 抖音 | $0.03 | $0.03 |
+| 快手 | $0.03 | $0.03 |
+| B 站 | $0.003 | $0.003 |
+| 知乎 | $0.003 | $0.003 |
+| 微信公众号 | $0.03 | $0.11 |
+| 视频号 | $0.03 | $0.03 |
+| TikTok | $0.003 | $0.003 |
+| YouTube | $0.003 | $0.003 |
+| Instagram | $0.006 | $0.006 |
+| X | $0.01 | $0.01 |
+| Threads | $0.006 | $0.006 |
+| Reddit | $0.006 | $0.006 |
+| LinkedIn | $0.006 | $0.006 |
+| Pinterest | $0.006 | $0.006 |
+| **cn（国内 8 个）** | **$0.169** | $0.329 |
+| **global（海外 8 个）** | **$0.046** | $0.046 |
+| **all（全部 16 个）** | **$0.215** | $0.375 |
 
 ## 和直接接原始接口、自己写爬虫比
 
@@ -145,9 +145,9 @@ while True:
 
 | 项目 | 每天调用 | 每天费用 |
 | --- | --- | --- |
-| 搜索：10 个关键词 × 微博、抖音、B 站 × 每小时一次 | 720 | $6.24 |
-| 评论：每天 300 条新内容 × 每条 2 页 | 600 | $1.20 |
-| **合计** | 1320 | **$7.44**（约 $223/月） |
+| 搜索：10 个关键词 × 微博、抖音、B 站 × 每小时一次 | 720 | $8.64 |
+| 评论：每天 300 条新内容 × 每条 2 页 | 600 | $1.80 |
+| **合计** | 1320 | **$10.44**（约 $313/月） |
 
 实际费用取决于关键词数、轮询频率、平台和每条内容取几页评论。小红书、抖音、公众号、视频号的搜索单价较高，可以降低轮询频率，或只对互动量高的内容取评论。
 
@@ -174,7 +174,7 @@ while True:
 
 ### 舆情监测大概要花多少钱？
 
-按次付费，没有月费。搜索 $0.002–$0.04/次，评论 $0.002–$0.02/页。上面有一个按 10 个关键词、3 个平台、每小时轮询算出的每天费用。可以给每把 Key 设花费上限，单次调用用 X-Max-Price 限价。
+按次付费，没有月费。搜索 $0.003–$0.04/次，评论 $0.003–$0.03/页。上面有一个按 10 个关键词、3 个平台、每小时轮询算出的每天费用。可以给每把 Key 设花费上限，单次调用用 X-Max-Price 限价。
 
 ### 失败或没有结果会收费吗？
 

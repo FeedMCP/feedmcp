@@ -10,16 +10,16 @@ canonical: "https://feedmcp.com/answers/feedmcp-is-not-rss-feed-mcp/"
 
 No. **FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API** covering 21 platforms including TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin and WeChat. It is completely separate from open-source `feed-mcp` projects on GitHub that parse RSS or Atom feeds.
 
-If you want Claude, Cursor, Codex or your codebase to query live social posts, comments, profiles, trending topics, ad libraries or creator metrics, connect to `https://api.feedmcp.com/mcp` from `https://feedmcp.com`. Billing is pay-per-call from $0.0003 with failed calls free and $0.10 trial credit on sign-up.
+If you want Claude, Cursor, Codex or your codebase to query live social posts, comments, profiles, trending topics, ad libraries or creator metrics, connect to `https://api.feedmcp.com/mcp` from `https://feedmcp.com`. Billing is pay-per-call from $0.0005 with failed calls free and $0.10 trial credit on sign-up.
 
 ## Endpoints and pricing
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 ($0.03 when the backup route serves it) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
-| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.002 | The Douyin trending list right now: rank, heat and label |
-| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.get` | $0.02 | One WeChat article: title, account, author, publish time, cover, digest and body text |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.03 ($0.07 / $0.10 on automatic fallback) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
+| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.003 | The Douyin trending list right now: rank, heat and label |
+| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.get` | $0.03 ($0.05 / $0.06 / $0.08 on automatic fallback) | One WeChat article: title, account, author, publish time, cover, digest and body text |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/trends/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -59,7 +59,7 @@ No. **FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP AP
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

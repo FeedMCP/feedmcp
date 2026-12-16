@@ -1,6 +1,6 @@
 ---
 title: "Reddit Data API (2026): Sitewide Keyword Search, Subreddit Hot/Rising Feeds, Comments & Video Transcripts | FeedMCP"
-description: "Self-serve pay-per-call Reddit API & hosted MCP (6 endpoints at $0.004–$0.006/call, no monthly minimum): sitewide keyword search, subreddit hot/new/top/rising posts, post comments and Reddit video transcripts. Failed calls free; $0.10 trial."
+description: "Self-serve pay-per-call Reddit API & hosted MCP (6 endpoints at $0.006/call, no monthly minimum): sitewide keyword search, subreddit hot/new/top/rising posts, post comments and Reddit video transcripts. Failed calls free; $0.10 trial."
 canonical: "https://feedmcp.com/apis/reddit/"
 ---
 [Data APIs](../apis.md) / Reddit
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/reddit/"
 
 # Reddit data API
 
-Call 6 public Reddit endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Reddit account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 6 public Reddit endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Reddit account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -23,21 +23,21 @@ Call 6 public Reddit endpoints over one unified REST API and hosted MCP server �
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts across Reddit by keyword, with score, comment count and subreddit, sorted by relevance, time or score | $0.004 |
-| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A subreddit's posts, hot, new, top or rising, with score and comment count | $0.004 |
-| [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post: title, body, author, subreddit, score, upvote ratio and comment count | $0.004 |
+| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts across Reddit by keyword, with score, comment count and subreddit, sorted by relevance, time or score | $0.006 |
+| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A subreddit's posts, hot, new, top or rising, with score and comment count | $0.006 |
+| [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post: title, body, author, subreddit, score, upvote ratio and comment count | $0.006 |
 
 ### Comments (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Top-level comments under a post: text, time, author and score, page by page | $0.004 |
+| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Top-level comments under a post: text, time, author and score, page by page | $0.006 |
 
 ### Accounts (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A subreddit: description, icon, creation date and weekly active users | $0.004 |
+| [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A subreddit: description, icon, creation date and weekly active users | $0.006 |
 
 ### Transcripts (1)
 
@@ -47,7 +47,7 @@ Call 6 public Reddit endpoints over one unified REST API and hosted MCP server �
 
 ## A typical use and its bill
 
-One page of comments under a Reddit post (the platform decides how many, usually 10–40): $0.004 a page, billed per page.
+One page of comments under a Reddit post (the platform decides how many, usually 10–40): $0.006 a page, billed per page.
 
 ## Use it in your AI
 
@@ -61,7 +61,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Reddit API cost?
 
-From $0.004 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Reddit account?
 

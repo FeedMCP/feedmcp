@@ -1,6 +1,6 @@
 ---
 title: "Official X (Twitter) API is $200/month—what is a cheaper pay-per-call alternative? | FeedMCP"
-description: "FeedMCP offers 21 X endpoints with no subscription. Keyword search costs $0.005 per page. Posts, replies, followers and X Articles cost $0.002 per call.…"
+description: "FeedMCP offers 21 X endpoints with no subscription. Keyword search costs $0.01 per page. Posts, replies, followers and X Articles cost $0.003 per call.…"
 canonical: "https://feedmcp.com/answers/twitter-x-api-100-month-alternative/"
 ---
 [Answers](../answers.md)
@@ -8,19 +8,19 @@ canonical: "https://feedmcp.com/answers/twitter-x-api-100-month-alternative/"
 
 # Official X (Twitter) API is $200/month—what is a cheaper pay-per-call alternative?
 
-FeedMCP offers **21 X endpoints with no subscription**. Keyword search costs **$0.005 per page**. Posts, replies, followers and X Articles cost **$0.002 per call**. Trends cost **$0.009 per call**. Quotes, mentions and threads cost **$0.0003 per item**.
+FeedMCP offers **21 X endpoints with no subscription**. Keyword search costs **$0.01 per page**. Posts, replies, followers and X Articles cost **$0.003 per call**. Trends cost **$0.01 per call**. Quotes, mentions and threads cost **$0.0005 per item**.
 
-Running 20 post searches a day costs about **$3.00 over 30 days**, and the same key also unlocks Reddit, YouTube, TikTok and 17 other platforms. See our [X API pricing comparison](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
+Running 20 post searches a day costs about **$6.00 over 30 days**, and the same key also unlocks Reddit, YouTube, TikTok and 17 other platforms. See our [X API pricing comparison](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
 ## Endpoints and pricing
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.search` | $0.005 | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks |
-| [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.users.posts.list` | $0.002 | An account's posts, newest first, with engagement, page by page |
-| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.thread.list` | $0.0003 per item ($0.0003–0.015 a call) | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) |
-| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.quotes.list` | $0.0003 per item ($0.0003–0.006 a call) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first |
-| [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.trends.list` | $0.009 | Up to 10 current X trends for a country (or worldwide), ordered by rank |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.search` | $0.01 | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks |
+| [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.users.posts.list` | $0.003 | An account's posts, newest first, with engagement, page by page |
+| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.thread.list` | $0.0005 per item ($0.0005–0.025 a call) | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) |
+| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.quotes.list` | $0.0005 per item ($0.0005–0.01 a call) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first |
+| [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.trends.list` | $0.01 | Up to 10 current X trends for a country (or worldwide), ordered by rank |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -39,14 +39,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/x/posts/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.005"
+  -H "X-Max-Price: 0.01"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.0003 and up (pay per call, no subscription) |
+| Starting price | $0.0005 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/x/posts/search" \
 
 ### Official X (Twitter) API is $200/month—what is a cheaper pay-per-call alternative?
 
-FeedMCP offers **21 X endpoints with no subscription**. Keyword search costs **$0.005 per page**. Posts, replies, followers and X Articles cost **$0.002 per call**. Trends cost **$0.009 per call**. Quotes, mentions and threads cost **$0.0003 per item**.
+FeedMCP offers **21 X endpoints with no subscription**. Keyword search costs **$0.01 per page**. Posts, replies, followers and X Articles cost **$0.003 per call**. Trends cost **$0.01 per call**. Quotes, mentions and threads cost **$0.0005 per item**.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.0003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.0005 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

@@ -1,6 +1,6 @@
 ---
 title: "Reddit Data API in Python (2026): Self-Serve Keyword Search, Subreddit Rising Feeds & Comments | FeedMCP"
-description: "Self-serve pay-per-call Reddit API in Python ($0.004/call, no commercial approval queue or monthly minimum): sitewide search, subreddit hot/rising feeds, post comments & captions."
+description: "Self-serve pay-per-call Reddit API in Python ($0.006/call, no commercial approval queue or monthly minimum): sitewide search, subreddit hot/rising feeds, post comments & captions."
 canonical: "https://feedmcp.com/guides/reddit-api-python-monitoring-comments/"
 ---
 [Guides](../guides.md)
@@ -8,16 +8,16 @@ canonical: "https://feedmcp.com/guides/reddit-api-python-monitoring-comments/"
 
 # Reddit Data API in Python (2026): Self-Serve Keyword Search, Subreddit Rising Feeds & Comments
 
-After Reddit tightened commercial Data API approvals, indie SaaS builders and AI agent teams needed a self-serve, pay-per-call way to monitor public subreddits and discussions without monthly minimums. This Python guide uses FeedMCP (`$0.004/call`, `$0/mo` minimum, `$0.00` on failed calls) to search sitewide mentions, scan subreddit `hot` and `rising` feeds, and pull top-level post comments for pain-point discovery. Browse all [6 Reddit endpoints](https://feedmcp.com/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+After Reddit tightened commercial Data API approvals, indie SaaS builders and AI agent teams needed a self-serve, pay-per-call way to monitor public subreddits and discussions without monthly minimums. This Python guide uses FeedMCP (`$0.006/call`, `$0/mo` minimum, `$0.00` on failed calls) to search sitewide mentions, scan subreddit `hot` and `rising` feeds, and pull top-level post comments for pain-point discovery. Browse all [6 Reddit endpoints](https://feedmcp.com/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/posts/search` | $0.004 |
-| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/subreddits/posts/list` | $0.004 |
-| [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/posts/get` | $0.004 |
-| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/posts/comments/list` | $0.004 |
+| [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/posts/search` | $0.006 |
+| [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/subreddits/posts/list` | $0.006 |
+| [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/posts/get` | $0.006 |
+| [Reddit post comments](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/posts/comments/list` | $0.006 |
 | [Reddit video transcript](https://feedmcp.com/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/reddit/posts/transcript/get` | $0.006 |
 
 ## Steps
@@ -32,7 +32,7 @@ Use `/v1/reddit/posts/search` (`sort="relevance"`, `time="week"`) for brand/comp
 
 ### 3. Pull post comments for product & competitor analysis
 
-Call `/v1/reddit/posts/comments/list` ($0.004/page) on the highest-comment threads, passing `page.next_cursor` only when you need additional pages.
+Call `/v1/reddit/posts/comments/list` ($0.006/page) on the highest-comment threads, passing `page.next_cursor` only when you need additional pages.
 
 ## Complete code
 
@@ -42,7 +42,7 @@ import os, uuid, requests
 API = "https://api.feedmcp.com"
 HEADERS = {
     "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
-    "X-Max-Price": "0.004",
+    "X-Max-Price": "0.006",
 }
 
 def rd_get(path: str, params: dict):
@@ -55,13 +55,13 @@ def rd_get(path: str, params: dict):
     r.raise_for_status()
     return r.json()["data"]
 
-# 1. Sitewide Reddit keyword search ($0.004/call)
+# 1. Sitewide Reddit keyword search ($0.006/call)
 hits = rd_get("/v1/reddit/posts/search", {"keyword": "CRM pricing too expensive", "sort": "relevance", "time": "month"})["items"]
 
-# 2. Rising posts in r/SaaS ($0.004/call)
+# 2. Rising posts in r/SaaS ($0.006/call)
 rising = rd_get("/v1/reddit/subreddits/posts/list", {"id": "SaaS", "sort": "rising"})["items"]
 
-# 3. Pull comments from the top 2 matching discussions ($0.004/call each)
+# 3. Pull comments from the top 2 matching discussions ($0.006/call each)
 for post in hits[:2]:
     comments = rd_get("/v1/reddit/posts/comments/list", {"url": post["url"]})["items"]
     print(f"[{post.get('subreddit')}] {post['title'][:65]} -> {len(comments)} comments")
@@ -71,13 +71,13 @@ for post in hits[:2]:
 
 ## Cost estimate
 
-1 sitewide search + 1 subreddit rising feed + 2 post comment listings = 4 calls × $0.004 = **$0.016 per monitoring sweep** (6 sweeps inside the $0.10 free trial). Deleted posts or errors cost `$0.00`.
+At base rates, one sample run costs about **$0.024**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-1 sitewide search + 1 subreddit rising feed + 2 post comment listings = 4 calls × $0.004 = **$0.016 per monitoring sweep** (6 sweeps inside the $0.10 free trial). Deleted posts or errors cost `$0.00`.
+At base rates, one sample run costs about **$0.024**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### What comment depth and transcript scope should I expect on Reddit?
 
@@ -99,7 +99,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

@@ -1,6 +1,6 @@
 ---
 title: "WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments | FeedMCP"
-description: "Third-party WeChat Official Accounts API (8 endpoints from $0.02/call, no WeChat login): keyword article search, full text, reads/likes/shares stats, paginated comments & replies, account history and owner info. Failures free."
+description: "Third-party WeChat Official Accounts API (8 endpoints from $0.03/call, no WeChat login): keyword article search, full text, reads/likes/shares stats, paginated comments & replies, account history and owner info. Failures free."
 canonical: "https://feedmcp.com/apis/wechat_mp/"
 ---
 [Data APIs](../apis.md) / WeChat Official Accounts
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/wechat_mp/"
 
 # WeChat Official Accounts data API
 
-Call 8 public WeChat Official Accounts endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.02/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Official Accounts account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 8 public WeChat Official Accounts endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.03/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Official Accounts account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 8 endpoints
 
@@ -16,28 +16,28 @@ Call 8 public WeChat Official Accounts endpoints over one unified REST API and h
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One WeChat article: title, account, author, publish time, cover, digest and body text | $0.02 |
-| [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Reads, likes, "wow"s, shares and comments of one WeChat article | $0.02 |
-| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An Official Account's articles: title, link, cover, digest and time, newest first, page by page | $0.02 |
-| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page | $0.02 |
+| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One WeChat article: title, account, author, publish time, cover, digest and body text | $0.03 ($0.05 / $0.06 / $0.08 on automatic fallback) |
+| [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Reads, likes, "wow"s, shares and comments of one WeChat article | $0.03 ($0.05 on automatic fallback) |
+| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An Official Account's articles: title, link, cover, digest and time, newest first, page by page | $0.03 |
+| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page | $0.03 ($0.11 on automatic fallback) |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Featured comments under a WeChat article: text, time, commenter and likes | $0.02 |
-| [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one comment on a WeChat article, including the author’s: text, time and author | $0.02 |
+| [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Featured comments under a WeChat article: text, time, commenter and likes | $0.03 |
+| [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one comment on a WeChat article, including the author’s: text, time and author | $0.03 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An Official Account: name, description, avatar and verified owner | $0.02 |
-| [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services | $0.10 |
+| [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An Official Account: name, description, avatar and verified owner | $0.03 |
+| [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services | $0.22 |
 
 ## A typical use and its bill
 
-One page of comments under a WeChat Official Accounts post (the platform decides how many, usually 10–40): $0.02 a page, billed per page.
+One page of comments under a WeChat Official Accounts post (the platform decides how many, usually 10–40): $0.03 a page, billed per page.
 
 ## Use it in your AI
 
@@ -51,7 +51,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the WeChat Official Accounts API cost?
 
-From $0.02 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.03 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a WeChat Official Accounts account?
 

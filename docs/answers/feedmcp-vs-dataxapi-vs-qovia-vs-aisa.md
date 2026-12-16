@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/"
 
 # How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?
 
-**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0003` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
+**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
 
 The other options focus on different angles: **Qovia** emphasizes cross-domain sentiment search and static datasets (without WeChat Search, Ocean Engine Index or `X-Max-Price`); **AIsa** bundles 120+ LLMs with 6,000+ raw unnormalized provider endpoints; **DataXAPI** also offers pay-per-call social APIs and MCP, without full-site `Accept: text/markdown` negotiation or 90-day free hot-search archives. FeedMCP protects agent spend with per-key caps, `X-Max-Price` ceilings and 24-hour `Idempotency-Key` replay protection. See the full table in [Best Social Media Data APIs & MCP Servers Compared](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,10 +16,10 @@ The other options focus on different angles: **Qovia** emphasizes cross-domain s
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.002 | The Douyin trending list right now: rank, heat and label |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.accounts.search` | $0.02 | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only |
-| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.003 | The Douyin trending list right now: rank, heat and label |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.accounts.search` | $0.03 | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/trends/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?
 
-**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0003` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
+**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

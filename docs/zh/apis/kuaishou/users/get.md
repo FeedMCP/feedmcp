@@ -1,6 +1,6 @@
 ---
-title: "快手账号资料 API：每次 $0.02 | FeedMCP"
-description: "账号的昵称、快手号、简介、头像、认证，以及粉丝、关注、作品和获赞数。 成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "快手账号资料 API：每次 $0.03 | FeedMCP"
+description: "账号的昵称、快手号、简介、头像、认证，以及粉丝、关注、作品和获赞数。 成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/kuaishou/users/get/"
 ---
 [数据接口](../../../apis.md) / [快手](../../kuaishou.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/kuaishou/users/get/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/kuaishou/users/get` |
 | ID | `kuaishou.users.get` |
-| 价格 | **$0.02** / 次 |
+| 价格 | **$0.03** / 次 |
 | 返回 | 一个 账号对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -62,7 +62,7 @@ canonical: "https://feedmcp.com/zh/apis/kuaishou/users/get/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -110,7 +110,7 @@ console.log(await res.json());
   "params": {
     "id": "974889968"
   },
-  "max_price": "0.02"
+  "max_price": "0.03"
 }
 ```
 
@@ -148,10 +148,10 @@ console.log(await res.json());
     "platform": "kuaishou",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.02",
+      "amount": "0.03",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -163,19 +163,19 @@ console.log(await res.json());
 
 ## 快手的其他接口
 
-- [快手作品搜索](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [快手作品详情](https://feedmcp.com/zh/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [快手作品评论](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
+- [快手作品搜索](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [快手作品详情](https://feedmcp.com/zh/apis/kuaishou/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [快手作品评论](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
 
 ## 常见问题
 
 ### 快手账号资料接口多少钱？
 
-成功取到数据一次 $0.02。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

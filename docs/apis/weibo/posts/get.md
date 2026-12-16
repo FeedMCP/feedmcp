@@ -1,6 +1,6 @@
 ---
-title: "Weibo post API: $0.002 a call | FeedMCP"
-description: "One Weibo post: full text, time, author, reposts, comments and likes. $0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Weibo post API: $0.003 a call | FeedMCP"
+description: "One Weibo post: full text, time, author, reposts, comments and likes. $0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/weibo/posts/get/"
 ---
 [Data APIs](../../../apis.md) / [Weibo](../../weibo.md)
@@ -14,7 +14,7 @@ One Weibo post: full text, time, author, reposts, comments and likes.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/weibo/posts/get` |
 | ID | `weibo.posts.get` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | One Post object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -59,7 +59,7 @@ Use `view=full` to add reviewed platform business fields as `raw`, at the same p
 
 ## When you are charged
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -107,7 +107,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "5112345678901234"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -152,10 +152,10 @@ The data below is made up; the shape is the real one.
     "platform": "weibo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -167,19 +167,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Weibo endpoints
 
-- [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
-- [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
 ## Questions
 
 ### How much does the Weibo post endpoint cost?
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

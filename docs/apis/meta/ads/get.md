@@ -1,6 +1,6 @@
 ---
-title: "Meta ad API: $0.004 a call | FeedMCP"
-description: "One ad in the Meta Ad Library: advertiser, copy, headline, images and videos, landing page, run dates, placements and whether it is still running. $0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Meta ad API: $0.006 a call | FeedMCP"
+description: "One ad in the Meta Ad Library: advertiser, copy, headline, images and videos, landing page, run dates, placements and whether it is still running. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/meta/ads/get/"
 ---
 [Data APIs](../../../apis.md) / [Meta Ad Library](../../meta.md)
@@ -14,7 +14,7 @@ One ad in the Meta Ad Library: advertiser, copy, headline, images and videos, la
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/meta/ads/get` |
 | ID | `meta.ads.get` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | One Ad object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -53,7 +53,7 @@ One ad in the Meta Ad Library: advertiser, copy, headline, images and videos, la
 
 ## When you are charged
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -101,7 +101,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "1193112469566052"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -152,10 +152,10 @@ The data below is made up; the shape is the real one.
     "platform": "meta",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -167,16 +167,16 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Meta Ad Library endpoints
 
-- [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Meta ad search](https://feedmcp.com/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Meta advertiser ads](https://feedmcp.com/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Meta advertiser search](https://feedmcp.com/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Meta ad transcript](https://feedmcp.com/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Meta ad endpoint cost?
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

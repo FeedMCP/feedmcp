@@ -8,20 +8,20 @@ canonical: "https://feedmcp.com/guides/douyin-xiaohongshu-keyword-heat-ecommerce
 
 # Daily E-Commerce Trend Tracking: Douyin & Xiaohongshu Keyword Heat API Guide (2026)
 
-E-commerce merchandising teams need automated daily pipelines combining keyword heat curves with viral content metrics across both Douyin and Xiaohongshu. With one FeedMCP API key you can query **Douyin Ocean Engine Index (`$0.006` daily history, `$0.002` related keywords & rising videos) alongside Xiaohongshu PGY (`$0.04` keyword history/metrics, trending notes & search)** in one unified schema, with `$0.00` charged on failure. See [Douyin APIs](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides), [Xiaohongshu APIs](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+E-commerce merchandising teams need automated daily pipelines combining keyword heat curves with viral content metrics across both Douyin and Xiaohongshu. With one FeedMCP API key you can query **Douyin Ocean Engine Index (`$0.01` daily history, `$0.003` related keywords & rising videos) alongside Xiaohongshu PGY (`$0.06` keyword history/metrics, trending notes & search)** in one unified schema, with `$0.00` charged on failure. See [Douyin APIs](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides), [Xiaohongshu APIs](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/index/keywords/history` | $0.006 |
-| [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/index/keywords/related` | $0.002 |
-| [Douyin high-index videos](https://feedmcp.com/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/index/videos/search` | $0.002 |
-| [Douyin video search](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/videos/search` | $0.02 |
-| [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/keywords/history` | $0.04 |
-| [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/keywords/related` | $0.04 |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 |
-| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/trends/list` | $0.002 |
+| [Douyin keyword index](https://feedmcp.com/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/index/keywords/history` | $0.01 |
+| [Douyin related keywords](https://feedmcp.com/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/index/keywords/related` | $0.003 |
+| [Douyin high-index videos](https://feedmcp.com/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/index/videos/search` | $0.003 |
+| [Douyin video search](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/videos/search` | $0.03 |
+| [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/keywords/history` | $0.06 |
+| [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/keywords/related` | $0.06 |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) |
+| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/trends/list` | $0.003 |
 
 ## Steps
 
@@ -31,11 +31,11 @@ Maintain a list of candidate product keywords and set `FEEDMCP_API_KEY` (`$0.10`
 
 ### 2. Fetch daily keyword heat curves and rising related terms on both platforms
 
-Call `douyin.index.keywords.history` (`$0.006`) + `douyin.index.keywords.related` (`$0.002`) for Douyin, and `xiaohongshu.pgy.keywords.history` (`$0.04`) + `related` (`$0.04`) for Xiaohongshu.
+Call `douyin.index.keywords.history` (`$0.01`) + `douyin.index.keywords.related` (`$0.003`) for Douyin, and `xiaohongshu.pgy.keywords.history` (`$0.06`) + `related` (`$0.06`) for Xiaohongshu.
 
 ### 3. Pull viral videos and notes with unified engagement metrics
 
-Query `douyin.index.videos.search` (`$0.002`, supports `low_fans_hit`) or `douyin.videos.search` (`$0.02`), plus `xiaohongshu.notes.search` (`$0.04`, `sort=likes&time=week`) into one merged CSV.
+Query `douyin.index.videos.search` (`$0.003`, supports `low_fans_hit`) or `douyin.videos.search` (`$0.03`), plus `xiaohongshu.notes.search` (`$0.04`, `sort=likes&time=week`) into one merged CSV.
 
 ## Complete code
 
@@ -46,25 +46,25 @@ API = "https://api.feedmcp.com"
 AUTH = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"}
 
 def daily_keyword_report(keyword: str):
-    # 1. 抖音巨量算数：每日热度指数 + 低粉爆款视频（$0.006 + $0.002）
+    # 1. 抖音巨量算数：每日热度指数 + 低粉爆款视频（$0.01 + $0.003）
     dy_hist = requests.get(
         f"{API}/v1/douyin/index/keywords/history",
         params={"keywords": keyword},
-        headers={**AUTH, "X-Max-Price": "0.006"},
+        headers={**AUTH, "X-Max-Price": "0.01"},
         timeout=30,
     ).json()["data"]
     dy_hits = requests.get(
         f"{API}/v1/douyin/index/videos/search",
         params={"keyword": keyword, "time": "7d", "type": "low_fans_hit", "limit": 10},
-        headers={**AUTH, "X-Max-Price": "0.002"},
+        headers={**AUTH, "X-Max-Price": "0.003"},
         timeout=30,
     ).json()["data"]["items"]
 
-    # 2. 小红书蒲公英关键词每日指数 + 近 7 天高赞笔记（$0.04 + $0.04）
+    # 2. 小红书蒲公英关键词每日指数 + 近 7 天高赞笔记（$0.06 + $0.06）
     xhs_hist = requests.get(
         f"{API}/v1/xiaohongshu/pgy/keywords/history",
         params={"keyword": keyword},
-        headers={**AUTH, "X-Max-Price": "0.04"},
+        headers={**AUTH, "X-Max-Price": "0.06"},
         timeout=30,
     ).json()["data"]
     xhs_hits = requests.get(
@@ -95,25 +95,25 @@ if __name__ == "__main__":
 
 ## Cost estimate
 
-Tracking one product keyword across both platforms (Douyin index `$0.006` + viral videos `$0.002` + Xiaohongshu PGY history `$0.04` + weekly top notes `$0.04`) costs **$0.088** — covered by the `$0.10` free trial. Monitoring 5 categories daily costs ~$13.2/month with zero subscription lock-in.
+At base rates, one sample run costs about **$0.113**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Monthly e-commerce monitoring budget
 
 | Plan | Endpoints | Daily cost | 30-day estimate |
 | --- | --- | --- | --- |
-| 20 keywords on Douyin Ocean Engine Index + low-fan viral hits | `index.keywords.history` + `index.videos.search` | **$0.16 / day** | **$4.8 / mo** |
-| 5 core categories daily across Douyin + Xiaohongshu | Ocean Engine + PGY index + viral search | **$0.44 / day** | **$13.2 / mo** |
-| Weekly related long-tail expansion for 10 rising terms | `index.keywords.related` + `pgy.keywords.related` | **$0.42 / wk** | **$1.68 / mo** |
+| 20 keywords on Douyin Ocean Engine Index + low-fan viral hits | `index.keywords.history` + `index.videos.search` | **$0.26 / day** | **$7.8 / mo** |
+| 5 core categories daily across Douyin + Xiaohongshu | Ocean Engine + PGY index + viral search | **$0.565 / day** | **$16.95 / mo** |
+| Weekly related long-tail expansion for 10 rising terms | `index.keywords.related` + `pgy.keywords.related` | **$0.63 / wk** | **$2.52 / mo** |
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-Tracking one product keyword across both platforms (Douyin index `$0.006` + viral videos `$0.002` + Xiaohongshu PGY history `$0.04` + weekly top notes `$0.04`) costs **$0.088** — covered by the `$0.10` free trial. Monitoring 5 categories daily costs ~$13.2/month with zero subscription lock-in.
+At base rates, one sample run costs about **$0.113**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Can I filter for low-follower viral hits on Douyin and trending notes on Xiaohongshu?
 
-Yes. `douyin.index.videos.search` ($0.002) supports `type=low_fans_hit` and `high_completion`, while Xiaohongshu offers `xiaohongshu.pgy.notes.trending` and `xiaohongshu.notes.search` (`sort=likes&time=week`).
+Yes. `douyin.index.videos.search` ($0.003) supports `type=low_fans_hit` and `high_completion`, while Xiaohongshu offers `xiaohongshu.pgy.notes.trending` and `xiaohongshu.notes.search` (`sort=likes&time=week`).
 
 ### Do both platforms share the same response fields?
 
@@ -132,7 +132,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

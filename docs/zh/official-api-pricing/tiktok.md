@@ -1,6 +1,6 @@
 ---
 title: "TikTok 官方 API 收费吗（2026）？Display、Research 与商业内容 API 门槛全解析 | FeedMCP"
-description: "2026 年 TikTok 官方 API 费用与权限解析：全部免费（$0），但 Display API 只读授权用户自身数据、Research API 仅限欧美高校非商业研究（1,000 次/天），商业公开数据看 FeedMCP $0.002/次方案。"
+description: "2026 年 TikTok 官方 API 费用与权限解析：全部免费（$0），但 Display API 只读授权用户自身数据、Research API 仅限欧美高校非商业研究（1,000 次/天），商业公开数据看 FeedMCP $0.003/次方案。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/tiktok/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / TikTok
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/tiktok/"
 
 # TikTok 官方 API 收费吗（2026）？Display、Research 与商业内容 API 门槛全解析
 
-**TikTok 官方开发者 API 全部免费（$0），但没有面向商业开发者开放「搜索全网公开视频、评论或 TikTok Shop」的官方接口**：Display API 只能读取完成 OAuth 登录的用户自己的账号与视频（600 次/分钟），Research API 仅审批欧美等地高校与非营利学术机构（默认 1,000 次/天、严禁商业用途），Commercial Content API 主要聚焦欧盟等地区广告透明数据。使用 **FeedMCP** 无需应用审核或 TikTok 账号：15 个 TikTok 接口覆盖视频搜索/详情/评论/热榜（**$0.002/次**）、广告库与 TikTok Shop 商品/评价（**$0.004/次**）、视频逐字稿（**$0.006/次**）；注册送 $0.10 试用额度（可调 50 次），失败不收费。
+**TikTok 官方开发者 API 全部免费（$0），但没有面向商业开发者开放「搜索全网公开视频、评论或 TikTok Shop」的官方接口**：Display API 只能读取完成 OAuth 登录的用户自己的账号与视频（600 次/分钟），Research API 仅审批欧美等地高校与非营利学术机构（默认 1,000 次/天、严禁商业用途），Commercial Content API 主要聚焦欧盟等地区广告透明数据。使用 **FeedMCP** 无需应用审核或 TikTok 账号：15 个 TikTok 接口覆盖视频搜索/详情/评论/热榜（**$0.003/次**）、广告库与 TikTok Shop 商品/评价（**$0.006/次**）、视频逐字稿（**$0.006/次**）；注册送 $0.10 试用额度（可调 33 次），失败不收费。
 
-核对日期：2026-12-14 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-15 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## TikTok官方 API 怎么收费？配额与门槛一览
 
@@ -40,12 +40,12 @@ FeedMCP 提供 15 个 TikTok 公开数据接口（含广告库、视频字幕与
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 按关键词搜公开视频（支持地区/时间筛选） | [`tiktok.videos.search`](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ $0.10 / 千条视频 | 失败/超时免费；空搜索计 1 次 |
-| 分页导出视频评论（含点赞与回复数） | [`tiktok.videos.comments.list`](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ $0.10 / 千条评论 | 失败/超时/404 全部免费 |
-| 获取指定创作者公开视频列表 | [`tiktok.users.videos.list`](https://feedmcp.com/zh/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ $0.10 / 千条视频 | 失败/超时/404 全部免费 |
-| 提取 TikTok 视频逐字稿与时间轴字幕 | [`tiktok.videos.transcript.get`](https://feedmcp.com/zh/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 条视频 = $6.00（无字幕免费） | 失败/超时/404 全部免费 |
-| 按关键词/广告主/国家检索 TikTok 广告库 | [`tiktok.ads.search`](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.004** | 约 50 页 ≈ $0.20 / 千条广告 | 失败/超时免费；空搜索计 1 次 |
-| 拉取 TikTok Shop 商品真实买家评价 | [`tiktok.shop.products.reviews.list`](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.004** | 按页计费，$0.004/页 | 失败/超时/404 全部免费 |
+| 按关键词搜公开视频（支持地区/时间筛选） | [`tiktok.videos.search`](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时免费；空搜索计 1 次 |
+| 分页导出视频评论（含点赞与回复数） | [`tiktok.videos.comments.list`](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 获取指定创作者公开视频列表 | [`tiktok.users.videos.list`](https://feedmcp.com/zh/apis/tiktok/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 提取 TikTok 视频逐字稿与时间轴字幕 | [`tiktok.videos.transcript.get`](https://feedmcp.com/zh/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 按关键词/广告主/国家检索 TikTok 广告库 | [`tiktok.ads.search`](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时免费；空搜索计 1 次 |
+| 拉取 TikTok Shop 商品真实买家评价 | [`tiktok.shop.products.reviews.list`](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
 
 ## 3 行代码或 MCP 直接调用
 
@@ -56,7 +56,7 @@ FeedMCP 提供 15 个 TikTok 公开数据接口（含广告库、视频字幕与
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/videos/search?keyword=camping&region=US" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ### 在 AI（MCP）里直接问
@@ -78,7 +78,7 @@ TikTok 官方的 Display API、Research API、Content Posting API 和 Commercial
 
 ### 商业产品怎么合法合规地获取 TikTok 公开搜索、评论和 TikTok Shop 数据？
 
-官方没有面向商业团队的公开数据接口。你可以直接使用 FeedMCP 的 15 个只读公开接口（视频搜索/评论/热榜 $0.002/次，TikTok 广告库与 TikTok Shop $0.004/次），无需 TikTok 账号或审核。
+官方没有面向商业团队的公开数据接口。你可以直接使用 FeedMCP 的 15 个只读公开接口（视频搜索/评论/热榜 $0.003/次，TikTok 广告库与 TikTok Shop $0.006/次），无需 TikTok 账号或审核。
 
 ### FeedMCP 能同时覆盖海外 TikTok 和国内抖音吗？
 
@@ -90,7 +90,7 @@ TikTok 官方的 Display API、Research API、Content Posting API 和 Commercial
 
 ## 官方参考来源
 
-本页关于TikTok官方规则的说明核对于 2026-12-14，原始文档见：
+本页关于TikTok官方规则的说明核对于 2026-12-15，原始文档见：
 
 - [TikTok Display API 官方文档](https://developers.tiktok.com/products/display-api/)
 - [TikTok Research API 申请与限制说明](https://developers.tiktok.com/products/research-api/)

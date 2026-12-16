@@ -1,5 +1,5 @@
 ---
-title: "社交电商商品与买家评价 API（TikTok Shop & 小红书商城）（4 个接口，$0.004 起） | FeedMCP"
+title: "社交电商商品与买家评价 API（TikTok Shop & 小红书商城）（4 个接口，$0.006 起） | FeedMCP"
 description: "查询 TikTok Shop 与小红书店铺的商品搜索、商品详情、销量价格以及买家真实图文评价列表。"
 canonical: "https://feedmcp.com/zh/roles/ecommerce/"
 ---
@@ -14,10 +14,10 @@ canonical: "https://feedmcp.com/zh/roles/ecommerce/"
 
 | 平台 | 接口 | ID | 每次价格 |
 | --- | --- | --- | --- |
-| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 商品搜索](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.products.search` | $0.004 |
-| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.products.get` | $0.004 |
-| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.products.reviews.list` | $0.004 |
-| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 店铺的商品](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.sellers.products.list` | $0.004 |
+| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 商品搜索](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.products.search` | $0.006 |
+| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.products.get` | $0.006 |
+| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.products.reviews.list` | $0.006 |
+| [TikTok](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [TikTok Shop 店铺的商品](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `tiktok.shop.sellers.products.list` | $0.006 |
 
 ## 在 AI（MCP）里直接这样说
 
@@ -29,7 +29,7 @@ canonical: "https://feedmcp.com/zh/roles/ecommerce/"
 
 ### 社交电商商品与买家评价 API（TikTok Shop & 小红书商城）覆盖哪些平台？多少钱一次？
 
-共包含 **4 个跨平台统一接口**，单次调用 **$0.004 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
+共包含 **4 个跨平台统一接口**，单次调用 **$0.006 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
 
 ### 不同平台返回的字段格式一样吗？
 

@@ -1,24 +1,24 @@
 ---
 title: "Douyin (Chinese TikTok) Comment Exporter (Free): CSV, Excel & Replies | FeedMCP"
-description: "Paste a Douyin video URL, share text or 19-digit ID to export the first 20 comments free (CSV, Excel, Markdown, AI-clean). Sign in to paginate all comments and replies at only $0.002/page."
+description: "Paste a Douyin video URL, share text or 19-digit ID to export the first 20 comments free (CSV, Excel, Markdown, AI-clean). Sign in to paginate all comments and replies at only $0.003/page."
 canonical: "https://feedmcp.com/tools/douyin-comment-export/"
 ---
 # Douyin Comment Exporter (Free)
 
-Paste a Douyin video URL, share text or 19-digit ID to export the first 20 comments free (CSV, Excel, Markdown, AI-clean). Sign in to paginate all comments and replies at only $0.002/page.
+Paste a Douyin video URL, share text or 19-digit ID to export the first 20 comments free (CSV, Excel, Markdown, AI-clean). Sign in to paginate all comments and replies at only $0.003/page.
 
 ## What you can export
 
 - **Free no-login preview (up to 20 comments)**: Paste Douyin share text, `v.douyin.com` short links, video URLs or 19-digit IDs (3 free runs/day per network; 24h cache doesn't count)
-- **Ultra-low-cost full export**: Paginate 100–3,000+ comments and nested replies at **$0.002/page** ($0.10 free sign-up credit covers ~50 pages / ~1,000 comments; failures free)
+- **Ultra-low-cost full export**: Paginate 100–3,000+ comments and nested replies at **$0.003/page** ($0.10 free sign-up credit covers ~33 pages / ~660 comments; failures free)
 - **Export formats**: CSV, Excel, Markdown, plus **AI privacy mode** for ChatGPT/Claude sentiment analysis
 - **Batch Python SDK**: Runnable Douyin comment CSV examples in [FeedMCP/feedmcp-python](https://github.com/FeedMCP/feedmcp-python)
 
 ## Powered by FeedMCP API
 
-- [Douyin video comments API](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)（$0.002/页）
+- [Douyin video comments API](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)（$0.003/页）
 
-- [Douyin comment replies API](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)（$0.002/页）
+- [Douyin comment replies API](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)（$0.003/页）
 
 - [Douyin Python API & CSV guide](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools)
 
@@ -30,7 +30,7 @@ No. No Douyin login, cookies or browser extension needed. Paste any Douyin share
 
 ### How much does it cost to export hundreds or thousands of Douyin comments?
 
-Douyin comments cost only $0.002/page (~20 comments/page), and nested replies are also $0.002/page with failed calls free. New accounts receive $0.10 free credit (no card required), enough to export ~50 pages (~1,000 comments) for free.
+Douyin comments cost only $0.003/page (~20 comments/page), and nested replies are also $0.003/page with failed calls free. New accounts receive $0.10 free credit (no card required), enough to export ~33 pages (~660 comments) for free.
 
 ### Which fields are included and can I feed the export to ChatGPT or Claude?
 

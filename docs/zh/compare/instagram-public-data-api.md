@@ -8,15 +8,15 @@ canonical: "https://feedmcp.com/zh/compare/instagram-public-data-api/"
 
 # 2026 免授权公开 Instagram 数据 API 对比：Reels 关键词搜索、Hashtag、主页与二级评论
 
-官方 **Instagram Graph API** 要求目标达人或品牌把商业号通过 Meta OAuth 授权给你的应用，且严格限制公开关键词搜 Reels 与他人帖子评论读取，无法用于外部竞品与达人背调。**FeedMCP（[Instagram API](https://feedmcp.com/zh/apis/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 9 个免对方 OAuth、免 Instagram 登录的公开接口：公开主页资料 **$0.002/次**，关键词搜 Reels（`instagram.reels.search`）、Hashtag 帖子列表（`instagram.hashtags.posts.list`）、账号作品列表、单帖详情、一级评论及**二级评论回复（`instagram.posts.comments.replies.list`）**均为 **$0.003/次**，还支持 2 分钟内 Reels 视频 **AI 语音转写逐字稿（`instagram.posts.transcript.get`，$0.006/次）**。同类第三方服务中，**StoriesFly** 专注 Instagram 单平台监控；**Bridgly** 同时提供 Instagram REST 与 MCP；**EnsembleData** 与 **Apify** 适合传统多平台采集。
+官方 **Instagram Graph API** 要求目标达人或品牌把商业号通过 Meta OAuth 授权给你的应用，且严格限制公开关键词搜 Reels 与他人帖子评论读取，无法用于外部竞品与达人背调。**FeedMCP（[Instagram API](https://feedmcp.com/zh/apis/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 9 个免对方 OAuth、免 Instagram 登录的公开接口：公开主页资料 **$0.003/次**，关键词搜 Reels（`instagram.reels.search`）、Hashtag 帖子列表（`instagram.hashtags.posts.list`）、账号作品列表、单帖详情、一级评论及**二级评论回复（`instagram.posts.comments.replies.list`）**均为 **$0.006/次**，还支持 2 分钟内 Reels 视频 **AI 语音转写逐字稿（`instagram.posts.transcript.get`，$0.006/次）**。同类第三方服务中，**StoriesFly** 专注 Instagram 单平台监控；**Bridgly** 同时提供 Instagram REST 与 MCP；**EnsembleData** 与 **Apify** 适合传统多平台采集。
 
 ## 核心维度对比
 
 | 对比维度 | FeedMCP Instagram API & MCP | Instagram Graph API（官方） | StoriesFly | Bridgly | EnsembleData / Apify |
 | --- | --- | --- | --- | --- | --- |
 | 是否需要达人/竞品 OAuth 授权 | ✅ **不需要**（免 Instagram 账号与 Cookie，纯公开数据） | ❌ 必须对方 Business/Creator 账号授权并通过 Meta 审核 | ✅ 不需要（服务商 API Key） | ✅ 不需要（服务商 API Key） | ✅ 不需要 |
-| 关键词搜公开 Reels & Hashtag 帖子 | ✅ `instagram.reels.search` + `hashtags.posts.list`（均 **$0.003/页**） | ❌ 无全网关键词搜 Reels；Hashtag 搜索受严格频率与字段限制 | ✅ 关键词筛 Reels + 相关性 Hashtag 流 | ✅ 关键词合并搜帖子与 Reels + Hashtag 端点 | ✅ 支持（视套餐或具体 Actor 而定） |
-| 公开评论与二级回复（Replies） | ✅ `posts.comments.list` + `comments.replies.list`（**$0.003/页**） | ❌ 仅限已授权自有账号帖子评论 | ✅ 独立评论与回复端点 | ✅ 独立评论与单条评论回复端点 | ✅ 多数支持分页评论与回复 |
+| 关键词搜公开 Reels & Hashtag 帖子 | ✅ `instagram.reels.search` + `hashtags.posts.list`（均 **$0.006/页**） | ❌ 无全网关键词搜 Reels；Hashtag 搜索受严格频率与字段限制 | ✅ 关键词筛 Reels + 相关性 Hashtag 流 | ✅ 关键词合并搜帖子与 Reels + Hashtag 端点 | ✅ 支持（视套餐或具体 Actor 而定） |
+| 公开评论与二级回复（Replies） | ✅ `posts.comments.list` + `comments.replies.list`（**$0.006/页**） | ❌ 仅限已授权自有账号帖子评论 | ✅ 独立评论与回复端点 | ✅ 独立评论与单条评论回复端点 | ✅ 多数支持分页评论与回复 |
 | Reels 视频口播字幕提取 | ✅ **AI 语音转写逐字稿**（`instagram.posts.transcript.get`，**$0.006/次**，含时间戳） | ❌ 不提供公开 Reels 转写接口 | ❌ 未内置 AI 视频转写 | ⭕ 以帖子与评论元数据为主 | ⭕ 需额外组合语音转写工具 |
 | 计费模式与跨平台扩展 | **纯按次付费（无月费）**，失败 `$0.00`，送 `$0.10`；同一 Key 兼顾 TikTok/YouTube/Meta 广告库/小红书 | 官方免费但权限封闭 | Instagram 垂直计费套餐 | 多平台统一接口与 MCP | EnsembleData 按月套餐为主；Apify 按计算与 Actor 计费 |
 
@@ -40,11 +40,11 @@ canonical: "https://feedmcp.com/zh/compare/instagram-public-data-api/"
 
 ### 2026 免授权公开 Instagram 数据 API 对比：Reels 关键词搜索、Hashtag、主页与二级评论
 
-官方 **Instagram Graph API** 要求目标达人或品牌把商业号通过 Meta OAuth 授权给你的应用，且严格限制公开关键词搜 Reels 与他人帖子评论读取，无法用于外部竞品与达人背调。**FeedMCP（[Instagram API](https://feedmcp.com/zh/apis/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 9 个免对方 OAuth、免 Instagram 登录的公开接口：公开主页资料 **$0.002/次**，关键词搜 Reels（`instagram.reels.search`）、Hashtag 帖子列表（`instagram.hashtags.posts.list`）、账号作品列表、单帖详情、一级评论及**二级评论回复（`instagram.posts.comments.replies.list`）**均为 **$0.003/次**，还支持 2 分钟内 Reels 视频 **AI 语音转写逐字稿（`instagram.posts.transcript.get`，$0.006/次）**。同类第三方服务中，**StoriesFly** 专注 Instagram 单平台监控；**Bridgly** 同时提供 Instagram REST 与 MCP；**EnsembleData** 与 **Apify** 适合传统多平台采集。
+官方 **Instagram Graph API** 要求目标达人或品牌把商业号通过 Meta OAuth 授权给你的应用，且严格限制公开关键词搜 Reels 与他人帖子评论读取，无法用于外部竞品与达人背调。**FeedMCP（[Instagram API](https://feedmcp.com/zh/apis/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 9 个免对方 OAuth、免 Instagram 登录的公开接口：公开主页资料 **$0.003/次**，关键词搜 Reels（`instagram.reels.search`）、Hashtag 帖子列表（`instagram.hashtags.posts.list`）、账号作品列表、单帖详情、一级评论及**二级评论回复（`instagram.posts.comments.replies.list`）**均为 **$0.006/次**，还支持 2 分钟内 Reels 视频 **AI 语音转写逐字稿（`instagram.posts.transcript.get`，$0.006/次）**。同类第三方服务中，**StoriesFly** 专注 Instagram 单平台监控；**Bridgly** 同时提供 Instagram REST 与 MCP；**EnsembleData** 与 **Apify** 适合传统多平台采集。
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

@@ -16,7 +16,7 @@ Add FeedMCP to `~/.cursor/mcp.json` so Cursor agents query live YouTube, TikTok,
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
+| Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -50,8 +50,8 @@ Open Cursor Settings → MCP and verify `feedmcp` shows green with 4 tools. Add 
 | Prompt | Estimated cost |
 | --- | --- |
 | Use FeedMCP describe on tiktok.videos.comments.list and write a Python script that exports paginated comments to CSV | describe is free |
-| Fetch 10 hot posts from r/SaaS and cluster recurring user pain points | 1 call, $0.004 |
-| Search Meta Ad Library for "AI video editor" and list the top hooks | 1 call, $0.004 |
+| Fetch 10 hot posts from r/SaaS and cluster recurring user pain points | 1 call, $0.006 |
+| Search Meta Ad Library for "AI video editor" and list the top hooks | 1 call, $0.006 |
 
 ## Tips & guardrails
 
@@ -61,7 +61,7 @@ Have Cursor call `describe` (free) to inspect exact fields before generating cod
 
 ### How much does FeedMCP cost in Cursor?
 
-Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
 ### How do I prevent Cursor from overspending?
 

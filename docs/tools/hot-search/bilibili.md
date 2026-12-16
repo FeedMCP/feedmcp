@@ -1,35 +1,35 @@
 ---
-title: "2026-12-14 Bilibili Hot Search | FeedMCP"
-description: "2026-12-14 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-15 Bilibili Hot Search | FeedMCP"
+description: "2026-12-15 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-14 Bilibili Hot Search | FeedMCP
+# 2026-12-15 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-14T04:00:35.315Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-15T04:00:27.550Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 习近平对甘肃会宁地震作出重要指示 | 8.7M |
-| 2 | 孙颖莎夺WTT女单冠军 | 8.6M |
-| 3 | 白银之城全球公测PV  | 8.0M |
-| 4 | 王楚淇锐评曼联输掉垫底大战 | 1.8M |
-| 5 | 随机抽盒3D热梗文物 | 1.5M |
-| 6 | 文班亚马三分线起步滑翔上篮 | 1.1M |
-| 7 | OpenAI数学团队该解散吗 | 431.5K |
-| 8 | 甘肃会宁地震已致39人遇难 | 419.0K |
-| 9 | 直击甘肃会宁地震救援 | 391.6K |
-| 10 | molodoy获新加坡Major MVP | 390.0K |
-| 11 | 秦牧身世揭晓  | 366.8K |
-| 12 | 世界第一棉仓为什么是新疆 | 363.1K |
-| 13 | 雨果获WTT男单冠军 | 357.3K |
-| 14 | 解读美国为何卡死英伟达 | 355.6K |
-| 15 | 曼联1-2水晶宫仍居倒二 | 354.1K |
-| 16 | 假如游乐王子说广西方言 | 343.3K |
-| 17 | 王楚钦3比4雨果输在哪里 | 342.7K |
-| 18 | 韩立vs云露谁的胜率更高 | 341.9K |
-| 19 | AI证明黎曼猜想的一题多解 | 341.3K |
-| 20 | 甲亢哥体验贵州高空栈道 | 337.2K |
+| 1 | 中美元首海湖庄园再相聚 | 2.0M |
+| 2 | DeepSeek新模型价格不变 | 1.9M |
+| 3 | 王菲时隔23年发布新专辑 | 927.3K |
+| 4 | 猎鹰会签下frozen吗 | 700.2K |
+| 5 | 神界社区更新 | 631.7K |
+| 6 | DeepSeek新模型生成奶蛙骑车 | 630.9K |
+| 7 | 假如曼联上春晚 | 629.0K |
+| 8 | 三大内存厂DRAM投资暴增 | 622.9K |
+| 9 | ChatGPT正式合并Chat和Work | 543.2K |
+| 10 | DeepSeek和GPT新模型同题实测 | 542.5K |
+| 11 | 许飞在声生不息舞台表现 | 537.6K |
+| 12 | 苹果国行AI正式上线 | 488.0K |
+| 13 | 莱文特公开1400万行Lean代码 | 487.6K |
+| 14 | 白银之城收集一条龙 | 487.6K |
+| 15 | DeepSeek正式发布新模型 | 487.6K |
+| 16 | GPT6.3 Astra零基础使用教程 | 487.6K |
+| 17 | 窦文涛三人行限时合体聊黄仁勋 | 487.6K |
+| 18 | UP主用1w张卡纸做出星月夜 | 487.6K |
+| 19 | 湘黔迎来大范围雨雪冰冻 | 487.6K |
+| 20 | 机构预测内存下跌66% | 487.6K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

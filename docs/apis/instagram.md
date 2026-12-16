@@ -1,6 +1,6 @@
 ---
 title: "Instagram Public Data API (2026): Search Reels, Hashtag Posts, Profiles, Comments & Transcripts | FeedMCP"
-description: "Public Instagram API & hosted MCP (9 endpoints from $0.002/call, no creator OAuth grant or Instagram login needed): keyword Reels search, hashtag posts, public creator profiles & metrics, paginated comments & replies, and Reel transcripts."
+description: "Public Instagram API & hosted MCP (9 endpoints from $0.003/call, no creator OAuth grant or Instagram login needed): keyword Reels search, hashtag posts, public creator profiles & metrics, paginated comments & replies, and Reel transcripts."
 canonical: "https://feedmcp.com/apis/instagram/"
 ---
 [Data APIs](../apis.md) / Instagram
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/instagram/"
 
 # Instagram data API
 
-Call 9 public Instagram endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No Instagram account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 9 public Instagram endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Instagram account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -23,24 +23,24 @@ Call 9 public Instagram endpoints over one unified REST API and hosted MCP serve
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Instagram account posts](https://feedmcp.com/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's posts and reels, newest first, page by page | $0.003 |
-| [Instagram post](https://feedmcp.com/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post or reel: caption, cover, author, likes, comments, reposts and plays | $0.003 |
-| [Instagram hashtag posts](https://feedmcp.com/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Top or recent posts under a hashtag, page by page | $0.003 |
-| [Instagram reels search](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search reels by keyword, with plays, likes, comments and shares | $0.003 |
+| [Instagram account posts](https://feedmcp.com/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's posts and reels, newest first, page by page | $0.006 |
+| [Instagram post](https://feedmcp.com/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post or reel: caption, cover, author, likes, comments, reposts and plays | $0.006 |
+| [Instagram hashtag posts](https://feedmcp.com/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Top or recent posts under a hashtag, page by page | $0.006 |
+| [Instagram reels search](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search reels by keyword, with plays, likes, comments and shares | $0.006 |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Instagram post comments](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a post: text, time, commenter, likes and replies, newest or most popular first | $0.003 |
-| [Instagram comment replies](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Instagram comment: text, time, author and likes, page by page | $0.003 |
+| [Instagram post comments](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a post: text, time, commenter, likes and replies, newest or most popular first | $0.006 |
+| [Instagram comment replies](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one Instagram comment: text, time, author and likes, page by page | $0.006 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Instagram profile](https://feedmcp.com/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, link, verification, followers and following | $0.002 |
-| [Instagram account search](https://feedmcp.com/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Instagram accounts by keyword: username, name, avatar, verification and whether private, about 50 in one go, no further pages | $0.004 |
+| [Instagram profile](https://feedmcp.com/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, link, verification, followers and following | $0.003 |
+| [Instagram account search](https://feedmcp.com/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Instagram accounts by keyword: username, name, avatar, verification and whether private, about 50 in one go, no further pages | $0.006 |
 
 ### Transcripts (1)
 
@@ -50,7 +50,7 @@ Call 9 public Instagram endpoints over one unified REST API and hosted MCP serve
 
 ## A typical use and its bill
 
-One page of comments under a Instagram post (the platform decides how many, usually 10–40): $0.003 a page, billed per page.
+One page of comments under a Instagram post (the platform decides how many, usually 10–40): $0.006 a page, billed per page.
 
 ## Use it in your AI
 
@@ -64,7 +64,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Instagram API cost?
 
-From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Instagram account?
 

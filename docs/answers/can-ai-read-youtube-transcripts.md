@@ -1,6 +1,6 @@
 ---
 title: "How can AI fetch YouTube video transcripts, comments and channel videos? | FeedMCP"
-description: "FeedMCP provides 8 YouTube endpoints (failures and missing transcripts are free): video search, details, comments, replies and channels at $0.002/call,…"
+description: "FeedMCP provides 8 YouTube endpoints (failures and missing transcripts are free): video search, details, comments, replies and channels at $0.003/call,…"
 canonical: "https://feedmcp.com/answers/can-ai-read-youtube-transcripts/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/can-ai-read-youtube-transcripts/"
 
 # How can AI fetch YouTube video transcripts, comments and channel videos?
 
-FeedMCP provides **8 YouTube endpoints** (failures and missing transcripts are free): video search, details, comments, replies and channels at **$0.002/call**, plus **timed video transcripts (`youtube.videos.transcript.get`) at $0.006/call** via MCP or REST.
+FeedMCP provides **8 YouTube endpoints** (failures and missing transcripts are free): video search, details, comments, replies and channels at **$0.003/call**, plus **timed video transcripts (`youtube.videos.transcript.get`) at $0.006/call** via MCP or REST.
 
 No Google Cloud YouTube Data API quota setup and no cloud-IP blocking on captions. Transcripts return both full text and timestamped segments so LLMs can summarize videos and jump to exact moments. See [YouTube APIs](https://feedmcp.com/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -17,9 +17,9 @@ No Google Cloud YouTube Data API quota setup and no cloud-IP blocking on caption
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
 | [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.transcript.get` | $0.006 | The full transcript of a YouTube video with timed segments, in a language of your choice; uses YouTube captions, any length |
-| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.search` | $0.002 | Search videos by keyword, within an upload window, language and country |
-| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and replies, top or newest first |
-| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.channels.videos.list` | $0.002 | A channel's videos, newest first, with view counts, page by page |
+| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.search` | $0.003 | Search videos by keyword, within an upload window, language and country |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and replies, top or newest first |
+| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.channels.videos.list` | $0.003 | A channel's videos, newest first, with view counts, page by page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -45,7 +45,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=dQw4w9WgXcQ" \
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=dQw4w9WgXcQ" \
 
 ### How can AI fetch YouTube video transcripts, comments and channel videos?
 
-FeedMCP provides **8 YouTube endpoints** (failures and missing transcripts are free): video search, details, comments, replies and channels at **$0.002/call**, plus **timed video transcripts (`youtube.videos.transcript.get`) at $0.006/call** via MCP or REST.
+FeedMCP provides **8 YouTube endpoints** (failures and missing transcripts are free): video search, details, comments, replies and channels at **$0.003/call**, plus **timed video transcripts (`youtube.videos.transcript.get`) at $0.006/call** via MCP or REST.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

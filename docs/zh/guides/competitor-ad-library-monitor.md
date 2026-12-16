@@ -1,6 +1,6 @@
 ---
 title: "跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库 | FeedMCP"
-description: "用统一 ad 对象定时扫描四大广告库，每次 $0.004，自动追踪竞品新创意和视频口播脚本。"
+description: "用统一 ad 对象定时扫描四大广告库，每次 $0.006，自动追踪竞品新创意和视频口播脚本。"
 canonical: "https://feedmcp.com/zh/guides/competitor-ad-library-monitor/"
 ---
 [技术指南](../guides.md)
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/zh/guides/competitor-ad-library-monitor/"
 
 # 跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库
 
-出海品牌和广告投手经常需要同时盯多个平台的投放素材。FeedMCP 将 Meta、Google、LinkedIn 和 TikTok 四大广告库统一成相同的 `ad` 字段结构，每次仅 **$0.004**。
+出海品牌和广告投手经常需要同时盯多个平台的投放素材。FeedMCP 将 Meta、Google、LinkedIn 和 TikTok 四大广告库统一成相同的 `ad` 字段结构，每次仅 **$0.006**。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/meta/ads/search` | $0.004 |
-| [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/meta/advertisers/ads/list` | $0.004 |
-| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/google/advertisers/ads/list` | $0.004 |
-| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/ads/search` | $0.004 |
-| [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/tiktok/ads/search` | $0.004 |
+| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/meta/ads/search` | $0.006 |
+| [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/meta/advertisers/ads/list` | $0.006 |
+| [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/google/advertisers/ads/list` | $0.006 |
+| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/linkedin/ads/search` | $0.006 |
+| [TikTok 广告搜索](https://feedmcp.com/zh/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/tiktok/ads/search` | $0.006 |
 
 ## 实现步骤
 
@@ -40,7 +40,7 @@ canonical: "https://feedmcp.com/zh/guides/competitor-ad-library-monitor/"
 import os, requests
 
 API = "https://api.feedmcp.com"
-HEADERS = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}", "X-Max-Price": "0.004"}
+HEADERS = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}", "X-Max-Price": "0.006"}
 
 queries = [
     ("meta", "/v1/meta/ads/search", {"query": "notion"}),
@@ -58,13 +58,13 @@ for platform, path, params in queries:
 
 ## 费用估算
 
-每天扫 3 个平台的关键词或 10 个竞品主页，一个月总调用费不到 **$1.50**。
+按实际请求页数和返回结果结算，请对照上方费率表计算。
 
 ## 常见问题
 
 ### 跑完这份教程大概要花多少钱？
 
-每天扫 3 个平台的关键词或 10 个竞品主页，一个月总调用费不到 **$1.50**。
+按实际请求页数和返回结果结算，请对照上方费率表计算。
 
 ### 没有代码基础，能在 AI 里直接完成同样的事吗？
 
@@ -81,7 +81,7 @@ for platform, path, params in queries:
 - [用 Python 自动采集微信公众号历史文章、阅读点赞数与留言](https://feedmcp.com/zh/guides/wechat-mp-articles-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](https://feedmcp.com/zh/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

@@ -8,34 +8,34 @@ canonical: "https://feedmcp.com/guides/xingtu-pgy-creator-screening-api/"
 
 # Douyin Xingtu + Xiaohongshu PGY Creator Screening API Guide: Followers, Rates & Audience (2026)
 
-In-house influencer tools for beauty and consumer brands struggle to unify Douyin Xingtu and Xiaohongshu PGY data. FeedMCP exposes **12 Xingtu endpoints (`$0.002–$0.04`) and 15 PGY endpoints (`$0.04`)** behind one API key and 4 normalized schemas (`Creator`, `Rate`, `Stats`, `Breakdown`) — search by category keyword, compare followers and rate cards, inspect engagement rates and fetch audience age/gender/region breakdowns. See [all 27 Creator Marketing endpoints](https://feedmcp.com/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+In-house influencer tools for beauty and consumer brands struggle to unify Douyin Xingtu and Xiaohongshu PGY data. FeedMCP exposes **12 Xingtu endpoints (`$0.003–$0.06`) and 15 PGY endpoints (`$0.06`)** behind one API key and 4 normalized schemas (`Creator`, `Rate`, `Stats`, `Breakdown`) — search by category keyword, compare followers and rate cards, inspect engagement rates and fetch audience age/gender/region breakdowns. See [all 27 Creator Marketing endpoints](https://feedmcp.com/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [Xingtu creator search](https://feedmcp.com/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/search` | $0.004 |
-| [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/rates/get` | $0.04 |
-| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/metrics` | $0.004 |
-| [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/followers/get` | $0.004 |
-| [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/search` | $0.04 |
-| [PGY blogger overview](https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/metrics` | $0.04 |
-| [PGY blogger note performance](https://feedmcp.com/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/performance` | $0.04 |
-| [PGY blogger follower profile](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/followers/get` | $0.04 |
+| [Xingtu creator search](https://feedmcp.com/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/search` | $0.006 |
+| [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/rates/get` | $0.06 |
+| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/metrics` | $0.006 |
+| [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/douyin/xingtu/creators/followers/get` | $0.006 |
+| [PGY blogger search](https://feedmcp.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/search` | $0.06 |
+| [PGY blogger overview](https://feedmcp.com/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/metrics` | $0.06 |
+| [PGY blogger note performance](https://feedmcp.com/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/performance` | $0.06 |
+| [PGY blogger follower profile](https://feedmcp.com/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/pgy/creators/followers/get` | $0.06 |
 
 ## Steps
 
 ### 1. Search creators by category content keywords on both platforms
 
-Call `douyin.xingtu.creators.search` (`$0.004`, `by=content` with optional follower bounds) and `xiaohongshu.pgy.creators.search` (`$0.04`, `by=content`, 20 creators/page with followers, rates & median engagement).
+Call `douyin.xingtu.creators.search` (`$0.006`, `by=content` with optional follower bounds) and `xiaohongshu.pgy.creators.search` (`$0.06`, `by=content`, 20 creators/page with followers, rates & median engagement).
 
 ### 2. Fetch rate cards and engagement metrics per candidate
 
-Call `douyin.xingtu.creators.rates.get` (`$0.04`) and `douyin.xingtu.creators.metrics` (`$0.004`) on Douyin, plus `xiaohongshu.pgy.creators.performance` (`$0.04`) on Xiaohongshu.
+Call `douyin.xingtu.creators.rates.get` (`$0.06`) and `douyin.xingtu.creators.metrics` (`$0.006`) on Douyin, plus `xiaohongshu.pgy.creators.performance` (`$0.06`) on Xiaohongshu.
 
 ### 3. Pull unified audience demographics into one screening CSV
 
-Call `douyin.xingtu.creators.followers.get` (`$0.004`) and `xiaohongshu.pgy.creators.followers.get` (`$0.04`) for unified `Breakdown` gender, age, city tier and TGI distributions.
+Call `douyin.xingtu.creators.followers.get` (`$0.006`) and `xiaohongshu.pgy.creators.followers.get` (`$0.06`) for unified `Breakdown` gender, age, city tier and TGI distributions.
 
 ## Complete code
 
@@ -48,33 +48,33 @@ AUTH = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"}
 def screen_creators(keyword: str = "敏感肌防晒", top_n: int = 3):
     rows = []
 
-    # 1. 抖音星图按内容关键词找达人（$0.004）
+    # 1. 抖音星图按内容关键词找达人（$0.006）
     xt_list = requests.get(
         f"{API}/v1/douyin/xingtu/creators/search",
         params={"keyword": keyword, "by": "content", "followers_min": 50000, "followers_max": 500000},
-        headers={**AUTH, "X-Max-Price": "0.004"},
+        headers={**AUTH, "X-Max-Price": "0.006"},
         timeout=30,
     ).json()["data"]["items"]
 
     for c in xt_list[:top_n]:
         cid = c["id"]
-        rates = requests.get(f"{API}/v1/douyin/xingtu/creators/rates/get", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.04"}, timeout=30).json()["data"]
-        metrics = requests.get(f"{API}/v1/douyin/xingtu/creators/metrics", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.004"}, timeout=30).json()["data"]
-        audience = requests.get(f"{API}/v1/douyin/xingtu/creators/followers/get", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.004"}, timeout=30).json()["data"]
+        rates = requests.get(f"{API}/v1/douyin/xingtu/creators/rates/get", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.06"}, timeout=30).json()["data"]
+        metrics = requests.get(f"{API}/v1/douyin/xingtu/creators/metrics", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.006"}, timeout=30).json()["data"]
+        audience = requests.get(f"{API}/v1/douyin/xingtu/creators/followers/get", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.006"}, timeout=30).json()["data"]
         rows.append({"platform": "douyin_xingtu", "id": cid, "name": c.get("name"), "followers": c.get("followers"), "rates": rates, "metrics": metrics, "audience": audience})
 
-    # 2. 小红书蒲公英按内容关键词找博主（$0.04，搜索结果已含基础报价与互动中位数）
+    # 2. 小红书蒲公英按内容关键词找博主（$0.06，搜索结果已含基础报价与互动中位数）
     pgy_list = requests.get(
         f"{API}/v1/xiaohongshu/pgy/creators/search",
         params={"keyword": keyword, "by": "content"},
-        headers={**AUTH, "X-Max-Price": "0.04"},
+        headers={**AUTH, "X-Max-Price": "0.06"},
         timeout=30,
     ).json()["data"]["items"]
 
     for c in pgy_list[:top_n]:
         cid = c["id"]
-        perf = requests.get(f"{API}/v1/xiaohongshu/pgy/creators/performance", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.04"}, timeout=30).json()["data"]
-        audience = requests.get(f"{API}/v1/xiaohongshu/pgy/creators/followers/get", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.04"}, timeout=30).json()["data"]
+        perf = requests.get(f"{API}/v1/xiaohongshu/pgy/creators/performance", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.06"}, timeout=30).json()["data"]
+        audience = requests.get(f"{API}/v1/xiaohongshu/pgy/creators/followers/get", params={"id": cid}, headers={**AUTH, "X-Max-Price": "0.06"}, timeout=30).json()["data"]
         rows.append({"platform": "xiaohongshu_pgy", "id": cid, "name": c.get("name"), "followers": c.get("followers"), "rates": c.get("rates"), "metrics": perf, "audience": audience})
 
     with open("达人双平台筛选表.csv", "w", newline="", encoding="utf-8-sig") as f:
@@ -91,30 +91,30 @@ if __name__ == "__main__":
 
 ## Cost estimate
 
-Initial discovery across both platforms costs **$0.044** (Xingtu search `$0.004` + PGY search `$0.04`); deep vetting (rates + engagement + follower demographics) costs **$0.048 per Douyin creator** and **$0.08 per Xiaohongshu creator**.
+At base rates, one discovery page on each platform costs about **$0.066**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Creator vetting cost breakdown
 
 | Stage | Endpoints | Unit cost | 20 creators total |
 | --- | --- | --- | --- |
-| Xingtu search by keyword & follower range | `douyin.xingtu.creators.search` | **$0.004 / page** | $0.004 |
-| Xingtu rate card + metrics + follower profile | `rates.get` + `metrics` + `followers.get` | **$0.048 / creator** | **$0.96** |
-| PGY search (20 creators/page, rates included) | `xiaohongshu.pgy.creators.search` | **$0.04 / page** | $0.04 |
-| PGY performance + follower demographics | `performance` + `followers.get` | **$0.08 / creator** | **$1.60** |
+| Xingtu search by keyword & follower range | `douyin.xingtu.creators.search` | **$0.006 / page** | $0.006 |
+| Xingtu rate card + metrics + follower profile | `rates.get` + `metrics` + `followers.get` | **$0.072 / creator** | **$1.44** |
+| PGY search (20 creators/page, rates included) | `xiaohongshu.pgy.creators.search` | **$0.06 / page** | $0.06 |
+| PGY performance + follower demographics | `performance` + `followers.get` | **$0.12 / creator** | **$2.40** |
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-Initial discovery across both platforms costs **$0.044** (Xingtu search `$0.004` + PGY search `$0.04`); deep vetting (rates + engagement + follower demographics) costs **$0.048 per Douyin creator** and **$0.08 per Xiaohongshu creator**.
+At base rates, one discovery page on each platform costs about **$0.066**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### What if I only have a regular Douyin `sec_uid` instead of a Xingtu ID?
 
-Call `douyin.xingtu.creators.lookup` ($0.002) first to resolve the Xingtu creator ID, then query rates, metrics and audience breakdowns.
+Call `douyin.xingtu.creators.lookup` ($0.003) first to resolve the Xingtu creator ID, then query rates, metrics and audience breakdowns.
 
 ### Can I check Xiaohongshu follower quality and past sponsored notes?
 
-Yes. Use `xiaohongshu.pgy.creators.followers.metrics`, `followers.history` and `creators.notes.list` ($0.04 each).
+Yes. Use `xiaohongshu.pgy.creators.followers.metrics`, `followers.history` and `creators.notes.list` ($0.06 each).
 
 ### Can I do this without writing code?
 
@@ -129,7 +129,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

@@ -23,7 +23,7 @@ canonical: "https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/"
 ## 什么时候适合用 FeedMCP
 
 - 你想让 Claude、Cursor、WorkBuddy、Dify 或业务后端用一套代码通吃 21 个平台，不想为每个平台写几百行 JSON 清洗逻辑
-- 你需要微信指数、公众号认证主体、Meta/Google/LinkedIn 广告库或 X 按条计费（$0.0003/条）等单一上游覆盖不到的数据
+- 你需要微信指数、公众号认证主体、Meta/Google/LinkedIn 广告库或 X 按条计费（$0.0005/条）等单一上游覆盖不到的数据
 
 ## 什么时候更适合其他方案
 
@@ -43,7 +43,7 @@ canonical: "https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/"
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

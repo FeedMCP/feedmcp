@@ -1,6 +1,6 @@
 ---
 title: "X（Twitter）官方 API 价格对比（2026）：官方按资源计费与 FeedMCP 按次计费 | FeedMCP"
-description: "比较 X 官方按资源计费与 FeedMCP 的搜索、帖子和对话串单价。官方读帖 $0.005/条，FeedMCP 搜索 $0.005/页。"
+description: "比较 X 官方按资源计费与 FeedMCP 的搜索、帖子和对话串单价。官方读帖 $0.005/条，FeedMCP 搜索 $0.01/页。"
 canonical: "https://feedmcp.com/zh/compare/x-twitter-data-api/"
 ---
 [方案对比](../compare.md)
@@ -8,30 +8,30 @@ canonical: "https://feedmcp.com/zh/compare/x-twitter-data-api/"
 
 # X（Twitter）官方 API 价格对比（2026）：官方按资源计费与 FeedMCP 按次计费
 
-X 官方 API 采用按量预购点数，普通读帖 $0.005/条，读取用户资料 $0.010/个。FeedMCP 专注公开数据的读取，搜索按页 $0.005，引用、提及和对话串按返回条数计费。两边的每千条成本受搜索分页、结果数量和重复读取规则影响。
+X 官方 API 采用按量预购点数，普通读帖 $0.005/条，读取用户资料 $0.010/个。FeedMCP 专注公开数据的读取，搜索按页 $0.01，引用、提及和对话串按返回条数计费。两边的每千条成本受搜索分页、结果数量和重复读取规则影响。
 
-## 3 行代码测试按次付费 X API（$0.005/次）
+## 3 行代码测试按次付费 X API（$0.01/次）
 
-注册即送 **$0.10 免费额度**（免绑卡，可调 20 次 X 关键词搜索），支持 REST API 与远程 MCP（`https://api.feedmcp.com/mcp`）：
+注册即送 **$0.10 免费额度**（免绑卡，可调 10 次 X 关键词搜索），支持 REST API 与远程 MCP（`https://api.feedmcp.com/mcp`）：
 
 ```bash
-# 搜索 X 推文（固定 $0.005/次，失败不收费）
+# 搜索 X 推文（固定 $0.01/次，失败不收费）
 curl "https://api.feedmcp.com/v1/x/posts/search?keyword=openai+api" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.005"
+  -H "X-Max-Price: 0.01"
 
-# 读取完整对话串（按条计费 $0.0003/条，单次上限 $0.015）
+# 读取完整对话串（按条计费 $0.0005/条，单次上限 $0.025）
 curl "https://api.feedmcp.com/v1/x/posts/thread/list?id=1937965171194167625" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.015"
+  -H "X-Max-Price: 0.025"
 ```
 
 ## 核心维度对比
 
 | 任务 | X 官方 API | FeedMCP |
 | --- | --- | --- |
-| 搜索 1,000 条不同的推文 | $5.00（$0.005/条） | 约 $0.25，按每页返回 20 条、50 页计算 |
-| 读取 1,000 条引用或对话串记录 | $5.00（按计费的推文资源计） | $0.30（$0.0003/条） |
+| 搜索 1,000 条不同的推文 | $5.00（$0.005/条） | 约 $0.50，按每页返回 20 条、50 页计算 |
+| 读取 1,000 条引用或对话串记录 | $5.00（按计费的推文资源计） | $0.50（$0.0005/条） |
 | 发布普通推文 | $0.015/次 | 仅提供公开数据读取 |
 
 ## 什么时候适合用 FeedMCP
@@ -57,11 +57,11 @@ curl "https://api.feedmcp.com/v1/x/posts/thread/list?id=1937965171194167625" \
 
 ### FeedMCP 读取 1,000 条推文大概多少？
 
-搜索每页 $0.005，若每页返回 20 条，1,000 条约 $0.25。引用、提及和对话串按 $0.0003/条计费。
+搜索每页 $0.01，若每页返回 20 条，1,000 条约 $0.50。引用、提及和对话串按 $0.0005/条计费。
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

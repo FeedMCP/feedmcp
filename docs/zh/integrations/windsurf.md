@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/windsurf/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
+| 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 
@@ -49,8 +49,8 @@ canonical: "https://feedmcp.com/zh/integrations/windsurf/"
 
 | 可以直接复制的问题 | 预计花费 |
 | --- | --- |
-| 用 FeedMCP 查一下 B 站今天热门榜前 10 和对应 UP 主信息 | 1 次调用，$0.002 |
-| 帮我查一下竞品公司在 LinkedIn 广告库里正在投的广告 | 1 次调用，$0.004 |
+| 用 FeedMCP 查一下 B 站今天热门榜前 10 和对应 UP 主信息 | 1 次调用，$0.003 |
+| 帮我查一下竞品公司在 LinkedIn 广告库里正在投的广告 | 1 次调用，$0.006 |
 | 读取这篇小红书笔记和前两页评论，总结用户最关心的参数 | 3 次调用，$0.06 |
 
 ## 注意事项
@@ -61,7 +61,7 @@ canonical: "https://feedmcp.com/zh/integrations/windsurf/"
 
 ### Windsurf 接 FeedMCP 要多少钱？
 
-按次付费、没有月费，每次 $0.0003 起（大多数平台 $0.002/次，小红书和微信 $0.02/次），失败调用不收费。注册送 $0.10 试用额度。
+按次付费、没有月费，每次 $0.0005 起（大多数平台 $0.003/次，小红书和微信 $0.03/次），失败调用不收费。注册送 $0.10 试用额度。
 
 ### 怎么防止 Windsurf 自动调用把余额花超？
 

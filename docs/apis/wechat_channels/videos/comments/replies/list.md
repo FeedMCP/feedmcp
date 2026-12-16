@@ -1,6 +1,6 @@
 ---
-title: "WeChat Channels comment replies API: $0.015 a call | FeedMCP"
-description: "Replies under one WeChat Channels comment: text, time, author and likes, page by page. $0.015 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "WeChat Channels comment replies API: $0.025 a call | FeedMCP"
+description: "Replies under one WeChat Channels comment: text, time, author and likes, page by page. $0.025 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/"
 ---
 [Data APIs](../../../../../apis.md) / [WeChat Channels](../../../../wechat_channels.md)
@@ -14,7 +14,7 @@ Replies under one WeChat Channels comment: text, time, author and likes, page by
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat_channels/videos/comments/replies/list` |
 | ID | `wechat_channels.videos.comments.replies.list` |
-| Price | **$0.015** / call |
+| Price | **$0.025** / call |
 | Returns | A page of Comment objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -48,7 +48,7 @@ Replies under one WeChat Channels comment: text, time, author and likes, page by
 
 ## When you are charged
 
-$0.015 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.025 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -97,7 +97,7 @@ From an AI with FeedMCP installed, the `call` tool:
     "id": "15058732371329359498",
     "post_id": "15058726671859124766"
   },
-  "max_price": "0.015"
+  "max_price": "0.025"
 }
 ```
 
@@ -147,10 +147,10 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.015",
+      "amount": "0.025",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -162,18 +162,18 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other WeChat Channels endpoints
 
-- [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.02
-- [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.05
+- [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.09
 
 ## Questions
 
 ### How much does the WeChat Channels comment replies endpoint cost?
 
-$0.015 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.025 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

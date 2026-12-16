@@ -1,6 +1,6 @@
 ---
 title: "Pinterest API：3 个接口，按次付费 | FeedMCP"
-description: "Pinterest 数据接口：内容和搜索，每次 $0.004 起，失败不收费，不需要 Pinterest 账号。"
+description: "Pinterest 数据接口：内容和搜索，每次 $0.006 起，失败不收费，不需要 Pinterest 账号。"
 canonical: "https://feedmcp.com/zh/apis/pinterest/"
 ---
 [数据接口](../apis.md) / Pinterest
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/pinterest/"
 
 # Pinterest 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 3 个 Pinterest 公开数据接口，覆盖内容和搜索，每次 **$0.004 起**，纯按次付费（无月费）、**失败不收费**。不需要 Pinterest 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 3 个 Pinterest 公开数据接口，覆盖内容和搜索，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Pinterest 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 3 个接口
 
@@ -16,9 +16,9 @@ canonical: "https://feedmcp.com/zh/apis/pinterest/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜 Pin：标题、描述、图片和发布者，可往后翻页 | $0.004 |
-| [Pinterest Pin 详情](https://feedmcp.com/zh/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个 Pin 的标题、描述、图片、外链、发布者，以及收藏、转存、评论和分享数 | $0.004 |
-| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个画板里的 Pin：标题、描述、图片、发布者和收藏数，可往后翻页 | $0.004 |
+| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜 Pin：标题、描述、图片和发布者，可往后翻页 | $0.006 |
+| [Pinterest Pin 详情](https://feedmcp.com/zh/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个 Pin 的标题、描述、图片、外链、发布者，以及收藏、转存、评论和分享数 | $0.006 |
+| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个画板里的 Pin：标题、描述、图片、发布者和收藏数，可往后翻页 | $0.006 |
 
 ## 在 AI 里用
 
@@ -32,7 +32,7 @@ canonical: "https://feedmcp.com/zh/apis/pinterest/"
 
 ### Pinterest 接口多少钱？
 
-每次 $0.004 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.006 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Pinterest 账号或者登录吗？
 

@@ -8,20 +8,20 @@ canonical: "https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecomme
 
 # 电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）
 
-做电商选品和消费品投放，只靠人工翻千瓜、飞瓜网页看板很难把「多品类关键词逐日升温曲线 + 双平台爆款视频/笔记互动增量」自动汇总进自己的飞书表或 BI 系统。通过 FeedMCP，**一把 API Key 同时覆盖抖音巨量算数（每日指数 `$0.006`、关联词 `$0.002`、高指数低粉爆款视频 `$0.002`）和小红书蒲公英（关键词每日指数与关联词 `$0.04`、热榜笔记 `$0.04`、关键词搜笔记 `$0.04`）**，所有内容与互动字段完全统一，失败扣费 `$0.00`。查看[抖音 29 个接口](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)、[小红书 22 个接口](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+做电商选品和消费品投放，只靠人工翻千瓜、飞瓜网页看板很难把「多品类关键词逐日升温曲线 + 双平台爆款视频/笔记互动增量」自动汇总进自己的飞书表或 BI 系统。通过 FeedMCP，**一把 API Key 同时覆盖抖音巨量算数（每日指数 `$0.01`、关联词 `$0.003`、高指数低粉爆款视频 `$0.003`）和小红书蒲公英（关键词每日指数与关联词 `$0.06`、热榜笔记 `$0.06`、关键词搜笔记 `$0.06`）**，所有内容与互动字段完全统一，失败扣费 `$0.00`。查看[抖音 29 个接口](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)、[小红书 22 个接口](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/index/keywords/history` | $0.006 |
-| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/index/keywords/related` | $0.002 |
-| [巨量算数高指数视频](https://feedmcp.com/zh/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/index/videos/search` | $0.002 |
-| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/videos/search` | $0.02 |
-| [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/pgy/keywords/history` | $0.04 |
-| [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/pgy/keywords/related` | $0.04 |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 |
-| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/trends/list` | $0.002 |
+| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/index/keywords/history` | $0.01 |
+| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/index/keywords/related` | $0.003 |
+| [巨量算数高指数视频](https://feedmcp.com/zh/apis/douyin/index/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/index/videos/search` | $0.003 |
+| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/videos/search` | $0.03 |
+| [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/pgy/keywords/history` | $0.06 |
+| [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/pgy/keywords/related` | $0.06 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） |
+| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/trends/list` | $0.003 |
 
 ## 实现步骤
 
@@ -31,11 +31,11 @@ canonical: "https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecomme
 
 ### 2. 同时拉取抖音巨量算数与小红书蒲公英的每日搜索指数与关联词
 
-抖音调 `douyin.index.keywords.history`（`$0.006`，可一次传多个词）和 `douyin.index.keywords.related`（`$0.002`）；小红书调 `xiaohongshu.pgy.keywords.history`（`$0.04`）和 `xiaohongshu.pgy.keywords.related`（`$0.04`），发现正在起量的新长尾需求。
+抖音调 `douyin.index.keywords.history`（`$0.01`，可一次传多个词）和 `douyin.index.keywords.related`（`$0.003`）；小红书调 `xiaohongshu.pgy.keywords.history`（`$0.06`）和 `xiaohongshu.pgy.keywords.related`（`$0.06`），发现正在起量的新长尾需求。
 
 ### 3. 对升温关键词追查双平台爆款视频/笔记的点赞、收藏与评论数
 
-抖音调 `douyin.index.videos.search`（`$0.002`，支持筛选 `low_fans_hit` 低粉爆款）或 `douyin.videos.search`（`$0.02`），小红书调 `xiaohongshu.notes.search`（`$0.04`，`sort=likes&time=week`），把双平台爆款导出到同一张选品表。
+抖音调 `douyin.index.videos.search`（`$0.003`，支持筛选 `low_fans_hit` 低粉爆款）或 `douyin.videos.search`（`$0.03`），小红书调 `xiaohongshu.notes.search`（`$0.04`，`sort=likes&time=week`），把双平台爆款导出到同一张选品表。
 
 ## 完整代码示例
 
@@ -46,25 +46,25 @@ API = "https://api.feedmcp.com"
 AUTH = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"}
 
 def daily_keyword_report(keyword: str):
-    # 1. 抖音巨量算数：每日热度指数 + 低粉爆款视频（$0.006 + $0.002）
+    # 1. 抖音巨量算数：每日热度指数 + 低粉爆款视频（$0.01 + $0.003）
     dy_hist = requests.get(
         f"{API}/v1/douyin/index/keywords/history",
         params={"keywords": keyword},
-        headers={**AUTH, "X-Max-Price": "0.006"},
+        headers={**AUTH, "X-Max-Price": "0.01"},
         timeout=30,
     ).json()["data"]
     dy_hits = requests.get(
         f"{API}/v1/douyin/index/videos/search",
         params={"keyword": keyword, "time": "7d", "type": "low_fans_hit", "limit": 10},
-        headers={**AUTH, "X-Max-Price": "0.002"},
+        headers={**AUTH, "X-Max-Price": "0.003"},
         timeout=30,
     ).json()["data"]["items"]
 
-    # 2. 小红书蒲公英关键词每日指数 + 近 7 天高赞笔记（$0.04 + $0.04）
+    # 2. 小红书蒲公英关键词每日指数 + 近 7 天高赞笔记（$0.06 + $0.06）
     xhs_hist = requests.get(
         f"{API}/v1/xiaohongshu/pgy/keywords/history",
         params={"keyword": keyword},
-        headers={**AUTH, "X-Max-Price": "0.04"},
+        headers={**AUTH, "X-Max-Price": "0.06"},
         timeout=30,
     ).json()["data"]
     xhs_hits = requests.get(
@@ -95,15 +95,15 @@ if __name__ == "__main__":
 
 ## 费用估算
 
-单个品类词跑完「抖音巨量算数每日指数 `$0.006` + 抖音低粉爆款视频 `$0.002` + 小红书蒲公英指数 `$0.04` + 小红书近一周高赞笔记 `$0.04`」共 4 次调用，总计 **$0.088**，用新用户免费 `$0.10` 试用额度即可完整跑通 1 个词！每天追踪 5 个核心品类词，30 天月费仅约 **$13.2**（无固定 SaaS 年费）。
+按基础价计算，示例一轮约 **$0.113**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ## 双平台电商选品监控月度成本参考
 
 | 选品监控方案 | 涉及接口组合 | 单日费用 | 30 天预估 |
 | --- | --- | --- | --- |
-| 仅用抖音巨量算数盯 20 个词 + 低粉爆款视频 | `index.keywords.history` + `index.videos.search` | **$0.16 / 天** | **$4.8 / 月** |
-| 5 个重点品类词每日双平台热度 + 爆款笔记/视频 | 巨量算数 + 蒲公英指数 + 双平台爆款搜索 | **$0.44 / 天** | **$13.2 / 月** |
-| 每周补查 10 个飙升词的双平台关联长尾词 | `index.keywords.related` + `pgy.keywords.related` | **$0.42 / 周** | **$1.68 / 月** |
+| 仅用抖音巨量算数盯 20 个词 + 低粉爆款视频 | `index.keywords.history` + `index.videos.search` | **$0.26 / 天** | **$7.8 / 月** |
+| 5 个重点品类词每日双平台热度 + 爆款笔记/视频 | 巨量算数 + 蒲公英指数 + 双平台爆款搜索 | **$0.565 / 天** | **$16.95 / 月** |
+| 每周补查 10 个飙升词的双平台关联长尾词 | `index.keywords.related` + `pgy.keywords.related` | **$0.63 / 周** | **$2.52 / 月** |
 
 注意：抖音巨量算数与小红书蒲公英的指数口径各自独立，建议分别计算环比增速后再横向排品类优先级。想直接看每日免费热点榜单？访问 [今日全网热搜榜](https://feedmcp.com/zh/tools/hot-search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
@@ -111,11 +111,11 @@ if __name__ == "__main__":
 
 ### 跑完这份教程大概要花多少钱？
 
-单个品类词跑完「抖音巨量算数每日指数 `$0.006` + 抖音低粉爆款视频 `$0.002` + 小红书蒲公英指数 `$0.04` + 小红书近一周高赞笔记 `$0.04`」共 4 次调用，总计 **$0.088**，用新用户免费 `$0.10` 试用额度即可完整跑通 1 个词！每天追踪 5 个核心品类词，30 天月费仅约 **$13.2**（无固定 SaaS 年费）。
+按基础价计算，示例一轮约 **$0.113**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ### 可以直接筛选抖音「低粉爆款」和小红书「近期爆文」吗？
 
-可以。抖音 `douyin.index.videos.search`（仅 $0.002/次）原生支持 `type=low_fans_hit`（低粉爆款）、`high_completion`（高完播）；小红书支持 `xiaohongshu.pgy.notes.trending`（内容广场热门笔记，$0.04）和 `xiaohongshu.notes.search`（按 `sort=likes` + `time=week` 筛选）。
+可以。抖音 `douyin.index.videos.search`（仅 $0.003/次）原生支持 `type=low_fans_hit`（低粉爆款）、`high_completion`（高完播）；小红书支持 `xiaohongshu.pgy.notes.trending`（内容广场热门笔记，$0.04）和 `xiaohongshu.notes.search`（按 `sort=likes` + `time=week` 筛选）。
 
 ### 抖音和小红书的返回字段一样吗？需要写两套解析器吗？
 
@@ -137,7 +137,7 @@ if __name__ == "__main__":
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](https://feedmcp.com/zh/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [消费品牌声量周报怎么用 API 自动生成？小红书、微博、公众号讨论量 + 微信指数（2026）](https://feedmcp.com/zh/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

@@ -1,6 +1,6 @@
 ---
 title: "LinkedIn API：8 个接口，按次付费 | FeedMCP"
-description: "LinkedIn 数据接口：内容、账号、广告和搜索，每次 $0.004 起，失败不收费，不需要 LinkedIn 账号。"
+description: "LinkedIn 数据接口：内容、账号、广告和搜索，每次 $0.006 起，失败不收费，不需要 LinkedIn 账号。"
 canonical: "https://feedmcp.com/zh/apis/linkedin/"
 ---
 [数据接口](../apis.md) / LinkedIn
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/linkedin/"
 
 # LinkedIn 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 8 个 LinkedIn 公开数据接口，覆盖内容、账号、广告和搜索，每次 **$0.004 起**，纯按次付费（无月费）、**失败不收费**。不需要 LinkedIn 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 8 个 LinkedIn 公开数据接口，覆盖内容、账号、广告和搜索，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 LinkedIn 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 8 个接口
 
@@ -16,23 +16,23 @@ canonical: "https://feedmcp.com/zh/apis/linkedin/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找公开帖子，带作者、时间、点赞和评论数；结果来自搜索引擎收录的 LinkedIn 页面 | $0.004 |
-| [LinkedIn 帖子详情](https://feedmcp.com/zh/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条公开帖子的正文、作者、时间、点赞和评论数；视频帖带字幕 | $0.004 |
-| [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公司主页最近发的帖子：正文、时间和链接，每页 10 条，可往后翻页 | $0.004 |
+| [LinkedIn 帖子搜索](https://feedmcp.com/zh/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找公开帖子，带作者、时间、点赞和评论数；结果来自搜索引擎收录的 LinkedIn 页面 | $0.006 |
+| [LinkedIn 帖子详情](https://feedmcp.com/zh/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条公开帖子的正文、作者、时间、点赞和评论数；视频帖带字幕 | $0.006 |
+| [LinkedIn 公司发的帖子](https://feedmcp.com/zh/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公司主页最近发的帖子：正文、时间和链接，每页 10 条，可往后翻页 | $0.006 |
 
 ### 账号（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [LinkedIn 个人资料](https://feedmcp.com/zh/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个人的公开资料：名字、头像、地区、简介、关注人数，以及工作经历和教育 | $0.004 |
-| [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公司的介绍、行业、规模、总部、官网、关注人数和员工数 | $0.004 |
+| [LinkedIn 个人资料](https://feedmcp.com/zh/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个人的公开资料：名字、头像、地区、简介、关注人数，以及工作经历和教育 | $0.006 |
+| [LinkedIn 公司主页](https://feedmcp.com/zh/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公司的介绍、行业、规模、总部、官网、关注人数和员工数 | $0.006 |
 
 ### 广告（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词或公司搜 LinkedIn 广告库：广告主、文案、标题、图片视频、广告类型和出资方，每页 24 条；可按国家筛选 | $0.004 |
-| [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | LinkedIn 广告库里的一条广告：广告主、文案、标题、图片视频、落地页、广告类型、出资方，以及有的话投放日期和展示量 | $0.004 |
+| [LinkedIn 广告搜索](https://feedmcp.com/zh/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词或公司搜 LinkedIn 广告库：广告主、文案、标题、图片视频、广告类型和出资方，每页 24 条；可按国家筛选 | $0.006 |
+| [LinkedIn 广告详情](https://feedmcp.com/zh/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | LinkedIn 广告库里的一条广告：广告主、文案、标题、图片视频、落地页、广告类型、出资方，以及有的话投放日期和展示量 | $0.006 |
 
 ### 字幕（1）
 
@@ -52,7 +52,7 @@ canonical: "https://feedmcp.com/zh/apis/linkedin/"
 
 ### LinkedIn 接口多少钱？
 
-每次 $0.004 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.006 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 LinkedIn 账号或者登录吗？
 

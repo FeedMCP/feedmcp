@@ -1,6 +1,6 @@
 ---
-title: "Google 广告详情 API：每次 $0.004 | FeedMCP"
-description: "Google 广告透明中心里的一条广告：标题、描述、图片、格式、投放的国家，以及首次和最近投放时间。 成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "Google 广告详情 API：每次 $0.006 | FeedMCP"
+description: "Google 广告透明中心里的一条广告：标题、描述、图片、格式、投放的国家，以及首次和最近投放时间。 成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/google/ads/get/"
 ---
 [数据接口](../../../apis.md) / [Google 广告透明中心](../../google.md)
@@ -14,7 +14,7 @@ Google 广告透明中心里的一条广告：标题、描述、图片、格式�
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/google/ads/get` |
 | ID | `google.ads.get` |
-| 价格 | **$0.004** / 次 |
+| 价格 | **$0.006** / 次 |
 | 返回 | 一个 广告对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -55,7 +55,7 @@ Google 广告透明中心里的一条广告：标题、描述、图片、格式�
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -103,7 +103,7 @@ console.log(await res.json());
   "params": {
     "url": "https://adstransparency.google.com/advertiser/AR08171864262113755137/creative/CR05503456503366942721"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -152,10 +152,10 @@ console.log(await res.json());
     "platform": "google",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -167,14 +167,14 @@ console.log(await res.json());
 
 ## Google 广告透明中心的其他接口
 
-- [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
+- [Google 广告主的广告](https://feedmcp.com/zh/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Google 广告主搜索](https://feedmcp.com/zh/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题
 
 ### Google 广告详情接口多少钱？
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

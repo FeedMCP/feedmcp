@@ -1,6 +1,6 @@
 ---
-title: "公众号主体信息 API：每次 $0.10 | FeedMCP"
-description: "一个公众号的注册主体：公司名、主体类型、注册国家、认证状态和日期、注册时间，以及授权的第三方服务。 成功取到数据一次 $0.10。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "公众号主体信息 API：每次 $0.22 | FeedMCP"
+description: "一个公众号的注册主体：公司名、主体类型、注册国家、认证状态和日期、注册时间，以及授权的第三方服务。 成功取到数据一次 $0.22。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/"
 ---
 [数据接口](../../../../apis.md) / [微信公众号](../../../wechat_mp.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/wechat_mp/accounts/owner/get` |
 | ID | `wechat_mp.accounts.owner.get` |
-| 价格 | **$0.10** / 次 |
+| 价格 | **$0.22** / 次 |
 | 返回 | 一个 账号对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -65,7 +65,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.10。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.22。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -113,7 +113,7 @@ console.log(await res.json());
   "params": {
     "id": "rmrbwx"
   },
-  "max_price": "0.10"
+  "max_price": "0.22"
 }
 ```
 
@@ -157,10 +157,10 @@ console.log(await res.json());
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.10",
+      "amount": "0.22",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -172,19 +172,19 @@ console.log(await res.json());
 
 ## 微信公众号的其他接口
 
-- [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
+- [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08）
+- [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.05）
+- [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.11）
 
 ## 常见问题
 
 ### 公众号主体信息接口多少钱？
 
-成功取到数据一次 $0.10。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.22。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

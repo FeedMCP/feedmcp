@@ -20,7 +20,7 @@ canonical: "https://feedmcp.com/zh/compare/western-social-media-mcp-servers/"
 | --- | --- | --- | --- | --- | --- |
 | 默认暴露工具数（上下文占用） | **4 个**（`find`、`describe`、`call`、`account`；发现与查价免费） | 默认 **3 个**（`find_endpoints`、`call_endpoint`、`get_credits`） | **7 个**（含发现、估价、执行与集合翻页） | 精简模式 **7 个**（`?tools=minimal`，支持批量 `batch`） | 随所选 Actor 数量线性膨胀（多平台常达数十个工具） |
 | 六大欧美社媒覆盖 | ✅ YouTube、X、Instagram、TikTok（含 Shop）、LinkedIn、Reddit 全部统一字段 | ✅ 覆盖六大欧美社媒 | ✅ 覆盖六大社媒及电商/搜索等平台 | ✅ 覆盖六大社媒及 Facebook 等 | ✅ 需自行挑选并组合不同作者的 Actor |
-| 四大竞品广告库 | ✅ **Meta、Google、LinkedIn、TikTok 欧洲广告库**（统一 `ad` 对象，`$0.004`/次） | ⭕ 以社媒内容接口为主 | ⭕ 含 LinkedIn 广告等部分覆盖 | ⭕ 含 LinkedIn 广告库等部分接口 | ⭕ 依赖第三方独立广告爬虫 Actor |
+| 四大竞品广告库 | ✅ **Meta、Google、LinkedIn、TikTok 欧洲广告库**（统一 `ad` 对象，`$0.006`/次） | ⭕ 以社媒内容接口为主 | ⭕ 含 LinkedIn 广告等部分覆盖 | ⭕ 含 LinkedIn 广告库等部分接口 | ⭕ 依赖第三方独立广告爬虫 Actor |
 | 视频字幕逐字稿（7 平台） | ✅ YouTube、TikTok、IG Reels、X、Reddit、LinkedIn、Meta 视频广告（`$0.006`/次） | ⭕ 部分视频平台支持 | ⭕ 部分平台支持 | ⭕ 部分平台支持 | ⭕ 需额外挂载字幕提取 Actor |
 | 认证方式（Claude / ChatGPT / IDE） | ✅ **OAuth 2.1 免 Key 登录**（RFC 9728 动态注册）+ Bearer API Key | API Key / 托管认证 | OAuth 或 API Key | OAuth 或 API Key | OAuth 或 Apify Token |
 | 防刷爆控费护栏 | ✅ **单 Key 花费上限 + 单次 `X-Max-Price` + 24h `Idempotency-Key` + 失败 `$0.00`** | 按积分扣费，`get_credits` 查余量 | 集合工具支持 credit cap 限额 | 按调用扣费 | 账户级用量限额；Actor 启动与代理开销另计 |
@@ -52,7 +52,7 @@ canonical: "https://feedmcp.com/zh/compare/western-social-media-mcp-servers/"
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

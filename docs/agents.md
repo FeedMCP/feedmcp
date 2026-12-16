@@ -28,9 +28,9 @@ Once signed in: call MCP `account` or `GET https://api.feedmcp.com/v1/me` (free)
 Once verified, reply to the user in their language using this shape (fill `{topic}` and `{brand}` from what you know about the user's repo, product, or task):
 
 ```
-FeedMCP is connected · balance $${balance} ($0.0003–$0.04/call, failed calls free)
+FeedMCP is connected · balance $${balance} ($0.0005–$0.22/call, failed calls free)
 Try:
-- "Pull today's Douyin, Weibo and X trending topics and pick 3 content angles" (3 calls, $0.006)
+- "Pull today's Douyin, Weibo and X trending topics and pick 3 content angles" (3 calls, $0.016)
 - "Search Xiaohongshu or TikTok for {topic} and summarize user pain points from comments"
 - "Check active ads for {brand} in the Meta and Google Ad Libraries"
 ```

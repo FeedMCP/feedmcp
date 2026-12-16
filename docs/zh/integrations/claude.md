@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/claude/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
+| 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 
@@ -67,7 +67,7 @@ canonical: "https://feedmcp.com/zh/integrations/claude/"
 
 ### Claude（Desktop / Web） 接 FeedMCP 要多少钱？
 
-按次付费、没有月费，每次 $0.0003 起（大多数平台 $0.002/次，小红书和微信 $0.02/次），失败调用不收费。注册送 $0.10 试用额度。
+按次付费、没有月费，每次 $0.0005 起（大多数平台 $0.003/次，小红书和微信 $0.03/次），失败调用不收费。注册送 $0.10 试用额度。
 
 ### 怎么防止 Claude（Desktop / Web） 自动调用把余额花超？
 

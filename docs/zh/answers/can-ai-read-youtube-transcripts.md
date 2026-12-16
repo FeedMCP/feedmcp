@@ -1,6 +1,6 @@
 ---
 title: "怎么让 AI 批量获取 YouTube 视频字幕、评论和频道视频列表？ | FeedMCP"
-description: "FeedMCP 提供 8 个 YouTube 接口（失败或无字幕均不扣费）：视频搜索、视频详情、评论及回复、频道搜索与频道视频列表 $0.002/次，带时间戳的字幕全文（youtube.videos.transcript.get）$0.006/次，可通过 MCP 或 HTTP 直接调用。"
+description: "FeedMCP 提供 8 个 YouTube 接口（失败或无字幕均不扣费）：视频搜索、视频详情、评论及回复、频道搜索与频道视频列表 $0.003/次，带时间戳的字幕全文（youtube.videos.transcript.get）$0.006/次，可通过 MCP 或 HTTP 直接调用。"
 canonical: "https://feedmcp.com/zh/answers/can-ai-read-youtube-transcripts/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-youtube-transcripts/"
 
 # 怎么让 AI 批量获取 YouTube 视频字幕、评论和频道视频列表？
 
-FeedMCP 提供 **8 个 YouTube 接口**（失败或无字幕均不扣费）：视频搜索、视频详情、评论及回复、频道搜索与频道视频列表 **$0.002/次**，**带时间戳的字幕全文（`youtube.videos.transcript.get`）$0.006/次**，可通过 MCP 或 HTTP 直接调用。
+FeedMCP 提供 **8 个 YouTube 接口**（失败或无字幕均不扣费）：视频搜索、视频详情、评论及回复、频道搜索与频道视频列表 **$0.003/次**，**带时间戳的字幕全文（`youtube.videos.transcript.get`）$0.006/次**，可通过 MCP 或 HTTP 直接调用。
 
 无需申请 Google Cloud YouTube Data API 配额，也不会在云服务器 IP 上遇到字幕抓取被封的问题。获取字幕返回全文和带时间戳的分段，方便 AI 直接总结长视频并定位关键片段。详见 [YouTube API](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -17,9 +17,9 @@ FeedMCP 提供 **8 个 YouTube 接口**（失败或无字幕均不扣费）：�
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
 | [YouTube 视频字幕](https://feedmcp.com/zh/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.transcript.get` | $0.006 | YouTube 视频的字幕全文和带时间的分段，可选语言；用平台自带字幕，不限视频长度 |
-| [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.search` | $0.002 | 按关键词搜视频，可限定上传时间、语言和国家 |
-| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.list` | $0.002 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 |
-| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.channels.videos.list` | $0.002 | 一个频道发过的视频，从新到旧，带播放量，可翻页 |
+| [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.search` | $0.003 | 按关键词搜视频，可限定上传时间、语言和国家 |
+| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.list` | $0.003 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 |
+| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.channels.videos.list` | $0.003 | 一个频道发过的视频，从新到旧，带播放量，可翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -45,7 +45,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=dQw4w9WgXcQ" \
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=dQw4w9WgXcQ" \
 
 ### 怎么让 AI 批量获取 YouTube 视频字幕、评论和频道视频列表？
 
-FeedMCP 提供 **8 个 YouTube 接口**（失败或无字幕均不扣费）：视频搜索、视频详情、评论及回复、频道搜索与频道视频列表 **$0.002/次**，**带时间戳的字幕全文（`youtube.videos.transcript.get`）$0.006/次**，可通过 MCP 或 HTTP 直接调用。
+FeedMCP 提供 **8 个 YouTube 接口**（失败或无字幕均不扣费）：视频搜索、视频详情、评论及回复、频道搜索与频道视频列表 **$0.003/次**，**带时间戳的字幕全文（`youtube.videos.transcript.get`）$0.006/次**，可通过 MCP 或 HTTP 直接调用。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

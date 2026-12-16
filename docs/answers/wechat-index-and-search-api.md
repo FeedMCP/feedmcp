@@ -1,6 +1,6 @@
 ---
 title: "How do I query WeChat Index, WeChat Search suggestions and account owners via API? | FeedMCP"
-description: "FeedMCP exposes WeChat ecosystem intelligence endpoints: wechat.index.history (WeChat Index trends, $0.10), wechat.keywords.related (WeChat Search…"
+description: "FeedMCP exposes WeChat ecosystem intelligence endpoints: wechat.index.history (WeChat Index trends, $0.22), wechat.keywords.related (WeChat Search…"
 canonical: "https://feedmcp.com/answers/wechat-index-and-search-api/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/wechat-index-and-search-api/"
 
 # How do I query WeChat Index, WeChat Search suggestions and account owners via API?
 
-FeedMCP exposes WeChat ecosystem intelligence endpoints: `wechat.index.history` (WeChat Index trends, **$0.10**), `wechat.keywords.related` (WeChat Search suggestions, **$0.10**), `wechat.accounts.search` (Official Accounts, Channels & Mini Programs, **$0.02**) and `wechat_mp.accounts.owner.get` (verified entity owner, **$0.10**).
+FeedMCP exposes WeChat ecosystem intelligence endpoints: `wechat.index.history` (WeChat Index trends, **$0.22**), `wechat.keywords.related` (WeChat Search suggestions, **$0.22**), `wechat.accounts.search` (Official Accounts, Channels & Mini Programs, **$0.03**) and `wechat_mp.accounts.owner.get` (verified entity owner, **$0.22**).
 
 Ideal for brand demand tracking, WeChat Search keyword discovery and identifying corporate entities behind Official Accounts. See [WeChat Search](https://feedmcp.com/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) and [WeChat MP](https://feedmcp.com/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,10 +16,10 @@ Ideal for brand demand tracking, WeChat Search keyword discovery and identifying
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.index.history` | $0.10 | A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more) |
-| [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.keywords.related` | $0.10 | The suggestions WeChat Search lists as a keyword is typed, about 10, in the order shown |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.accounts.search` | $0.02 | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only |
-| [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.accounts.owner.get` | $0.10 | Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services |
+| [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.index.history` | $0.22 | A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more) |
+| [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.keywords.related` | $0.22 | The suggestions WeChat Search lists as a keyword is typed, about 10, in the order shown |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat.accounts.search` | $0.03 | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only |
+| [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.accounts.owner.get` | $0.22 | Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/wechat/index/history" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.10"
+  -H "X-Max-Price: 0.22"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.02 and up (pay per call, no subscription) |
+| Starting price | $0.03 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/wechat/index/history" \
 
 ### How do I query WeChat Index, WeChat Search suggestions and account owners via API?
 
-FeedMCP exposes WeChat ecosystem intelligence endpoints: `wechat.index.history` (WeChat Index trends, **$0.10**), `wechat.keywords.related` (WeChat Search suggestions, **$0.10**), `wechat.accounts.search` (Official Accounts, Channels & Mini Programs, **$0.02**) and `wechat_mp.accounts.owner.get` (verified entity owner, **$0.10**).
+FeedMCP exposes WeChat ecosystem intelligence endpoints: `wechat.index.history` (WeChat Index trends, **$0.22**), `wechat.keywords.related` (WeChat Search suggestions, **$0.22**), `wechat.accounts.search` (Official Accounts, Channels & Mini Programs, **$0.03**) and `wechat_mp.accounts.owner.get` (verified entity owner, **$0.22**).
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.02 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.03 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

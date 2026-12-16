@@ -1,6 +1,6 @@
 ---
-title: "Bilibili trending searches API: $0.002 a call | FeedMCP"
-description: "Bilibili trending search terms right now. $0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
+title: "Bilibili trending searches API: $0.003 a call | FeedMCP"
+description: "Bilibili trending search terms right now. $0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
 canonical: "https://feedmcp.com/apis/bilibili/trends/list/"
 ---
 [Data APIs](../../../apis.md) / [Bilibili](../../bilibili.md)
@@ -14,7 +14,7 @@ Bilibili trending search terms right now.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/bilibili/trends/list` |
 | ID | `bilibili.trends.list` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | A page of Trend objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -39,7 +39,7 @@ Bilibili trending search terms right now.
 
 ## When you are charged
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -85,7 +85,7 @@ From an AI with FeedMCP installed, the `call` tool:
 {
   "endpoint": "bilibili.trends.list",
   "params": {},
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -127,10 +127,10 @@ The data below is made up; the shape is the real one.
     "platform": "bilibili",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -142,19 +142,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Bilibili endpoints
 
-- [Bilibili video](https://feedmcp.com/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Bilibili uploader profile](https://feedmcp.com/apis/bilibili/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Bilibili uploader videos](https://feedmcp.com/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Bilibili video](https://feedmcp.com/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Bilibili uploader profile](https://feedmcp.com/apis/bilibili/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Bilibili uploader videos](https://feedmcp.com/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [Bilibili video search](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
-- [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
 ## Questions
 
 ### How much does the Bilibili trending searches endpoint cost?
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 ### Do I need a platform account?
 

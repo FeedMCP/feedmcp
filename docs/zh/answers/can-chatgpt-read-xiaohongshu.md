@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-chatgpt-read-xiaohongshu/"
 
 # ChatGPT 能直接读小红书笔记和评论吗？不用填 API Key 的 OAuth 接入方法
 
-ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。**首选方式**是在 ChatGPT 添加 FeedMCP 的 **OAuth 2.1 远程 MCP 连接器（`https://api.feedmcp.com/mcp`，在浏览器登录点「允许」即可，不用填 API Key）**，连上后就能直接搜索笔记（**$0.04**）、读取正文和翻页获取评论及楼中楼回复（**$0.02**），失败不收费，不需要你的小红书账号。
+ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。**首选方式**是在 ChatGPT 添加 FeedMCP 的 **OAuth 2.1 远程 MCP 连接器（`https://api.feedmcp.com/mcp`，在浏览器登录点「允许」即可，不用填 API Key）**，连上后就能直接搜索笔记（**$0.04**）、读取正文和翻页获取评论及楼中楼回复（**$0.03**），失败不收费，不需要你的小红书账号。
 
 在 ChatGPT 网页版「设置 → 应用与连接器」填入 `https://api.feedmcp.com/mcp` 并选择 OAuth 登录点「允许」即可，新邮箱自动送 `$0.10` 试用额度；也支持在 Custom GPT Actions 里导入 `https://feedmcp.com/openapi.json` 搭配 Bearer Key。如果你同时想让 ChatGPT 或 Claude 读小红书和抖音，查看完整步骤：[不用填 API Key：OAuth 接入小红书和抖音 MCP](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 与 [ChatGPT 接入指南](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,10 +16,10 @@ ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04 | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02（主线路失败、改走备用线路时 $0.03） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.02 | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.users.notes.list` | $0.02 | 一个博主发过的笔记，从新到旧，可翻页 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.users.notes.list` | $0.03 | 一个博主发过的笔记，从新到旧，可翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -45,7 +45,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search?keyword=camping&sort=l
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search?keyword=camping&sort=l
 
 ### ChatGPT 能直接读小红书笔记和评论吗？不用填 API Key 的 OAuth 接入方法
 
-ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。**首选方式**是在 ChatGPT 添加 FeedMCP 的 **OAuth 2.1 远程 MCP 连接器（`https://api.feedmcp.com/mcp`，在浏览器登录点「允许」即可，不用填 API Key）**，连上后就能直接搜索笔记（**$0.04**）、读取正文和翻页获取评论及楼中楼回复（**$0.02**），失败不收费，不需要你的小红书账号。
+ChatGPT 默认联网无法稳定打开小红书页面（会遇到登录拦截和 461 风控）。**首选方式**是在 ChatGPT 添加 FeedMCP 的 **OAuth 2.1 远程 MCP 连接器（`https://api.feedmcp.com/mcp`，在浏览器登录点「允许」即可，不用填 API Key）**，连上后就能直接搜索笔记（**$0.04**）、读取正文和翻页获取评论及楼中楼回复（**$0.03**），失败不收费，不需要你的小红书账号。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

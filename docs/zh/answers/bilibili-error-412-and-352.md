@@ -1,6 +1,6 @@
 ---
 title: "调 B 站接口报 -412 或 -352 风控怎么解决？ | FeedMCP"
-description: "B 站的 -412（请求被拦截）和 -352（风控校验失败）通常由缺失 WBI 签名、云服务器 IP 被拉黑或无有效 buvid3/Cookie 引起。使用 FeedMCP 的 B 站接口 无需自己维护 WBI 算法、代理池或 Cookie，视频/评论/UP 主接口全部 $0.002/次（搜索 $0.003）"
+description: "B 站的 -412（请求被拦截）和 -352（风控校验失败）通常由缺失 WBI 签名、云服务器 IP 被拉黑或无有效 buvid3/Cookie 引起。使用 FeedMCP 的 B 站接口 无需自己维护 WBI 算法、代理池或 Cookie，视频/评论/UP 主接口全部 $0.003/次（搜索 $0.003）"
 canonical: "https://feedmcp.com/zh/answers/bilibili-error-412-and-352/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/bilibili-error-412-and-352/"
 
 # 调 B 站接口报 -412 或 -352 风控怎么解决？
 
-B 站的 **`-412`**（请求被拦截）和 **`-352`**（风控校验失败）通常由缺失 WBI 签名、云服务器 IP 被拉黑或无有效 `buvid3`/Cookie 引起。使用 **FeedMCP 的 B 站接口** 无需自己维护 WBI 算法、代理池或 Cookie，视频/评论/UP 主接口全部 **$0.002/次**（搜索 **$0.003**），失败不收费。
+B 站的 **`-412`**（请求被拦截）和 **`-352`**（风控校验失败）通常由缺失 WBI 签名、云服务器 IP 被拉黑或无有效 `buvid3`/Cookie 引起。使用 **FeedMCP 的 B 站接口** 无需自己维护 WBI 算法、代理池或 Cookie，视频/评论/UP 主接口全部 **$0.003/次**（搜索 **$0.003**），失败不收费。
 
 适合直接在 Cloudflare Workers、AWS、Vercel 或本地 AI Agent 里调用，不用担心海外/云服务器 IP 一请求就报 `-412`。详见 [B 站 API](https://feedmcp.com/zh/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,10 +16,10 @@ B 站的 **`-412`**（请求被拦截）和 **`-352`**（风控校验失败）�
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.get` | $0.002 | 一个视频的标题、简介、封面、时长、UP 主，以及播放、点赞、投币、收藏、弹幕、评论数 |
-| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.comments.list` | $0.002 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.get` | $0.003 | 一个视频的标题、简介、封面、时长、UP 主，以及播放、点赞、投币、收藏、弹幕、评论数 |
+| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.comments.list` | $0.003 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
 | [B 站视频搜索](https://feedmcp.com/zh/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.videos.search` | $0.003 | 按关键词搜视频，可按综合、最多播放、最新发布排序 |
-| [B 站 UP 主的视频](https://feedmcp.com/zh/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.users.videos.list` | $0.002 | 一个 UP 主发过的视频，从新到旧，可翻页 |
+| [B 站 UP 主的视频](https://feedmcp.com/zh/apis/bilibili/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `bilibili.users.videos.list` | $0.003 | 一个 UP 主发过的视频，从新到旧，可翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ B 站的 **`-412`**（请求被拦截）和 **`-352`**（风控校验失败）�
 ```bash
 curl "https://api.feedmcp.com/v1/bilibili/videos/get" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/bilibili/videos/get" \
 
 ### 调 B 站接口报 -412 或 -352 风控怎么解决？
 
-B 站的 **`-412`**（请求被拦截）和 **`-352`**（风控校验失败）通常由缺失 WBI 签名、云服务器 IP 被拉黑或无有效 `buvid3`/Cookie 引起。使用 **FeedMCP 的 B 站接口** 无需自己维护 WBI 算法、代理池或 Cookie，视频/评论/UP 主接口全部 **$0.002/次**（搜索 **$0.003**），失败不收费。
+B 站的 **`-412`**（请求被拦截）和 **`-352`**（风控校验失败）通常由缺失 WBI 签名、云服务器 IP 被拉黑或无有效 `buvid3`/Cookie 引起。使用 **FeedMCP 的 B 站接口** 无需自己维护 WBI 算法、代理池或 Cookie，视频/评论/UP 主接口全部 **$0.003/次**（搜索 **$0.003**），失败不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

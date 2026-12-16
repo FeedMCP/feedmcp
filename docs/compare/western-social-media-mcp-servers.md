@@ -20,7 +20,7 @@ Every tool exposed by an MCP server injects its JSON schema into the model's con
 | --- | --- | --- | --- | --- | --- |
 | Default MCP tool count (context footprint) | **4 compact tools** (`find`, `describe`, `call`, `account`; discovery & schema lookup are free) | **3 tools** by default (`find_endpoints`, `call_endpoint`, `get_credits`) | **7 tools** (discovery, cost estimate, execution & paginated collection) | **7 tools** in `?tools=minimal` mode (includes URL resolution & `batch`) | Scales with attached Actors (mounting 6 platforms loads dozens of tool schemas) |
 | Core 6 Western platforms | ✅ YouTube, X, Instagram, TikTok (+ Shop), LinkedIn & Reddit in **one normalized schema** | ✅ Covers all 6 Western platforms | ✅ Covers all 6 platforms + broader web sources | ✅ Covers all 6 platforms + Facebook | ✅ Requires selecting & wiring separate community Actors per platform |
-| 4 Public Ad Libraries | ✅ **Meta, Google Ads Transparency, LinkedIn & TikTok EU Ads** in one `ad` object (`$0.004`/call) | ⭕ Primarily organic social endpoints | ⭕ Partial ad coverage (e.g. LinkedIn ads) | ⭕ Partial ad coverage (e.g. LinkedIn Ad Library) | ⭕ Separate community Actors with varying schemas |
+| 4 Public Ad Libraries | ✅ **Meta, Google Ads Transparency, LinkedIn & TikTok EU Ads** in one `ad` object (`$0.006`/call) | ⭕ Primarily organic social endpoints | ⭕ Partial ad coverage (e.g. LinkedIn ads) | ⭕ Partial ad coverage (e.g. LinkedIn Ad Library) | ⭕ Separate community Actors with varying schemas |
 | 7-Platform Video Transcripts | ✅ YouTube, TikTok, IG Reels, X, Reddit, LinkedIn & Meta video ads (`$0.006`/call) | ⭕ Selected video platforms | ⭕ Selected platforms | ⭕ Selected platforms | ⭕ Separate transcript Actors required |
 | Auth for Claude, ChatGPT & IDEs | ✅ **OAuth 2.1 zero-key sign-in** (RFC 9728 + PKCE) + `Bearer fmk_live_…` API key | API key / hosted auth | OAuth or API key | OAuth or API key | OAuth or Apify API token |
 | Agent spend guardrails & failures | ✅ **Per-key spend cap + per-call `X-Max-Price` + 24h `Idempotency-Key` + `$0.00` on failed calls** | Credit balance check via `get_credits` | Credit cap on collection runs | Usage-based billing | Account limits; Actor compute & proxy runs vary by author |
@@ -56,7 +56,7 @@ Competitor tool counts and documented capabilities were checked against each pro
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 

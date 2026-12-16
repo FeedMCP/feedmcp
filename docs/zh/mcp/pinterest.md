@@ -1,6 +1,6 @@
 ---
 title: "Pinterest MCP 服务：3 个接口，让 Claude、Cursor 读 Pinterest | FeedMCP"
-description: "Pinterest 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 3 个 Pinterest 接口，每次 $0.004 起，免登录无封号风险。"
+description: "Pinterest 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 3 个 Pinterest 接口，每次 $0.006 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/pinterest/"
 ---
 [MCP](../mcp.md) / [Pinterest](../apis/pinterest.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/pinterest/"
 
 # Pinterest MCP 服务：让 Claude、Cursor 与 AI 直接读 Pinterest 数据
 
-一行配置把 **Pinterest MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **3 个 Pinterest 公开数据接口**。每次 **$0.004 起**，按次付费，失败不收费，无需 Pinterest 账号或 Cookie。
+一行配置把 **Pinterest MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **3 个 Pinterest 公开数据接口**。每次 **$0.006 起**，按次付费，失败不收费，无需 Pinterest 账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -40,21 +40,21 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
-| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `pinterest.pins.search` | 按关键词搜 Pin：标题、描述、图片和发布者，可往后翻页 | $0.004 |
-| [Pinterest Pin 详情](https://feedmcp.com/zh/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `pinterest.pins.get` | 一个 Pin 的标题、描述、图片、外链、发布者，以及收藏、转存、评论和分享数 | $0.004 |
-| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `pinterest.boards.pins.list` | 一个画板里的 Pin：标题、描述、图片、发布者和收藏数，可往后翻页 | $0.004 |
+| [Pinterest 搜索](https://feedmcp.com/zh/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `pinterest.pins.search` | 按关键词搜 Pin：标题、描述、图片和发布者，可往后翻页 | $0.006 |
+| [Pinterest Pin 详情](https://feedmcp.com/zh/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `pinterest.pins.get` | 一个 Pin 的标题、描述、图片、外链、发布者，以及收藏、转存、评论和分享数 | $0.006 |
+| [Pinterest 画板里的 Pin](https://feedmcp.com/zh/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `pinterest.boards.pins.list` | 一个画板里的 Pin：标题、描述、图片、发布者和收藏数，可往后翻页 | $0.006 |
 
 ## 3. 装好后直接对 AI 这样说
 
 - 「用 FeedMCP 的 `find` 免费查一下有哪些 Pinterest 接口和对应价格」（免费，不扣费）
-- 「调用 `pinterest.pins.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.004」
+- 「调用 `pinterest.pins.search` 帮我拉取数据并整理成 Markdown 表格，单次最高花费限制在 $0.006」
 - 「查一下我当前的 FeedMCP 余额还剩多少」（调用 `account`，免费）
 
 ## 常见问题
 
 ### 怎么在 Claude Code 或 Cursor 中安装 Pinterest MCP 服务？
 
-在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.004 起，失败不收费。
+在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.006 起，失败不收费。
 
 ### 使用 Pinterest MCP 需要我自己的 Pinterest 账号或 Cookie 吗？
 

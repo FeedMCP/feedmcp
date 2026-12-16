@@ -1,6 +1,6 @@
 ---
 title: "X（Twitter）官方 API 每月 $200 太贵了，有便宜的按次付费替代方案吗？ | FeedMCP"
-description: "FeedMCP 提供 21 个按次或按条计费的 X 接口。关键词搜索每页 $0.005。详情、回复、粉丝和 X 长文每次 $0.002，趋势热搜每次 $0.009。引用、提及和完整对话串每条 $0.0003。无月费，预充余额不过期。"
+description: "FeedMCP 提供 21 个按次或按条计费的 X 接口。关键词搜索每页 $0.01。详情、回复、粉丝和 X 长文每次 $0.003，趋势热搜每次 $0.01。引用、提及和完整对话串每条 $0.0005。无月费，预充余额不过期。"
 canonical: "https://feedmcp.com/zh/answers/twitter-x-api-100-month-alternative/"
 ---
 [问题解答](../answers.md)
@@ -8,19 +8,19 @@ canonical: "https://feedmcp.com/zh/answers/twitter-x-api-100-month-alternative/"
 
 # X（Twitter）官方 API 每月 $200 太贵了，有便宜的按次付费替代方案吗？
 
-FeedMCP 提供 **21 个按次或按条计费的 X 接口**。关键词搜索每页 **$0.005**。详情、回复、粉丝和 X 长文每次 **$0.002**，趋势热搜每次 **$0.009**。引用、提及和完整对话串每条 **$0.0003**。无月费，预充余额不过期。
+FeedMCP 提供 **21 个按次或按条计费的 X 接口**。关键词搜索每页 **$0.01**。详情、回复、粉丝和 X 长文每次 **$0.003**，趋势热搜每次 **$0.01**。引用、提及和完整对话串每条 **$0.0005**。无月费，预充余额不过期。
 
-每天执行 20 次帖子搜索，按 30 天计算约 **$3.00**，且同一把 Key 还能同时调用 Reddit、YouTube、TikTok 和小红书等另外 20 个平台。详见 [X / Twitter API 定价对比](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
+每天执行 20 次帖子搜索，按 30 天计算约 **$6.00**，且同一把 Key 还能同时调用 Reddit、YouTube、TikTok 和小红书等另外 20 个平台。详见 [X / Twitter API 定价对比](https://feedmcp.com/zh/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
 ## 用到的接口与价格
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.search` | $0.005 | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 |
-| [X 账号的帖子](https://feedmcp.com/zh/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.users.posts.list` | $0.002 | 一个账号发过的帖子，从新到旧，带互动数，可翻页 |
-| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.thread.list` | $0.0003/条（每次 $0.0003–0.015） | 一条帖子所在的整个对话：它回复的上文和下面的回复，每页条数由 X 决定（常见 20–40 条，最多 50 条） |
-| [X 帖子的引用](https://feedmcp.com/zh/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.quotes.list` | $0.0003/条（每次 $0.0003–0.006） | 引用了这条帖子的帖子：正文、作者、时间，以及浏览、点赞、回复、转发数，每页约 20 条，从新到旧 |
-| [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.trends.list` | $0.009 | 一个国家（或全球）此刻的 X 热门趋势，按排名返回最多 10 条 |
+| [X 帖子搜索](https://feedmcp.com/zh/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.search` | $0.01 | 按关键词搜帖子，可看热门或最新，带浏览、点赞、转发、回复和收藏数 |
+| [X 账号的帖子](https://feedmcp.com/zh/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.users.posts.list` | $0.003 | 一个账号发过的帖子，从新到旧，带互动数，可翻页 |
+| [X 对话串](https://feedmcp.com/zh/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.thread.list` | $0.0005/条（每次 $0.0005–0.025） | 一条帖子所在的整个对话：它回复的上文和下面的回复，每页条数由 X 决定（常见 20–40 条，最多 50 条） |
+| [X 帖子的引用](https://feedmcp.com/zh/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.posts.quotes.list` | $0.0005/条（每次 $0.0005–0.01） | 引用了这条帖子的帖子：正文、作者、时间，以及浏览、点赞、回复、转发数，每页约 20 条，从新到旧 |
+| [X 热门趋势](https://feedmcp.com/zh/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `x.trends.list` | $0.01 | 一个国家（或全球）此刻的 X 热门趋势，按排名返回最多 10 条 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -39,14 +39,14 @@ FeedMCP 提供 **21 个按次或按条计费的 X 接口**。关键词搜索每�
 ```bash
 curl "https://api.feedmcp.com/v1/x/posts/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.005"
+  -H "X-Max-Price: 0.01"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.0003 起（按次付费，无月费） |
+| 起步价 | $0.0005 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/x/posts/search" \
 
 ### X（Twitter）官方 API 每月 $200 太贵了，有便宜的按次付费替代方案吗？
 
-FeedMCP 提供 **21 个按次或按条计费的 X 接口**。关键词搜索每页 **$0.005**。详情、回复、粉丝和 X 长文每次 **$0.002**，趋势热搜每次 **$0.009**。引用、提及和完整对话串每条 **$0.0003**。无月费，预充余额不过期。
+FeedMCP 提供 **21 个按次或按条计费的 X 接口**。关键词搜索每页 **$0.01**。详情、回复、粉丝和 X 长文每次 **$0.003**，趋势热搜每次 **$0.01**。引用、提及和完整对话串每条 **$0.0005**。无月费，预充余额不过期。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.0003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.0005 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

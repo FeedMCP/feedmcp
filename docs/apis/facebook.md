@@ -1,6 +1,6 @@
 ---
 title: "Facebook API: 4 endpoints, pay per call | FeedMCP"
-description: "Facebook data API: posts, comments and accounts, from $0.004 a call."
+description: "Facebook data API: posts, comments and accounts, from $0.006 a call."
 canonical: "https://feedmcp.com/apis/facebook/"
 ---
 [Data APIs](../apis.md) / Facebook
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/facebook/"
 
 # Facebook data API
 
-Call 4 public Facebook endpoints over one unified REST API and hosted MCP server — covering posts, comments and accounts from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Facebook account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 4 public Facebook endpoints over one unified REST API and hosted MCP server — covering posts, comments and accounts from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Facebook account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 4 endpoints
 
@@ -16,24 +16,24 @@ Call 4 public Facebook endpoints over one unified REST API and hosted MCP server
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public page's posts: text, time, reactions, comments, shares and video views, 3 a page, page by page | $0.004 |
-| [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One public post: text, image, author, time, reactions, comments, shares and views | $0.004 |
+| [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public page's posts: text, time, reactions, comments, shares and video views, 3 a page, page by page | $0.006 |
+| [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One public post: text, image, author, time, reactions, comments, shares and views | $0.006 |
 
 ### Comments (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a public post: text, time, author, reactions and reply count, 10 a page | $0.004 |
+| [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a public post: text, time, author, reactions and reply count, 10 a page | $0.006 |
 
 ### Accounts (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Facebook page](https://feedmcp.com/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public page: name, photo, intro, category, website, followers and likes | $0.004 |
+| [Facebook page](https://feedmcp.com/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public page: name, photo, intro, category, website, followers and likes | $0.006 |
 
 ## A typical use and its bill
 
-One page of comments under a Facebook post (the platform decides how many, usually 10–40): $0.004 a page, billed per page.
+One page of comments under a Facebook post (the platform decides how many, usually 10–40): $0.006 a page, billed per page.
 
 ## Use it in your AI
 
@@ -47,7 +47,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Facebook API cost?
 
-From $0.004 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Facebook account?
 

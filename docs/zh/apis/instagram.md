@@ -1,6 +1,6 @@
 ---
 title: "Instagram API：9 个接口，按次付费 | FeedMCP"
-description: "Instagram 数据接口：内容、评论、账号和搜索，每次 $0.002 起，失败不收费，不需要 Instagram 账号。"
+description: "Instagram 数据接口：内容、评论、账号和搜索，每次 $0.003 起，失败不收费，不需要 Instagram 账号。"
 canonical: "https://feedmcp.com/zh/apis/instagram/"
 ---
 [数据接口](../apis.md) / Instagram
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/instagram/"
 
 # Instagram 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 9 个 Instagram 公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.002 起**，纯按次付费（无月费）、**失败不收费**。不需要 Instagram 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 9 个 Instagram 公开数据接口，覆盖内容、评论、账号和搜索，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要 Instagram 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 9 个接口
 
@@ -16,24 +16,24 @@ canonical: "https://feedmcp.com/zh/apis/instagram/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个账号发过的帖子和 Reels，从新到旧，可翻页 | $0.003 |
-| [Instagram 帖子详情](https://feedmcp.com/zh/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子或 Reel 的文案、封面、作者，以及点赞、评论、转发和播放数 | $0.003 |
-| [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个话题标签下的热门或最新帖子，可翻页 | $0.003 |
-| [Instagram Reels 搜索](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜 Reels 短视频，带播放、点赞、评论和分享数 | $0.003 |
+| [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个账号发过的帖子和 Reels，从新到旧，可翻页 | $0.006 |
+| [Instagram 帖子详情](https://feedmcp.com/zh/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子或 Reel 的文案、封面、作者，以及点赞、评论、转发和播放数 | $0.006 |
+| [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个话题标签下的热门或最新帖子，可翻页 | $0.006 |
+| [Instagram Reels 搜索](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜 Reels 短视频，带播放、点赞、评论和分享数 | $0.006 |
 
 ### 评论（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子下的评论：内容、时间、评论者、点赞数和回复数，可按最新或热门排序 | $0.003 |
-| [Instagram 评论的回复](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条 Instagram 评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.003 |
+| [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个帖子下的评论：内容、时间、评论者、点赞数和回复数，可按最新或热门排序 | $0.006 |
+| [Instagram 评论的回复](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条 Instagram 评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.006 |
 
 ### 账号（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 账号的名字、用户名、简介、头像、外链、认证，以及粉丝和关注数 | $0.002 |
-| [Instagram 账号搜索](https://feedmcp.com/zh/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找 Instagram 账号：用户名、名字、头像、认证和是否私密，一次约 50 个，没有下一页 | $0.004 |
+| [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 账号的名字、用户名、简介、头像、外链、认证，以及粉丝和关注数 | $0.003 |
+| [Instagram 账号搜索](https://feedmcp.com/zh/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找 Instagram 账号：用户名、名字、头像、认证和是否私密，一次约 50 个，没有下一页 | $0.006 |
 
 ### 字幕（1）
 
@@ -43,7 +43,7 @@ canonical: "https://feedmcp.com/zh/apis/instagram/"
 
 ## 一个典型用法和它的花费
 
-取一条 Instagram 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.003，翻几页付几次。
+取一条 Instagram 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.006，翻几页付几次。
 
 ## 在 AI 里用
 
@@ -57,7 +57,7 @@ canonical: "https://feedmcp.com/zh/apis/instagram/"
 
 ### Instagram 接口多少钱？
 
-每次 $0.002 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.003 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Instagram 账号或者登录吗？
 

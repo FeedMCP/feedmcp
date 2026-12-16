@@ -1,6 +1,6 @@
 ---
 title: "怎么低成本导出抖音视频评论区数据做用户反馈分析？ | FeedMCP"
-description: "调用 FeedMCP 的 douyin.videos.comments.list 每次只需 $0.002（翻 5 页拿约 100 条评论总计仅 $0.01），通过 page.next_cursor 翻页即可直接落盘成 CSV/JSON；如需楼中楼回复，调用 douyin.videos.comments.rep"
+description: "调用 FeedMCP 的 douyin.videos.comments.list 每次只需 $0.003（翻 5 页拿约 100 条评论总计仅 $0.01），通过 page.next_cursor 翻页即可直接落盘成 CSV/JSON；如需楼中楼回复，调用 douyin.videos.comments.rep"
 canonical: "https://feedmcp.com/zh/answers/export-douyin-comments-csv/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/export-douyin-comments-csv/"
 
 # 怎么低成本导出抖音视频评论区数据做用户反馈分析？
 
-调用 FeedMCP 的 `douyin.videos.comments.list` 每次只需 **$0.002**（翻 5 页拿约 100 条评论总计仅 **$0.01**），通过 `page.next_cursor` 翻页即可直接落盘成 CSV/JSON；如需楼中楼回复，调用 `douyin.videos.comments.replies.list`（同样 **$0.002/页**）。
+调用 FeedMCP 的 `douyin.videos.comments.list` 每次只需 **$0.003**（翻 5 页拿约 100 条评论总计仅 **$0.01**），通过 `page.next_cursor` 翻页即可直接落盘成 CSV/JSON；如需楼中楼回复，调用 `douyin.videos.comments.replies.list`（同样 **$0.003/页**）。
 
 支持直接传入抖音视频 ID 或分享短链解析出的作品 ID，无需处理 `a_bogus` 和设备签名。详见 [抖音 API Python 指南](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,9 +16,9 @@ canonical: "https://feedmcp.com/zh/answers/export-douyin-comments-csv/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.002 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [抖音评论的回复](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.replies.list` | $0.002 | 一条抖音评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
-| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.get` | $0.002 | 一个作品的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
+| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.003 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [抖音评论的回复](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.replies.list` | $0.003 | 一条抖音评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
+| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.get` | $0.003 | 一个作品的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -37,14 +37,14 @@ canonical: "https://feedmcp.com/zh/answers/export-douyin-comments-csv/"
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/videos/comments/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/douyin/videos/comments/list" \
 
 ### 怎么低成本导出抖音视频评论区数据做用户反馈分析？
 
-调用 FeedMCP 的 `douyin.videos.comments.list` 每次只需 **$0.002**（翻 5 页拿约 100 条评论总计仅 **$0.01**），通过 `page.next_cursor` 翻页即可直接落盘成 CSV/JSON；如需楼中楼回复，调用 `douyin.videos.comments.replies.list`（同样 **$0.002/页**）。
+调用 FeedMCP 的 `douyin.videos.comments.list` 每次只需 **$0.003**（翻 5 页拿约 100 条评论总计仅 **$0.01**），通过 `page.next_cursor` 翻页即可直接落盘成 CSV/JSON；如需楼中楼回复，调用 `douyin.videos.comments.replies.list`（同样 **$0.003/页**）。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

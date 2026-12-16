@@ -1,5 +1,5 @@
 ---
-title: "Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop)（4 endpoints，$0.004 and up） | FeedMCP"
+title: "Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop)（4 endpoints，$0.006 and up） | FeedMCP"
 description: "Fetch product search listings, item details, pricing, sales volume and buyer reviews from TikTok Shop and Xiaohongshu Shop."
 canonical: "https://feedmcp.com/roles/ecommerce/"
 ---
@@ -14,10 +14,10 @@ Product research starts with real buyer reviews. FeedMCP normalizes TikTok Shop 
 
 | Platform | Endpoint | ID | Price |
 | --- | --- | --- | --- |
-| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.products.search` | $0.004 |
-| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.products.get` | $0.004 |
-| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.products.reviews.list` | $0.004 |
-| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.sellers.products.list` | $0.004 |
+| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.products.search` | $0.006 |
+| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.products.get` | $0.006 |
+| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.products.reviews.list` | $0.006 |
+| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.sellers.products.list` | $0.006 |
 
 ## Ask your AI via MCP
 
@@ -29,7 +29,7 @@ With the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&ut
 
 ### Which platforms are covered by the Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop), and how much does it cost?
 
-Covers **4 normalized endpoints** starting at **$0.004 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
+Covers **4 normalized endpoints** starting at **$0.006 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
 
 ### Do all platforms return the same JSON field structure?
 

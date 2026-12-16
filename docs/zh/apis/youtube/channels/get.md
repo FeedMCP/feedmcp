@@ -1,6 +1,6 @@
 ---
-title: "YouTube 频道资料 API：每次 $0.002 | FeedMCP"
-description: "频道的名字、简介、头像、国家、认证，以及订阅数、视频数和总播放量。 成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "YouTube 频道资料 API：每次 $0.003 | FeedMCP"
+description: "频道的名字、简介、头像、国家、认证，以及订阅数、视频数和总播放量。 成功取到数据一次 $0.003。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/youtube/channels/get/"
 ---
 [数据接口](../../../apis.md) / [YouTube](../../youtube.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/youtube/channels/get/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/youtube/channels/get` |
 | ID | `youtube.channels.get` |
-| 价格 | **$0.002** / 次 |
+| 价格 | **$0.003** / 次 |
 | 返回 | 一个 账号对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -64,7 +64,7 @@ canonical: "https://feedmcp.com/zh/apis/youtube/channels/get/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.003。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -112,7 +112,7 @@ console.log(await res.json());
   "params": {
     "id": "UCX6OQ3DkcsbYNE6H8uQQuVA"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -148,10 +148,10 @@ console.log(await res.json());
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -163,19 +163,19 @@ console.log(await res.json());
 
 ## YouTube的其他接口
 
-- [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [YouTube 视频详情](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [YouTube 频道搜索](https://feedmcp.com/zh/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [YouTube 视频搜索](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [YouTube 视频详情](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [YouTube 频道搜索](https://feedmcp.com/zh/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [YouTube 视频字幕](https://feedmcp.com/zh/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题
 
 ### YouTube 频道资料接口多少钱？
 
-成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.003。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

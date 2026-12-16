@@ -12,14 +12,14 @@ canonical: "https://feedmcp.com/compare/feedmcp-vs-tikhub/"
 
 ## Type a brand, search 8 Chinese platforms at once
 
-This one request searches Weibo, Xiaohongshu, Douyin, Kuaishou, Bilibili, Zhihu, WeChat Official Accounts and WeChat Channels, merged by publish time. At current prices it costs $0.0865; the 8 global platforms cost $0.0195 and all 16 cost $0.106. Platforms that answer with no results are still charged; platforms that fail or time out are free.
+This one request searches Weibo, Xiaohongshu, Douyin, Kuaishou, Bilibili, Zhihu, WeChat Official Accounts and WeChat Channels, merged by publish time. At current prices it costs $0.169; the 8 global platforms cost $0.046 and all 16 cost $0.215. Platforms that answer with no results are still charged; platforms that fail or time out are free.
 
 ```bash
 # Luckin Coffee: weibo, xiaohongshu, douyin, kuaishou, bilibili, zhihu, wechat_mp, wechat_channels
 curl -G "https://api.feedmcp.com/v1/search/posts" \
   --data-urlencode "keyword=Luckin Coffee" -d platforms=cn \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.0865"
+  -H "X-Max-Price: 0.169"
 ```
 
 ## Side-by-side comparison
@@ -30,7 +30,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 | Platforms only one side has | Telegram, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, WeChat Search and WeChat Index | Xigua, Lemon8, plus datasets and a Douyin / TikTok live-room WebSocket |
 | Response fields | Every platform maps to the same Post, Comment and Account objects | Common `code / message / data` envelope; fields inside `data` vary by platform and API series |
 | Cross-platform keyword search | ✅ `search.posts` searches up to 16 platforms in one request and merges the results | No merged cross-platform search listed on its site; call each platform separately |
-| Billing | Per call, every endpoint's price published; one request across 8 Chinese platforms costs $0.0865 | Per request (unit prices on its pricing page) |
+| Billing | Per call, every endpoint's price published; one request across 8 Chinese platforms costs $0.169 | Per request (unit prices on its pricing page) |
 | Failed calls | Failed calls are free; cross-platform search charges only platforms that answered | Pricing page says each request is billed independently; failed-request billing is not stated |
 | Spend controls | Per-call `X-Max-Price`, 24-hour `Idempotency-Key`, per-key spend caps | 10 RPS per endpoint by default; higher RPS sold monthly |
 | MCP | One address, `api.feedmcp.com/mcp`, for every platform, with 4 tools (`find`, `describe`, `call`, `account`) | One MCP address per platform (`mcp.tikhub.io/{platform}/mcp`), 990+ tools in total |
@@ -57,7 +57,7 @@ TikHub details come from its pricing page (tikhub.io/pricing) and tikhub.io/llms
 
 ### What does it cost to query several platforms on FeedMCP?
 
-Price the job: one request across 8 Chinese platforms costs $0.0865, 8 global platforms $0.0195 and all 16 $0.106; failed platforms are free and results arrive merged. Having an agent review a Douyin creator's latest 30 videos and comments costs about $0.066. Every endpoint's price is on FeedMCP's pricing page; TikHub lists its unit prices on its own pricing page.
+Price the job: one request across 8 Chinese platforms costs $0.169, 8 global platforms $0.046 and all 16 $0.215; failed platforms are free and results arrive merged. Having an agent review a Douyin creator's latest 30 videos and comments costs about $0.099. Every endpoint's price is on FeedMCP's pricing page; TikHub lists its unit prices on its own pricing page.
 
 ### Can TikHub search several platforms in one request?
 
@@ -69,7 +69,7 @@ TikHub has one MCP address per platform, so you add one server per platform. Fee
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 

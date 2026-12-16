@@ -1,6 +1,6 @@
 ---
 title: "LinkedIn MCP Server (Hosted OAuth 2.1, No Login): 8 Public Data Endpoints for Claude, ChatGPT & Cursor | FeedMCP"
-description: "Hosted Streamable HTTP LinkedIn MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 8 public endpoints from $0.004/call via 4 compact tools. OAuth 2.1 or API key, no LinkedIn login or cookies, failed calls free."
+description: "Hosted Streamable HTTP LinkedIn MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 8 public endpoints from $0.006/call via 4 compact tools. OAuth 2.1 or API key, no LinkedIn login or cookies, failed calls free."
 canonical: "https://feedmcp.com/mcp/linkedin/"
 ---
 [MCP](../mcp.md) / [LinkedIn](../apis/linkedin.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/linkedin/"
 
 # LinkedIn MCP Server: Let Claude, Cursor & AI Agents Read LinkedIn Data
 
-Connect the **LinkedIn MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 LinkedIn public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.004/call**, failed calls free, no LinkedIn login or cookies needed.
+Connect the **LinkedIn MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 LinkedIn public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.006/call**, failed calls free, no LinkedIn login or cookies needed.
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -47,26 +47,26 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.posts.search` | Find public posts by keyword, with author, time, likes and comments; results come from a search engine index of LinkedIn | $0.004 |
-| [LinkedIn post](https://feedmcp.com/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.posts.get` | One public post: text, author, time, likes and comments; video posts include the transcript | $0.004 |
-| [LinkedIn profile](https://feedmcp.com/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.users.get` | A person's public profile: name, photo, location, about, followers, experience and education | $0.004 |
-| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.companies.get` | A company: description, industry, size, headquarters, website, followers and employees | $0.004 |
-| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.companies.posts.list` | A company page's latest posts: text, time and link, 10 a page, page by page | $0.004 |
-| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.ads.search` | Search the LinkedIn Ad Library by keyword or company: advertiser, copy, headline, images and videos, ad type and payer, 24 a page; filter by country | $0.004 |
-| [LinkedIn ad](https://feedmcp.com/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.ads.get` | One ad in the LinkedIn Ad Library: advertiser, copy, headline, images and videos, landing page, ad type, payer, and run dates and impressions where shown | $0.004 |
+| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.posts.search` | Find public posts by keyword, with author, time, likes and comments; results come from a search engine index of LinkedIn | $0.006 |
+| [LinkedIn post](https://feedmcp.com/apis/linkedin/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.posts.get` | One public post: text, author, time, likes and comments; video posts include the transcript | $0.006 |
+| [LinkedIn profile](https://feedmcp.com/apis/linkedin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.users.get` | A person's public profile: name, photo, location, about, followers, experience and education | $0.006 |
+| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.companies.get` | A company: description, industry, size, headquarters, website, followers and employees | $0.006 |
+| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.companies.posts.list` | A company page's latest posts: text, time and link, 10 a page, page by page | $0.006 |
+| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.ads.search` | Search the LinkedIn Ad Library by keyword or company: advertiser, copy, headline, images and videos, ad type and payer, 24 a page; filter by country | $0.006 |
+| [LinkedIn ad](https://feedmcp.com/apis/linkedin/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.ads.get` | One ad in the LinkedIn Ad Library: advertiser, copy, headline, images and videos, landing page, ad type, payer, and run dates and impressions where shown | $0.006 |
 | [LinkedIn video transcript](https://feedmcp.com/apis/linkedin/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `linkedin.posts.transcript.get` | What is said in the video of a LinkedIn post, as one text; only where LinkedIn publishes captions for the video | $0.006 |
 
 ## 3. Example prompts to try
 
 - "Use FeedMCP `find` to list all LinkedIn endpoints and their prices" (free)
-- "Call `linkedin.posts.search` and summarize the results in a Markdown table, capping max_price at $0.004"
+- "Call `linkedin.posts.search` and summarize the results in a Markdown table, capping max_price at $0.006"
 - "Check my remaining FeedMCP balance" (calls `account`, free)
 
 ## Questions
 
 ### How do I add the LinkedIn MCP server to Claude Code or Cursor?
 
-Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.004/call with failed calls free.
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.006/call with failed calls free.
 
 ### Does the LinkedIn MCP server require my own LinkedIn login or cookies?
 

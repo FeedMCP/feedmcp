@@ -1,35 +1,35 @@
 ---
 title: "Social Listening API: Search Public Posts on 16 Platforms, Collect Comments and Replies | FeedMCP"
-description: "A data API for social listening dashboards: keyword search on 16 platforms, comments on 15 and replies on 11, in one schema with one kind of paging. From $0.002 a call, failed calls free, also over MCP."
+description: "A data API for social listening dashboards: keyword search on 16 platforms, comments on 15 and replies on 11, in one schema with one kind of paging. From $0.003 a call, failed calls free, also over MCP."
 canonical: "https://feedmcp.com/social-listening-api/"
 ---
 # Social Listening API: Search Public Posts on 16 Platforms, Collect Comments and Replies
 
-**FeedMCP is a pay-per-call social media data API for small teams building social listening dashboards: one key searches public posts by keyword on 16 platforms, then collects comments (15 platforms) and replies to comments (11 platforms).** Every platform returns the same fields and pages with a cursor. From $0.002 a call, failed calls free, and the same key works over MCP for AI agents.
+**FeedMCP is a pay-per-call social media data API for small teams building social listening dashboards: one key searches public posts by keyword on 16 platforms, then collects comments (15 platforms) and replies to comments (11 platforms).** Every platform returns the same fields and pages with a cursor. From $0.003 a call, failed calls free, and the same key works over MCP for AI agents.
 
 ## What each platform supports
 
-Generated from the live catalog (2026-12-14); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
+Generated from the live catalog (2026-12-15); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
 
 | Platform | Keyword search | Newest only | Comments | Replies to comments |
 | --- | --- | --- | --- | --- |
-| **Weibo** | [✓ $0.003](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | real-time, newest first | [✓ $0.002](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Xiaohongshu (RedNote)** | [✓ $0.04](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.02](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.02](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Douyin** | [✓ $0.02](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.002](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Kuaishou** | [✓ $0.02](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.002](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Bilibili** | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.002](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Zhihu** | [✓ $0.002](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.002](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **WeChat Official Accounts** | [✓ $0.02](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.02](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.02](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **WeChat Channels** | [✓ $0.02](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.02](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.015](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **TikTok** | [✓ $0.002](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.002](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **YouTube** | [✓ $0.002](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.002](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.002](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Instagram** | [✓ $0.003](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **X** | [✓ $0.005](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.002](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
-| **Threads** | [✓ $0.003](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
-| **Reddit** | [✓ $0.004](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=new · time range | [✓ $0.004](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
-| **LinkedIn** | [✓ $0.004](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | — | — |
-| **Facebook** | — | — | [✓ $0.004](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
-| **Pinterest** | [✓ $0.004](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | — | — |
+| **Weibo** | [✓ $0.003](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | real-time, newest first | [✓ $0.003](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Xiaohongshu (RedNote)** | [✓ $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback)](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03 ($0.07 / $0.10 on automatic fallback)](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.03](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Douyin** | [✓ $0.03](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.003](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Kuaishou** | [✓ $0.03](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Bilibili** | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Zhihu** | [✓ $0.003](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **WeChat Official Accounts** | [✓ $0.03 ($0.11 on automatic fallback)](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.03](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **WeChat Channels** | [✓ $0.03](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.025](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **TikTok** | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **YouTube** | [✓ $0.003](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.003](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Instagram** | [✓ $0.006](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.006](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.006](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **X** | [✓ $0.01](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.003](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
+| **Threads** | [✓ $0.006](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.006](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
+| **Reddit** | [✓ $0.006](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=new · time range | [✓ $0.006](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
+| **LinkedIn** | [✓ $0.006](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | — | — |
+| **Facebook** | — | — | [✓ $0.006](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — |
+| **Pinterest** | [✓ $0.006](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | — | — |
 
 Accounts, account timelines, post details, trending lists and video transcripts are also available; see [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
@@ -43,29 +43,29 @@ If you would rather not call each platform yourself, use `GET /v1/search/posts` 
 curl "https://api.feedmcp.com/v1/search/posts?keyword=iPhone%2017&platforms=weibo,douyin,bilibili" -H "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
-Each platform costs less in a cross-platform search than its own search does:
+Base rates match individual searches. Xiaohongshu and WeChat articles may automatically use backup tiers. X-Max-Price or max_price limits the entire request.
 
-| Platform | In cross-platform search | Its own search |
+| Platform | Base price | Maximum with backups |
 | --- | --- | --- |
-| Weibo | $0.0015 | $0.003 |
-| Xiaohongshu (RedNote) | $0.034 | $0.04 |
-| Douyin | $0.012 | $0.02 |
-| Kuaishou | $0.012 | $0.02 |
-| Bilibili | $0.0015 | $0.003 |
-| Zhihu | $0.0015 | $0.002 |
-| WeChat Official Accounts | $0.012 | $0.02 |
-| WeChat Channels | $0.012 | $0.02 |
-| TikTok | $0.0015 | $0.002 |
-| YouTube | $0.0015 | $0.002 |
-| Instagram | $0.0025 | $0.003 |
-| X | $0.004 | $0.005 |
-| Threads | $0.0025 | $0.003 |
-| Reddit | $0.0025 | $0.004 |
-| LinkedIn | $0.0025 | $0.004 |
-| Pinterest | $0.0025 | $0.004 |
-| **cn (8 in China)** | **$0.0865** | $0.128 |
-| **global (8 outside China)** | **$0.0195** | $0.027 |
-| **all (all 16)** | **$0.106** | $0.155 |
+| Weibo | $0.003 | $0.003 |
+| Xiaohongshu (RedNote) | $0.04 | $0.12 |
+| Douyin | $0.03 | $0.03 |
+| Kuaishou | $0.03 | $0.03 |
+| Bilibili | $0.003 | $0.003 |
+| Zhihu | $0.003 | $0.003 |
+| WeChat Official Accounts | $0.03 | $0.11 |
+| WeChat Channels | $0.03 | $0.03 |
+| TikTok | $0.003 | $0.003 |
+| YouTube | $0.003 | $0.003 |
+| Instagram | $0.006 | $0.006 |
+| X | $0.01 | $0.01 |
+| Threads | $0.006 | $0.006 |
+| Reddit | $0.006 | $0.006 |
+| LinkedIn | $0.006 | $0.006 |
+| Pinterest | $0.006 | $0.006 |
+| **cn (8 in China)** | **$0.169** | $0.329 |
+| **global (8 outside China)** | **$0.046** | $0.046 |
+| **all (all 16)** | **$0.215** | $0.375 |
 
 ## Compared with raw scraping APIs or your own scrapers
 
@@ -145,9 +145,9 @@ See the [quickstart](https://feedmcp.com/docs/quickstart/?utm_source=github-docs
 
 | Item | Calls a day | Cost a day |
 | --- | --- | --- |
-| Search: 10 keywords × Weibo, Douyin, Bilibili × hourly | 720 | $6.24 |
-| Comments: 300 new posts a day × 2 pages each | 600 | $1.20 |
-| **Total** | 1320 | **$7.44** (about $223 a month) |
+| Search: 10 keywords × Weibo, Douyin, Bilibili × hourly | 720 | $8.64 |
+| Comments: 300 new posts a day × 2 pages each | 600 | $1.80 |
+| **Total** | 1320 | **$10.44** (about $313 a month) |
 
 Real cost depends on keywords, polling frequency, platforms and comment pages per post. Search on Xiaohongshu, Douyin, WeChat and Channels costs more: poll less often, or only fetch comments for posts with high engagement.
 
@@ -174,7 +174,7 @@ Yes. [Cross-platform search](#cross-platform-search) (`/v1/search/posts`, `searc
 
 ### What does social listening cost?
 
-Pay per call, no subscription. Search is $0.002–$0.04 a call and comments $0.002–$0.02 a page. The table above works out a daily cost for 10 keywords on 3 platforms polled hourly. Each key can have a spend cap, and X-Max-Price caps a single call.
+Pay per call, no subscription. Search is $0.003–$0.04 a call and comments $0.003–$0.03 a page. The table above works out a daily cost for 10 keywords on 3 platforms polled hourly. Each key can have a spend cap, and X-Max-Price caps a single call.
 
 ### Am I charged for failures or empty results?
 

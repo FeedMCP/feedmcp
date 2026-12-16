@@ -16,7 +16,7 @@ Connect Qwen-Agent and MCP-compatible Qwen clients directly to `https://api.feed
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
+| Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -57,15 +57,15 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 ```
 
 - **Troubleshooting timeouts or TLS resets from mainland China networks**: If your local ISP or corporate firewall throttles Cloudflare edge routes, enable your system/HTTPS proxy inside desktop clients (Cherry Studio, WorkBuddy, Doubao Work) or set `HTTPS_PROXY` in server/workflow runners (DeepSeek API, Dify, n8n, Qwen-Agent), use a **30-second** request timeout, and send the same `Idempotency-Key` on retries.
-- **Alipay & zero-risk trial**: Sign up with email for **$0.10 free trial credit** (no card, up to 50 calls), self-serve top-ups start at **$10 with Alipay supported**, balances never expire, and timeouts or failures cost **$0.00**.
+- **Alipay & zero-risk trial**: Sign up with email for **$0.10 free trial credit** (no card, up to 33 calls), self-serve top-ups start at **$10 with Alipay supported**, balances never expire, and timeouts or failures cost **$0.00**.
 
 ## First prompts to try
 
 | Prompt | Estimated cost |
 | --- | --- |
 | Check Xiaohongshu PGY keyword metrics and related terms for skincare | 2 calls, $0.08 |
-| Summarize 5 top Zhihu answers comparing wireless noise-canceling headphones | 2 calls, $0.004 |
-| Fetch the last 10 videos from this Kuaishou creator | 1 call, $0.02 |
+| Summarize 5 top Zhihu answers comparing wireless noise-canceling headphones | 2 calls, $0.006 |
+| Fetch the last 10 videos from this Kuaishou creator | 1 call, $0.03 |
 
 ## Tips & guardrails
 
@@ -75,7 +75,7 @@ Qwen pairs cleanly with FeedMCP for bilingual brand sentiment tracking and Chine
 
 ### How much does FeedMCP cost in Qwen (Tongyi / Model Studio)?
 
-Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
 ### How do I prevent Qwen (Tongyi / Model Studio) from overspending?
 

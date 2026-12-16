@@ -1,6 +1,6 @@
 ---
 title: "怎么用 AI + MCP 对 TikTok、小红书、抖音、Reddit 评论做批量舆情和痛点分析？ | FeedMCP"
-description: "把 FeedMCP 接进 Claude / Cursor 后，AI 可以直接用统一的 comment 字段同时拉取 TikTok（$0.002）、抖音（$0.002）、YouTube（$0.002）、Reddit（$0.004）和小红书（$0.02）的评论，按正负面情绪、高频吐槽、购买犹豫点和功能诉求自动归类"
+description: "把 FeedMCP 接进 Claude / Cursor 后，AI 可以直接用统一的 comment 字段同时拉取 TikTok（$0.003）、抖音（$0.003）、YouTube（$0.003）、Reddit（$0.006）和小红书（$0.03）的评论，按正负面情绪、高频吐槽、购买犹豫点和功能诉求自动归类"
 canonical: "https://feedmcp.com/zh/answers/social-media-sentiment-analysis-ai/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/social-media-sentiment-analysis-ai/"
 
 # 怎么用 AI + MCP 对 TikTok、小红书、抖音、Reddit 评论做批量舆情和痛点分析？
 
-把 FeedMCP 接进 Claude / Cursor 后，AI 可以直接用统一的 `comment` 字段同时拉取 TikTok（$0.002）、抖音（$0.002）、YouTube（$0.002）、Reddit（$0.004）和小红书（$0.02）的评论，按正负面情绪、高频吐槽、购买犹豫点和功能诉求自动归类输出报告。
+把 FeedMCP 接进 Claude / Cursor 后，AI 可以直接用统一的 `comment` 字段同时拉取 TikTok（$0.003）、抖音（$0.003）、YouTube（$0.003）、Reddit（$0.006）和小红书（$0.03）的评论，按正负面情绪、高频吐槽、购买犹豫点和功能诉求自动归类输出报告。
 
 因为所有平台返回字段完全统一，你只需写一套 Prompt 或一段脚本就能跑通海内外全部渠道的 VOC（客户之声）分析。完整实战步骤见 [跨平台评论痛点挖掘指南](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,11 +16,11 @@ canonical: "https://feedmcp.com/zh/answers/social-media-sentiment-analysis-ai/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.comments.list` | $0.002 | 一条视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.02 | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.002 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.posts.comments.list` | $0.004 | 一个帖子下的一级评论：内容、时间、作者和得分，可往后翻页 |
-| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.list` | $0.002 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 |
+| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `tiktok.videos.comments.list` | $0.003 | 一条视频下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.003 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `reddit.posts.comments.list` | $0.006 | 一个帖子下的一级评论：内容、时间、作者和得分，可往后翻页 |
+| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.list` | $0.003 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -39,14 +39,14 @@ canonical: "https://feedmcp.com/zh/answers/social-media-sentiment-analysis-ai/"
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list" \
 
 ### 怎么用 AI + MCP 对 TikTok、小红书、抖音、Reddit 评论做批量舆情和痛点分析？
 
-把 FeedMCP 接进 Claude / Cursor 后，AI 可以直接用统一的 `comment` 字段同时拉取 TikTok（$0.002）、抖音（$0.002）、YouTube（$0.002）、Reddit（$0.004）和小红书（$0.02）的评论，按正负面情绪、高频吐槽、购买犹豫点和功能诉求自动归类输出报告。
+把 FeedMCP 接进 Claude / Cursor 后，AI 可以直接用统一的 `comment` 字段同时拉取 TikTok（$0.003）、抖音（$0.003）、YouTube（$0.003）、Reddit（$0.006）和小红书（$0.03）的评论，按正负面情绪、高频吐槽、购买犹豫点和功能诉求自动归类输出报告。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

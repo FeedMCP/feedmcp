@@ -1,6 +1,6 @@
 ---
 title: "WeChat Search API: 3 endpoints, pay per call | FeedMCP"
-description: "WeChat Search data API: accounts, search and trending, from $0.02 a call."
+description: "WeChat Search data API: accounts, search and trending, from $0.03 a call."
 canonical: "https://feedmcp.com/apis/wechat/"
 ---
 [Data APIs](../apis.md) / WeChat Search
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/wechat/"
 
 # WeChat Search data API
 
-Call 3 public WeChat Search endpoints over one unified REST API and hosted MCP server — covering accounts, search and trending from **$0.02/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Search account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 3 public WeChat Search endpoints over one unified REST API and hosted MCP server — covering accounts, search and trending from **$0.03/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Search account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 3 endpoints
 
@@ -16,14 +16,14 @@ Call 3 public WeChat Search endpoints over one unified REST API and hosted MCP s
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only | $0.02 |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only | $0.03 |
 
 ### Index and suggestions (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more) | $0.10 |
-| [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The suggestions WeChat Search lists as a keyword is typed, about 10, in the order shown | $0.10 |
+| [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more) | $0.22 |
+| [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The suggestions WeChat Search lists as a keyword is typed, about 10, in the order shown | $0.22 |
 
 ## Use it in your AI
 
@@ -37,7 +37,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the WeChat Search API cost?
 
-From $0.02 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.03 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a WeChat Search account?
 

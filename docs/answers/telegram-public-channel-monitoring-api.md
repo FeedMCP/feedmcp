@@ -1,6 +1,6 @@
 ---
 title: "How can I monitor public Telegram channels via REST API without MTProto? | FeedMCP"
-description: "FeedMCP offers 3 public Telegram channel endpoints at $0.002/call with no MTProto session needed: telegram.channels.get (channel info & subscriber count),…"
+description: "FeedMCP offers 3 public Telegram channel endpoints at $0.003/call with no MTProto session needed: telegram.channels.get (channel info & subscriber count),…"
 canonical: "https://feedmcp.com/answers/telegram-public-channel-monitoring-api/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/telegram-public-channel-monitoring-api/"
 
 # How can I monitor public Telegram channels via REST API without MTProto?
 
-FeedMCP offers **3 public Telegram channel endpoints** at **$0.002/call** with no MTProto session needed: `telegram.channels.get` (channel info & subscriber count), `telegram.channels.posts.list` (channel message history) and `telegram.posts.get` (single post details).
+FeedMCP offers **3 public Telegram channel endpoints** at **$0.003/call** with no MTProto session needed: `telegram.channels.get` (channel info & subscriber count), `telegram.channels.posts.list` (channel message history) and `telegram.posts.get` (single post details).
 
 Ideal for crypto, tech news and intelligence pipelines without managing phone-number sessions or Telethon credentials. See [Telegram APIs](https://feedmcp.com/apis/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,9 +16,9 @@ Ideal for crypto, tech news and intelligence pipelines without managing phone-nu
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Telegram channel](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `telegram.channels.get` | $0.002 | A public channel: title, description, photo, verification, subscribers and media counts |
-| [Telegram channel messages](https://feedmcp.com/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `telegram.channels.posts.list` | $0.002 | A public channel's messages, newest first, with views and reactions, page by page |
-| [Telegram message](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `telegram.posts.get` | $0.002 | One message in a public channel: text, media, views and reactions |
+| [Telegram channel](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `telegram.channels.get` | $0.003 | A public channel: title, description, photo, verification, subscribers and media counts |
+| [Telegram channel messages](https://feedmcp.com/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `telegram.channels.posts.list` | $0.003 | A public channel's messages, newest first, with views and reactions, page by page |
+| [Telegram message](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `telegram.posts.get` | $0.003 | One message in a public channel: text, media, views and reactions |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -37,14 +37,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/telegram/channels/get" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/telegram/channels/get" \
 
 ### How can I monitor public Telegram channels via REST API without MTProto?
 
-FeedMCP offers **3 public Telegram channel endpoints** at **$0.002/call** with no MTProto session needed: `telegram.channels.get` (channel info & subscriber count), `telegram.channels.posts.list` (channel message history) and `telegram.posts.get` (single post details).
+FeedMCP offers **3 public Telegram channel endpoints** at **$0.003/call** with no MTProto session needed: `telegram.channels.get` (channel info & subscriber count), `telegram.channels.posts.list` (channel message history) and `telegram.posts.get` (single post details).
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

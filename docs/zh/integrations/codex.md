@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/codex/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
+| 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 
@@ -42,9 +42,9 @@ http_headers = { Authorization = "Bearer fmk_live_你的Key" }
 
 | 可以直接复制的问题 | 预计花费 |
 | --- | --- |
-| 用 FeedMCP 拉取今天微博热搜和知乎热榜前 10，输出成 JSON 文件 | 2 次调用，$0.004 |
+| 用 FeedMCP 拉取今天微博热搜和知乎热榜前 10，输出成 JSON 文件 | 2 次调用，$0.006 |
 | 帮我查一下这个 YouTube 视频的字幕，并整理成带时间戳的要点 | 1 次调用，$0.006 |
-| 查一下 TikTok Shop 里「coffee grinder」的评价并总结差评原因 | 2 次调用，$0.008 |
+| 查一下 TikTok Shop 里「coffee grinder」的评价并总结差评原因 | 2 次调用，$0.012 |
 
 ## 注意事项
 
@@ -54,7 +54,7 @@ http_headers = { Authorization = "Bearer fmk_live_你的Key" }
 
 ### OpenAI Codex CLI 接 FeedMCP 要多少钱？
 
-按次付费、没有月费，每次 $0.0003 起（大多数平台 $0.002/次，小红书和微信 $0.02/次），失败调用不收费。注册送 $0.10 试用额度。
+按次付费、没有月费，每次 $0.0005 起（大多数平台 $0.003/次，小红书和微信 $0.03/次），失败调用不收费。注册送 $0.10 试用额度。
 
 ### 怎么防止 OpenAI Codex CLI 自动调用把余额花超？
 

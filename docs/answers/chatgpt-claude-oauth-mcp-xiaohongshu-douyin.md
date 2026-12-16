@@ -10,17 +10,17 @@ canonical: "https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-dou
 
 In **ChatGPT** or **Claude (web or desktop — Claude Free supports adding a custom remote connector)**, add a custom MCP connector with the single URL **`https://api.feedmcp.com/mcp`**, choose **OAuth**, sign in to FeedMCP in your browser with an email code, and click **Allow** — **no API key to copy and no Xiaohongshu or Douyin account required**. New emails automatically receive **$0.10** in free trial credit, billed pay-per-call with **$0.00** charged on failures.
 
-FeedMCP implements the full MCP OAuth 2.1 specification (Authorization Code + PKCE S256, dynamic client registration at `POST /oauth/register`, and rotating refresh tokens), verifiable at `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` (RFC 9728) and `https://api.feedmcp.com/.well-known/oauth-authorization-server`. One connection unlocks **22 Xiaohongshu endpoints** (note search `$0.04`, details/comments/replies `$0.02`, PGY creator analytics `$0.04`) and **29 Douyin endpoints** (video search `$0.02`, details/comments/replies/trends/profiles `$0.002`, Xingtu & Ocean Engine Index), plus 19 more platforms. Every OAuth authorization is listed in the [console API keys page](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) for one-click revocation, and agents can check prices with free `find`/`describe` calls and pass `max_price` per call. See [ChatGPT setup](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers), [Claude setup](https://feedmcp.com/integrations/claude/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) and [MCP reference](https://feedmcp.com/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
+FeedMCP implements the full MCP OAuth 2.1 specification (Authorization Code + PKCE S256, dynamic client registration at `POST /oauth/register`, and rotating refresh tokens), verifiable at `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` (RFC 9728) and `https://api.feedmcp.com/.well-known/oauth-authorization-server`. One connection unlocks **22 Xiaohongshu endpoints** (note search `$0.04`, details/comments/replies `$0.03`, PGY creator analytics `$0.04`) and **29 Douyin endpoints** (video search `$0.03`, details/comments/replies/trends/profiles `$0.003`, Xingtu & Ocean Engine Index), plus 19 more platforms. Every OAuth authorization is listed in the [console API keys page](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) for one-click revocation, and agents can check prices with free `find`/`describe` calls and pass `max_price` per call. See [ChatGPT setup](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers), [Claude setup](https://feedmcp.com/integrations/claude/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) and [MCP reference](https://feedmcp.com/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
 ## Endpoints and pricing
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
-| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.02 | Comments under a note: text, time, commenter, likes and reply count, page by page |
-| [Douyin video search](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.search` | $0.02 | Search videos by keyword, ordered by relevance, most liked or newest, within a time range |
-| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.002 | The Douyin trending list right now: rank, heat and label |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.search` | $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) | Search notes by keyword, ordered by relevance, newest or most liked, within a time range |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.03 ($0.07 / $0.10 on automatic fallback) | Comments under a note: text, time, commenter, likes and reply count, page by page |
+| [Douyin video search](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.search` | $0.03 | Search videos by keyword, ordered by relevance, most liked or newest, within a time range |
+| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Douyin trending list](https://feedmcp.com/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.trends.list` | $0.003 | The Douyin trending list right now: rank, heat and label |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -39,14 +39,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/videos/search?keyword=敏感肌防晒" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -60,7 +60,7 @@ In **ChatGPT** or **Claude (web or desktop — Claude Free supports adding a cus
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 
@@ -72,7 +72,7 @@ In Claude web/desktop: Settings → Connectors → Add custom connector, enter `
 
 ### Can one OAuth connection read posts, videos, comments and replies on both Xiaohongshu and Douyin?
 
-Yes. One connection covers Xiaohongshu note search ($0.04) and details/comments/replies ($0.02) alongside Douyin video search ($0.02) and details/comments/replies ($0.002) using identical normalized fields.
+Yes. One connection covers Xiaohongshu note search ($0.04) and details/comments/replies ($0.03) alongside Douyin video search ($0.03) and details/comments/replies ($0.003) using identical normalized fields.
 
 ### How do I verify OAuth metadata and control AI spend?
 

@@ -1,6 +1,6 @@
 ---
-title: "Telegram channel messages API: $0.002 a call | FeedMCP"
-description: "A public channel's messages, newest first, with views and reactions, page by page. $0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Telegram channel messages API: $0.003 a call | FeedMCP"
+description: "A public channel's messages, newest first, with views and reactions, page by page. $0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/telegram/channels/posts/list/"
 ---
 [Data APIs](../../../../apis.md) / [Telegram](../../../telegram.md)
@@ -14,7 +14,7 @@ A public channel's messages, newest first, with views and reactions, page by pag
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/telegram/channels/posts/list` |
 | ID | `telegram.channels.posts.list` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -61,7 +61,7 @@ A public channel's messages, newest first, with views and reactions, page by pag
 
 ## When you are charged
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -109,7 +109,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "durov"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -171,10 +171,10 @@ The data below is made up; the shape is the real one.
     "platform": "telegram",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -186,14 +186,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Telegram endpoints
 
-- [Telegram channel](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Telegram message](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Telegram channel](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Telegram message](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
 ## Questions
 
 ### How much does the Telegram channel messages endpoint cost?
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

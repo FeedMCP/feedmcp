@@ -1,6 +1,6 @@
 ---
 title: "怎么批量导出小红书笔记评论（含楼中楼回复）成 CSV / Excel？ | FeedMCP"
-description: "使用 FeedMCP 的 xiaohongshu.notes.comments.list（$0.02/页）配合 page.next_cursor 自动翻页，就能用几行 Python 把整篇笔记的公开评论导成 CSV/Excel；如需展开二级回复，再调用 xiaohongshu.notes.comments.r"
+description: "使用 FeedMCP 的 xiaohongshu.notes.comments.list（$0.03/页）配合 page.next_cursor 自动翻页，就能用几行 Python 把整篇笔记的公开评论导成 CSV/Excel；如需展开二级回复，再调用 xiaohongshu.notes.comments.r"
 canonical: "https://feedmcp.com/zh/answers/export-xiaohongshu-comments-csv/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/export-xiaohongshu-comments-csv/"
 
 # 怎么批量导出小红书笔记评论（含楼中楼回复）成 CSV / Excel？
 
-使用 FeedMCP 的 `xiaohongshu.notes.comments.list`（**$0.02/页**）配合 `page.next_cursor` 自动翻页，就能用几行 Python 把整篇笔记的公开评论导成 CSV/Excel；如需展开二级回复，再调用 `xiaohongshu.notes.comments.replies.list`（**$0.02/页**）。失败或到底部不收费。
+使用 FeedMCP 的 `xiaohongshu.notes.comments.list`（**$0.03/页**）配合 `page.next_cursor` 自动翻页，就能用几行 Python 把整篇笔记的公开评论导成 CSV/Excel；如需展开二级回复，再调用 `xiaohongshu.notes.comments.replies.list`（**$0.03/页**）。失败或到底部不收费。
 
 每页约 10–20 条一级评论，抓取 100 条评论大约翻 5–10 页，花费 **$0.10–$0.20**，且每条评论字段统一包含 `id`、`text`、`likes`、`reply_count`、`created_at` 和 `author.name`，不需要写复杂解析正则。完整可运行的导出代码见 [Python 调用小红书 API 指南](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,9 +16,9 @@ canonical: "https://feedmcp.com/zh/answers/export-xiaohongshu-comments-csv/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.02 | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.replies.list` | $0.02 | 一条小红书评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.02（主线路失败、改走备用线路时 $0.03） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.replies.list` | $0.03 | 一条小红书评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.get` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -37,14 +37,14 @@ canonical: "https://feedmcp.com/zh/answers/export-xiaohongshu-comments-csv/"
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list" \
 
 ### 怎么批量导出小红书笔记评论（含楼中楼回复）成 CSV / Excel？
 
-使用 FeedMCP 的 `xiaohongshu.notes.comments.list`（**$0.02/页**）配合 `page.next_cursor` 自动翻页，就能用几行 Python 把整篇笔记的公开评论导成 CSV/Excel；如需展开二级回复，再调用 `xiaohongshu.notes.comments.replies.list`（**$0.02/页**）。失败或到底部不收费。
+使用 FeedMCP 的 `xiaohongshu.notes.comments.list`（**$0.03/页**）配合 `page.next_cursor` 自动翻页，就能用几行 Python 把整篇笔记的公开评论导成 CSV/Excel；如需展开二级回复，再调用 `xiaohongshu.notes.comments.replies.list`（**$0.03/页**）。失败或到底部不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

@@ -1,6 +1,6 @@
 ---
 title: "微博爬虫 Cookie（SUB）老是过期、搜不到实时内容怎么办？ | FeedMCP"
-description: "微博网页端和移动端接口强依赖频繁失效的 SUB 登录 Cookie。FeedMCP 提供 8 个免 Cookie 的微博公开数据接口：热搜榜、单条微博、评论、楼中楼、博主资料和博主微博均为 $0.002/次，实时关键词搜索 $0.003/次，失败不收费。"
+description: "微博网页端和移动端接口强依赖频繁失效的 SUB 登录 Cookie。FeedMCP 提供 8 个免 Cookie 的微博公开数据接口：热搜榜、单条微博、评论、楼中楼、博主资料和博主微博均为 $0.003/次，实时关键词搜索 $0.003/次，失败不收费。"
 canonical: "https://feedmcp.com/zh/answers/weibo-cookie-expired-alternative/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/weibo-cookie-expired-alternative/"
 
 # 微博爬虫 Cookie（SUB）老是过期、搜不到实时内容怎么办？
 
-微博网页端和移动端接口强依赖频繁失效的 `SUB` 登录 Cookie。**FeedMCP 提供 8 个免 Cookie 的微博公开数据接口**：热搜榜、单条微博、评论、楼中楼、博主资料和博主微博均为 **$0.002/次**，实时关键词搜索 **$0.003/次**，失败不收费。
+微博网页端和移动端接口强依赖频繁失效的 `SUB` 登录 Cookie。**FeedMCP 提供 8 个免 Cookie 的微博公开数据接口**：热搜榜、单条微博、评论、楼中楼、博主资料和博主微博均为 **$0.003/次**，实时关键词搜索 **$0.003/次**，失败不收费。
 
 适合品牌公关舆情监测、热搜归档和 AI 自动热点选题。详见 [微博 API 页面](https://feedmcp.com/zh/apis/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,10 +16,10 @@ canonical: "https://feedmcp.com/zh/answers/weibo-cookie-expired-alternative/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [微博热搜榜](https://feedmcp.com/zh/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `weibo.trends.list` | $0.002 | 微博热搜榜此刻的前 50 条：排名、热度和标签，可按实时、社会、文娱、科技、生活、体育、游戏分类看 |
+| [微博热搜榜](https://feedmcp.com/zh/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `weibo.trends.list` | $0.003 | 微博热搜榜此刻的前 50 条：排名、热度和标签，可按实时、社会、文娱、科技、生活、体育、游戏分类看 |
 | [微博实时搜索](https://feedmcp.com/zh/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `weibo.posts.search` | $0.003 | 按关键词搜最新的微博，可翻页 |
-| [微博评论](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `weibo.posts.comments.list` | $0.002 | 一条微博下的评论：内容、时间、评论者、点赞数，可翻页 |
-| [微博用户发的微博](https://feedmcp.com/zh/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `weibo.users.posts.list` | $0.002 | 一个用户发过的微博，从新到旧，可翻页 |
+| [微博评论](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `weibo.posts.comments.list` | $0.003 | 一条微博下的评论：内容、时间、评论者、点赞数，可翻页 |
+| [微博用户发的微博](https://feedmcp.com/zh/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `weibo.users.posts.list` | $0.003 | 一个用户发过的微博，从新到旧，可翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/weibo-cookie-expired-alternative/"
 ```bash
 curl "https://api.feedmcp.com/v1/weibo/trends/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/weibo/trends/list" \
 
 ### 微博爬虫 Cookie（SUB）老是过期、搜不到实时内容怎么办？
 
-微博网页端和移动端接口强依赖频繁失效的 `SUB` 登录 Cookie。**FeedMCP 提供 8 个免 Cookie 的微博公开数据接口**：热搜榜、单条微博、评论、楼中楼、博主资料和博主微博均为 **$0.002/次**，实时关键词搜索 **$0.003/次**，失败不收费。
+微博网页端和移动端接口强依赖频繁失效的 `SUB` 登录 Cookie。**FeedMCP 提供 8 个免 Cookie 的微博公开数据接口**：热搜榜、单条微博、评论、楼中楼、博主资料和博主微博均为 **$0.003/次**，实时关键词搜索 **$0.003/次**，失败不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

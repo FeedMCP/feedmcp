@@ -21,7 +21,9 @@ You pay only on success; `meta.billing` and the `X-Charged` header say whether a
 
 ## Per-item pricing
 
-A few endpoints (`x.posts.quotes.list`, `x.users.mentions.list`, `x.posts.thread.list`, `x.users.search`) charge per item returned: unit price × items, never below the floor or above the cap of a call, shown as "$0.0003 per item ($0.0003–0.006 a call)". The cap is held when the call starts; once the result is in, the actual amount is charged and the rest returned at once. In `meta.billing`, `unit` is `item`, `items` the count and `amount` what was charged. X-Max-Price compares against the cap.
+A few endpoints (`x.posts.quotes.list`, `x.users.mentions.list`, `x.posts.thread.list`, `x.users.search`) charge per item returned: unit price × items, never below the floor or above the cap of a call, shown as "$0.0005 per item ($0.0005–0.01 a call)". The cap is held when the call starts; once the result is in, the actual amount is charged and the rest returned at once. In `meta.billing`, `unit` is `item`, `items` the count and `amount` what was charged. X-Max-Price compares against the cap.
+
+Some endpoints have multiple price tiers. With no maximum, routing is automatic within your credit and key cap. Trials may use a higher tier first. Set the limit to the base rate to avoid higher tiers. For cross-platform searches the limit applies to the entire request.
 
 ## X-Max-Price
 

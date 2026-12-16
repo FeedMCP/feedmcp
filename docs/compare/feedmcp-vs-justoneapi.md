@@ -12,14 +12,14 @@ canonical: "https://feedmcp.com/compare/feedmcp-vs-justoneapi/"
 
 ## Chinese and global platforms in one request
 
-People discuss the same brand on Weibo, Xiaohongshu and Douyin in China and on TikTok, Reddit and X elsewhere. Set `platforms` to `all` in FeedMCP's cross-platform search to cover all 16 platforms for $0.106 at current prices; the 8 Chinese platforms cost $0.0865 and the 8 global ones $0.0195.
+People discuss the same brand on Weibo, Xiaohongshu and Douyin in China and on TikTok, Reddit and X elsewhere. Set `platforms` to `all` in FeedMCP's cross-platform search to cover all 16 platforms for $0.215 at current prices; the 8 Chinese platforms cost $0.169 and the 8 global ones $0.046.
 
 ```bash
 # Luckin Coffee: weibo, xiaohongshu, douyin, kuaishou, bilibili, zhihu, wechat_mp, wechat_channels
 curl -G "https://api.feedmcp.com/v1/search/posts" \
   --data-urlencode "keyword=Luckin Coffee" -d platforms=cn \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.0865"
+  -H "X-Max-Price: 0.169"
 ```
 
 ## Side-by-side comparison
@@ -31,7 +31,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 | Global social | TikTok, YouTube, Instagram, X, Threads, Reddit, LinkedIn, Facebook, Pinterest, Telegram | TikTok, YouTube, Instagram, X, Reddit, LinkedIn, Facebook |
 | Ad libraries | Meta Ad Library, Google Ads Transparency, TikTok and LinkedIn ads | No global ad libraries listed in its docs |
 | Cross-platform keyword search | ✅ Up to 16 platforms per request (8 Chinese + 8 global), merged into one list | ✅ News, Weibo, WeChat, Zhihu, Douyin, Xiaohongshu, Bilibili, Kuaishou (China only) |
-| Public prices | ✅ Every endpoint priced publicly, $0.002–$0.10 per call; cross-platform search priced per platform | Shown in the dashboard after sign-in, per its FAQ |
+| Public prices | ✅ Every endpoint priced publicly, $0.003–$0.22 per call; cross-platform search priced per platform | Shown in the dashboard after sign-in, per its FAQ |
 | Failed calls | Failed calls are free; cross-platform search charges only platforms that answered | Not stated on its site or docs |
 | Spend controls | Per-call `X-Max-Price`, 24-hour `Idempotency-Key`, per-key caps | No per-call price cap listed in its docs |
 | MCP & SDK | Remote MCP (OAuth sign-in) + Python and JS SDKs (`pip install feedmcp-sdk`) | Remote MCP (OAuth sign-in) + Python SDK (`pip install justoneapi`) |
@@ -65,7 +65,7 @@ As of 2026-12-08, JustOneAPI's FAQ says prices are shown in the dashboard after 
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 

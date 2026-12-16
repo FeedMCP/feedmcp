@@ -1,6 +1,6 @@
 ---
 title: "WeChat Channels Data API (2026): Creator Videos, Comments & Live Replays | FeedMCP"
-description: "Third-party WeChat Channels API (7 endpoints): creator video lists, keyword video search, video details & comments ($0.02), comment replies ($0.015) and live replay lists ($0.05) via REST and MCP. Failures free."
+description: "Third-party WeChat Channels API (7 endpoints): creator video lists, keyword video search, video details & comments ($0.03), comment replies ($0.025) and live replay lists ($0.09) via REST and MCP. Failures free."
 canonical: "https://feedmcp.com/apis/wechat_channels/"
 ---
 [Data APIs](../apis.md) / WeChat Channels
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/wechat_channels/"
 
 # WeChat Channels data API
 
-Call 7 public WeChat Channels endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.015/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Channels account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 7 public WeChat Channels endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.025/call**, pay per call with no subscription and **$0.00 charged on failures**. No WeChat Channels account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 7 endpoints
 
@@ -16,27 +16,27 @@ Call 7 public WeChat Channels endpoints over one unified REST API and hosted MCP
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, with likes, saves, forwards and comments, page by page | $0.02 |
-| [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, cover, duration, author, likes, saves, forwards and comments | $0.02 |
-| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page | $0.02 |
-| [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Channels account’s live replays: title, start time, length, cover, likes, comments, shares and saves, page by page | $0.05 |
+| [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, with likes, saves, forwards and comments, page by page | $0.03 |
+| [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, cover, duration, author, likes, saves, forwards and comments | $0.03 |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page | $0.03 |
+| [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Channels account’s live replays: title, start time, length, cover, likes, comments, shares and saves, page by page | $0.09 |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, region and likes, page by page | $0.02 |
-| [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one WeChat Channels comment: text, time, author and likes, page by page | $0.015 |
+| [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, region and likes, page by page | $0.03 |
+| [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one WeChat Channels comment: text, time, author and likes, page by page | $0.025 |
 
 ### Accounts (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Channels account: name, bio, avatar, region, verification and video count | $0.02 |
+| [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Channels account: name, bio, avatar, region, verification and video count | $0.03 |
 
 ## A typical use and its bill
 
-One page of comments under a WeChat Channels post (the platform decides how many, usually 10–40): $0.02 a page, billed per page.
+One page of comments under a WeChat Channels post (the platform decides how many, usually 10–40): $0.03 a page, billed per page.
 
 ## Use it in your AI
 
@@ -50,7 +50,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the WeChat Channels API cost?
 
-From $0.015 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.025 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a WeChat Channels account?
 

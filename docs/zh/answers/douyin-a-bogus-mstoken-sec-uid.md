@@ -8,18 +8,18 @@ canonical: "https://feedmcp.com/zh/answers/douyin-a-bogus-mstoken-sec-uid/"
 
 # 抖音接口的 a_bogus、msToken 是什么？sec_uid 怎么获取？
 
-`a_bogus` 和 `msToken` 是抖音网页端请求必须携带的动态防爬签名，而 `sec_uid` 是抖音用户的加密账号 ID（形如 `MS4wLjABAAAA...`）。使用 **FeedMCP 的抖音接口** 完全不需要自己生成 `a_bogus` 或 `msToken`；找 `sec_uid` 只需调一次 `douyin.users.search`（**$0.002**）即可自动拿到。
+`a_bogus` 和 `msToken` 是抖音网页端请求必须携带的动态防爬签名，而 `sec_uid` 是抖音用户的加密账号 ID（形如 `MS4wLjABAAAA...`）。使用 **FeedMCP 的抖音接口** 完全不需要自己生成 `a_bogus` 或 `msToken`；找 `sec_uid` 只需调一次 `douyin.users.search`（**$0.003**）即可自动拿到。
 
-拿到 `sec_uid` 后，可直接传给 `douyin.users.get`、`douyin.users.videos.list` 或 `douyin.xingtu.creators.lookup`（全都是 **$0.002/次**），零逆向成本跑通完整抖音数据链路。
+拿到 `sec_uid` 后，可直接传给 `douyin.users.get`、`douyin.users.videos.list` 或 `douyin.xingtu.creators.lookup`（全都是 **$0.003/次**），零逆向成本跑通完整抖音数据链路。
 
 ## 用到的接口与价格
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [抖音账号搜索](https://feedmcp.com/zh/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.users.search` | $0.002 | 按关键词找抖音账号：sec_user_id、昵称、头像，以及粉丝、获赞和作品数，每页 30 个 |
-| [抖音账号资料](https://feedmcp.com/zh/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.users.get` | $0.002 | 账号的昵称、抖音号、简介、头像、认证，以及粉丝、关注、作品、获赞数 |
-| [抖音账号的作品](https://feedmcp.com/zh/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.users.videos.list` | $0.002 | 一个账号发过的作品，从新到旧，可翻页 |
-| [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.lookup` | $0.002 | 用抖音账号的 sec_user_id（或主页链接）查它在星图上的达人 ID，星图类接口都要这个 ID |
+| [抖音账号搜索](https://feedmcp.com/zh/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.users.search` | $0.003 | 按关键词找抖音账号：sec_user_id、昵称、头像，以及粉丝、获赞和作品数，每页 30 个 |
+| [抖音账号资料](https://feedmcp.com/zh/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.users.get` | $0.003 | 账号的昵称、抖音号、简介、头像、认证，以及粉丝、关注、作品、获赞数 |
+| [抖音账号的作品](https://feedmcp.com/zh/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.users.videos.list` | $0.003 | 一个账号发过的作品，从新到旧，可翻页 |
+| [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.lookup` | $0.003 | 用抖音账号的 sec_user_id（或主页链接）查它在星图上的达人 ID，星图类接口都要这个 ID |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/douyin-a-bogus-mstoken-sec-uid/"
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/users/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/douyin/users/search" \
 
 ### 抖音接口的 a_bogus、msToken 是什么？sec_uid 怎么获取？
 
-`a_bogus` 和 `msToken` 是抖音网页端请求必须携带的动态防爬签名，而 `sec_uid` 是抖音用户的加密账号 ID（形如 `MS4wLjABAAAA...`）。使用 **FeedMCP 的抖音接口** 完全不需要自己生成 `a_bogus` 或 `msToken`；找 `sec_uid` 只需调一次 `douyin.users.search`（**$0.002**）即可自动拿到。
+`a_bogus` 和 `msToken` 是抖音网页端请求必须携带的动态防爬签名，而 `sec_uid` 是抖音用户的加密账号 ID（形如 `MS4wLjABAAAA...`）。使用 **FeedMCP 的抖音接口** 完全不需要自己生成 `a_bogus` 或 `msToken`；找 `sec_uid` 只需调一次 `douyin.users.search`（**$0.003**）即可自动拿到。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

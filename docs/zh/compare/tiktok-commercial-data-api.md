@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/zh/compare/tiktok-commercial-data-api/"
 
 # 2026 商用 TikTok 数据 API 对比：替代限学术的官方 Research API（视频搜索、热搜、评论、Shop 与欧洲广告库）
 
-做商用 TikTok 选品、达人发现或社媒分析 SaaS 时，官方 **TikTok Research API** 明确仅限非营利学术机构申请（禁止商业产品使用），而 **Display API** 只能读取登录用户自己的视频。**FeedMCP（[TikTok API](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 面向商业应用与 AI Agent 提供 **15 个纯按次计费的公开接口**（详见[服务条款](https://feedmcp.com/zh/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)与[实时状态页](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）：按关键词与地区搜视频、达人账号搜索、今日热门搜索词、视频详情、分页一级评论与**楼中楼回复**均为 **$0.002/次**；同时独家在同平台整合了 **4 个 TikTok Shop 商品与买家真实评价接口（$0.004/次）**、**TikTok 欧洲公开广告库（$0.004/次）** 以及 **视频字幕提取（原生字幕优先 + 2 分钟 AI 转写兜底，$0.006/次）**。欧美同类服务中，**TokConnect** 与 **SandBase** 在 TikTok 搜索需求与细分榜单上各有特色，**EnsembleData** 则提供带公开状态页的传统多平台套餐。
+做商用 TikTok 选品、达人发现或社媒分析 SaaS 时，官方 **TikTok Research API** 明确仅限非营利学术机构申请（禁止商业产品使用），而 **Display API** 只能读取登录用户自己的视频。**FeedMCP（[TikTok API](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 面向商业应用与 AI Agent 提供 **15 个纯按次计费的公开接口**（详见[服务条款](https://feedmcp.com/zh/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)与[实时状态页](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）：按关键词与地区搜视频、达人账号搜索、今日热门搜索词、视频详情、分页一级评论与**楼中楼回复**均为 **$0.003/次**；同时独家在同平台整合了 **4 个 TikTok Shop 商品与买家真实评价接口（$0.006/次）**、**TikTok 欧洲公开广告库（$0.006/次）** 以及 **视频字幕提取（原生字幕优先 + 2 分钟 AI 转写兜底，$0.006/次）**。欧美同类服务中，**TokConnect** 与 **SandBase** 在 TikTok 搜索需求与细分榜单上各有特色，**EnsembleData** 则提供带公开状态页的传统多平台套餐。
 
 ## 核心维度对比
 
 | 对比维度 | FeedMCP TikTok API & MCP（15 接口） | TikTok 官方 Research / Display API | TokConnect | SandBase | EnsembleData |
 | --- | --- | --- | --- | --- | --- |
 | 商业 SaaS 与内部工具可用性 | ✅ 允许商业集成（见 `/terms/`，禁止违规批量倒卖原始库） | ❌ Research API 仅限高校/非营利学术；Display API 仅限自有授权号 | ✅ 条款允许用于自有商业产品 | ✅ 条款允许商业客户端集成 | ✅ 商业多平台数据服务 |
-| 按地区搜视频、找达人 & 热门搜索词 | ✅ 地区/时间搜视频 + 达人搜索 + `tiktok.trends.list` 热搜词（均 **$0.002/次**） | ⭕ Research API 有搜索但禁商用 | ✅ 支持 17 个市场搜索、达人筛选与热搜需求接口 | ✅ 含地区视频搜索、达人搜索与 Creator Search Insights | ✅ 支持按国家关键词搜视频与找达人（无独立热搜词端点） |
-| 分页一级评论与二级回复 | ✅ `videos.comments.list` + `comments.replies.list`（游标翻页，**$0.002/页**） | ⭕ Display API 无法读他人视频评论 | ✅ 一级评论与回复均支持游标翻页 | ✅ 支持评论与回复游标翻页 | ✅ 支持评论与回复游标翻页 |
-| TikTok Shop 商品销量与买家差评 | ✅ **内置 4 个 Shop 接口**（搜商品、商品详情、店铺在售、带规格买家评价，**$0.004/次**） | ❌ 需卖家授权的 TikTok Shop Partner 接口 | ❌ 以内容与搜索热度为主 | ⭕ 视具体底层接口而定 | ⭕ 需确认高阶电商端点套餐 |
-| 欧洲广告库 & 视频口播字幕 | ✅ **TikTok 欧洲广告库**（$0.004）+ **字幕/AI 转写**（$0.006） | ⭕ 商业内容库需单独申请研究权限 | ❌ 无跨平台四大广告库与内置转写 | ⭕ 无跨 Meta/Google/LinkedIn 统一广告库 | ⭕ 无内置 AI 语音转写兜底 |
+| 按地区搜视频、找达人 & 热门搜索词 | ✅ 地区/时间搜视频 + 达人搜索 + `tiktok.trends.list` 热搜词（均 **$0.003/次**） | ⭕ Research API 有搜索但禁商用 | ✅ 支持 17 个市场搜索、达人筛选与热搜需求接口 | ✅ 含地区视频搜索、达人搜索与 Creator Search Insights | ✅ 支持按国家关键词搜视频与找达人（无独立热搜词端点） |
+| 分页一级评论与二级回复 | ✅ `videos.comments.list` + `comments.replies.list`（游标翻页，**$0.003/页**） | ⭕ Display API 无法读他人视频评论 | ✅ 一级评论与回复均支持游标翻页 | ✅ 支持评论与回复游标翻页 | ✅ 支持评论与回复游标翻页 |
+| TikTok Shop 商品销量与买家差评 | ✅ **内置 4 个 Shop 接口**（搜商品、商品详情、店铺在售、带规格买家评价，**$0.006/次**） | ❌ 需卖家授权的 TikTok Shop Partner 接口 | ❌ 以内容与搜索热度为主 | ⭕ 视具体底层接口而定 | ⭕ 需确认高阶电商端点套餐 |
+| 欧洲广告库 & 视频口播字幕 | ✅ **TikTok 欧洲广告库**（$0.006）+ **字幕/AI 转写**（$0.006） | ⭕ 商业内容库需单独申请研究权限 | ❌ 无跨平台四大广告库与内置转写 | ⭕ 无跨 Meta/Google/LinkedIn 统一广告库 | ⭕ 无内置 AI 语音转写兜底 |
 | 计费模式、状态页与 MCP | 纯按次付费（无月费）、失败 `$0.00`、公开 `/status/`、OAuth 2.1 远程 4 工具 MCP | 免费但商用受限 | 套餐制 + 托管 MCP | 按次计费 + `status.sandbase.ai` | 月度订阅套餐 + `ensembledata.com/status` |
 
 ## 什么时候适合用 FeedMCP
@@ -41,11 +41,11 @@ canonical: "https://feedmcp.com/zh/compare/tiktok-commercial-data-api/"
 
 ### 2026 商用 TikTok 数据 API 对比：替代限学术的官方 Research API（视频搜索、热搜、评论、Shop 与欧洲广告库）
 
-做商用 TikTok 选品、达人发现或社媒分析 SaaS 时，官方 **TikTok Research API** 明确仅限非营利学术机构申请（禁止商业产品使用），而 **Display API** 只能读取登录用户自己的视频。**FeedMCP（[TikTok API](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 面向商业应用与 AI Agent 提供 **15 个纯按次计费的公开接口**（详见[服务条款](https://feedmcp.com/zh/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)与[实时状态页](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）：按关键词与地区搜视频、达人账号搜索、今日热门搜索词、视频详情、分页一级评论与**楼中楼回复**均为 **$0.002/次**；同时独家在同平台整合了 **4 个 TikTok Shop 商品与买家真实评价接口（$0.004/次）**、**TikTok 欧洲公开广告库（$0.004/次）** 以及 **视频字幕提取（原生字幕优先 + 2 分钟 AI 转写兜底，$0.006/次）**。欧美同类服务中，**TokConnect** 与 **SandBase** 在 TikTok 搜索需求与细分榜单上各有特色，**EnsembleData** 则提供带公开状态页的传统多平台套餐。
+做商用 TikTok 选品、达人发现或社媒分析 SaaS 时，官方 **TikTok Research API** 明确仅限非营利学术机构申请（禁止商业产品使用），而 **Display API** 只能读取登录用户自己的视频。**FeedMCP（[TikTok API](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 面向商业应用与 AI Agent 提供 **15 个纯按次计费的公开接口**（详见[服务条款](https://feedmcp.com/zh/terms/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)与[实时状态页](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）：按关键词与地区搜视频、达人账号搜索、今日热门搜索词、视频详情、分页一级评论与**楼中楼回复**均为 **$0.003/次**；同时独家在同平台整合了 **4 个 TikTok Shop 商品与买家真实评价接口（$0.006/次）**、**TikTok 欧洲公开广告库（$0.006/次）** 以及 **视频字幕提取（原生字幕优先 + 2 分钟 AI 转写兜底，$0.006/次）**。欧美同类服务中，**TokConnect** 与 **SandBase** 在 TikTok 搜索需求与细分榜单上各有特色，**EnsembleData** 则提供带公开状态页的传统多平台套餐。
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

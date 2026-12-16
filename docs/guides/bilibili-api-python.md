@@ -1,6 +1,6 @@
 ---
 title: "Does Bilibili Have an API? Python Guide for Video Search, Coins, Favorites & Comments (2026) | FeedMCP"
-description: "Python guide to the Bilibili API without WBI signing or -412 blocks: search videos ($0.003), fetch views/coins/favorites/danmaku and export paginated comments to CSV ($0.002/call). $0.10 free trial."
+description: "Python guide to the Bilibili API without WBI signing or -412 blocks: search videos ($0.003), fetch views/coins/favorites/danmaku and export paginated comments to CSV ($0.003/call). $0.10 free trial."
 canonical: "https://feedmcp.com/guides/bilibili-api-python/"
 ---
 [Guides](../guides.md)
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/guides/bilibili-api-python/"
 
 # Does Bilibili Have an API? Python Guide for Video Search, Coins, Favorites & Comments (2026)
 
-Bilibili's official Open Platform mainly serves authorized creators' own uploads rather than public keyword search and comment collection, while direct scraping triggers WBI signature churn and `-412`/`-352` blocks. This Python script chains **keyword search to BV IDs ($0.003) → video details with views, coins, favorites, likes & danmaku ($0.002) → paginated comment CSV export ($0.002/page)** with $0.10 free trial credit and $0.00 on failure. See all [8 Bilibili endpoints](https://feedmcp.com/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+Bilibili's official Open Platform mainly serves authorized creators' own uploads rather than public keyword search and comment collection, while direct scraping triggers WBI signature churn and `-412`/`-352` blocks. This Python script chains **keyword search to BV IDs ($0.003) → video details with views, coins, favorites, likes & danmaku ($0.003) → paginated comment CSV export ($0.003/page)** with $0.10 free trial credit and $0.00 on failure. See all [8 Bilibili endpoints](https://feedmcp.com/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
 | [Bilibili video search](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/videos/search` | $0.003 |
-| [Bilibili video](https://feedmcp.com/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/videos/get` | $0.002 |
-| [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/videos/comments/list` | $0.002 |
-| [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/videos/comments/replies/list` | $0.002 |
-| [Bilibili trending searches](https://feedmcp.com/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/trends/list` | $0.002 |
+| [Bilibili video](https://feedmcp.com/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/videos/get` | $0.003 |
+| [Bilibili video comments](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/videos/comments/list` | $0.003 |
+| [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/videos/comments/replies/list` | $0.003 |
+| [Bilibili trending searches](https://feedmcp.com/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/bilibili/trends/list` | $0.003 |
 
 ## Steps
 
@@ -32,7 +32,7 @@ Call `GET /v1/bilibili/videos/search` ($0.003/call) with `keyword` and `sort` (`
 
 ### 3. Read views, coins & favorites and export comments
 
-Call `bilibili.videos.get` ($0.002) — `metrics` directly exposes `views`, `coins`, `favorites`, `likes` and `danmaku` — then paginate `bilibili.videos.comments.list` ($0.002/page) into CSV.
+Call `bilibili.videos.get` ($0.003) — `metrics` directly exposes `views`, `coins`, `favorites`, `likes` and `danmaku` — then paginate `bilibili.videos.comments.list` ($0.003/page) into CSV.
 
 ## Complete code
 
@@ -56,7 +56,7 @@ def get_video_stats(bvid: str):
     r = requests.get(
         f"{API}/v1/bilibili/videos/get",
         params={"id": bvid},
-        headers={**AUTH, "X-Max-Price": "0.002"},
+        headers={**AUTH, "X-Max-Price": "0.003"},
         timeout=30,
     )
     r.raise_for_status()
@@ -66,7 +66,7 @@ def export_comments(bvid: str, max_pages: int = 3, out_csv: str = "bilibili_comm
     cursor, rows = None, []
     for _ in range(max_pages):
         params = {"id": bvid, **({"cursor": cursor} if cursor else {})}
-        headers = {**AUTH, "X-Max-Price": "0.002", "Idempotency-Key": str(uuid.uuid4())}
+        headers = {**AUTH, "X-Max-Price": "0.003", "Idempotency-Key": str(uuid.uuid4())}
         body = requests.get(f"{API}/v1/bilibili/videos/comments/list", params=params, headers=headers, timeout=30).json()
         if body.get("code") != "ok":
             break
@@ -95,16 +95,16 @@ if __name__ == "__main__":
 
 ## Cost estimate
 
-One full run (1 search `$0.003` + 1 detail `$0.002` + 3 comment pages `$0.006`) costs **$0.011** — your free `$0.10` trial credit covers **9 full runs** or 50 individual video stat lookups.
+At base rates, one sample run costs about **$0.015**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Bilibili cost examples
 
 | Workload | Endpoints | Estimated calls | Estimated cost |
 | --- | --- | --- | --- |
-| 1 keyword search + video stats + 3 comment pages | `videos.search` + `get` + `comments.list` | 5 calls | **$0.011** (9 runs on free trial) |
-| Batch fetch views, coins, favorites & danmaku for 50 BV videos | `bilibili.videos.get` ($0.002/video) | 50 calls | **$0.10** |
-| Export 10 pages of comments from one video | `bilibili.videos.comments.list` ($0.002/page) | 10 pages | **$0.02** |
-| Daily Bilibili hot search for 30 days | `bilibili.trends.list` ($0.002/call) | 30 calls | **$0.06 / month** |
+| 1 keyword search + video stats + 3 comment pages | `videos.search` + `get` + `comments.list` | 5 calls | **$0.015** (9 runs on free trial) |
+| Batch fetch views, coins, favorites & danmaku for 50 BV videos | `bilibili.videos.get` ($0.003/video) | 50 calls | **$0.15** |
+| Export 10 pages of comments from one video | `bilibili.videos.comments.list` ($0.003/page) | 10 pages | **$0.03** |
+| Daily Bilibili hot search for 30 days | `bilibili.trends.list` ($0.003/call) | 30 calls | **$0.09 / month** |
 
 Hitting `-412` or `-352` blocks? See [Fixing Bilibili 412 & 352 errors](https://feedmcp.com/answers/bilibili-error-412-and-352/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
@@ -112,7 +112,7 @@ Hitting `-412` or `-352` blocks? See [Fixing Bilibili 412 & 352 errors](https://
 
 ### How much does it cost to run this guide?
 
-One full run (1 search `$0.003` + 1 detail `$0.002` + 3 comment pages `$0.006`) costs **$0.011** — your free `$0.10` trial credit covers **9 full runs** or 50 individual video stat lookups.
+At base rates, one sample run costs about **$0.015**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Do I need `view=full` to get coin and favorite counts?
 
@@ -120,7 +120,7 @@ No. `data.item.metrics` directly includes `views`, `coins`, `favorites`, `likes`
 
 ### Does FeedMCP support nested comment replies on Bilibili?
 
-Yes. Call `GET /v1/bilibili/videos/comments/replies/list` ($0.002/page) with comment `id` and video `post_id` (BV ID).
+Yes. Call `GET /v1/bilibili/videos/comments/replies/list` ($0.003/page) with comment `id` and video `post_id` (BV ID).
 
 ### Do I need a Bilibili Cookie or SESSDATA?
 
@@ -139,7 +139,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

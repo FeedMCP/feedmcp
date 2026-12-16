@@ -1,6 +1,6 @@
 ---
-title: "Instagram Reels 搜索 API：每次 $0.003 | FeedMCP"
-description: "按关键词搜 Reels 短视频，带播放、点赞、评论和分享数。 成功调用一次 $0.003，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
+title: "Instagram Reels 搜索 API：每次 $0.006 | FeedMCP"
+description: "按关键词搜 Reels 短视频，带播放、点赞、评论和分享数。 成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/instagram/reels/search/"
 ---
 [数据接口](../../../apis.md) / [Instagram](../../instagram.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/instagram/reels/search/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/instagram/reels/search` |
 | ID | `instagram.reels.search` |
-| 价格 | **$0.003** / 次 |
+| 价格 | **$0.006** / 次 |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -58,7 +58,7 @@ canonical: "https://feedmcp.com/zh/apis/instagram/reels/search/"
 
 ## 什么时候扣费
 
-成功调用一次 $0.003，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -106,7 +106,7 @@ console.log(await res.json());
   "params": {
     "keyword": "camping"
   },
-  "max_price": "0.003"
+  "max_price": "0.006"
 }
 ```
 
@@ -176,10 +176,10 @@ console.log(await res.json());
     "platform": "instagram",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.003",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -191,20 +191,20 @@ console.log(await res.json());
 
 ## Instagram的其他接口
 
-- [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
-- [Instagram 帖子详情](https://feedmcp.com/zh/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
-- [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
-- [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
-- [Instagram 评论的回复](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
-- [Instagram 账号搜索](https://feedmcp.com/zh/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
+- [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Instagram 帖子详情](https://feedmcp.com/zh/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Instagram 评论的回复](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Instagram 账号搜索](https://feedmcp.com/zh/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [Instagram 视频字幕](https://feedmcp.com/zh/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题
 
 ### Instagram Reels 搜索接口多少钱？
 
-成功调用一次 $0.003，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

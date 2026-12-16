@@ -1,6 +1,6 @@
 ---
 title: "X (Twitter) MCP Server (Hosted OAuth 2.1, No Login): 21 Public Data Endpoints for Claude, ChatGPT & Cursor | FeedMCP"
-description: "Hosted Streamable HTTP X (Twitter) MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 21 public endpoints from $0.0003/call via 4 compact tools. OAuth 2.1 or API key, no X (Twitter) login or cookies, failed calls free."
+description: "Hosted Streamable HTTP X (Twitter) MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 21 public endpoints from $0.0005/call via 4 compact tools. OAuth 2.1 or API key, no X (Twitter) login or cookies, failed calls free."
 canonical: "https://feedmcp.com/mcp/x/"
 ---
 [MCP](../mcp.md) / [X (Twitter)](../apis/x.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/x/"
 
 # X (Twitter) MCP Server: Let Claude, Cursor & AI Agents Read X (Twitter) Data
 
-Connect the **X (Twitter) MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **21 X (Twitter) public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.0003/call**, failed calls free, no X (Twitter) login or cookies needed.
+Connect the **X (Twitter) MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **21 X (Twitter) public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.0005/call**, failed calls free, no X (Twitter) login or cookies needed.
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -47,39 +47,39 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.search` | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.005 |
-| [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.get` | One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks | $0.002 |
-| [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.replies.list` | Replies under a post: text, time, author, likes and reply count | $0.002 |
-| [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.get` | An account: name, username, bio, avatar, website, verification, followers, following and post count | $0.002 |
-| [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.posts.list` | An account's posts, newest first, with engagement, page by page | $0.002 |
-| [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.trends.list` | Up to 10 current X trends for a country (or worldwide), ordered by rank | $0.009 |
-| [X user followers](https://feedmcp.com/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.followers.list` | Accounts following a user: username, name, bio, avatar, verification, followers and following, about 70 a page, newest first | $0.002 |
-| [X user following](https://feedmcp.com/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.following.list` | Accounts a user follows: username, name, bio, avatar, followers and posts, about 70 a page | $0.002 |
-| [X post retweeters](https://feedmcp.com/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.retweeters.list` | Accounts that retweeted a post: username, name, followers and posts, page by page | $0.002 |
-| [X community](https://feedmcp.com/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.communities.get` | An X Community: name, description, banner, topic, member count and rules | $0.002 |
-| [X community members](https://feedmcp.com/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.communities.members.list` | Members of a community (the first batch, about 20): username, name, avatar and verification | $0.002 |
-| [X community posts](https://feedmcp.com/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.communities.posts.list` | A community's posts, top or latest, with views, likes, replies, reposts and quotes, page by page | $0.002 |
-| [X list posts](https://feedmcp.com/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.lists.posts.list` | Posts from everyone on an X List, newest first, about 100 a page, page by page | $0.002 |
-| [X list members](https://feedmcp.com/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.lists.members.list` | Accounts on an X List: username, name, bio, followers and posts, about 20 a page | $0.002 |
-| [X list followers](https://feedmcp.com/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.lists.followers.list` | Accounts following an X List: username, name, followers and posts, about 20 a page | $0.002 |
-| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.quotes.list` | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first | $0.0003 per item ($0.0003–0.006 a call) |
-| [X user mentions](https://feedmcp.com/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.mentions.list` | Posts that mention an account: text, author, time and engagement, about 20 a page, newest first | $0.0003 per item ($0.0003–0.006 a call) |
-| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.thread.list` | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) | $0.0003 per item ($0.0003–0.015 a call) |
-| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.article.get` | The X Article (long-form post) a post shares: title, full text, cover, author, views, likes, replies and quotes | $0.002 |
-| [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.search` | Find X accounts by keyword: username, name, bio, avatar, verification, followers and posts, about 20 a page | $0.0004 per item ($0.0004–0.008 a call) |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.search` | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.01 |
+| [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.get` | One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks | $0.003 |
+| [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.replies.list` | Replies under a post: text, time, author, likes and reply count | $0.003 |
+| [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.get` | An account: name, username, bio, avatar, website, verification, followers, following and post count | $0.003 |
+| [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.posts.list` | An account's posts, newest first, with engagement, page by page | $0.003 |
+| [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.trends.list` | Up to 10 current X trends for a country (or worldwide), ordered by rank | $0.01 |
+| [X user followers](https://feedmcp.com/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.followers.list` | Accounts following a user: username, name, bio, avatar, verification, followers and following, about 70 a page, newest first | $0.003 |
+| [X user following](https://feedmcp.com/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.following.list` | Accounts a user follows: username, name, bio, avatar, followers and posts, about 70 a page | $0.003 |
+| [X post retweeters](https://feedmcp.com/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.retweeters.list` | Accounts that retweeted a post: username, name, followers and posts, page by page | $0.003 |
+| [X community](https://feedmcp.com/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.communities.get` | An X Community: name, description, banner, topic, member count and rules | $0.003 |
+| [X community members](https://feedmcp.com/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.communities.members.list` | Members of a community (the first batch, about 20): username, name, avatar and verification | $0.003 |
+| [X community posts](https://feedmcp.com/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.communities.posts.list` | A community's posts, top or latest, with views, likes, replies, reposts and quotes, page by page | $0.003 |
+| [X list posts](https://feedmcp.com/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.lists.posts.list` | Posts from everyone on an X List, newest first, about 100 a page, page by page | $0.003 |
+| [X list members](https://feedmcp.com/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.lists.members.list` | Accounts on an X List: username, name, bio, followers and posts, about 20 a page | $0.003 |
+| [X list followers](https://feedmcp.com/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.lists.followers.list` | Accounts following an X List: username, name, followers and posts, about 20 a page | $0.003 |
+| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.quotes.list` | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first | $0.0005 per item ($0.0005–0.01 a call) |
+| [X user mentions](https://feedmcp.com/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.mentions.list` | Posts that mention an account: text, author, time and engagement, about 20 a page, newest first | $0.0005 per item ($0.0005–0.01 a call) |
+| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.thread.list` | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) | $0.0005 per item ($0.0005–0.025 a call) |
+| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.article.get` | The X Article (long-form post) a post shares: title, full text, cover, author, views, likes, replies and quotes | $0.003 |
+| [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.users.search` | Find X accounts by keyword: username, name, bio, avatar, verification, followers and posts, about 20 a page | $0.0006 per item ($0.0006–0.012 a call) |
 | [X video transcript](https://feedmcp.com/apis/x/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `x.posts.transcript.get` | What is said in the video of an X post, as one text; AI transcription, videos up to two minutes | $0.006 |
 
 ## 3. Example prompts to try
 
 - "Use FeedMCP `find` to list all X (Twitter) endpoints and their prices" (free)
-- "Call `x.posts.search` and summarize the results in a Markdown table, capping max_price at $0.005"
+- "Call `x.posts.search` and summarize the results in a Markdown table, capping max_price at $0.01"
 - "Check my remaining FeedMCP balance" (calls `account`, free)
 
 ## Questions
 
 ### How do I add the X (Twitter) MCP server to Claude Code or Cursor?
 
-Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.0003/call with failed calls free.
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.0005/call with failed calls free.
 
 ### Does the X (Twitter) MCP server require my own X (Twitter) login or cookies?
 

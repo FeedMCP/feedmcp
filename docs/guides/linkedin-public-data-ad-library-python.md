@@ -1,6 +1,6 @@
 ---
 title: "LinkedIn Public Data & Ad Library API in Python (2026): No Login, No Cookies, Commercial-Safe | FeedMCP"
-description: "Read public LinkedIn company pages, company posts, keyword post search and LinkedIn Ad Library creatives in Python ($0.004/call)—no LinkedIn login, cookies or browser automation."
+description: "Read public LinkedIn company pages, company posts, keyword post search and LinkedIn Ad Library creatives in Python ($0.006/call)—no LinkedIn login, cookies or browser automation."
 canonical: "https://feedmcp.com/guides/linkedin-public-data-ad-library-python/"
 ---
 [Guides](../guides.md)
@@ -8,16 +8,16 @@ canonical: "https://feedmcp.com/guides/linkedin-public-data-ad-library-python/"
 
 # LinkedIn Public Data & Ad Library API in Python (2026): No Login, No Cookies, Commercial-Safe
 
-Scraping behind a personal LinkedIn session cookie risks immediate account bans and breaks enterprise security reviews. FeedMCP reads **publicly visible pages and the public LinkedIn Ad Library only—no LinkedIn login, no cookies, and no browser automation required**. This Python guide monitors competitor company pages, recent company updates, public post mentions, and active LinkedIn ads at `$0.004/call`. Read our [public-data compliance architecture](https://feedmcp.com/public-data-compliance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and browse all [8 LinkedIn endpoints](https://feedmcp.com/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+Scraping behind a personal LinkedIn session cookie risks immediate account bans and breaks enterprise security reviews. FeedMCP reads **publicly visible pages and the public LinkedIn Ad Library only—no LinkedIn login, no cookies, and no browser automation required**. This Python guide monitors competitor company pages, recent company updates, public post mentions, and active LinkedIn ads at `$0.006/call`. Read our [public-data compliance architecture](https://feedmcp.com/public-data-compliance/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and browse all [8 LinkedIn endpoints](https://feedmcp.com/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/companies/get` | $0.004 |
-| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/companies/posts/list` | $0.004 |
-| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/posts/search` | $0.004 |
-| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/ads/search` | $0.004 |
+| [LinkedIn company](https://feedmcp.com/apis/linkedin/companies/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/companies/get` | $0.006 |
+| [LinkedIn company posts](https://feedmcp.com/apis/linkedin/companies/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/companies/posts/list` | $0.006 |
+| [LinkedIn post search](https://feedmcp.com/apis/linkedin/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/posts/search` | $0.006 |
+| [LinkedIn ad search](https://feedmcp.com/apis/linkedin/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/ads/search` | $0.006 |
 | [LinkedIn video transcript](https://feedmcp.com/apis/linkedin/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/linkedin/posts/transcript/get` | $0.006 |
 
 ## Steps
@@ -28,11 +28,11 @@ FeedMCP never asks for a LinkedIn login or `li_at` cookie. Company pages, compan
 
 ### 2. Pull public company metadata and recent updates
 
-Call `GET /v1/linkedin/companies/get` and `GET /v1/linkedin/companies/posts/list` ($0.004/call each) for headcount, description, and recent announcements.
+Call `GET /v1/linkedin/companies/get` and `GET /v1/linkedin/companies/posts/list` ($0.006/call each) for headcount, description, and recent announcements.
 
 ### 3. Sweep active B2B creatives in the LinkedIn Ad Library
 
-Call `GET /v1/linkedin/ads/search` ($0.004/call) filtered by `company` or `keyword` and `country` to inspect headlines, copy, media URLs, and paying entities.
+Call `GET /v1/linkedin/ads/search` ($0.006/call) filtered by `company` or `keyword` and `country` to inspect headlines, copy, media URLs, and paying entities.
 
 ## Complete code
 
@@ -42,7 +42,7 @@ import os, uuid, requests
 API = "https://api.feedmcp.com"
 HEADERS = {
     "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
-    "X-Max-Price": "0.004",
+    "X-Max-Price": "0.006",
 }
 
 def li_get(path: str, params: dict):
@@ -59,10 +59,10 @@ def li_get(path: str, params: dict):
 company = li_get("/v1/linkedin/companies/get", {"id": "stripe"})["item"]
 posts = li_get("/v1/linkedin/companies/posts/list", {"id": "stripe"})["items"]
 
-# 2. Active creatives in the LinkedIn Ad Library ($0.004/call)
+# 2. Active creatives in the LinkedIn Ad Library ($0.006/call)
 ads = li_get("/v1/linkedin/ads/search", {"company": "Stripe", "country": "US"})["items"]
 
-# 3. Public LinkedIn posts mentioning a keyword ($0.004/call)
+# 3. Public LinkedIn posts mentioning a keyword ($0.006/call)
 mentions = li_get("/v1/linkedin/posts/search", {"keyword": "usage-based billing", "time": "week"})["items"]
 
 print(f"{company.get('name')}: {len(posts)} company posts | {len(ads)} active ads | {len(mentions)} keyword mentions")
@@ -72,13 +72,13 @@ print(f"{company.get('name')}: {len(posts)} company posts | {len(ads)} active ad
 
 ## Cost estimate
 
-1 company profile + 1 page of company posts + 1 LinkedIn Ad Library search + 1 keyword post search = 4 calls × $0.004 = **$0.016 per competitor** (6 full B2B sweeps inside the $0.10 free trial).
+At base rates, one sample run costs about **$0.024**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-1 company profile + 1 page of company posts + 1 LinkedIn Ad Library search + 1 keyword post search = 4 calls × $0.004 = **$0.016 per competitor** (6 full B2B sweeps inside the $0.10 free trial).
+At base rates, one sample run costs about **$0.024**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Does FeedMCP require a LinkedIn login, account credentials, or li_at cookies?
 
@@ -104,7 +104,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

@@ -15,7 +15,7 @@ Add FeedMCP as a custom connector in the Doubao Work desktop app, then sign in t
 | Method | Desktop custom connector (HTTP / OAuth) |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
+| Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -39,14 +39,14 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 ```
 
 - **Troubleshooting timeouts or TLS resets from mainland China networks**: If your local ISP or corporate firewall throttles Cloudflare edge routes, enable your system/HTTPS proxy inside desktop clients (Cherry Studio, WorkBuddy, Doubao Work) or set `HTTPS_PROXY` in server/workflow runners (DeepSeek API, Dify, n8n, Qwen-Agent), use a **30-second** request timeout, and send the same `Idempotency-Key` on retries.
-- **Alipay & zero-risk trial**: Sign up with email for **$0.10 free trial credit** (no card, up to 50 calls), self-serve top-ups start at **$10 with Alipay supported**, balances never expire, and timeouts or failures cost **$0.00**.
+- **Alipay & zero-risk trial**: Sign up with email for **$0.10 free trial credit** (no card, up to 33 calls), self-serve top-ups start at **$10 with Alipay supported**, balances never expire, and timeouts or failures cost **$0.00**.
 
 ## First prompts to try
 
 | Prompt | Estimated cost |
 | --- | --- |
-| Use FeedMCP to get today’s Douyin trends and suggest three content topics | 1 call, $0.002 |
-| Use FeedMCP to read this WeChat article and summarize the main points (paste its URL) | 1 call, $0.02 |
+| Use FeedMCP to get today’s Douyin trends and suggest three content topics | 1 call, $0.003 |
+| Use FeedMCP to read this WeChat article and summarize the main points (paste its URL) | 1 call, $0.03 |
 
 ## Tips & guardrails
 
@@ -56,7 +56,7 @@ Use the custom connector in Local Computer mode in the desktop app. See the [Dou
 
 ### How much does FeedMCP cost in Doubao Work?
 
-Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
 ### How do I prevent Doubao Work from overspending?
 

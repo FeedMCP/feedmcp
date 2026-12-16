@@ -1,6 +1,6 @@
 ---
 title: "How do I batch export transcripts and comments for a YouTube channel? | FeedMCP"
-description: "List a channel's video IDs with youtube.channels.videos.list ($0.002/page), then call youtube.videos.transcript.get ($0.006) and…"
+description: "List a channel's video IDs with youtube.channels.videos.list ($0.003/page), then call youtube.videos.transcript.get ($0.006) and…"
 canonical: "https://feedmcp.com/answers/export-youtube-comments-and-transcripts/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/export-youtube-comments-and-transcripts/
 
 # How do I batch export transcripts and comments for a YouTube channel?
 
-List a channel's video IDs with `youtube.channels.videos.list` (**$0.002/page**), then call `youtube.videos.transcript.get` (**$0.006**) and `youtube.videos.comments.list` (**$0.002/page**) per video. Processing 20 videos (transcripts + first page of comments) costs **$0.162** total.
+List a channel's video IDs with `youtube.channels.videos.list` (**$0.003/page**), then call `youtube.videos.transcript.get` (**$0.006**) and `youtube.videos.comments.list` (**$0.003/page**) per video. Processing 20 videos (transcripts + first page of comments) costs **$0.162** total.
 
 Missing transcripts return `not_found` at zero cost. See our [multi-platform video transcript guide](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,10 +16,10 @@ Missing transcripts return `not_found` at zero cost. See our [multi-platform vid
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.channels.videos.list` | $0.002 | A channel's videos, newest first, with view counts, page by page |
+| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.channels.videos.list` | $0.003 | A channel's videos, newest first, with view counts, page by page |
 | [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.transcript.get` | $0.006 | The full transcript of a YouTube video with timed segments, in a language of your choice; uses YouTube captions, any length |
-| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and replies, top or newest first |
-| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.replies.list` | $0.002 | Replies under one YouTube comment: text, time, author and likes, page by page |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and replies, top or newest first |
+| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `youtube.videos.comments.replies.list` | $0.003 | Replies under one YouTube comment: text, time, author and likes, page by page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/youtube/channels/videos/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/youtube/channels/videos/list" \
 
 ### How do I batch export transcripts and comments for a YouTube channel?
 
-List a channel's video IDs with `youtube.channels.videos.list` (**$0.002/page**), then call `youtube.videos.transcript.get` (**$0.006**) and `youtube.videos.comments.list` (**$0.002/page**) per video. Processing 20 videos (transcripts + first page of comments) costs **$0.162** total.
+List a channel's video IDs with `youtube.channels.videos.list` (**$0.003/page**), then call `youtube.videos.transcript.get` (**$0.006**) and `youtube.videos.comments.list` (**$0.003/page**) per video. Processing 20 videos (transcripts + first page of comments) costs **$0.162** total.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

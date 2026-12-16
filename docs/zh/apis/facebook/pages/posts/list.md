@@ -1,6 +1,6 @@
 ---
-title: "Facebook 主页的帖子 API：每次 $0.004 | FeedMCP"
-description: "公开主页发的帖子：正文、时间、表情回应、评论、分享和播放数，每页 3 条，可往后翻页。 成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "Facebook 主页的帖子 API：每次 $0.006 | FeedMCP"
+description: "公开主页发的帖子：正文、时间、表情回应、评论、分享和播放数，每页 3 条，可往后翻页。 成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/facebook/pages/posts/list/"
 ---
 [数据接口](../../../../apis.md) / [Facebook](../../../facebook.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/facebook/pages/posts/list/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/facebook/pages/posts/list` |
 | ID | `facebook.pages.posts.list` |
-| 价格 | **$0.004** / 次 |
+| 价格 | **$0.006** / 次 |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ canonical: "https://feedmcp.com/zh/apis/facebook/pages/posts/list/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -108,7 +108,7 @@ console.log(await res.json());
   "params": {
     "id": "NASA"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -178,10 +178,10 @@ console.log(await res.json());
     "platform": "facebook",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -193,15 +193,15 @@ console.log(await res.json());
 
 ## Facebook的其他接口
 
-- [Facebook 公开主页](https://feedmcp.com/zh/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
+- [Facebook 公开主页](https://feedmcp.com/zh/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题
 
 ### Facebook 主页的帖子接口多少钱？
 
-成功取到数据一次 $0.004。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

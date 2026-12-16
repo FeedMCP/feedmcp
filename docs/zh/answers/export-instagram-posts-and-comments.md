@@ -1,6 +1,6 @@
 ---
 title: "怎么导出 Instagram 公开账号的历史帖子和评论数据？ | FeedMCP"
-description: "先用 instagram.users.get（$0.002）确认公开账号信息，再调用 instagram.users.posts.list（$0.003/页）拉取帖子列表，最后对重点帖子调 instagram.posts.comments.list（$0.003/页）导出评论，全程无需 Instagram 登"
+description: "先用 instagram.users.get（$0.003）确认公开账号信息，再调用 instagram.users.posts.list（$0.006/页）拉取帖子列表，最后对重点帖子调 instagram.posts.comments.list（$0.006/页）导出评论，全程无需 Instagram 登"
 canonical: "https://feedmcp.com/zh/answers/export-instagram-posts-and-comments/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/export-instagram-posts-and-comments/"
 
 # 怎么导出 Instagram 公开账号的历史帖子和评论数据？
 
-先用 `instagram.users.get`（**$0.002**）确认公开账号信息，再调用 `instagram.users.posts.list`（**$0.003/页**）拉取帖子列表，最后对重点帖子调 `instagram.posts.comments.list`（**$0.003/页**）导出评论，全程无需 Instagram 登录或第三方浏览器插件。
+先用 `instagram.users.get`（**$0.003**）确认公开账号信息，再调用 `instagram.users.posts.list`（**$0.006/页**）拉取帖子列表，最后对重点帖子调 `instagram.posts.comments.list`（**$0.006/页**）导出评论，全程无需 Instagram 登录或第三方浏览器插件。
 
 支持同步拉取标签页帖子（`instagram.hashtags.posts.list`）和 Reels 搜索（`instagram.reels.search`），方便海外品牌追踪 UGC 晒单。
 
@@ -16,10 +16,10 @@ canonical: "https://feedmcp.com/zh/answers/export-instagram-posts-and-comments/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.users.get` | $0.002 | 账号的名字、用户名、简介、头像、外链、认证，以及粉丝和关注数 |
-| [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.users.posts.list` | $0.003 | 一个账号发过的帖子和 Reels，从新到旧，可翻页 |
-| [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.posts.comments.list` | $0.003 | 一个帖子下的评论：内容、时间、评论者、点赞数和回复数，可按最新或热门排序 |
-| [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.hashtags.posts.list` | $0.003 | 一个话题标签下的热门或最新帖子，可翻页 |
+| [Instagram 账号资料](https://feedmcp.com/zh/apis/instagram/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.users.get` | $0.003 | 账号的名字、用户名、简介、头像、外链、认证，以及粉丝和关注数 |
+| [Instagram 账号的帖子](https://feedmcp.com/zh/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.users.posts.list` | $0.006 | 一个账号发过的帖子和 Reels，从新到旧，可翻页 |
+| [Instagram 帖子评论](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.posts.comments.list` | $0.006 | 一个帖子下的评论：内容、时间、评论者、点赞数和回复数，可按最新或热门排序 |
+| [Instagram 话题下的帖子](https://feedmcp.com/zh/apis/instagram/hashtags/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `instagram.hashtags.posts.list` | $0.006 | 一个话题标签下的热门或最新帖子，可翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/export-instagram-posts-and-comments/"
 ```bash
 curl "https://api.feedmcp.com/v1/instagram/users/get" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/instagram/users/get" \
 
 ### 怎么导出 Instagram 公开账号的历史帖子和评论数据？
 
-先用 `instagram.users.get`（**$0.002**）确认公开账号信息，再调用 `instagram.users.posts.list`（**$0.003/页**）拉取帖子列表，最后对重点帖子调 `instagram.posts.comments.list`（**$0.003/页**）导出评论，全程无需 Instagram 登录或第三方浏览器插件。
+先用 `instagram.users.get`（**$0.003**）确认公开账号信息，再调用 `instagram.users.posts.list`（**$0.006/页**）拉取帖子列表，最后对重点帖子调 `instagram.posts.comments.list`（**$0.006/页**）导出评论，全程无需 Instagram 登录或第三方浏览器插件。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

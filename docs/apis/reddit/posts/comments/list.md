@@ -1,6 +1,6 @@
 ---
-title: "Reddit post comments API: $0.004 a call | FeedMCP"
-description: "Top-level comments under a post: text, time, author and score, page by page. $0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Reddit post comments API: $0.006 a call | FeedMCP"
+description: "Top-level comments under a post: text, time, author and score, page by page. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/reddit/posts/comments/list/"
 ---
 [Data APIs](../../../../apis.md) / [Reddit](../../../reddit.md)
@@ -14,7 +14,7 @@ Top-level comments under a post: text, time, author and score, page by page.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/reddit/posts/comments/list` |
 | ID | `reddit.posts.comments.list` |
-| Price | **$0.004** / call |
+| Price | **$0.006** / call |
 | Returns | A page of Comment objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -50,7 +50,7 @@ Top-level comments under a post: text, time, author and score, page by page.
 
 ## When you are charged
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -98,7 +98,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "url": "https://www.reddit.com/r/camping/comments/1y0xw5t/my_first_time_solo_camping/"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -148,10 +148,10 @@ The data below is made up; the shape is the real one.
     "platform": "reddit",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -163,17 +163,17 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Reddit endpoints
 
-- [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
-- [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.004
+- [Reddit post search](https://feedmcp.com/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Subreddit posts](https://feedmcp.com/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Reddit post](https://feedmcp.com/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Subreddit](https://feedmcp.com/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Reddit video transcript](https://feedmcp.com/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the Reddit post comments endpoint cost?
 
-$0.004 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

@@ -1,6 +1,6 @@
 ---
-title: "Zhihu hot list API: $0.002 a call | FeedMCP"
-description: "The questions on the Zhihu hot list right now, with heat. $0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
+title: "Zhihu hot list API: $0.003 a call | FeedMCP"
+description: "The questions on the Zhihu hot list right now, with heat. $0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry."
 canonical: "https://feedmcp.com/apis/zhihu/trends/list/"
 ---
 [Data APIs](../../../apis.md) / [Zhihu](../../zhihu.md)
@@ -14,7 +14,7 @@ The questions on the Zhihu hot list right now, with heat.
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/zhihu/trends/list` |
 | ID | `zhihu.trends.list` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | A page of Trend objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -37,7 +37,7 @@ No parameters.
 
 ## When you are charged
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -83,7 +83,7 @@ From an AI with FeedMCP installed, the `call` tool:
 {
   "endpoint": "zhihu.trends.list",
   "params": {},
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -125,10 +125,10 @@ The data below is made up; the shape is the real one.
     "platform": "zhihu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -140,21 +140,21 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other Zhihu endpoints
 
-- [Zhihu search](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu question](https://feedmcp.com/apis/zhihu/questions/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu question answers](https://feedmcp.com/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu answer](https://feedmcp.com/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu answer comments](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu profile](https://feedmcp.com/apis/zhihu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu user answers](https://feedmcp.com/apis/zhihu/users/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu comment replies](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [Zhihu account search](https://feedmcp.com/apis/zhihu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [Zhihu search](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu question](https://feedmcp.com/apis/zhihu/questions/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu question answers](https://feedmcp.com/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu answer](https://feedmcp.com/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu answer comments](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu profile](https://feedmcp.com/apis/zhihu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu user answers](https://feedmcp.com/apis/zhihu/users/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu comment replies](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Zhihu account search](https://feedmcp.com/apis/zhihu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
 ## Questions
 
 ### How much does the Zhihu hot list endpoint cost?
 
-$0.002 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
+$0.003 per call that returns the list. An empty list (the platform did not answer), platform errors and timeouts are free; just retry.
 
 ### Do I need a platform account?
 

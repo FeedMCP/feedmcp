@@ -1,6 +1,6 @@
 ---
 title: "Reddit API Python 教程（2026）：按次自助关键词搜索、版块热帖与评论监控 | FeedMCP"
-description: "免 Reddit 官方商业审批与月费：用 Python 按次调用全站关键词搜索、Subreddit hot/rising 榜单、帖子评论与视频字幕（$0.004/次起），失败不收费，支持 MCP 接入。"
+description: "免 Reddit 官方商业审批与月费：用 Python 按次调用全站关键词搜索、Subreddit hot/rising 榜单、帖子评论与视频字幕（$0.006/次起），失败不收费，支持 MCP 接入。"
 canonical: "https://feedmcp.com/zh/guides/reddit-api-python-monitoring-comments/"
 ---
 [技术指南](../guides.md)
@@ -8,23 +8,23 @@ canonical: "https://feedmcp.com/zh/guides/reddit-api-python-monitoring-comments/
 
 # Reddit API Python 教程（2026）：按次自助关键词搜索、版块热帖与评论监控
 
-Reddit 收紧免费 Data API 商业许可后，中小 SaaS 与 AI Agent 开发者很难快速自助拿到稳定的全站搜索与版块监控接口。本指南用 Python 调用 FeedMCP 的 6 个 Reddit 公开数据端点（$0.004/次起、无月费、无需 Reddit OAuth 审批），实现全站关键词监控、指定 Subreddit 的 `hot`/`rising` 趋势捕捉以及热门帖子评论抓取。查看[全部 6 个 Reddit 接口](https://feedmcp.com/zh/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+Reddit 收紧免费 Data API 商业许可后，中小 SaaS 与 AI Agent 开发者很难快速自助拿到稳定的全站搜索与版块监控接口。本指南用 Python 调用 FeedMCP 的 6 个 Reddit 公开数据端点（$0.006/次起、无月费、无需 Reddit OAuth 审批），实现全站关键词监控、指定 Subreddit 的 `hot`/`rising` 趋势捕捉以及热门帖子评论抓取。查看[全部 6 个 Reddit 接口](https://feedmcp.com/zh/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/posts/search` | $0.004 |
-| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/subreddits/posts/list` | $0.004 |
-| [Reddit 帖子详情](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/posts/get` | $0.004 |
-| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/posts/comments/list` | $0.004 |
+| [Reddit 帖子搜索](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/posts/search` | $0.006 |
+| [Reddit 版块的帖子](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/subreddits/posts/list` | $0.006 |
+| [Reddit 帖子详情](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/posts/get` | $0.006 |
+| [Reddit 帖子的评论](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/posts/comments/list` | $0.006 |
 | [Reddit 视频字幕](https://feedmcp.com/zh/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/reddit/posts/transcript/get` | $0.006 |
 
 ## 实现步骤
 
 ### 1. 导出带消费上限的 API Key
 
-在[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)领 $0.10 试用额度（可调 25 次 $0.004 Reddit 接口），执行 `export FEEDMCP_API_KEY="fmk_live_…"`。
+在[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)领 $0.10 试用额度（可调 16 次 $0.006 Reddit 接口），执行 `export FEEDMCP_API_KEY="fmk_live_…"`。
 
 ### 2. 全站搜索 + 扫描目标 Subreddit 的 rising/hot 帖子
 
@@ -32,7 +32,7 @@ Reddit 收紧免费 Data API 商业许可后，中小 SaaS 与 AI Agent 开发�
 
 ### 3. 抓取高互动帖子的一级评论做痛点归类
 
-对筛选出的高回复帖子调用 `/v1/reddit/posts/comments/list`（$0.004/页），配合 `cursor` 翻页导出真实用户吐槽与需求。
+对筛选出的高回复帖子调用 `/v1/reddit/posts/comments/list`（$0.006/页），配合 `cursor` 翻页导出真实用户吐槽与需求。
 
 ## 完整代码示例
 
@@ -42,7 +42,7 @@ import os, uuid, requests
 API = "https://api.feedmcp.com"
 HEADERS = {
     "Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}",
-    "X-Max-Price": "0.004",
+    "X-Max-Price": "0.006",
 }
 
 def rd_get(path: str, params: dict):
@@ -55,13 +55,13 @@ def rd_get(path: str, params: dict):
     r.raise_for_status()
     return r.json()["data"]
 
-# 1. Sitewide Reddit keyword search ($0.004/call)
+# 1. Sitewide Reddit keyword search ($0.006/call)
 hits = rd_get("/v1/reddit/posts/search", {"keyword": "CRM pricing too expensive", "sort": "relevance", "time": "month"})["items"]
 
-# 2. Rising posts in r/SaaS ($0.004/call)
+# 2. Rising posts in r/SaaS ($0.006/call)
 rising = rd_get("/v1/reddit/subreddits/posts/list", {"id": "SaaS", "sort": "rising"})["items"]
 
-# 3. Pull comments from the top 2 matching discussions ($0.004/call each)
+# 3. Pull comments from the top 2 matching discussions ($0.006/call each)
 for post in hits[:2]:
     comments = rd_get("/v1/reddit/posts/comments/list", {"url": post["url"]})["items"]
     print(f"[{post.get('subreddit')}] {post['title'][:65]} -> {len(comments)} comments")
@@ -71,13 +71,13 @@ for post in hits[:2]:
 
 ## 费用估算
 
-1 次全站搜索 + 1 次 Subreddit 热榜 + 2 篇热门帖评论 = 4 次 × $0.004 = **$0.016 / 轮**；每小时跑一次也不到 $12/月，失败与删除帖扣费 $0.00。
+按基础价计算，示例一轮约 **$0.024**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ## 常见问题
 
 ### 跑完这份教程大概要花多少钱？
 
-1 次全站搜索 + 1 次 Subreddit 热榜 + 2 篇热门帖评论 = 4 次 × $0.004 = **$0.016 / 轮**；每小时跑一次也不到 $12/月，失败与删除帖扣费 $0.00。
+按基础价计算，示例一轮约 **$0.024**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ### Reddit 评论接口返回几级评论？字幕接口支持无原生字幕的视频吗？
 
@@ -99,7 +99,7 @@ for post in hits[:2]:
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](https://feedmcp.com/zh/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

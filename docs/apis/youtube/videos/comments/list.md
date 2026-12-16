@@ -1,6 +1,6 @@
 ---
-title: "YouTube video comments API: $0.002 a call | FeedMCP"
-description: "Comments under a video: text, time, commenter, likes and replies, top or newest first. $0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "YouTube video comments API: $0.003 a call | FeedMCP"
+description: "Comments under a video: text, time, commenter, likes and replies, top or newest first. $0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
 canonical: "https://feedmcp.com/apis/youtube/videos/comments/list/"
 ---
 [Data APIs](../../../../apis.md) / [YouTube](../../../youtube.md)
@@ -14,7 +14,7 @@ Comments under a video: text, time, commenter, likes and replies, top or newest 
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/youtube/videos/comments/list` |
 | ID | `youtube.videos.comments.list` |
-| Price | **$0.002** / call |
+| Price | **$0.003** / call |
 | Returns | A page of Comment objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -50,7 +50,7 @@ Comments under a video: text, time, commenter, likes and replies, top or newest 
 
 ## When you are charged
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -98,7 +98,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "x0nzap53Nnw"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -116,7 +116,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock1",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 1",
-        "created_at": "2026-12-14T01:08:17.552Z",
+        "created_at": "2026-12-15T01:34:58.567Z",
         "author": {
           "id": "UCmockViewer1",
           "name": "@viewer1"
@@ -129,7 +129,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock2",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 2",
-        "created_at": "2026-12-14T01:08:17.552Z",
+        "created_at": "2026-12-15T01:34:58.567Z",
         "author": {
           "id": "UCmockViewer2",
           "name": "@viewer2"
@@ -150,10 +150,10 @@ The data below is made up; the shape is the real one.
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -165,19 +165,19 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other YouTube endpoints
 
-- [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
-- [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.002
+- [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions
 
 ### How much does the YouTube video comments endpoint cost?
 
-$0.002 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.003 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
 
 ### Do I need a platform account?
 

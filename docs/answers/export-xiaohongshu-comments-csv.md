@@ -1,6 +1,6 @@
 ---
 title: "How do I batch export Xiaohongshu comments and replies to CSV or Excel? | FeedMCP"
-description: "Call FeedMCP's xiaohongshu.notes.comments.list ($0.02/page) and follow page.next_cursor in a short Python loop to export all public comments to CSV/Excel.…"
+description: "Call FeedMCP's xiaohongshu.notes.comments.list ($0.03/page) and follow page.next_cursor in a short Python loop to export all public comments to CSV/Excel.…"
 canonical: "https://feedmcp.com/answers/export-xiaohongshu-comments-csv/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/export-xiaohongshu-comments-csv/"
 
 # How do I batch export Xiaohongshu comments and replies to CSV or Excel?
 
-Call FeedMCP's `xiaohongshu.notes.comments.list` (**$0.02/page**) and follow `page.next_cursor` in a short Python loop to export all public comments to CSV/Excel. For nested replies, call `xiaohongshu.notes.comments.replies.list` (**$0.02/page**). Failures are never charged.
+Call FeedMCP's `xiaohongshu.notes.comments.list` (**$0.03/page**) and follow `page.next_cursor` in a short Python loop to export all public comments to CSV/Excel. For nested replies, call `xiaohongshu.notes.comments.replies.list` (**$0.03/page**). Failures are never charged.
 
 Each page returns ~10–20 top-level comments (~$0.10–$0.20 per 100 comments), already normalized with `id`, `text`, `likes`, `reply_count`, `created_at` and `author.name`. See the full script in our [Xiaohongshu Python guide](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,9 +16,9 @@ Each page returns ~10–20 top-level comments (~$0.10–$0.20 per 100 comments),
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.02 | Comments under a note: text, time, commenter, likes and reply count, page by page |
-| [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.replies.list` | $0.02 | Replies under one Xiaohongshu comment: text, time, author and likes, page by page |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.02 ($0.03 when the backup route serves it) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.03 ($0.07 / $0.10 on automatic fallback) | Comments under a note: text, time, commenter, likes and reply count, page by page |
+| [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.replies.list` | $0.03 | Replies under one Xiaohongshu comment: text, time, author and likes, page by page |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.get` | $0.03 ($0.07 / $0.10 on automatic fallback) | One note: title, text, tags, cover, author, and its likes, saves, comments and shares |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -37,14 +37,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.02 and up (pay per call, no subscription) |
+| Starting price | $0.03 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list" \
 
 ### How do I batch export Xiaohongshu comments and replies to CSV or Excel?
 
-Call FeedMCP's `xiaohongshu.notes.comments.list` (**$0.02/page**) and follow `page.next_cursor` in a short Python loop to export all public comments to CSV/Excel. For nested replies, call `xiaohongshu.notes.comments.replies.list` (**$0.02/page**). Failures are never charged.
+Call FeedMCP's `xiaohongshu.notes.comments.list` (**$0.03/page**) and follow `page.next_cursor` in a short Python loop to export all public comments to CSV/Excel. For nested replies, call `xiaohongshu.notes.comments.replies.list` (**$0.03/page**). Failures are never charged.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.02 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.03 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

@@ -1,6 +1,6 @@
 ---
 title: "小红书数据 API（2026 第三方免爬虫）：关键词搜笔记、评论点赞收藏与蒲公英 | FeedMCP"
-description: "免登录、免 Cookie、免 461 滑块的第三方小红书 API（22 个接口）：按关键词搜笔记（$0.04）、读详情与翻页采集评论及楼中楼（$0.02）、15 个蒲公英达人与热词接口，失败扣费 $0.00，注册送 $0.10。"
+description: "免登录、免 Cookie、免 461 滑块的第三方小红书 API（22 个接口）：按关键词搜笔记（$0.04）、读详情与翻页采集评论及楼中楼（$0.03）、15 个蒲公英达人与热词接口，失败扣费 $0.00，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 ---
 [数据接口](../apis.md) / 小红书
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 
 # 小红书数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 22 个小红书公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.02 起**，纯按次付费（无月费）、**失败不收费**。不需要小红书账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 22 个小红书公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.03 起**，纯按次付费（无月费）、**失败不收费**。不需要小红书账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 22 个接口
 
@@ -16,47 +16,47 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 | $0.02（主线路失败、改走备用线路时 $0.03） |
-| [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主发过的笔记，从新到旧，可翻页 | $0.02 |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 | $0.04 |
+| [小红书笔记详情](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一篇笔记的标题、正文、话题、封面、作者，以及点赞、收藏、评论、分享数 | $0.03（自动选择备用线路时 $0.07 / $0.10） |
+| [小红书博主的笔记](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主发过的笔记，从新到旧，可翻页 | $0.03 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） |
 
 ### 评论（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 | $0.02 |
-| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条小红书评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.02 |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 | $0.03（自动选择备用线路时 $0.07 / $0.10） |
+| [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条小红书评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.03 |
 
 ### 账号（2）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数 | $0.02 |
-| [小红书账号搜索](https://feedmcp.com/zh/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找小红书账号：用户 ID、小红书号、昵称、简介、头像、认证和粉丝数，每页 20 个 | $0.02 |
+| [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数 | $0.03 |
+| [小红书账号搜索](https://feedmcp.com/zh/apis/xiaohongshu/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找小红书账号：用户 ID、小红书号、昵称、简介、头像、认证和粉丝数，每页 20 个 | $0.03 |
 
 ### 达人营销（蒲公英）（15）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [蒲公英博主搜索](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 在蒲公英按笔记内容或昵称找博主：粉丝数、图文和视频报价、阅读和互动中位数、阅读成本、视频完播率、粉丝增长，每页 20 个 | $0.04 |
-| [蒲公英博主资料](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主在蒲公英上的资料：昵称、小红书号、地区、标签、粉丝数、获赞与收藏、商业笔记数、图文和视频报价、签约机构 | $0.04 |
-| [蒲公英博主数据概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英给一个博主的核心数据：曝光、阅读和互动中位数，图文和视频的预估 CPM、CPE、阅读成本，30 天粉丝增长率和回复率 | $0.04 |
-| [蒲公英博主笔记表现](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主近 30 天笔记的表现：曝光、阅读、互动、点赞、收藏、评论、分享的中位数，互动率、视频完播率、图文 3 秒阅读率，以及百赞和千赞比例 | $0.04 |
-| [蒲公英博主每日数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主最近 30 天每天的曝光、阅读、互动，以及 CPM、CPE、CPV | $0.04 |
-| [蒲公英博主粉丝画像](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主粉丝的分布：性别、年龄、省份、城市、设备和兴趣，每项带占比 | $0.04 |
-| [蒲公英博主粉丝质量](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主近 30 天的涨粉、活跃粉丝、互动粉丝、阅读粉丝和购买粉丝的人数和占比 | $0.04 |
-| [蒲公英博主粉丝趋势](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主最近 30 天每天的粉丝数 | $0.04 |
-| [蒲公英博主笔记案例](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主的 8 篇笔记（最新、阅读最多或互动最多），带蒲公英给的曝光、阅读、互动和收藏数，以及合作品牌 | $0.04 |
-| [蒲公英相似博主](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英推荐的和这个博主相似的博主：粉丝数和图文、视频报价，每页 4 个 | $0.04 |
-| [蒲公英笔记数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英给品牌看的一篇笔记的数据：标题、正文、曝光、阅读、点赞、收藏、评论、分享 | $0.04 |
-| [蒲公英内容广场热门笔记](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英内容广场的热门笔记榜：小红书热门、产品种草、电商推广、蒲公英合作等 8 个榜，近 3–30 天，带阅读、点赞、收藏、评论数 | $0.04 |
-| [蒲公英关键词概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词在小红书近 30 天的搜索指数、笔记数、创作者数、曝光、阅读、互动，以及和上个周期比的变化 | $0.04 |
-| [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动 | $0.04 |
-| [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费 | $0.04 |
+| [蒲公英博主搜索](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 在蒲公英按笔记内容或昵称找博主：粉丝数、图文和视频报价、阅读和互动中位数、阅读成本、视频完播率、粉丝增长，每页 20 个 | $0.06 |
+| [蒲公英博主资料](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主在蒲公英上的资料：昵称、小红书号、地区、标签、粉丝数、获赞与收藏、商业笔记数、图文和视频报价、签约机构 | $0.06 |
+| [蒲公英博主数据概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英给一个博主的核心数据：曝光、阅读和互动中位数，图文和视频的预估 CPM、CPE、阅读成本，30 天粉丝增长率和回复率 | $0.06 |
+| [蒲公英博主笔记表现](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/performance/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主近 30 天笔记的表现：曝光、阅读、互动、点赞、收藏、评论、分享的中位数，互动率、视频完播率、图文 3 秒阅读率，以及百赞和千赞比例 | $0.06 |
+| [蒲公英博主每日数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主最近 30 天每天的曝光、阅读、互动，以及 CPM、CPE、CPV | $0.06 |
+| [蒲公英博主粉丝画像](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主粉丝的分布：性别、年龄、省份、城市、设备和兴趣，每项带占比 | $0.06 |
+| [蒲公英博主粉丝质量](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主近 30 天的涨粉、活跃粉丝、互动粉丝、阅读粉丝和购买粉丝的人数和占比 | $0.06 |
+| [蒲公英博主粉丝趋势](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主最近 30 天每天的粉丝数 | $0.06 |
+| [蒲公英博主笔记案例](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个博主的 8 篇笔记（最新、阅读最多或互动最多），带蒲公英给的曝光、阅读、互动和收藏数，以及合作品牌 | $0.06 |
+| [蒲公英相似博主](https://feedmcp.com/zh/apis/xiaohongshu/pgy/creators/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英推荐的和这个博主相似的博主：粉丝数和图文、视频报价，每页 4 个 | $0.06 |
+| [蒲公英笔记数据](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英给品牌看的一篇笔记的数据：标题、正文、曝光、阅读、点赞、收藏、评论、分享 | $0.06 |
+| [蒲公英内容广场热门笔记](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 蒲公英内容广场的热门笔记榜：小红书热门、产品种草、电商推广、蒲公英合作等 8 个榜，近 3–30 天，带阅读、点赞、收藏、评论数 | $0.06 |
+| [蒲公英关键词概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词在小红书近 30 天的搜索指数、笔记数、创作者数、曝光、阅读、互动，以及和上个周期比的变化 | $0.06 |
+| [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动 | $0.06 |
+| [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费 | $0.06 |
 
 ## 一个典型用法和它的花费
 
-取一条小红书内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.02，翻几页付几次。
+取一条小红书内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.03 ($0.07 / $0.10 on automatic fallback)，翻几页付几次。
 
 ## 在 AI 里用
 
@@ -70,7 +70,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 
 ### 小红书接口多少钱？
 
-每次 $0.02 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.03 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要小红书账号或者登录吗？
 

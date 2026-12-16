@@ -1,6 +1,6 @@
 ---
 title: "Pinterest API: 3 endpoints, pay per call | FeedMCP"
-description: "Pinterest data API: posts and search, from $0.004 a call."
+description: "Pinterest data API: posts and search, from $0.006 a call."
 canonical: "https://feedmcp.com/apis/pinterest/"
 ---
 [Data APIs](../apis.md) / Pinterest
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/pinterest/"
 
 # Pinterest data API
 
-Call 3 public Pinterest endpoints over one unified REST API and hosted MCP server — covering posts and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Pinterest account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 3 public Pinterest endpoints over one unified REST API and hosted MCP server — covering posts and search from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Pinterest account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 3 endpoints
 
@@ -16,9 +16,9 @@ Call 3 public Pinterest endpoints over one unified REST API and hosted MCP serve
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Pinterest search](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search pins by keyword: title, description, image and pinner, page by page | $0.004 |
-| [Pinterest pin](https://feedmcp.com/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One pin: title, description, image, outbound link, pinner, saves, repins, comments and shares | $0.004 |
-| [Pinterest board pins](https://feedmcp.com/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A board's pins: title, description, image, pinner and saves, page by page | $0.004 |
+| [Pinterest search](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search pins by keyword: title, description, image and pinner, page by page | $0.006 |
+| [Pinterest pin](https://feedmcp.com/apis/pinterest/pins/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One pin: title, description, image, outbound link, pinner, saves, repins, comments and shares | $0.006 |
+| [Pinterest board pins](https://feedmcp.com/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A board's pins: title, description, image, pinner and saves, page by page | $0.006 |
 
 ## Use it in your AI
 
@@ -32,7 +32,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Pinterest API cost?
 
-From $0.004 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Pinterest account?
 

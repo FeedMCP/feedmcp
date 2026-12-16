@@ -1,6 +1,6 @@
 ---
 title: "Reddit 官方 API 收费吗（2026）？100 QPM 免费条件、$0.24/千次商业规则与限制解析 | FeedMCP"
-description: "2026 年 Reddit Data API 费用与准入规则：仅核准的非商业项目免费（100 QPM），商业用途参考 $0.24/千次但无自助付费、需单独签企业合同且公开 API 申请已收紧；对比 FeedMCP 免审核 $0.004/次方案。"
+description: "2026 年 Reddit Data API 费用与准入规则：仅核准的非商业项目免费（100 QPM），商业用途参考 $0.24/千次但无自助付费、需单独签企业合同且公开 API 申请已收紧；对比 FeedMCP 免审核 $0.006/次方案。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/reddit/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / Reddit
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/reddit/"
 
 # Reddit 官方 API 收费吗（2026）？100 QPM 免费条件、$0.24/千次商业规则与限制解析
 
-**Reddit 官方 Data API 仅对经审核批准的非商业用途免费（每 OAuth 客户端每分钟 100 次查询，10 分钟窗口均值）**；商业用途虽曾公布 **$0.24 / 千次调用** 的基准费率（对应大额商业起订），但**没有自助付费开通入口**，必须与 Reddit 单独谈企业协议，且 Reddit 已大幅收紧乃至停止普通公开 API 新申请、严禁未经授权的商业与 AI 数据抓取。使用 **FeedMCP** 无需申请 Reddit OAuth 审核或企业合同：Reddit 全站搜索、版块帖子、帖子详情、评论树与版块资料均为 **$0.004/次**，Reddit 视频字幕 **$0.006/次**；注册送 $0.10 试用额度（可调 25 次），失败不收费。
+**Reddit 官方 Data API 仅对经审核批准的非商业用途免费（每 OAuth 客户端每分钟 100 次查询，10 分钟窗口均值）**；商业用途虽曾公布 **$0.24 / 千次调用** 的基准费率（对应大额商业起订），但**没有自助付费开通入口**，必须与 Reddit 单独谈企业协议，且 Reddit 已大幅收紧乃至停止普通公开 API 新申请、严禁未经授权的商业与 AI 数据抓取。使用 **FeedMCP** 无需申请 Reddit OAuth 审核或企业合同：Reddit 全站搜索、版块帖子、帖子详情、评论树与版块资料均为 **$0.006/次**，Reddit 视频字幕 **$0.006/次**；注册送 $0.10 试用额度（可调 16 次），失败不收费。
 
-核对日期：2026-12-14 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-15 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## Reddit官方 API 怎么收费？配额与门槛一览
 
@@ -39,12 +39,12 @@ FeedMCP 提供 6 个 Reddit 公开数据接口，按次付费、免审批、支�
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 按关键词全站搜帖子（支持排序与时间范围） | [`reddit.posts.search`](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.004** | 约 40 页 ≈ $0.16 / 千条帖子 | 失败/超时免费；空搜索计 1 次 |
-| 拉取指定 Subreddit 热门/最新帖子 | [`reddit.subreddits.posts.list`](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.004** | 约 40 页 ≈ $0.16 / 千条帖子 | 失败/超时/404 全部免费 |
-| 拉取帖子下方评论列表 | [`reddit.posts.comments.list`](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.004** | $0.004 / 页 | 失败/超时/404 全部免费 |
-| 获取单篇帖子正文、分数与元数据 | [`reddit.posts.get`](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.004** | 1,000 篇帖子 = $4.00 | 失败/超时/404 全部免费 |
-| 获取 Subreddit 简介与订阅人数 | [`reddit.subreddits.get`](https://feedmcp.com/zh/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.004** | 1,000 个版块 = $4.00 | 失败/超时/404 全部免费 |
-| 提取 Reddit 视频帖子逐字稿 | [`reddit.posts.transcript.get`](https://feedmcp.com/zh/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 条视频 = $6.00（无字幕免费） | 失败/超时/404 全部免费 |
+| 按关键词全站搜帖子（支持排序与时间范围） | [`reddit.posts.search`](https://feedmcp.com/zh/apis/reddit/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时免费；空搜索计 1 次 |
+| 拉取指定 Subreddit 热门/最新帖子 | [`reddit.subreddits.posts.list`](https://feedmcp.com/zh/apis/reddit/subreddits/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 拉取帖子下方评论列表 | [`reddit.posts.comments.list`](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 获取单篇帖子正文、分数与元数据 | [`reddit.posts.get`](https://feedmcp.com/zh/apis/reddit/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 获取 Subreddit 简介与订阅人数 | [`reddit.subreddits.get`](https://feedmcp.com/zh/apis/reddit/subreddits/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 提取 Reddit 视频帖子逐字稿 | [`reddit.posts.transcript.get`](https://feedmcp.com/zh/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
 
 ## 3 行代码或 MCP 直接调用
 
@@ -55,7 +55,7 @@ FeedMCP 提供 6 个 Reddit 公开数据接口，按次付费、免审批、支�
 ```bash
 curl "https://api.feedmcp.com/v1/reddit/subreddits/posts/list?id=camping&sort=top&time=week" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ### 在 AI（MCP）里直接问
@@ -81,7 +81,7 @@ curl "https://api.feedmcp.com/v1/reddit/subreddits/posts/list?id=camping&sort=to
 
 ### 独立开发者或 AI Agent 怎么按量读 Reddit 帖子和评论？
 
-可以使用 FeedMCP 的 6 个 Reddit 公开只读接口：搜索、版块帖子、详情与评论全部 $0.004/次，无月费、无需 Reddit OAuth 审批，注册送 $0.10 可立即调 25 次。
+可以使用 FeedMCP 的 6 个 Reddit 公开只读接口：搜索、版块帖子、详情与评论全部 $0.006/次，无月费、无需 Reddit OAuth 审批，注册送 $0.10 可立即调 16 次。
 
 ### 通过 FeedMCP 调 Reddit，帖子被删或超时会扣费吗？
 
@@ -89,7 +89,7 @@ curl "https://api.feedmcp.com/v1/reddit/subreddits/posts/list?id=camping&sort=to
 
 ## 官方参考来源
 
-本页关于Reddit官方规则的说明核对于 2026-12-14，原始文档见：
+本页关于Reddit官方规则的说明核对于 2026-12-15，原始文档见：
 
 - [Reddit 官方帮助中心：Data API Wiki](https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki)
 - [Reddit Data API 服务条款](https://www.reddit.com/wiki/api-terms/)

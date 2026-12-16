@@ -1,6 +1,6 @@
 ---
 title: "Is there an API or MCP server to read WeChat Channels videos, comments and live replays? | FeedMCP"
-description: "Yes. FeedMCP provides 7 public WeChat Channels endpoints: video search, account profiles, account video lists, video details and comments ($0.02/call),…"
+description: "Yes. FeedMCP provides 7 public WeChat Channels endpoints: video search, account profiles, account video lists, video details and comments ($0.03/call),…"
 canonical: "https://feedmcp.com/answers/can-ai-read-wechat-channels/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/can-ai-read-wechat-channels/"
 
 # Is there an API or MCP server to read WeChat Channels videos, comments and live replays?
 
-Yes. FeedMCP provides **7 public WeChat Channels endpoints**: video search, account profiles, account video lists, video details and comments (**$0.02/call**), comment replies (**$0.015/call**) and live replay lists (**$0.05/call**), accessible over both REST API and MCP.
+Yes. FeedMCP provides **7 public WeChat Channels endpoints**: video search, account profiles, account video lists, video details and comments (**$0.03/call**), comment replies (**$0.025/call**) and live replay lists (**$0.09/call**), accessible over both REST API and MCP.
 
 WeChat Channels does not offer an open public search API for general developers. With FeedMCP you can discover channels via `wechat.accounts.search` or `wechat_channels.videos.search`, then inspect video performance and comments via MCP or REST. See [WeChat Channels APIs](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,11 +16,11 @@ WeChat Channels does not offer an open public search API for general developers.
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.videos.search` | $0.02 | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page |
-| [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.get` | $0.02 | A Channels account: name, bio, avatar, region, verification and video count |
-| [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.videos.list` | $0.02 | An account's videos, newest first, with likes, saves, forwards and comments, page by page |
-| [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.videos.comments.list` | $0.02 | Comments under a video: text, time, commenter, region and likes, page by page |
-| [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.live_replays.list` | $0.05 | A Channels account’s live replays: title, start time, length, cover, likes, comments, shares and saves, page by page |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.videos.search` | $0.03 | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page |
+| [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.get` | $0.03 | A Channels account: name, bio, avatar, region, verification and video count |
+| [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.videos.list` | $0.03 | An account's videos, newest first, with likes, saves, forwards and comments, page by page |
+| [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.videos.comments.list` | $0.03 | Comments under a video: text, time, commenter, region and likes, page by page |
+| [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.live_replays.list` | $0.09 | A Channels account’s live replays: title, start time, length, cover, likes, comments, shares and saves, page by page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -39,14 +39,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/wechat_channels/videos/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.02 and up (pay per call, no subscription) |
+| Starting price | $0.03 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/wechat_channels/videos/search" \
 
 ### Is there an API or MCP server to read WeChat Channels videos, comments and live replays?
 
-Yes. FeedMCP provides **7 public WeChat Channels endpoints**: video search, account profiles, account video lists, video details and comments (**$0.02/call**), comment replies (**$0.015/call**) and live replay lists (**$0.05/call**), accessible over both REST API and MCP.
+Yes. FeedMCP provides **7 public WeChat Channels endpoints**: video search, account profiles, account video lists, video details and comments (**$0.03/call**), comment replies (**$0.025/call**) and live replay lists (**$0.09/call**), accessible over both REST API and MCP.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.02 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.03 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

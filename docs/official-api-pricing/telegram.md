@@ -1,6 +1,6 @@
 ---
 title: "Is the Telegram API Free? (2026) Bot API, MTProto (api_id) & Gateway Pricing | FeedMCP"
-description: "Telegram's Bot API and MTProto API are $0 (only Gateway codes at $0.01 and paid broadcasts cost money), but reading external public channel history requires a phone-bound user account. Compare with FeedMCP at $0.002/call."
+description: "Telegram's Bot API and MTProto API are $0 (only Gateway codes at $0.01 and paid broadcasts cost money), but reading external public channel history requires a phone-bound user account. Compare with FeedMCP at $0.003/call."
 canonical: "https://feedmcp.com/official-api-pricing/telegram/"
 ---
 [Official API Pricing](../official-api-pricing.md) / Telegram
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/official-api-pricing/telegram/"
 
 # Is the Telegram API Free? (2026) Bot API, MTProto (api_id) & Gateway Pricing
 
-**Yes, $0: Telegram's Bot API and MTProto API (`api_id`) are free to use**, and Telegram only charges for **Gateway verification codes ($0.01 per delivered code)** and **paid bot broadcasts beyond 30 messages/second (0.1 Stars per message)**. However, monitoring external public channels with official APIs has a catch: bots only receive messages in channels they are members of, while reading channel history via MTProto (`messages.getHistory`) requires a **phone-verified user account** and carries account-ban risk for automated scraping. With **FeedMCP**, you read public Telegram channel info, message history and individual posts at **$0.002/call** with no bot, no `api_id` and no phone number—$0.10 free trial credit (up to 50 calls) and failed calls free.
+**Yes, $0: Telegram's Bot API and MTProto API (`api_id`) are free to use**, and Telegram only charges for **Gateway verification codes ($0.01 per delivered code)** and **paid bot broadcasts beyond 30 messages/second (0.1 Stars per message)**. However, monitoring external public channels with official APIs has a catch: bots only receive messages in channels they are members of, while reading channel history via MTProto (`messages.getHistory`) requires a **phone-verified user account** and carries account-ban risk for automated scraping. With **FeedMCP**, you read public Telegram channel info, message history and individual posts at **$0.003/call** with no bot, no `api_id` and no phone number—$0.10 free trial credit (up to 33 calls) and failed calls free.
 
-Verified 2026-12-14 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-15 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Telegram API cost? Quotas & access rules
 
@@ -39,9 +39,9 @@ FeedMCP provides 3 stateless public Telegram channel endpoints via REST and MCP�
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
-| List a public channel's messages (text, views, media) | [`telegram.channels.posts.list`](https://feedmcp.com/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | ~50 pages ≈ $0.10 per 1,000 messages | Failures, timeouts & 404 free |
-| Fetch one public channel message by URL/ID | [`telegram.posts.get`](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | 1,000 messages = $2.00 | Failures, timeouts & 404 free |
-| Channel name, description & subscriber count | [`telegram.channels.get`](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.002** | 1,000 channels = $2.00 | Failures, timeouts & 404 free |
+| List a public channel's messages (text, views, media) | [`telegram.channels.posts.list`](https://feedmcp.com/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| Fetch one public channel message by URL/ID | [`telegram.posts.get`](https://feedmcp.com/apis/telegram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
+| Channel name, description & subscriber count | [`telegram.channels.get`](https://feedmcp.com/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.003** | 1,000 base calls $3.00 | Failures, timeouts & 404 free |
 
 ## Call it in 3 lines or from your AI (MCP)
 
@@ -52,7 +52,7 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 ```bash
 curl "https://api.feedmcp.com/v1/telegram/channels/posts/list?id=durov&limit=20" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ### Ask your AI over MCP
@@ -74,7 +74,7 @@ Yes. Both the Bot API and MTProto API are $0. Telegram only charges $0.01 per de
 
 ### How can I monitor public Telegram channels without a phone number or Telethon?
 
-Call FeedMCP's `telegram.channels.posts.list` ($0.002/call) with the channel handle—no phone number, no `api_id` and no MTProto session to maintain.
+Call FeedMCP's `telegram.channels.posts.list` ($0.003/call) with the channel handle—no phone number, no `api_id` and no MTProto session to maintain.
 
 ### Can FeedMCP read private Telegram groups or DMs?
 
@@ -86,7 +86,7 @@ No. Missing or inaccessible channels return `not_found` with `charged: false`.
 
 ## Official sources
 
-Official Telegram pricing and quota details verified on 2026-12-14 from:
+Official Telegram pricing and quota details verified on 2026-12-15 from:
 
 - [Telegram: Bots FAQ (rate limits & paid broadcasts)](https://core.telegram.org/bots/faq)
 - [Telegram: Obtaining your api_id (free of charge)](https://core.telegram.org/api/obtaining_api_id)

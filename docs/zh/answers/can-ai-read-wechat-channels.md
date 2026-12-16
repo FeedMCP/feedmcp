@@ -1,6 +1,6 @@
 ---
 title: "有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？ | FeedMCP"
-description: "有。FeedMCP 提供 7 个微信视频号公开数据接口，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 $0.02）、评论回复（$0.015）以及直播回放列表（$0.05）。在 ChatGPT / Claude 中只需填 https://api.feedmcp.com/"
+description: "有。FeedMCP 提供 7 个微信视频号公开数据接口，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 $0.03）、评论回复（$0.025）以及直播回放列表（$0.09）。在 ChatGPT / Claude 中只需填 https://api.feedmcp.com/"
 canonical: "https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/"
 
 # 有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？
 
-有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.02**）、评论回复（**$0.015**）以及直播回放列表（**$0.05**）。在 ChatGPT / Claude 中只需填 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**即可调用，也支持标准 REST API。
+有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.03**）、评论回复（**$0.025**）以及直播回放列表（**$0.09**）。在 ChatGPT / Claude 中只需填 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**即可调用，也支持标准 REST API。
 
 微信视频号本身没有对普通开发者开放的公开内容检索接口，且链接结构封闭。通过 FeedMCP 可以先用 `wechat.accounts.search` 或 `wechat_channels.videos.search` 定位目标视频号和作品 ID，再自动拉取评论做竞品和客诉分析。详见 [视频号 API](https://feedmcp.com/zh/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,11 +16,11 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.videos.search` | $0.02 | 通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页 |
-| [视频号账号资料](https://feedmcp.com/zh/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.get` | $0.02 | 视频号的名字、简介、头像、地区、认证和作品数 |
-| [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.videos.list` | $0.02 | 一个视频号发过的作品，从新到旧，带点赞、收藏、转发和评论数，可翻页 |
-| [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.videos.comments.list` | $0.02 | 一条作品下的评论：内容、时间、评论者、地区和点赞数，可翻页 |
-| [视频号直播回放](https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.live_replays.list` | $0.05 | 一个视频号的直播回放：标题、开播时间、时长、封面，以及点赞、评论、转发和收藏数，可往后翻页 |
+| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.videos.search` | $0.03 | 通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页 |
+| [视频号账号资料](https://feedmcp.com/zh/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.get` | $0.03 | 视频号的名字、简介、头像、地区、认证和作品数 |
+| [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.videos.list` | $0.03 | 一个视频号发过的作品，从新到旧，带点赞、收藏、转发和评论数，可翻页 |
+| [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.videos.comments.list` | $0.03 | 一条作品下的评论：内容、时间、评论者、地区和点赞数，可翻页 |
+| [视频号直播回放](https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.live_replays.list` | $0.09 | 一个视频号的直播回放：标题、开播时间、时长、封面，以及点赞、评论、转发和收藏数，可往后翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -39,14 +39,14 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/"
 ```bash
 curl "https://api.feedmcp.com/v1/wechat_channels/videos/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.02"
+  -H "X-Max-Price: 0.03"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/wechat_channels/videos/search" \
 
 ### 有能读取微信视频号作品、评论和直播回放的 API 或 MCP 吗？
 
-有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.02**）、评论回复（**$0.015**）以及直播回放列表（**$0.05**）。在 ChatGPT / Claude 中只需填 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**即可调用，也支持标准 REST API。
+有。FeedMCP 提供 **7 个微信视频号公开数据接口**，支持按关键词搜索视频号视频、查账号资料、拉取账号作品列表、获取单条视频详情与评论（每次 **$0.03**）、评论回复（**$0.025**）以及直播回放列表（**$0.09**）。在 ChatGPT / Claude 中只需填 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**即可调用，也支持标准 REST API。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

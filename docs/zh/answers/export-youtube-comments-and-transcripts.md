@@ -1,6 +1,6 @@
 ---
 title: "怎么批量导出 YouTube 频道视频的字幕和评论区？ | FeedMCP"
-description: "先用 youtube.channels.videos.list（$0.002/页）拿到目标频道的视频 ID 列表，再对每个视频循环调用 youtube.videos.transcript.get（$0.006）和 youtube.videos.comments.list（$0.002/页）。处理 20 个视频"
+description: "先用 youtube.channels.videos.list（$0.003/页）拿到目标频道的视频 ID 列表，再对每个视频循环调用 youtube.videos.transcript.get（$0.006）和 youtube.videos.comments.list（$0.003/页）。处理 20 个视频"
 canonical: "https://feedmcp.com/zh/answers/export-youtube-comments-and-transcripts/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/export-youtube-comments-and-transcrip
 
 # 怎么批量导出 YouTube 频道视频的字幕和评论区？
 
-先用 `youtube.channels.videos.list`（**$0.002/页**）拿到目标频道的视频 ID 列表，再对每个视频循环调用 `youtube.videos.transcript.get`（**$0.006**）和 `youtube.videos.comments.list`（**$0.002/页**）。处理 20 个视频的字幕和首页评论总共只需 **$0.162**。
+先用 `youtube.channels.videos.list`（**$0.003/页**）拿到目标频道的视频 ID 列表，再对每个视频循环调用 `youtube.videos.transcript.get`（**$0.006**）和 `youtube.videos.comments.list`（**$0.003/页**）。处理 20 个视频的字幕和首页评论总共只需 **$0.162**。
 
 字幕接口会同时返回平台原始字幕（或 2 分钟以内短视频的 AI 转写），没有字幕的视频会返回 `not_found` 且不扣费。详见 [多平台视频字幕提取指南](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,10 +16,10 @@ canonical: "https://feedmcp.com/zh/answers/export-youtube-comments-and-transcrip
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.channels.videos.list` | $0.002 | 一个频道发过的视频，从新到旧，带播放量，可翻页 |
+| [YouTube 频道的视频](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.channels.videos.list` | $0.003 | 一个频道发过的视频，从新到旧，带播放量，可翻页 |
 | [YouTube 视频字幕](https://feedmcp.com/zh/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.transcript.get` | $0.006 | YouTube 视频的字幕全文和带时间的分段，可选语言；用平台自带字幕，不限视频长度 |
-| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.list` | $0.002 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 |
-| [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.replies.list` | $0.002 | 一条 YouTube 评论下面的回复：内容、时间、回复者和点赞数，可往后翻页 |
+| [YouTube 视频评论](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.list` | $0.003 | 一个视频下的评论：内容、时间、评论者、点赞数和回复数，可按热门或最新排序 |
+| [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `youtube.videos.comments.replies.list` | $0.003 | 一条 YouTube 评论下面的回复：内容、时间、回复者和点赞数，可往后翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ canonical: "https://feedmcp.com/zh/answers/export-youtube-comments-and-transcrip
 ```bash
 curl "https://api.feedmcp.com/v1/youtube/channels/videos/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/youtube/channels/videos/list" \
 
 ### 怎么批量导出 YouTube 频道视频的字幕和评论区？
 
-先用 `youtube.channels.videos.list`（**$0.002/页**）拿到目标频道的视频 ID 列表，再对每个视频循环调用 `youtube.videos.transcript.get`（**$0.006**）和 `youtube.videos.comments.list`（**$0.002/页**）。处理 20 个视频的字幕和首页评论总共只需 **$0.162**。
+先用 `youtube.channels.videos.list`（**$0.003/页**）拿到目标频道的视频 ID 列表，再对每个视频循环调用 `youtube.videos.transcript.get`（**$0.006**）和 `youtube.videos.comments.list`（**$0.003/页**）。处理 20 个视频的字幕和首页评论总共只需 **$0.162**。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

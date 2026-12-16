@@ -1,6 +1,6 @@
 ---
 title: "Instagram Reels & TikTok Shop API in Python (2026): AI Transcripts, Hashtags & Verified Buyer Reviews | FeedMCP"
-description: "Commercial Python workflow for Instagram Reels & TikTok (+ TikTok Shop): search public Reels ($0.003), regional TikTok videos ($0.002), AI transcripts ($0.006), and verified Shop reviews ($0.004)."
+description: "Commercial Python workflow for Instagram Reels & TikTok (+ TikTok Shop): search public Reels ($0.006), regional TikTok videos ($0.003), AI transcripts ($0.006), and verified Shop reviews ($0.006)."
 canonical: "https://feedmcp.com/guides/instagram-tiktok-shop-reels-python/"
 ---
 [Guides](../guides.md)
@@ -8,25 +8,25 @@ canonical: "https://feedmcp.com/guides/instagram-tiktok-shop-reels-python/"
 
 # Instagram Reels & TikTok Shop API in Python (2026): AI Transcripts, Hashtags & Verified Buyer Reviews
 
-DTC brands, e-commerce agencies, and creative strategists hit two official walls: Instagram Graph API requires OAuth grants from every creator you want to track, and TikTok's Research API forbids commercial use. This Python guide combines **public Instagram Reels search + AI transcription**, **regional TikTok video discovery + transcripts**, and **TikTok Shop product & verified buyer review extraction**—all public-only, commercial-safe, and pay-per-call from `$0.002`. Compare options in our [Instagram Public Data API](https://feedmcp.com/compare/instagram-public-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [Commercial TikTok Data API](https://feedmcp.com/compare/tiktok-commercial-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) guides.
+DTC brands, e-commerce agencies, and creative strategists hit two official walls: Instagram Graph API requires OAuth grants from every creator you want to track, and TikTok's Research API forbids commercial use. This Python guide combines **public Instagram Reels search + AI transcription**, **regional TikTok video discovery + transcripts**, and **TikTok Shop product & verified buyer review extraction**—all public-only, commercial-safe, and pay-per-call from `$0.003`. Compare options in our [Instagram Public Data API](https://feedmcp.com/compare/instagram-public-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and [Commercial TikTok Data API](https://feedmcp.com/compare/tiktok-commercial-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) guides.
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [Instagram reels search](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/instagram/reels/search` | $0.003 |
+| [Instagram reels search](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/instagram/reels/search` | $0.006 |
 | [Instagram transcript](https://feedmcp.com/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/instagram/posts/transcript/get` | $0.006 |
-| [Instagram post comments](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/instagram/posts/comments/list` | $0.003 |
-| [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/videos/search` | $0.002 |
+| [Instagram post comments](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/instagram/posts/comments/list` | $0.006 |
+| [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/videos/search` | $0.003 |
 | [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/videos/transcript/get` | $0.006 |
-| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/shop/products/search` | $0.004 |
-| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/shop/products/reviews/list` | $0.004 |
+| [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/shop/products/search` | $0.006 |
+| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/tiktok/shop/products/reviews/list` | $0.006 |
 
 ## Steps
 
 ### 1. Discover top public Instagram Reels and regional TikTok videos
 
-Call `/v1/instagram/reels/search` ($0.003/call) and `/v1/tiktok/videos/search` ($0.002/call, `region="US"`) to shortlist high-engagement UGC creatives without creator OAuth.
+Call `/v1/instagram/reels/search` ($0.006/call) and `/v1/tiktok/videos/search` ($0.003/call, `region="US"`) to shortlist high-engagement UGC creatives without creator OAuth.
 
 ### 2. Extract spoken scripts (native captions + 2-minute AI transcription)
 
@@ -34,7 +34,7 @@ Call `/v1/instagram/posts/transcript/get` and `/v1/tiktok/videos/transcript/get`
 
 ### 3. Cross-check TikTok Shop products and verified buyer reviews
 
-Call `/v1/tiktok/shop/products/search` and `/v1/tiktok/shop/products/reviews/list` ($0.004/call each) to turn recurring buyer complaints into new ad hooks.
+Call `/v1/tiktok/shop/products/search` and `/v1/tiktok/shop/products/reviews/list` ($0.006/call each) to turn recurring buyer complaints into new ad hooks.
 
 ## Complete code
 
@@ -58,22 +58,22 @@ def fetch(path: str, params: dict, max_price: str):
     r.raise_for_status()
     return r.json()["data"]
 
-# 1. Search public Instagram Reels ($0.003) & transcribe top Reel ($0.006, AI fallback <= 2 min)
-reels = fetch("/v1/instagram/reels/search", {"keyword": "led face mask"}, max_price="0.003")["items"]
+# 1. Search public Instagram Reels ($0.006) & transcribe top Reel ($0.006, AI fallback <= 2 min)
+reels = fetch("/v1/instagram/reels/search", {"keyword": "led face mask"}, max_price="0.006")["items"]
 if reels:
     reel_script = fetch("/v1/instagram/posts/transcript/get", {"url": reels[0]["url"]}, max_price="0.006")["item"]
     print("Top Reel hook:", (reel_script.get("text") or "")[:140])
 
-# 2. Search US TikTok videos ($0.002) & transcribe top video ($0.006)
-tt_videos = fetch("/v1/tiktok/videos/search", {"keyword": "led face mask", "region": "US", "time": "month"}, max_price="0.002")["items"]
+# 2. Search US TikTok videos ($0.003) & transcribe top video ($0.006)
+tt_videos = fetch("/v1/tiktok/videos/search", {"keyword": "led face mask", "region": "US", "time": "month"}, max_price="0.003")["items"]
 if tt_videos:
     tt_script = fetch("/v1/tiktok/videos/transcript/get", {"url": tt_videos[0]["url"]}, max_price="0.006")["item"]
     print("Top TikTok hook:", (tt_script.get("text") or "")[:140])
 
-# 3. Search TikTok Shop products ($0.004) & pull verified buyer reviews ($0.004)
-products = fetch("/v1/tiktok/shop/products/search", {"keyword": "led face mask", "country": "US"}, max_price="0.004")["items"]
+# 3. Search TikTok Shop products ($0.006) & pull verified buyer reviews ($0.006)
+products = fetch("/v1/tiktok/shop/products/search", {"keyword": "led face mask", "country": "US"}, max_price="0.006")["items"]
 if products:
-    reviews = fetch("/v1/tiktok/shop/products/reviews/list", {"id": products[0]["id"], "country": "US"}, max_price="0.004")["items"]
+    reviews = fetch("/v1/tiktok/shop/products/reviews/list", {"id": products[0]["id"], "country": "US"}, max_price="0.006")["items"]
     print(f"TikTok Shop '{products[0].get('title', '')[:45]}': {len(reviews)} buyer reviews fetched")
 ```
 
@@ -81,13 +81,13 @@ if products:
 
 ## Cost estimate
 
-1 Instagram Reels search ($0.003) + 1 Reel transcript ($0.006) + 1 TikTok search ($0.002) + 1 TikTok transcript ($0.006) + 1 TikTok Shop product search & review page ($0.008) = **$0.025 per product niche**.
+At base rates, one sample run costs about **$0.033**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-1 Instagram Reels search ($0.003) + 1 Reel transcript ($0.006) + 1 TikTok search ($0.002) + 1 TikTok transcript ($0.006) + 1 TikTok Shop product search & review page ($0.008) = **$0.025 per product niche**.
+At base rates, one sample run costs about **$0.033**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Do I need creator OAuth permissions to search Instagram Reels or pull comments?
 
@@ -109,7 +109,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

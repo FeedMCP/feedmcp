@@ -1,6 +1,6 @@
 ---
-title: "X (Twitter) Data API (2026): Search, Full Threads, Quotes, Lists, Communities & X Articles From $0.0003 | FeedMCP"
-description: "Pay-per-call X (Twitter) API & hosted MCP (21 public endpoints, no X login or cookies): keyword search ($0.005/page), full conversation threads, quote tweets, X Lists, Communities, X Articles, trends and video transcripts from $0.0003/item."
+title: "X (Twitter) Data API (2026): Search, Full Threads, Quotes, Lists, Communities & X Articles From $0.0005 | FeedMCP"
+description: "Pay-per-call X (Twitter) API & hosted MCP (21 public endpoints, no X login or cookies): keyword search ($0.01/page), full conversation threads, quote tweets, X Lists, Communities, X Articles, trends and video transcripts from $0.0005/item."
 canonical: "https://feedmcp.com/apis/x/"
 ---
 [Data APIs](../apis.md) / X (Twitter)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/x/"
 
 # X (Twitter) data API
 
-Call 21 public X (Twitter) endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.0003/call**, pay per call with no subscription and **$0.00 charged on failures**. No X (Twitter) account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 21 public X (Twitter) endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.0005/call**, pay per call with no subscription and **$0.00 charged on failures**. No X (Twitter) account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -23,35 +23,35 @@ Call 21 public X (Twitter) endpoints over one unified REST API and hosted MCP se
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.005 |
-| [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks | $0.002 |
-| [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's posts, newest first, with engagement, page by page | $0.002 |
-| [X community posts](https://feedmcp.com/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A community's posts, top or latest, with views, likes, replies, reposts and quotes, page by page | $0.002 |
-| [X list posts](https://feedmcp.com/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Posts from everyone on an X List, newest first, about 100 a page, page by page | $0.002 |
-| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first | $0.0003 per item ($0.0003–0.006 a call) |
-| [X user mentions](https://feedmcp.com/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Posts that mention an account: text, author, time and engagement, about 20 a page, newest first | $0.0003 per item ($0.0003–0.006 a call) |
-| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) | $0.0003 per item ($0.0003–0.015 a call) |
-| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The X Article (long-form post) a post shares: title, full text, cover, author, views, likes, replies and quotes | $0.002 |
+| [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search posts by keyword, top or latest, with views, likes, reposts, replies and bookmarks | $0.01 |
+| [X post](https://feedmcp.com/apis/x/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One post: text, media, author, views, likes, reposts, quotes, replies and bookmarks | $0.003 |
+| [X account posts](https://feedmcp.com/apis/x/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's posts, newest first, with engagement, page by page | $0.003 |
+| [X community posts](https://feedmcp.com/apis/x/communities/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A community's posts, top or latest, with views, likes, replies, reposts and quotes, page by page | $0.003 |
+| [X list posts](https://feedmcp.com/apis/x/lists/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Posts from everyone on an X List, newest first, about 100 a page, page by page | $0.003 |
+| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first | $0.0005 per item ($0.0005–0.01 a call) |
+| [X user mentions](https://feedmcp.com/apis/x/users/mentions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Posts that mention an account: text, author, time and engagement, about 20 a page, newest first | $0.0005 per item ($0.0005–0.01 a call) |
+| [X thread](https://feedmcp.com/apis/x/posts/thread/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The whole conversation around a post: what it replies to and the replies below it; X decides the page size (often 20–40, at most 50) | $0.0005 per item ($0.0005–0.025 a call) |
+| [X article](https://feedmcp.com/apis/x/posts/article/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The X Article (long-form post) a post shares: title, full text, cover, author, views, likes, replies and quotes | $0.003 |
 
 ### Comments (1)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under a post: text, time, author, likes and reply count | $0.002 |
+| [X post replies](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under a post: text, time, author, likes and reply count | $0.003 |
 
 ### Accounts (9)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, website, verification, followers, following and post count | $0.002 |
-| [X user followers](https://feedmcp.com/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts following a user: username, name, bio, avatar, verification, followers and following, about 70 a page, newest first | $0.002 |
-| [X user following](https://feedmcp.com/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts a user follows: username, name, bio, avatar, followers and posts, about 70 a page | $0.002 |
-| [X post retweeters](https://feedmcp.com/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts that retweeted a post: username, name, followers and posts, page by page | $0.002 |
-| [X community](https://feedmcp.com/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An X Community: name, description, banner, topic, member count and rules | $0.002 |
-| [X community members](https://feedmcp.com/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Members of a community (the first batch, about 20): username, name, avatar and verification | $0.002 |
-| [X list members](https://feedmcp.com/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts on an X List: username, name, bio, followers and posts, about 20 a page | $0.002 |
-| [X list followers](https://feedmcp.com/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts following an X List: username, name, followers and posts, about 20 a page | $0.002 |
-| [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find X accounts by keyword: username, name, bio, avatar, verification, followers and posts, about 20 a page | $0.0004 per item ($0.0004–0.008 a call) |
+| [X profile](https://feedmcp.com/apis/x/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, username, bio, avatar, website, verification, followers, following and post count | $0.003 |
+| [X user followers](https://feedmcp.com/apis/x/users/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts following a user: username, name, bio, avatar, verification, followers and following, about 70 a page, newest first | $0.003 |
+| [X user following](https://feedmcp.com/apis/x/users/following/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts a user follows: username, name, bio, avatar, followers and posts, about 70 a page | $0.003 |
+| [X post retweeters](https://feedmcp.com/apis/x/posts/retweeters/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts that retweeted a post: username, name, followers and posts, page by page | $0.003 |
+| [X community](https://feedmcp.com/apis/x/communities/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An X Community: name, description, banner, topic, member count and rules | $0.003 |
+| [X community members](https://feedmcp.com/apis/x/communities/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Members of a community (the first batch, about 20): username, name, avatar and verification | $0.003 |
+| [X list members](https://feedmcp.com/apis/x/lists/members/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts on an X List: username, name, bio, followers and posts, about 20 a page | $0.003 |
+| [X list followers](https://feedmcp.com/apis/x/lists/followers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Accounts following an X List: username, name, followers and posts, about 20 a page | $0.003 |
+| [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find X accounts by keyword: username, name, bio, avatar, verification, followers and posts, about 20 a page | $0.0006 per item ($0.0006–0.012 a call) |
 
 ### Transcripts (1)
 
@@ -63,11 +63,11 @@ Call 21 public X (Twitter) endpoints over one unified REST API and hosted MCP se
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Up to 10 current X trends for a country (or worldwide), ordered by rank | $0.009 |
+| [X trends](https://feedmcp.com/apis/x/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Up to 10 current X trends for a country (or worldwide), ordered by rank | $0.01 |
 
 ## A typical use and its bill
 
-One page of comments under a X (Twitter) post (the platform decides how many, usually 10–40): $0.002 a page, billed per page.
+One page of comments under a X (Twitter) post (the platform decides how many, usually 10–40): $0.003 a page, billed per page.
 
 ## Use it in your AI
 
@@ -81,7 +81,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the X (Twitter) API cost?
 
-From $0.0003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.0005 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a X (Twitter) account?
 
@@ -109,7 +109,7 @@ No. Calls do not go through your account.
 - [Compare：X (Twitter) API Pricing (2026): Official Pay-Per-Use vs FeedMCP](https://feedmcp.com/compare/x-twitter-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Compare：Hosted Social Media MCP Servers Compared (2026): FeedMCP vs SocialAPI, SocialCrawl, SocialTap & Apify](https://feedmcp.com/compare/western-social-media-mcp-servers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [Guide：Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
-- [Guide：Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Guide：Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?](https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to connect OpenClaw, Antigravity, Windsurf or Grok agents to a social media data MCP server?](https://feedmcp.com/answers/connect-openclaw-antigravity-grok-to-social-media-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 - [How to extract video transcripts and subtitles from TikTok, YouTube, Instagram, X, Reddit and Meta Ads via API or MCP?](https://feedmcp.com/answers/extract-video-transcripts-subtitles-api-mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

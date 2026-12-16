@@ -21,7 +21,9 @@ canonical: "https://feedmcp.com/zh/docs/billing/"
 
 ## 按条计费
 
-少数接口（`x.posts.quotes.list`、`x.users.mentions.list`、`x.posts.thread.list`、`x.users.search`）按返回的条数收费：每条单价 × 条数，每次不低于下限、不高于上限，价格写成「$0.0003/条（每次 $0.0003–0.006）」。调用时先按上限预扣，拿到结果后按实际条数扣，多的马上退回。返回的 `meta.billing` 里 `unit` 是 `item`，`items` 是这次的条数，`amount` 是实际扣的钱。用 X-Max-Price 时按上限比较。
+少数接口（`x.posts.quotes.list`、`x.users.mentions.list`、`x.posts.thread.list`、`x.users.search`）按返回的条数收费：每条单价 × 条数，每次不低于下限、不高于上限，价格写成「$0.0005/条（每次 $0.0005–0.01）」。调用时先按上限预扣，拿到结果后按实际条数扣，多的马上退回。返回的 `meta.billing` 里 `unit` 是 `item`，`items` 是这次的条数，`amount` 是实际扣的钱。用 X-Max-Price 时按上限比较。
+
+部分接口有多个价格档位。没有传最高价时，系统可在余额和 Key 限额内自动切换，试用账户可能优先使用较贵的稳定线路。仅接受基础价时，将限价设为目录中的基础价。跨平台搜索对整次请求限价。
 
 ## X-Max-Price
 

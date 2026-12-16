@@ -1,6 +1,6 @@
 ---
 title: "Meta 广告库 API：5 个接口，按次付费 | FeedMCP"
-description: "Meta 广告库数据接口：广告主、广告和搜索，每次 $0.004 起，失败不收费，不需要 Meta 广告库账号。"
+description: "Meta 广告库数据接口：广告主、广告和搜索，每次 $0.006 起，失败不收费，不需要 Meta 广告库账号。"
 canonical: "https://feedmcp.com/zh/apis/meta/"
 ---
 [数据接口](../apis.md) / Meta 广告库
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/meta/"
 
 # Meta 广告库数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 5 个 Meta 广告库公开数据接口，覆盖广告主、广告和搜索，每次 **$0.004 起**，纯按次付费（无月费）、**失败不收费**。不需要 Meta 广告库账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 5 个 Meta 广告库公开数据接口，覆盖广告主、广告和搜索，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Meta 广告库账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 5 个接口
 
@@ -16,15 +16,15 @@ canonical: "https://feedmcp.com/zh/apis/meta/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按名字找广告主（Facebook 主页）：主页 ID、名字、类别、点赞数、认证和关联的 Instagram，每次最多 15 个 | $0.004 |
+| [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按名字找广告主（Facebook 主页）：主页 ID、名字、类别、点赞数、认证和关联的 Instagram，每次最多 15 个 | $0.006 |
 
 ### 广告（3）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜 Meta 广告库（Facebook、Instagram 等）里的广告：广告主、文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条 | $0.004 |
-| [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个广告主（Facebook 主页）在 Meta 广告库里的广告：文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条 | $0.004 |
-| [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Meta 广告库里的一条广告：广告主、文案、标题、图片视频、落地页、投放起止日期、投放平台和是否还在投放 | $0.004 |
+| [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜 Meta 广告库（Facebook、Instagram 等）里的广告：广告主、文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条 | $0.006 |
+| [Meta 广告主的广告](https://feedmcp.com/zh/apis/meta/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个广告主（Facebook 主页）在 Meta 广告库里的广告：文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条 | $0.006 |
+| [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Meta 广告库里的一条广告：广告主、文案、标题、图片视频、落地页、投放起止日期、投放平台和是否还在投放 | $0.006 |
 
 ### 字幕（1）
 
@@ -44,7 +44,7 @@ canonical: "https://feedmcp.com/zh/apis/meta/"
 
 ### Meta 广告库接口多少钱？
 
-每次 $0.004 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.006 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Meta 广告库账号或者登录吗？
 

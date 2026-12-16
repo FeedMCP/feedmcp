@@ -1,6 +1,6 @@
 ---
-title: "YouTube Data API (2026): Search Videos, Channels, Nested Comment Replies & Public Transcripts ($0.002) | FeedMCP"
-description: "Third-party YouTube Data API & hosted MCP (8 endpoints from $0.002/call, no 10,000-unit daily search quota wall): keyword video search, channel lookup, paginated comments & nested replies, and public video transcripts. Failures free; $0.10 trial."
+title: "YouTube Data API (2026): Search Videos, Channels, Nested Comment Replies & Public Transcripts ($0.003) | FeedMCP"
+description: "Third-party YouTube Data API & hosted MCP (8 endpoints from $0.003/call, no 10,000-unit daily search quota wall): keyword video search, channel lookup, paginated comments & nested replies, and public video transcripts. Failures free; $0.10 trial."
 canonical: "https://feedmcp.com/apis/youtube/"
 ---
 [Data APIs](../apis.md) / YouTube
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/youtube/"
 
 # YouTube data API
 
-Call 8 public YouTube endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.002/call**, pay per call with no subscription and **$0.00 charged on failures**. No YouTube account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 8 public YouTube endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts and search from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No YouTube account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -23,23 +23,23 @@ Call 8 public YouTube endpoints over one unified REST API and hosted MCP server 
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search videos by keyword, within an upload window, language and country | $0.002 |
-| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: title, description, keywords, duration, channel, views, likes, comments and publish time | $0.002 |
-| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A channel's videos, newest first, with view counts, page by page | $0.002 |
+| [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search videos by keyword, within an upload window, language and country | $0.003 |
+| [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: title, description, keywords, duration, channel, views, likes, comments and publish time | $0.003 |
+| [YouTube channel videos](https://feedmcp.com/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A channel's videos, newest first, with view counts, page by page | $0.003 |
 
 ### Comments (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and replies, top or newest first | $0.002 |
-| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one YouTube comment: text, time, author and likes, page by page | $0.002 |
+| [YouTube video comments](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Comments under a video: text, time, commenter, likes and replies, top or newest first | $0.003 |
+| [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Replies under one YouTube comment: text, time, author and likes, page by page | $0.003 |
 
 ### Accounts (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A channel: name, description, avatar, country, verification, subscribers, videos and total views | $0.002 |
-| [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find YouTube channels by keyword: UC… channel ID, name, @handle, description, avatar and subscribers, 20 a page | $0.002 |
+| [YouTube channel](https://feedmcp.com/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A channel: name, description, avatar, country, verification, subscribers, videos and total views | $0.003 |
+| [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find YouTube channels by keyword: UC… channel ID, name, @handle, description, avatar and subscribers, 20 a page | $0.003 |
 
 ### Transcripts (1)
 
@@ -49,7 +49,7 @@ Call 8 public YouTube endpoints over one unified REST API and hosted MCP server 
 
 ## A typical use and its bill
 
-One page of comments under a YouTube post (the platform decides how many, usually 10–40): $0.002 a page, billed per page.
+One page of comments under a YouTube post (the platform decides how many, usually 10–40): $0.003 a page, billed per page.
 
 ## Use it in your AI
 
@@ -63,7 +63,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the YouTube API cost?
 
-From $0.002 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a YouTube account?
 

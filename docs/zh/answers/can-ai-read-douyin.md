@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-douyin/"
 
 # 怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？
 
-将 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`）接入 **ChatGPT / Claude（支持 OAuth 2.1 免 Key 登录点「允许」）** 或 Cursor、DeepSeek、WorkBuddy 后，AI 可直接调用 **29 个抖音接口**：视频详情/评论/楼中楼/热榜/账号资料每次仅 **$0.002**，关键词搜视频 **$0.02**，星图达人与巨量算数指数 **$0.002–$0.04**，无需抖音账号和 `a_bogus` 签名，失败不收费。
+将 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`）接入 **ChatGPT / Claude（支持 OAuth 2.1 免 Key 登录点「允许」）** 或 Cursor、DeepSeek、WorkBuddy 后，AI 可直接调用 **29 个抖音接口**：视频详情/评论/楼中楼/热榜/账号资料每次仅 **$0.003**，关键词搜视频 **$0.03**，星图达人与巨量算数指数 **$0.003–$0.04**，无需抖音账号和 `a_bogus` 签名，失败不收费。
 
 所有抖音接口都使用统一的 `post`、`comment`、`account`、`trend` 返回格式，和 TikTok、小红书字段完全一致，方便 AI 一次性做跨平台对比。零代码 OAuth 接法见 [ChatGPT/Claude OAuth 接入小红书与抖音](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)，全部接口见 [抖音 API 页面](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -16,11 +16,11 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-douyin/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.trends.list` | $0.002 | 抖音热榜此刻的热点词：排名、热度和标签 |
-| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.get` | $0.002 | 一个作品的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
-| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.002 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
-| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.search` | $0.02 | 按关键词搜视频，可按综合、最多点赞、最新发布排序，可限定发布时间 |
-| [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.rates.get` | $0.04 | 一个达人在星图上每种合作的报价：植入视频、定制视频、短剧、共创等，含原价和结算方式（人民币） |
+| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.trends.list` | $0.003 | 抖音热榜此刻的热点词：排名、热度和标签 |
+| [抖音作品详情](https://feedmcp.com/zh/apis/douyin/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.get` | $0.003 | 一个作品的文案、话题、封面、时长、作者，以及播放、点赞、评论、分享、收藏数 |
+| [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.comments.list` | $0.003 | 一个作品下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.videos.search` | $0.03 | 按关键词搜视频，可按综合、最多点赞、最新发布排序，可限定发布时间 |
+| [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.xingtu.creators.rates.get` | $0.06 | 一个达人在星图上每种合作的报价：植入视频、定制视频、短剧、共创等，含原价和结算方式（人民币） |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -39,14 +39,14 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-douyin/"
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/trends/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### 怎么让 ChatGPT、Claude 等 AI 读取抖音视频、评论、热榜和星图达人数据（支持 OAuth 免 Key）？
 
-将 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`）接入 **ChatGPT / Claude（支持 OAuth 2.1 免 Key 登录点「允许」）** 或 Cursor、DeepSeek、WorkBuddy 后，AI 可直接调用 **29 个抖音接口**：视频详情/评论/楼中楼/热榜/账号资料每次仅 **$0.002**，关键词搜视频 **$0.02**，星图达人与巨量算数指数 **$0.002–$0.04**，无需抖音账号和 `a_bogus` 签名，失败不收费。
+将 FeedMCP 远程 MCP（`https://api.feedmcp.com/mcp`）接入 **ChatGPT / Claude（支持 OAuth 2.1 免 Key 登录点「允许」）** 或 Cursor、DeepSeek、WorkBuddy 后，AI 可直接调用 **29 个抖音接口**：视频详情/评论/楼中楼/热榜/账号资料每次仅 **$0.003**，关键词搜视频 **$0.03**，星图达人与巨量算数指数 **$0.003–$0.04**，无需抖音账号和 `a_bogus` 签名，失败不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

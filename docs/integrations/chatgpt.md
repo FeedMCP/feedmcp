@@ -16,7 +16,7 @@ Connect FeedMCP to ChatGPT via a **remote OAuth 2.1 MCP connector (`https://api.
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 193 endpoints |
-| Billing | Pay per call (from $0.0003), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
+| Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
@@ -41,15 +41,15 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 
 ### 3. Verify the connection
 
-Test a $0.002 endpoint (such as `tiktok.trends.list` or `douyin.trends.list`) in the GPT preview pane and confirm `code: "ok"`.
+Test a $0.003 endpoint (such as `tiktok.trends.list` or `douyin.trends.list`) in the GPT preview pane and confirm `code: "ok"`.
 
 ## First prompts to try
 
 | Prompt | Estimated cost |
 | --- | --- |
 | Fetch this Xiaohongshu note and summarize the top 5 questions in its comments | 2 calls, $0.04 |
-| Pull today's top 10 TikTok trends and suggest 3 video hooks | 1 call, $0.002 |
-| Fetch the transcript and top 20 comments for this YouTube video | 2 calls, $0.008 |
+| Pull today's top 10 TikTok trends and suggest 3 video hooks | 1 call, $0.003 |
+| Fetch the transcript and top 20 comments for this YouTube video | 2 calls, $0.009 |
 
 ## Tips & guardrails
 
@@ -59,7 +59,7 @@ The MCP connector signs in with OAuth; the authorization appears as "OAuth" on t
 
 ### How much does FeedMCP cost in ChatGPT (connectors / Custom GPT Actions)?
 
-Pay per call with no subscription, starting at $0.0003 (most platforms $0.002/call; Xiaohongshu and WeChat $0.02/call). Failed calls are free; $0.10 free trial credit on sign-up.
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
 
 ### How do I prevent ChatGPT (connectors / Custom GPT Actions) from overspending?
 

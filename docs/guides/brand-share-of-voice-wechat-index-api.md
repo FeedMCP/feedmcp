@@ -14,14 +14,14 @@ Consumer equity analysts and brand teams track four signals together: **Xiaohong
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat/index/history` | $0.10 |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 |
-| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.02 |
+| [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat/index/history` | $0.22 |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.03 ($0.07 / $0.10 on automatic fallback) |
 | [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/weibo/posts/search` | $0.003 |
-| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/weibo/posts/comments/list` | $0.002 |
-| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/search` | $0.02 |
-| [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/stats` | $0.02 |
-| [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/comments/list` | $0.02 |
+| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/weibo/posts/comments/list` | $0.003 |
+| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/search` | $0.03 ($0.11 on automatic fallback) |
+| [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/stats` | $0.03 ($0.05 on automatic fallback) |
+| [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/wechat_mp/articles/comments/list` | $0.03 |
 
 ## Steps
 
@@ -31,11 +31,11 @@ Track 3–10 consumer brands with consistent weekly windows and sorting so week-
 
 ### 2. Pull weekly posts and comments across Xiaohongshu, Weibo and WeChat MP
 
-Query `xiaohongshu.notes.search` (`$0.04`, `time=week`), `weibo.posts.search` (`$0.003`) and `wechat_mp.articles.search` (`$0.02`, `time=week`), then pull comments and article stats (`$0.02`) for sentiment scoring.
+Query `xiaohongshu.notes.search` (`$0.04`, `time=week`), `weibo.posts.search` (`$0.003`) and `wechat_mp.articles.search` (`$0.03`, `time=week`), then pull comments and article stats (`$0.03`) for sentiment scoring.
 
 ### 3. Attach WeChat Index history as an independent trend series
 
-Query `GET /v1/wechat/index/history` (`$0.10`) per brand and export a structured weekly research dataset.
+Query `GET /v1/wechat/index/history` (`$0.22`) per brand and export a structured weekly research dataset.
 
 ## Complete code
 
@@ -63,24 +63,24 @@ def track_brand_week(brand: str):
     mp = requests.get(
         f"{API}/v1/wechat_mp/articles/search",
         params={"keyword": brand, "sort": "latest", "time": "week"},
-        headers={**AUTH, "X-Max-Price": "0.02"},
+        headers={**AUTH, "X-Max-Price": "0.03"},
         timeout=30,
     ).json()["data"]["items"]
 
     wx_index = requests.get(
         f"{API}/v1/wechat/index/history",
         params={"keyword": brand},
-        headers={**AUTH, "X-Max-Price": "0.10"},
+        headers={**AUTH, "X-Max-Price": "0.22"},
         timeout=30,
     ).json()["data"]
 
-    # 对小红书首篇高互动笔记顺手抓 1 页评论做口碑抽样（$0.02）
+    # 对小红书首篇高互动笔记顺手抓 1 页评论做口碑抽样（$0.03）
     sample_comments = []
     if xhs:
         c_res = requests.get(
             f"{API}/v1/xiaohongshu/notes/comments/list",
             params={"id": xhs[0]["id"]},
-            headers={**AUTH, "X-Max-Price": "0.02"},
+            headers={**AUTH, "X-Max-Price": "0.03"},
             timeout=30,
         ).json()
         sample_comments = (c_res.get("data") or {}).get("items") or []
@@ -103,25 +103,25 @@ if __name__ == "__main__":
 
 ## Cost estimate
 
-One brand's full weekly pulse (Xiaohongshu `$0.04` + Weibo `$0.003` + WeChat articles `$0.02` + WeChat Index `$0.10` + 1 comment sample `$0.02`) costs **$0.183/brand/week** — tracking 5 brands all month costs only ~$3.66/month.
+At base rates, one sample run costs about **$0.323**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Weekly brand tracking budget
 
 | Scope | Per-brand endpoints | Weekly | Monthly (4 wks) |
 | --- | --- | --- | --- |
-| 5 consumer brands: 3-platform search + WeChat Index | Search ×3 + `wechat.index.history` | **$0.815 / wk** | **$3.26 / mo** |
-| 5 brands + comment sentiment samples | Search ×3 + WeChat Index + comments | **$1.20 / wk** | **$4.80 / mo** |
-| 10 brands + WeChat article read/like stats | Search ×3 + WeChat Index + `articles.stats` | **$2.63 / wk** | **$10.52 / mo** |
+| 5 consumer brands: 3-platform search + WeChat Index | Search ×3 + `wechat.index.history` | **$1.465 / wk** | **$5.86 / mo** |
+| 5 brands + comment sentiment samples | Search ×3 + WeChat Index + comments | **$2.215 / wk** | **$8.86 / mo** |
+| 10 brands + WeChat article read/like stats | Search ×3 + WeChat Index + `articles.stats` | **$4.43 / wk** | **$17.72 / mo** |
 
 ## Questions
 
 ### How much does it cost to run this guide?
 
-One brand's full weekly pulse (Xiaohongshu `$0.04` + Weibo `$0.003` + WeChat articles `$0.02` + WeChat Index `$0.10` + 1 comment sample `$0.02`) costs **$0.183/brand/week** — tracking 5 brands all month costs only ~$3.66/month.
+At base rates, one sample run costs about **$0.323**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### What does `wechat.index.history` return?
 
-It returns the recent daily WeChat Index trend series for a keyword (`$0.10/call`). Pair with `wechat.keywords.related` (`$0.10/call`) for related trending terms.
+It returns the recent daily WeChat Index trend series for a keyword (`$0.22/call`). Pair with `wechat.keywords.related` (`$0.22/call`) for related trending terms.
 
 ### How do I run sentiment classification on the fetched comments?
 
@@ -140,7 +140,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Xiaohongshu (RedNote) API in Python (2026): No Cookies](https://feedmcp.com/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

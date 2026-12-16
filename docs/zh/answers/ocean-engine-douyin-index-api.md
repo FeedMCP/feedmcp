@@ -1,6 +1,6 @@
 ---
 title: "怎么通过 API 获取抖音巨量算数（Ocean Engine）关键词指数和人群画像？ | FeedMCP"
-description: "FeedMCP 提供 8 个巨量算数指数接口：关键词每日指数（$0.006/次），关联词、关键词人群画像（含 TGI）、实时热点、高指数视频以及达人核心指标/粉丝画像/热门视频全部仅 $0.002/次，支持按次调用和 MCP 直接问答。"
+description: "FeedMCP 提供 8 个巨量算数指数接口：关键词每日指数（$0.01/次），关联词、关键词人群画像（含 TGI）、实时热点、高指数视频以及达人核心指标/粉丝画像/热门视频全部仅 $0.003/次，支持按次调用和 MCP 直接问答。"
 canonical: "https://feedmcp.com/zh/answers/ocean-engine-douyin-index-api/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/ocean-engine-douyin-index-api/"
 
 # 怎么通过 API 获取抖音巨量算数（Ocean Engine）关键词指数和人群画像？
 
-FeedMCP 提供 **8 个巨量算数指数接口**：关键词每日指数（**$0.006/次**），关联词、关键词人群画像（含 TGI）、实时热点、高指数视频以及达人核心指标/粉丝画像/热门视频全部仅 **$0.002/次**，支持按次调用和 MCP 直接问答。
+FeedMCP 提供 **8 个巨量算数指数接口**：关键词每日指数（**$0.01/次**），关联词、关键词人群画像（含 TGI）、实时热点、高指数视频以及达人核心指标/粉丝画像/热门视频全部仅 **$0.003/次**，支持按次调用和 MCP 直接问答。
 
 可用于电商选品趋势判断、季节性需求预测和人群 TGI 定位，返回已标准化的时间序列和分布对象，AI 可直接画图分析。
 
@@ -16,10 +16,10 @@ FeedMCP 提供 **8 个巨量算数指数接口**：关键词每日指数（**$0.
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.history` | $0.006 | 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
-| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.related` | $0.002 | 和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
-| [巨量算数关键词人群画像](https://feedmcp.com/zh/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.audience.get` | $0.002 | 在抖音搜和看这个关键词的人：年龄、性别、省份、城市、城市等级和兴趣分布，每项带占比和 TGI |
-| [巨量算数实时热点](https://feedmcp.com/zh/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.trends.list` | $0.002 | 巨量算数的实时热点榜或上升最快的热点榜，约 30 条：热点、热度指数和分类 |
+| [巨量算数关键词指数](https://feedmcp.com/zh/apis/douyin/index/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.history` | $0.01 | 1–5 个关键词在抖音每天的综合指数和搜索指数，默认最近 30 天，可限定省份。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
+| [巨量算数关联词](https://feedmcp.com/zh/apis/douyin/index/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.related` | $0.003 | 和一个关键词关联最强的词（按周算）：关联度排名、搜索指数和关联度变化。只有巨量算数收录的词才有数据，搜索量很小的长尾词查不到 |
+| [巨量算数关键词人群画像](https://feedmcp.com/zh/apis/douyin/index/keywords/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.keywords.audience.get` | $0.003 | 在抖音搜和看这个关键词的人：年龄、性别、省份、城市、城市等级和兴趣分布，每项带占比和 TGI |
+| [巨量算数实时热点](https://feedmcp.com/zh/apis/douyin/index/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `douyin.index.trends.list` | $0.003 | 巨量算数的实时热点榜或上升最快的热点榜，约 30 条：热点、热度指数和分类 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -38,14 +38,14 @@ FeedMCP 提供 **8 个巨量算数指数接口**：关键词每日指数（**$0.
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/index/keywords/history" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.006"
+  -H "X-Max-Price: 0.01"
 ```
 
 ## 关键规则一览
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.002 起（按次付费，无月费） |
+| 起步价 | $0.003 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/douyin/index/keywords/history" \
 
 ### 怎么通过 API 获取抖音巨量算数（Ocean Engine）关键词指数和人群画像？
 
-FeedMCP 提供 **8 个巨量算数指数接口**：关键词每日指数（**$0.006/次**），关联词、关键词人群画像（含 TGI）、实时热点、高指数视频以及达人核心指标/粉丝画像/热门视频全部仅 **$0.002/次**，支持按次调用和 MCP 直接问答。
+FeedMCP 提供 **8 个巨量算数指数接口**：关键词每日指数（**$0.01/次**），关联词、关键词人群画像（含 TGI）、实时热点、高指数视频以及达人核心指标/粉丝画像/热门视频全部仅 **$0.003/次**，支持按次调用和 MCP 直接问答。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.002 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.003 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

@@ -1,6 +1,6 @@
 ---
 title: "Google Ads Transparency API: 3 endpoints, pay per call | FeedMCP"
-description: "Google Ads Transparency data API: advertisers, ads and search, from $0.004 a call."
+description: "Google Ads Transparency data API: advertisers, ads and search, from $0.006 a call."
 canonical: "https://feedmcp.com/apis/google/"
 ---
 [Data APIs](../apis.md) / Google Ads Transparency
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/google/"
 
 # Google Ads Transparency data API
 
-Call 3 public Google Ads Transparency endpoints over one unified REST API and hosted MCP server — covering advertisers, ads and search from **$0.004/call**, pay per call with no subscription and **$0.00 charged on failures**. No Google Ads Transparency account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 3 public Google Ads Transparency endpoints over one unified REST API and hosted MCP server — covering advertisers, ads and search from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Google Ads Transparency account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 ## The 3 endpoints
 
@@ -16,14 +16,14 @@ Call 3 public Google Ads Transparency endpoints over one unified REST API and ho
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Google advertiser search](https://feedmcp.com/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find advertisers in the Google Ads Transparency Center by name: advertiser ID, name, country and roughly how many ads, up to 10 | $0.004 |
+| [Google advertiser search](https://feedmcp.com/apis/google/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find advertisers in the Google Ads Transparency Center by name: advertiser ID, name, country and roughly how many ads, up to 10 | $0.006 |
 
 ### Ads (2)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An advertiser's ads in the Google Ads Transparency Center: format (text, image, video), first and last shown, preview, 40 a page; filter by country and format | $0.004 |
-| [Google ad](https://feedmcp.com/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the Google Ads Transparency Center: headline, description, image, format, countries and first and last shown | $0.004 |
+| [Google advertiser ads](https://feedmcp.com/apis/google/advertisers/ads/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An advertiser's ads in the Google Ads Transparency Center: format (text, image, video), first and last shown, preview, 40 a page; filter by country and format | $0.006 |
+| [Google ad](https://feedmcp.com/apis/google/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One ad in the Google Ads Transparency Center: headline, description, image, format, countries and first and last shown | $0.006 |
 
 ## Use it in your AI
 
@@ -37,7 +37,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Google Ads Transparency API cost?
 
-From $0.004 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Google Ads Transparency account?
 

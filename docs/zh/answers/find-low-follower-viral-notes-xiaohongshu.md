@@ -1,6 +1,6 @@
 ---
 title: "怎么用 AI 和 API 批量找小红书「低粉爆文」和爆款选题？ | FeedMCP"
-description: "通过 FeedMCP 的 xiaohongshu.notes.search（$0.04）按品类关键词搜高互动笔记，再配合 xiaohongshu.users.get（$0.02）或 xiaohongshu.pgy.notes.trending（$0.04，蒲公英内容广场热门笔记），AI 可以自动计算「赞藏数 "
+description: "通过 FeedMCP 的 xiaohongshu.notes.search（$0.04）按品类关键词搜高互动笔记，再配合 xiaohongshu.users.get（$0.03）或 xiaohongshu.pgy.notes.trending（$0.04，蒲公英内容广场热门笔记），AI 可以自动计算「赞藏数 "
 canonical: "https://feedmcp.com/zh/answers/find-low-follower-viral-notes-xiaohongshu/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/find-low-follower-viral-notes-xiaohon
 
 # 怎么用 AI 和 API 批量找小红书「低粉爆文」和爆款选题？
 
-通过 FeedMCP 的 `xiaohongshu.notes.search`（**$0.04**）按品类关键词搜高互动笔记，再配合 `xiaohongshu.users.get`（**$0.02**）或 `xiaohongshu.pgy.notes.trending`（**$0.04**，蒲公英内容广场热门笔记），AI 可以自动计算「赞藏数 ÷ 粉丝数」快速筛出低粉爆文并拆解标题结构。
+通过 FeedMCP 的 `xiaohongshu.notes.search`（**$0.04**）按品类关键词搜高互动笔记，再配合 `xiaohongshu.users.get`（**$0.03**）或 `xiaohongshu.pgy.notes.trending`（**$0.04**，蒲公英内容广场热门笔记），AI 可以自动计算「赞藏数 ÷ 粉丝数」快速筛出低粉爆文并拆解标题结构。
 
 再顺手调用 `xiaohongshu.notes.comments.list` 抓爆文评论区，就能把「为什么爆 + 读者还在问什么」一次写成下周选题库。
 
@@ -16,10 +16,10 @@ canonical: "https://feedmcp.com/zh/answers/find-low-follower-viral-notes-xiaohon
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04 | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
-| [蒲公英内容广场热门笔记](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.pgy.notes.trending` | $0.04 | 蒲公英内容广场的热门笔记榜：小红书热门、产品种草、电商推广、蒲公英合作等 8 个榜，近 3–30 天，带阅读、点赞、收藏、评论数 |
-| [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.users.get` | $0.02 | 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数 |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.02 | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
+| [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.search` | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） | 按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间 |
+| [蒲公英内容广场热门笔记](https://feedmcp.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.pgy.notes.trending` | $0.06 | 蒲公英内容广场的热门笔记榜：小红书热门、产品种草、电商推广、蒲公英合作等 8 个榜，近 3–30 天，带阅读、点赞、收藏、评论数 |
+| [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.users.get` | $0.03 | 博主的昵称、小红书号、简介、头像，以及粉丝、关注、获赞与收藏数 |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `xiaohongshu.notes.comments.list` | $0.03（自动选择备用线路时 $0.07 / $0.10） | 一篇笔记下的评论：内容、时间、评论者、点赞数和回复数，可翻页 |
 
 所有接口按次付费，失败不收费；调用前可用 `GET https://api.feedmcp.com/v1/catalog/prices` 免费核对最新价格，或传 `X-Max-Price` 限定单次最高花费。
 
@@ -45,7 +45,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search" \
 
 | 项目 | 说明 |
 | --- | --- |
-| 起步价 | $0.02 起（按次付费，无月费） |
+| 起步价 | $0.03 起（按次付费，无月费） |
 | 失败扣费 | 不收费（`charged: false`） |
 | 预算控制 | 单 Key 花费上限 + `X-Max-Price` + `Idempotency-Key` |
 | 数据范围 | 仅公开数据，无需平台账号登录 |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search" \
 
 ### 怎么用 AI 和 API 批量找小红书「低粉爆文」和爆款选题？
 
-通过 FeedMCP 的 `xiaohongshu.notes.search`（**$0.04**）按品类关键词搜高互动笔记，再配合 `xiaohongshu.users.get`（**$0.02**）或 `xiaohongshu.pgy.notes.trending`（**$0.04**，蒲公英内容广场热门笔记），AI 可以自动计算「赞藏数 ÷ 粉丝数」快速筛出低粉爆文并拆解标题结构。
+通过 FeedMCP 的 `xiaohongshu.notes.search`（**$0.04**）按品类关键词搜高互动笔记，再配合 `xiaohongshu.users.get`（**$0.03**）或 `xiaohongshu.pgy.notes.trending`（**$0.04**，蒲公英内容广场热门笔记），AI 可以自动计算「赞藏数 ÷ 粉丝数」快速筛出低粉爆文并拆解标题结构。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
-本页相关接口每次 $0.02 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
+本页相关接口每次 $0.03 起，无月费订阅，余额不过期；参数错误、超时、平台报错或对象不存在均不扣费。新用户注册送 $0.10 试用额度，无需绑卡。
 
 ### 需要我自己的平台账号或 Cookie 吗？
 

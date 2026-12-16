@@ -1,24 +1,24 @@
 ---
 title: "小红书评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析 | FeedMCP"
-description: "粘贴小红书笔记链接或分享文案，免登录免费导出前 20 条一级评论（CSV / Excel / Markdown / AI 脱敏格式）；登录后可翻页导出全部评论与二级楼中楼，每页 $0.02，失败不收费。"
+description: "粘贴小红书笔记链接或分享文案，免登录免费导出前 20 条一级评论（CSV / Excel / Markdown / AI 脱敏格式）；登录后可翻页导出全部评论与二级楼中楼，每页 $0.03，失败不收费。"
 canonical: "https://feedmcp.com/zh/tools/xiaohongshu-comment-export/"
 ---
 # 小红书评论导出（免费）
 
-粘贴小红书笔记链接或分享文案，免登录免费导出前 20 条一级评论（CSV / Excel / Markdown / AI 脱敏格式）；登录后可翻页导出全部评论与二级楼中楼，每页 $0.02，失败不收费。
+粘贴小红书笔记链接或分享文案，免登录免费导出前 20 条一级评论（CSV / Excel / Markdown / AI 脱敏格式）；登录后可翻页导出全部评论与二级楼中楼，每页 $0.03，失败不收费。
 
 ## 核心能力
 
 - **免登录免费导出前 20 条**：粘贴 `xiaohongshu.com/explore/...`、`xhslink.com/...` 或 24 位笔记 ID，每网络每天免费 3 次（24 小时内同笔记缓存不计次数）
-- **登录后导出全部评论与楼中楼**：支持 100 / 500 / 1000 / 3000 条或全量翻页，可选抓取二级回复（自动跳过 0 回复评论），标准价 **$0.02/页**，失败或空页不收费
+- **进入控制台完整导出与楼中楼**：支持 100 / 500 / 1000 / 3000 条或全量翻页，可选抓取二级回复（自动跳过 0 回复评论），标准价 **$0.03/页**，失败或空页不收费
 - **多种导出格式**：Excel（`.xlsx`）、CSV（UTF-8 BOM 不乱码）、Markdown，以及 **AI 脱敏模式**（去除昵称与 ID，直接喂给 ChatGPT / Claude / DeepSeek 做口碑痛点分析）
 - **批量脚本**：开源零依赖 CLI 见 [FeedMCP/xiaohongshu-comments-export](https://github.com/FeedMCP/xiaohongshu-comments-export)
 
 ## 同源接口
 
-- [小红书笔记评论 API](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)（$0.02/页）
+- [小红书笔记评论 API](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)（$0.03/页）
 
-- [小红书评论回复（楼中楼）API](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)（$0.02/页）
+- [小红书评论回复（楼中楼）API](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools)（$0.03/页）
 
 ## 常见问题
 
@@ -28,7 +28,7 @@ canonical: "https://feedmcp.com/zh/tools/xiaohongshu-comment-export/"
 
 ### 免费版和登录后完整导出有什么区别？
 
-免登录可免费导出首页一级评论（最多 20 条），每个网络每天可免费导 3 次（24 小时内同一笔记命中缓存不计次数）。登录 FeedMCP 账号后，可按页导出 500、1000、3000 条乃至全部评论，并支持勾选「楼中楼二级回复」，按接口标准价 $0.02/页 从余额扣费（注册即送 $0.10 试用额度，失败或空页不收费）。
+免登录可免费导出首页一级评论（最多 20 条），每个网络每天可免费导 3 次（24 小时内同一笔记命中缓存不计次数）。登录 FeedMCP 账号后，可按页导出 500、1000、3000 条乃至全部评论，并支持勾选「楼中楼二级回复」，自动备用最高 $0.10/页，基础价 $0.03/页 从余额扣费（注册即送 $0.10 试用额度，失败或空页不收费）。
 
 ### 导出的文件可以直接给 Excel 或 ChatGPT / Claude 分析吗？
 

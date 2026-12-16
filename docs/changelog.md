@@ -1,27 +1,21 @@
 ---
 title: "Changelog | FeedMCP"
-description: "New endpoints, price changes and rule changes, and whether you need to change anything."
+description: "Current pricing, new endpoints and product updates."
 canonical: "https://feedmcp.com/changelog/"
 ---
 # Changelog
 
-See recent changes to endpoints, pricing and usage rules.
+## Current pricing (price book 11)
+
+Rates start at $0.003 per call or $0.0005 per item. Some endpoints may automatically use a higher backup tier. [See all current rates and backup tiers](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+## 2026-12-15 · Automatic routing and spending limits
+
+Some endpoints switch routes automatically. Trial accounts may use a priority route first. Set a spending limit with `X-Max-Price` over HTTP or `max_price` over MCP. Cross-platform search bills only platforms that respond successfully.
 
 ## 2026-12-11 · Backup route for Xiaohongshu note details
 
-Xiaohongshu note details (xiaohongshu.notes.get) now switch to a backup route when the primary route fails. That call costs $0.03; calls the primary route answers still cost $0.02. Responses from the backup route have meta.billing.route set to backup. If your max_price, key spend cap or balance cannot cover $0.03, the backup route is skipped and a failed call stays free. These prices are in price book version 9.
-
-## 2026-12-09 · X keyword search price cut
-
-X keyword search (`x.posts.search`) now costs $0.005 per page instead of $0.03, with about 20 posts a page. Parameters, sorting, paging and fields are unchanged. These prices are in price book version 8.
-
-## 2026-12-05 · Pricing update for transcripts, ad libraries, global endpoints and Xiaohongshu search
-
-All 7 video transcript endpoints (`*.transcript.get`) changed from $0.002 to $0.006 per call. 32 endpoints across Reddit, LinkedIn, Facebook, Pinterest, Meta/Google/TikTok Ad Libraries, TikTok Shop and Threads user posts changed from $0.002 to $0.004 per call. Xiaohongshu note search (`xiaohongshu.notes.search`) changed from $0.02 to $0.03 per call (with multi-upstream fallback). These prices are in price book version 4.
-
-## 2026-12-04 · Pricing update for three endpoints
-
-X trends changed from $0.002 to $0.009 per call. LinkedIn profiles changed from $0.002 to $0.004 per call. Instagram account search changed from $0.003 to $0.004 per call. These prices are in price book version 3.
+Xiaohongshu note details (`xiaohongshu.notes.get`) support fallback routing. When a higher backup tier is used, `meta.billing.route` is `backup`.
 
 ## 2026-11-21 · OAuth sign-in for MCP
 
@@ -29,11 +23,11 @@ Adding FeedMCP as a connector in ChatGPT or Claude now only needs `https://api.f
 
 ## 2026-11-20 · Video transcripts
 
-7 new endpoints, all $0.002 a call: video transcripts for YouTube, TikTok, Instagram, X, LinkedIn, Reddit and Meta ads. A new Transcript object with the full text, timed segments and the source (platform captions or AI). AI transcription covers videos up to two minutes; longer ones return the new error `video_too_long`, free of charge; no transcript returns not found, also free. 193 endpoints on 21 platforms in all.
+7 new endpoints: video transcripts for YouTube, TikTok, Instagram, X, LinkedIn, Reddit and Meta ads. A new Transcript object with the full text, timed segments and the source (platform captions or AI). AI transcription covers videos up to two minutes; longer ones return the new error `video_too_long`, free of charge; no transcript returns not found, also free. 193 endpoints on 21 platforms in all.
 
-## 2026-11-20 · Per-item pricing
+## 2026-11-20 · Per-item billing for X endpoints
 
-X quotes, mentions, threads and account search now charge per item returned: $0.0003 per post, $0.0004 per account, with a floor and a cap per call (quotes: $0.0003–0.006). Short pages cost far less; full pages cost the same or less. `meta.billing` gains `unit`, `items` and `price_per_item`; in prices.json these endpoints have `unit: "item"`. Every other endpoint is still per call; nothing to change in your code.
+X quotes, mentions, threads and account searches support per-item billing. The `meta.billing` object includes `unit`, `items` and `price_per_item`. Look for `unit: "item"` in `prices.json`.
 
 ## 2026-11-20 · X quotes, mentions, threads, articles and account search
 
@@ -41,7 +35,7 @@ X quotes, mentions, threads and account search now charge per item returned: $0.
 
 ## 2026-11-20 · X followers, retweeters, communities and lists
 
-9 new endpoints, all $0.002 a call: followers and following, post retweeters, community profile, members and posts, and List posts, members and followers. 181 endpoints on 21 platforms in all.
+9 new endpoints: followers and following, post retweeters, community profile, members and posts, and List posts, members and followers. 181 endpoints on 21 platforms in all.
 
 ## 2026-11-20 · WeChat Search, WeChat Index and account owners
 
@@ -65,15 +59,15 @@ X quotes, mentions, threads and account search now charge per item returned: $0.
 
 ## 2026-11-20 · TikTok Ads Library and TikTok Shop
 
-6 new endpoints, all $0.002 a call: TikTok Ads Library (ads shown in Europe) search and ads; TikTok Shop product search, products, reviews and shop products. A new Product object; reviews use the Comment object with stars, variant, photos and verified purchase. 109 endpoints on 20 platforms in all.
+6 new endpoints: TikTok Ads Library (ads shown in Europe) search and ads; TikTok Shop product search, products, reviews and shop products. A new Product object; reviews use the Comment object with stars, variant, photos and verified purchase. 109 endpoints on 20 platforms in all.
 
 ## 2026-11-20 · Ad libraries: Meta, Google and LinkedIn
 
-9 new endpoints, all $0.002 a call: Meta Ad Library search, advertiser ads, ads and advertiser search; Google Ads Transparency advertiser ads, ads and advertiser search; LinkedIn Ad Library search and ads. A new Ad object gives all three libraries the same fields. 103 endpoints on 20 platforms in all.
+9 new endpoints: Meta Ad Library search, advertiser ads, ads and advertiser search; Google Ads Transparency advertiser ads, ads and advertiser search; LinkedIn Ad Library search and ads. A new Ad object gives all three libraries the same fields. 103 endpoints on 20 platforms in all.
 
 ## 2026-11-20 · Reddit, LinkedIn, Facebook and Pinterest
 
-18 new endpoints, all $0.002 a call: Reddit search, subreddit posts, posts, comments and subreddits; LinkedIn post search, posts, profiles, companies and company posts; Facebook pages, page posts, posts and comments; Pinterest search, pins and boards; Threads user posts. 94 endpoints on 18 platforms in all.
+18 new endpoints: Reddit search, subreddit posts, posts, comments and subreddits; LinkedIn post search, posts, profiles, companies and company posts; Facebook pages, page posts, posts and comments; Pinterest search, pins and boards; Threads user posts. 94 endpoints on 18 platforms in all.
 
 ## 2026-11-20 · Threads, Telegram, Kuaishou, WeChat Channels and Zhihu
 

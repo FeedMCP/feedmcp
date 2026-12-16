@@ -1,6 +1,6 @@
 ---
 title: "Weibo MCP Server: 8 Endpoints for AI Agents | FeedMCP"
-description: "Weibo remote MCP server for Claude Code, Cursor & Codex: 8 endpoints from $0.002/call, set up with one command."
+description: "Weibo remote MCP server for Claude Code, Cursor & Codex: 8 endpoints from $0.003/call, set up with one command."
 canonical: "https://feedmcp.com/mcp/weibo/"
 ---
 [MCP](../mcp.md) / [Weibo](../apis/weibo.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/weibo/"
 
 # Weibo MCP Server: Let Claude, Cursor & AI Agents Read Weibo Data
 
-Connect the **Weibo MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 Weibo public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.002/call**, failed calls free, no Weibo login or cookies needed.
+Connect the **Weibo MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 Weibo public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no Weibo login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 
@@ -40,26 +40,26 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.trends.list` | The top 50 Weibo trending searches right now: rank, heat and label, overall or by category | $0.002 |
-| [Weibo post](https://feedmcp.com/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.posts.get` | One Weibo post: full text, time, author, reposts, comments and likes | $0.002 |
-| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.posts.comments.list` | Comments under a Weibo post: text, time, commenter and likes, page by page | $0.002 |
-| [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.users.get` | A user: name, bio, avatar, verification, followers, following and posts | $0.002 |
-| [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.users.posts.list` | A user's posts, newest first, page by page | $0.002 |
+| [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.trends.list` | The top 50 Weibo trending searches right now: rank, heat and label, overall or by category | $0.003 |
+| [Weibo post](https://feedmcp.com/apis/weibo/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.posts.get` | One Weibo post: full text, time, author, reposts, comments and likes | $0.003 |
+| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.posts.comments.list` | Comments under a Weibo post: text, time, commenter and likes, page by page | $0.003 |
+| [Weibo user profile](https://feedmcp.com/apis/weibo/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.users.get` | A user: name, bio, avatar, verification, followers, following and posts | $0.003 |
+| [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.users.posts.list` | A user's posts, newest first, page by page | $0.003 |
 | [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.posts.search` | Search the latest Weibo posts by keyword, page by page | $0.003 |
-| [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.comments.replies.list` | Replies under one Weibo comment: text, time, author and likes, page by page | $0.002 |
-| [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.users.search` | Find Weibo accounts by keyword: UID, name, avatar, profile link and followers, 20 a page | $0.002 |
+| [Weibo comment replies](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.comments.replies.list` | Replies under one Weibo comment: text, time, author and likes, page by page | $0.003 |
+| [Weibo account search](https://feedmcp.com/apis/weibo/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `weibo.users.search` | Find Weibo accounts by keyword: UID, name, avatar, profile link and followers, 20 a page | $0.003 |
 
 ## 3. Example prompts to try
 
 - "Use FeedMCP `find` to list all Weibo endpoints and their prices" (free)
-- "Call `weibo.trends.list` and summarize the results in a Markdown table, capping max_price at $0.002"
+- "Call `weibo.trends.list` and summarize the results in a Markdown table, capping max_price at $0.003"
 - "Check my remaining FeedMCP balance" (calls `account`, free)
 
 ## Questions
 
 ### How do I add the Weibo MCP server to Claude Code or Cursor?
 
-Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.002/call with failed calls free.
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.003/call with failed calls free.
 
 ### Does the Weibo MCP server require my own Weibo login or cookies?
 

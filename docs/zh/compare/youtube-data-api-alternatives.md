@@ -8,16 +8,16 @@ canonical: "https://feedmcp.com/zh/compare/youtube-data-api-alternatives/"
 
 # 2026 第三方 YouTube 数据 API 对比：突破每日 10,000 配额限制、提取公开字幕与楼中楼评论
 
-做 YouTube 内容调研或评论分析时，官方 **YouTube Data API v3** 有两个硬限制：① 默认每日 10,000 配额里 `search.list` 一次就耗掉 100 单位（每天仅能搜 100 次）；② `captions.download` 仅允许视频拥有者 OAuth 下载，无法提取第三方公开视频字幕。**FeedMCP（[YouTube API](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 8 个免 OAuth、纯按次计费的公开接口：关键词视频搜索、频道检索、视频详情、一级评论及**独立分页的楼中楼回复（`youtube.videos.comments.replies.list`）**均为 **$0.002/次**，任意长度公开视频带时间戳字幕提取（`youtube.videos.transcript.get`）为 **$0.006/次**，无月费、失败不扣费，且自带远程 MCP。横向对比中，**SearchApi.io** 适合高并发 SERP 式搜索并带 SLA；**YTAPI** 对无原生字幕的长视频提供独立语音转写测试端点；**EnsembleData** 适合跨社媒传统抓取流水线。
+做 YouTube 内容调研或评论分析时，官方 **YouTube Data API v3** 有两个硬限制：① 默认每日 10,000 配额里 `search.list` 一次就耗掉 100 单位（每天仅能搜 100 次）；② `captions.download` 仅允许视频拥有者 OAuth 下载，无法提取第三方公开视频字幕。**FeedMCP（[YouTube API](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 8 个免 OAuth、纯按次计费的公开接口：关键词视频搜索、频道检索、视频详情、一级评论及**独立分页的楼中楼回复（`youtube.videos.comments.replies.list`）**均为 **$0.003/次**，任意长度公开视频带时间戳字幕提取（`youtube.videos.transcript.get`）为 **$0.006/次**，无月费、失败不扣费，且自带远程 MCP。横向对比中，**SearchApi.io** 适合高并发 SERP 式搜索并带 SLA；**YTAPI** 对无原生字幕的长视频提供独立语音转写测试端点；**EnsembleData** 适合跨社媒传统抓取流水线。
 
 ## 核心维度对比
 
 | 对比维度 | FeedMCP YouTube API & MCP | YouTube Data API v3（官方） | SearchApi.io | YTAPI | 自建 `yt-dlp` / `youtube-transcript-api` |
 | --- | --- | --- | --- | --- | --- |
-| 关键词搜视频配额门槛 | 按次无日限（**$0.002/页**），支持时间窗/国家/语言筛选 | 默认 10,000 单位/天 = **每天最多搜 100 次**；提额需漫长合规审核 | 按月度套餐积分计费，支持地区与语言参数 | 按量或套餐计费 | 无配额费，但云服务器 IP 极易触发 YouTube 429/登录风控 |
+| 关键词搜视频配额门槛 | 按次无日限（**$0.003/页**），支持时间窗/国家/语言筛选 | 默认 10,000 单位/天 = **每天最多搜 100 次**；提额需漫长合规审核 | 按月度套餐积分计费，支持地区与语言参数 | 按量或套餐计费 | 无配额费，但云服务器 IP 极易触发 YouTube 429/登录风控 |
 | 他人公开视频字幕逐字稿 | ✅ `youtube.videos.transcript.get`（**$0.006/次**，含分段时间戳，任意时长，无字幕不扣费） | ❌ `captions.download` 仅限本人拥有编辑权限的视频 | ✅ 支持带时间戳的公开字幕提取 | ✅ 支持原生字幕 + 独立付费 AI 语音转写（无字幕视频） | ⭕ 住宅代理成本高，数据中心 IP 经常被封锁 |
-| 一级评论与楼中楼回复翻页 | ✅ 一级评论 + 独立 `comments.replies.list` 分页（各 **$0.002/页**） | ✅ `commentThreads` + `comments.list`（消耗配额） | ✅ 返回回复分页 token 逐层拉取 | ✅ 提供分页回复端点与官方 Python SDK | ⭕ 需解析内部 Innertube 协议，随前端改版易崩 |
-| 计费模式与起步门槛 | **纯按次付费，无月租**；送 `$0.10`（可调 50 次 `$0.002` 接口），`$10` 起充不过期 | 免费配额内 $0，超额无自助按次购买通道 | 月度订阅档位为主（带免费试用额度） | 按量/预充值模式 | 免费开源，但住宅代理 IP 与维护人工昂贵 |
+| 一级评论与楼中楼回复翻页 | ✅ 一级评论 + 独立 `comments.replies.list` 分页（各 **$0.003/页**） | ✅ `commentThreads` + `comments.list`（消耗配额） | ✅ 返回回复分页 token 逐层拉取 | ✅ 提供分页回复端点与官方 Python SDK | ⭕ 需解析内部 Innertube 协议，随前端改版易崩 |
+| 计费模式与起步门槛 | **纯按次付费，无月租**；送 `$0.10`（可调 33 次 `$0.003` 接口），`$10` 起充不过期 | 免费配额内 $0，超额无自助按次购买通道 | 月度订阅档位为主（带免费试用额度） | 按量/预充值模式 | 免费开源，但住宅代理 IP 与维护人工昂贵 |
 | AI Agent 远程 MCP 支持 | ✅ 原生托管 MCP（`https://api.feedmcp.com/mcp`，OAuth 2.1 免 Key + 4 工具） | ❌ 无官方托管 MCP | ⭕ 以 REST SERP 接口为主 | ⭕ 以 REST API 与 Python SDK 为主 | ⭕ 需在本地自己跑开源 MCP 进程 |
 
 ## 什么时候适合用 FeedMCP
@@ -40,11 +40,11 @@ canonical: "https://feedmcp.com/zh/compare/youtube-data-api-alternatives/"
 
 ### 2026 第三方 YouTube 数据 API 对比：突破每日 10,000 配额限制、提取公开字幕与楼中楼评论
 
-做 YouTube 内容调研或评论分析时，官方 **YouTube Data API v3** 有两个硬限制：① 默认每日 10,000 配额里 `search.list` 一次就耗掉 100 单位（每天仅能搜 100 次）；② `captions.download` 仅允许视频拥有者 OAuth 下载，无法提取第三方公开视频字幕。**FeedMCP（[YouTube API](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 8 个免 OAuth、纯按次计费的公开接口：关键词视频搜索、频道检索、视频详情、一级评论及**独立分页的楼中楼回复（`youtube.videos.comments.replies.list`）**均为 **$0.002/次**，任意长度公开视频带时间戳字幕提取（`youtube.videos.transcript.get`）为 **$0.006/次**，无月费、失败不扣费，且自带远程 MCP。横向对比中，**SearchApi.io** 适合高并发 SERP 式搜索并带 SLA；**YTAPI** 对无原生字幕的长视频提供独立语音转写测试端点；**EnsembleData** 适合跨社媒传统抓取流水线。
+做 YouTube 内容调研或评论分析时，官方 **YouTube Data API v3** 有两个硬限制：① 默认每日 10,000 配额里 `search.list` 一次就耗掉 100 单位（每天仅能搜 100 次）；② `captions.download` 仅允许视频拥有者 OAuth 下载，无法提取第三方公开视频字幕。**FeedMCP（[YouTube API](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)）** 提供 8 个免 OAuth、纯按次计费的公开接口：关键词视频搜索、频道检索、视频详情、一级评论及**独立分页的楼中楼回复（`youtube.videos.comments.replies.list`）**均为 **$0.003/次**，任意长度公开视频带时间戳字幕提取（`youtube.videos.transcript.get`）为 **$0.006/次**，无月费、失败不扣费，且自带远程 MCP。横向对比中，**SearchApi.io** 适合高并发 SERP 式搜索并带 SLA；**YTAPI** 对无原生字幕的长视频提供独立语音转写测试端点；**EnsembleData** 适合跨社媒传统抓取流水线。
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 
-可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 50 次 $0.002 接口或 5 次 $0.02 接口；目录、价格和状态查询永久免费。
+可以。在[控制台](https://feedmcp.com/zh/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)用邮箱注册即送 $0.10 免费额度（不用绑卡），足够调 33 次 $0.003 接口或 3 次 $0.03 接口；目录、价格和状态查询永久免费。
 
 ## 更多对比
 

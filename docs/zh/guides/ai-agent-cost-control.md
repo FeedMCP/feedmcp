@@ -14,9 +14,9 @@ canonical: "https://feedmcp.com/zh/guides/ai-agent-cost-control/"
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
-| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/trends/list` | $0.002 |
-| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/tiktok/videos/comments/list` | $0.002 |
-| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.02 |
+| [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/douyin/trends/list` | $0.003 |
+| [TikTok 视频评论](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/tiktok/videos/comments/list` | $0.003 |
+| [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.03（自动选择备用线路时 $0.07 / $0.10） |
 
 ## 实现步骤
 
@@ -26,7 +26,7 @@ canonical: "https://feedmcp.com/zh/guides/ai-agent-cost-control/"
 
 ### 2. 第二道防线：每次请求带 `X-Max-Price`（MCP 传 `max_price`）
 
-在调用前声明单次最高愿意支付的价格，若 Agent 误选了高价接口（如 $0.10 微信指数），网关在调用上游前直接拒绝并免费返回 `price_above_max`。
+在调用前声明单次最高愿意支付的价格，若 Agent 误选了高价接口（如 $0.22 微信指数），网关在调用上游前直接拒绝并免费返回 `price_above_max`。
 
 ### 3. 第三道防线：重试务必带同一个 `Idempotency-Key`
 
@@ -37,7 +37,7 @@ canonical: "https://feedmcp.com/zh/guides/ai-agent-cost-control/"
 ```python
 import os, time, uuid, requests
 
-def safe_call(path: str, params: dict, max_price: str = "0.02", retries: int = 2):
+def safe_call(path: str, params: dict, max_price: str = "0.03", retries: int = 2):
     idem_key = str(uuid.uuid4())
     for attempt in range(retries + 1):
         r = requests.get(
@@ -88,7 +88,7 @@ def safe_call(path: str, params: dict, max_price: str = "0.02", retries: int = 2
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [消费品牌声量周报怎么用 API 自动生成？小红书、微博、公众号讨论量 + 微信指数（2026）](https://feedmcp.com/zh/guides/brand-share-of-voice-wechat-index-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

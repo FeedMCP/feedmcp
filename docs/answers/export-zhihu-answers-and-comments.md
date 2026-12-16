@@ -1,6 +1,6 @@
 ---
 title: "How do I export top answers and comments for a Zhihu question? | FeedMCP"
-description: "Call zhihu.questions.answers.list ($0.002/page) with a question ID to paginate answers and upvote counts, then zhihu.answers.comments.list ($0.002/page)…"
+description: "Call zhihu.questions.answers.list ($0.003/page) with a question ID to paginate answers and upvote counts, then zhihu.answers.comments.list ($0.003/page)…"
 canonical: "https://feedmcp.com/answers/export-zhihu-answers-and-comments/"
 ---
 [Answers](../answers.md)
@@ -8,18 +8,18 @@ canonical: "https://feedmcp.com/answers/export-zhihu-answers-and-comments/"
 
 # How do I export top answers and comments for a Zhihu question?
 
-Call `zhihu.questions.answers.list` (**$0.002/page**) with a question ID to paginate answers and upvote counts, then `zhihu.answers.comments.list` (**$0.002/page**) for comments—no Zhihu cookies or `x-zse-96` signing required.
+Call `zhihu.questions.answers.list` (**$0.003/page**) with a question ID to paginate answers and upvote counts, then `zhihu.answers.comments.list` (**$0.003/page**) for comments—no Zhihu cookies or `x-zse-96` signing required.
 
-Start with `zhihu.posts.search` (**$0.002/page**) to discover relevant product questions, then batch-read top answers for competitive intelligence.
+Start with `zhihu.posts.search` (**$0.003/page**) to discover relevant product questions, then batch-read top answers for competitive intelligence.
 
 ## Endpoints and pricing
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Zhihu question answers](https://feedmcp.com/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.questions.answers.list` | $0.002 | Answers to a question: full text, author, upvotes, comments and saves, default or newest order |
-| [Zhihu answer](https://feedmcp.com/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.answers.get` | $0.002 | One answer: full text, author, its question, and when it was posted and edited |
-| [Zhihu answer comments](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.answers.comments.list` | $0.002 | Comments under an answer: text, time, commenter, likes and replies, page by page |
-| [Zhihu search](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.posts.search` | $0.002 | Search Zhihu answers and articles by keyword, with upvotes and comments |
+| [Zhihu question answers](https://feedmcp.com/apis/zhihu/questions/answers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.questions.answers.list` | $0.003 | Answers to a question: full text, author, upvotes, comments and saves, default or newest order |
+| [Zhihu answer](https://feedmcp.com/apis/zhihu/answers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.answers.get` | $0.003 | One answer: full text, author, its question, and when it was posted and edited |
+| [Zhihu answer comments](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.answers.comments.list` | $0.003 | Comments under an answer: text, time, commenter, likes and replies, page by page |
+| [Zhihu search](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `zhihu.posts.search` | $0.003 | Search Zhihu answers and articles by keyword, with upvotes and comments |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/zhihu/questions/answers/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/zhihu/questions/answers/list" \
 
 ### How do I export top answers and comments for a Zhihu question?
 
-Call `zhihu.questions.answers.list` (**$0.002/page**) with a question ID to paginate answers and upvote counts, then `zhihu.answers.comments.list` (**$0.002/page**) for comments—no Zhihu cookies or `x-zse-96` signing required.
+Call `zhihu.questions.answers.list` (**$0.003/page**) with a question ID to paginate answers and upvote counts, then `zhihu.answers.comments.list` (**$0.003/page**) for comments—no Zhihu cookies or `x-zse-96` signing required.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

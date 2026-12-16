@@ -8,18 +8,18 @@ canonical: "https://feedmcp.com/answers/douyin-a-bogus-mstoken-sec-uid/"
 
 # What are Douyin a_bogus, msToken and sec_uid, and how do I avoid signing them?
 
-`a_bogus` and `msToken` are dynamic request signatures enforced by Douyin web endpoints, while `sec_uid` is Douyin's encoded user identifier (`MS4wLjABAAAA...`). **FeedMCP** eliminates `a_bogus`/`msToken` signing completely, and `douyin.users.search` (**$0.002**) resolves any creator's `sec_uid` and numeric `uid` automatically.
+`a_bogus` and `msToken` are dynamic request signatures enforced by Douyin web endpoints, while `sec_uid` is Douyin's encoded user identifier (`MS4wLjABAAAA...`). **FeedMCP** eliminates `a_bogus`/`msToken` signing completely, and `douyin.users.search` (**$0.003**) resolves any creator's `sec_uid` and numeric `uid` automatically.
 
-Pass the resolved `sec_uid` straight into `douyin.users.get`, `douyin.users.videos.list` or `douyin.xingtu.creators.lookup` ($0.002 each) with zero reverse-engineering.
+Pass the resolved `sec_uid` straight into `douyin.users.get`, `douyin.users.videos.list` or `douyin.xingtu.creators.lookup` ($0.003 each) with zero reverse-engineering.
 
 ## Endpoints and pricing
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Douyin account search](https://feedmcp.com/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.users.search` | $0.002 | Find Douyin accounts by keyword: sec_user_id, name, avatar, followers, likes and videos, 30 a page |
-| [Douyin account](https://feedmcp.com/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.users.get` | $0.002 | An account: name, handle, bio, avatar, verification, followers, following, videos and likes received |
-| [Douyin account videos](https://feedmcp.com/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.users.videos.list` | $0.002 | An account's videos, newest first, page by page |
-| [Douyin account to Xingtu ID](https://feedmcp.com/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.xingtu.creators.lookup` | $0.002 | Look up a Douyin account's Xingtu creator ID by its sec_user_id or profile link; every Xingtu endpoint takes that ID |
+| [Douyin account search](https://feedmcp.com/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.users.search` | $0.003 | Find Douyin accounts by keyword: sec_user_id, name, avatar, followers, likes and videos, 30 a page |
+| [Douyin account](https://feedmcp.com/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.users.get` | $0.003 | An account: name, handle, bio, avatar, verification, followers, following, videos and likes received |
+| [Douyin account videos](https://feedmcp.com/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.users.videos.list` | $0.003 | An account's videos, newest first, page by page |
+| [Douyin account to Xingtu ID](https://feedmcp.com/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.xingtu.creators.lookup` | $0.003 | Look up a Douyin account's Xingtu creator ID by its sec_user_id or profile link; every Xingtu endpoint takes that ID |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/douyin/users/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/douyin/users/search" \
 
 ### What are Douyin a_bogus, msToken and sec_uid, and how do I avoid signing them?
 
-`a_bogus` and `msToken` are dynamic request signatures enforced by Douyin web endpoints, while `sec_uid` is Douyin's encoded user identifier (`MS4wLjABAAAA...`). **FeedMCP** eliminates `a_bogus`/`msToken` signing completely, and `douyin.users.search` (**$0.002**) resolves any creator's `sec_uid` and numeric `uid` automatically.
+`a_bogus` and `msToken` are dynamic request signatures enforced by Douyin web endpoints, while `sec_uid` is Douyin's encoded user identifier (`MS4wLjABAAAA...`). **FeedMCP** eliminates `a_bogus`/`msToken` signing completely, and `douyin.users.search` (**$0.003**) resolves any creator's `sec_uid` and numeric `uid` automatically.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

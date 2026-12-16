@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/integrations/claude-code/"
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 193 个接口 |
-| 计费 | 按次付费（$0.0003 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
+| 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
 
@@ -41,8 +41,8 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 | 可以直接复制的问题 | 预计花费 |
 | --- | --- |
-| 用 FeedMCP 查今天抖音和 B 站的热榜前 10，帮我汇总重合话题 | 2 次调用，共 $0.004 |
-| 读取这条 TikTok 视频的字幕和前 3 页评论，写成一份产品需求调研 Markdown | 4 次调用，共 $0.012 |
+| 用 FeedMCP 查今天抖音和 B 站的热榜前 10，帮我汇总重合话题 | 2 次调用，共 $0.006 |
+| 读取这条 TikTok 视频的字幕和前 3 页评论，写成一份产品需求调研 Markdown | 4 次调用，共 $0.015 |
 | 查一下小红书关于「AI 笔记工具」的高赞笔记，挑前 3 篇分析标题规律 | 1 次搜索，共 $0.04 |
 
 ## 注意事项
@@ -53,7 +53,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 ### Claude Code 接 FeedMCP 要多少钱？
 
-按次付费、没有月费，每次 $0.0003 起（大多数平台 $0.002/次，小红书和微信 $0.02/次），失败调用不收费。注册送 $0.10 试用额度。
+按次付费、没有月费，每次 $0.0005 起（大多数平台 $0.003/次，小红书和微信 $0.03/次），失败调用不收费。注册送 $0.10 试用额度。
 
 ### 怎么防止 Claude Code 自动调用把余额花超？
 

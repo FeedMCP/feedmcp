@@ -1,6 +1,6 @@
 ---
 title: "B 站有 API 吗？用 Python 搜视频、拉播放投币收藏与导出评论 CSV（2026） | FeedMCP"
-description: "免 WBI 签名、免 412 风控的 Python B 站 API 教程：按关键词搜视频（$0.003）、按 BV 号查播放/投币/收藏/弹幕详情与分页导出评论 CSV（$0.002/次），注册送 $0.10 试用。"
+description: "免 WBI 签名、免 412 风控的 Python B 站 API 教程：按关键词搜视频（$0.003）、按 BV 号查播放/投币/收藏/弹幕详情与分页导出评论 CSV（$0.003/次），注册送 $0.10 试用。"
 canonical: "https://feedmcp.com/zh/guides/bilibili-api-python/"
 ---
 [技术指南](../guides.md)
@@ -8,17 +8,17 @@ canonical: "https://feedmcp.com/zh/guides/bilibili-api-python/"
 
 # B 站有 API 吗？用 Python 搜视频、拉播放投币收藏与导出评论 CSV（2026）
 
-哔哩哔哩开放平台文档主要面向授权账号和自家稿件，不提供按关键词批量搜索全站视频与任意评论的公共接口；直接抓 Web 接口则很快遇到 WBI 签名变动、`-412` / `-352` 频率拦截。下面用不到 55 行 Python 调用 FeedMCP B 站 API，一步串联 **关键词搜索拿 BV 号（$0.003）→ 查视频详情拿播放/投币/收藏/点赞/弹幕（$0.002）→ 分页导出评论到 CSV（$0.002/页）**，注册免绑卡送 $0.10 试用额度，失败扣费 $0.00。查看[全部 8 个 B 站接口](https://feedmcp.com/zh/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+哔哩哔哩开放平台文档主要面向授权账号和自家稿件，不提供按关键词批量搜索全站视频与任意评论的公共接口；直接抓 Web 接口则很快遇到 WBI 签名变动、`-412` / `-352` 频率拦截。下面用不到 55 行 Python 调用 FeedMCP B 站 API，一步串联 **关键词搜索拿 BV 号（$0.003）→ 查视频详情拿播放/投币/收藏/点赞/弹幕（$0.003）→ 分页导出评论到 CSV（$0.003/页）**，注册免绑卡送 $0.10 试用额度，失败扣费 $0.00。查看[全部 8 个 B 站接口](https://feedmcp.com/zh/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
 | 接口 | 路径 | 单价 |
 | --- | --- | --- |
 | [B 站视频搜索](https://feedmcp.com/zh/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/videos/search` | $0.003 |
-| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/videos/get` | $0.002 |
-| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/videos/comments/list` | $0.002 |
-| [B 站评论的回复](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/videos/comments/replies/list` | $0.002 |
-| [B 站热搜](https://feedmcp.com/zh/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/trends/list` | $0.002 |
+| [B 站视频详情](https://feedmcp.com/zh/apis/bilibili/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/videos/get` | $0.003 |
+| [B 站视频评论](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/videos/comments/list` | $0.003 |
+| [B 站评论的回复](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/videos/comments/replies/list` | $0.003 |
+| [B 站热搜](https://feedmcp.com/zh/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) | `GET /v1/bilibili/trends/list` | $0.003 |
 
 ## 实现步骤
 
@@ -32,7 +32,7 @@ canonical: "https://feedmcp.com/zh/guides/bilibili-api-python/"
 
 ### 3. 查视频播放/投币/收藏数并分页导出评论 CSV
 
-对目标 BV 号调用 `bilibili.videos.get`（$0.002），直接从标准字段 `metrics` 里拿到 `views`（播放）、`coins`（投币）、`favorites`（收藏）、`likes`（点赞）、`danmaku`（弹幕），再循环 `bilibili.videos.comments.list`（$0.002/页）导出评论到 CSV。
+对目标 BV 号调用 `bilibili.videos.get`（$0.003），直接从标准字段 `metrics` 里拿到 `views`（播放）、`coins`（投币）、`favorites`（收藏）、`likes`（点赞）、`danmaku`（弹幕），再循环 `bilibili.videos.comments.list`（$0.003/页）导出评论到 CSV。
 
 ## 完整代码示例
 
@@ -56,7 +56,7 @@ def get_video_stats(bvid: str):
     r = requests.get(
         f"{API}/v1/bilibili/videos/get",
         params={"id": bvid},
-        headers={**AUTH, "X-Max-Price": "0.002"},
+        headers={**AUTH, "X-Max-Price": "0.003"},
         timeout=30,
     )
     r.raise_for_status()
@@ -66,7 +66,7 @@ def export_comments(bvid: str, max_pages: int = 3, out_csv: str = "bilibili_comm
     cursor, rows = None, []
     for _ in range(max_pages):
         params = {"id": bvid, **({"cursor": cursor} if cursor else {})}
-        headers = {**AUTH, "X-Max-Price": "0.002", "Idempotency-Key": str(uuid.uuid4())}
+        headers = {**AUTH, "X-Max-Price": "0.003", "Idempotency-Key": str(uuid.uuid4())}
         body = requests.get(f"{API}/v1/bilibili/videos/comments/list", params=params, headers=headers, timeout=30).json()
         if body.get("code") != "ok":
             break
@@ -95,16 +95,16 @@ if __name__ == "__main__":
 
 ## 费用估算
 
-上述脚本运行一次（1 次搜索 `$0.003` + 1 次详情 `$0.002` + 3 页评论 `$0.006`）共 5 次调用，总计仅 **$0.011**；新用户注册免绑卡送的 `$0.10` 试用额度可完整跑 **9 轮**，或单独查 50 条视频的播放/投币/收藏数。
+按基础价计算，示例一轮约 **$0.015**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ## B 站采集费用速算
 
 | 采集任务 | 使用接口 | 预估调用数 | 预估费用 |
 | --- | --- | --- | --- |
-| 关键词搜 1 批视频 + 首条播放/投币/收藏 + 3 页评论 | `videos.search` + `get` + `comments.list` | 5 次 | **$0.011**（免费额度可跑 9 轮） |
-| 批量拉 50 条 BV 视频的播放、投币、收藏、弹幕 | `bilibili.videos.get`（$0.002/条） | 50 次 | **$0.10** |
-| 导出单条视频 10 页评论（含高赞讨论） | `bilibili.videos.comments.list`（$0.002/页） | 10 页 | **$0.02** |
-| 每天定时汇总 B 站热搜榜（30 天） | `bilibili.trends.list`（$0.002/次） | 30 次 | **$0.06 / 月** |
+| 关键词搜 1 批视频 + 首条播放/投币/收藏 + 3 页评论 | `videos.search` + `get` + `comments.list` | 5 次 | **$0.015**（免费额度可跑 9 轮） |
+| 批量拉 50 条 BV 视频的播放、投币、收藏、弹幕 | `bilibili.videos.get`（$0.003/条） | 50 次 | **$0.15** |
+| 导出单条视频 10 页评论（含高赞讨论） | `bilibili.videos.comments.list`（$0.003/页） | 10 页 | **$0.03** |
+| 每天定时汇总 B 站热搜榜（30 天） | `bilibili.trends.list`（$0.003/次） | 30 次 | **$0.09 / 月** |
 
 遇到自建爬虫 `-412` / `-352` 报错？查看 [B 站 412 / 352 解决方案](https://feedmcp.com/zh/answers/bilibili-error-412-and-352/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides) 和 [导出 B 站评论说明](https://feedmcp.com/zh/answers/export-bilibili-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
@@ -112,7 +112,7 @@ if __name__ == "__main__":
 
 ### 跑完这份教程大概要花多少钱？
 
-上述脚本运行一次（1 次搜索 `$0.003` + 1 次详情 `$0.002` + 3 页评论 `$0.006`）共 5 次调用，总计仅 **$0.011**；新用户注册免绑卡送的 `$0.10` 试用额度可完整跑 **9 轮**，或单独查 50 条视频的播放/投币/收藏数。
+按基础价计算，示例一轮约 **$0.015**。分页和备用线路会影响总价，实际费用见 meta.billing。
 
 ### `bilibili.videos.get` 需要传 `view=full` 才能拿到投币数和收藏数吗？
 
@@ -120,7 +120,7 @@ if __name__ == "__main__":
 
 ### 支持拉取 B 站评论的楼中楼回复吗？
 
-支持。对有回复的评论调用 `GET /v1/bilibili/videos/comments/replies/list`（$0.002/页），传入评论 `id` 与视频 `post_id`（BV 号）即可分页拉取全部二级回复。
+支持。对有回复的评论调用 `GET /v1/bilibili/videos/comments/replies/list`（$0.003/页），传入评论 `id` 与视频 `post_id`（BV 号）即可分页拉取全部二级回复。
 
 ### 不需要 B 站 Cookie 或 SESSDATA 吗？
 
@@ -141,7 +141,7 @@ if __name__ == "__main__":
 - [多平台视频字幕提取指南：把 TikTok、YouTube、Instagram、X 视频喂给大模型](https://feedmcp.com/zh/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](https://feedmcp.com/zh/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [用 AI + MCP 做跨平台评论区痛点挖掘（TikTok + Reddit + 小红书 + 抖音）](https://feedmcp.com/zh/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
-- [X（Twitter）按条计费省钱指南：如何以 $0.0003/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [X（Twitter）按条计费省钱指南：如何以 $0.0005/条 搭建低成本监控流](https://feedmcp.com/zh/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](https://feedmcp.com/zh/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [抖音星图 + 小红书蒲公英达人怎么放一张表筛选？粉丝、报价、互动率与粉丝画像 API（2026）](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)

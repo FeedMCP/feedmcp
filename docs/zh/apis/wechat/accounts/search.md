@@ -1,6 +1,6 @@
 ---
-title: "微信账号搜索 API：每次 $0.02 | FeedMCP"
-description: "通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类。 成功调用一次 $0.02，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
+title: "微信账号搜索 API：每次 $0.03 | FeedMCP"
+description: "通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类。 成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/wechat/accounts/search/"
 ---
 [数据接口](../../../apis.md) / [微信搜一搜](../../wechat.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat/accounts/search/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/wechat/accounts/search` |
 | ID | `wechat.accounts.search` |
-| 价格 | **$0.02** / 次 |
+| 价格 | **$0.03** / 次 |
 | 返回 | 一页 账号对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -64,7 +64,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat/accounts/search/"
 
 ## 什么时候扣费
 
-成功调用一次 $0.02，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -112,7 +112,7 @@ console.log(await res.json());
   "params": {
     "keyword": "露营"
   },
-  "max_price": "0.02"
+  "max_price": "0.03"
 }
 ```
 
@@ -164,10 +164,10 @@ console.log(await res.json());
     "platform": "wechat",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.02",
+      "amount": "0.03",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -179,14 +179,14 @@ console.log(await res.json());
 
 ## 微信搜一搜的其他接口
 
-- [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.10
-- [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.10
+- [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.22
+- [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.22
 
 ## 常见问题
 
 ### 微信账号搜索接口多少钱？
 
-成功调用一次 $0.02，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.03，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

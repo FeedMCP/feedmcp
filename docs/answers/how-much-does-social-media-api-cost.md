@@ -1,6 +1,6 @@
 ---
 title: "How much does a social media data API cost? Is there a pay-per-call option? | FeedMCP"
-description: "FeedMCP uses pure pay-per-call pricing with no monthly subscription and balances that never expire. Endpoints start at $0.0003 (most global platforms plus…"
+description: "FeedMCP uses pure pay-per-call pricing with no monthly subscription and balances that never expire. Endpoints start at $0.0005 (most global platforms plus…"
 canonical: "https://feedmcp.com/answers/how-much-does-social-media-api-cost/"
 ---
 [Answers](../answers.md)
@@ -8,19 +8,19 @@ canonical: "https://feedmcp.com/answers/how-much-does-social-media-api-cost/"
 
 # How much does a social media data API cost? Is there a pay-per-call option?
 
-FeedMCP uses **pure pay-per-call pricing with no monthly subscription** and balances that never expire. Endpoints start at **$0.0003** (most global platforms plus Douyin, Weibo, Zhihu and Bilibili are **$0.002/call**; Xiaohongshu and WeChat are **$0.02/call**), and all failed, timed-out or not-found calls are free.
+FeedMCP uses **pure pay-per-call pricing with no monthly subscription** and balances that never expire. Endpoints start at **$0.0005** (most global platforms plus Douyin, Weibo, Zhihu and Bilibili are **$0.003/call**; Xiaohongshu and WeChat are **$0.03/call**), and all failed, timed-out or not-found calls are free.
 
-New accounts receive **$0.10 free trial credit** with no credit card required—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints. You can cap spend per API key and enforce a per-request ceiling via `X-Max-Price` so agents never overspend. See [Pricing](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) or `/prices.json`.
+New accounts receive **$0.10 free trial credit** with no credit card required—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints. You can cap spend per API key and enforce a per-request ceiling via `X-Max-Price` so agents never overspend. See [Pricing](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) or `/prices.json`.
 
 ## Endpoints and pricing
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.quotes.list` | $0.0003 per item ($0.0003–0.006 a call) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first |
-| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.02 | Comments under a note: text, time, commenter, likes and reply count, page by page |
-| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.get` | $0.02 | One WeChat article: title, account, author, publish time, cover, digest and body text |
+| [X post quotes](https://feedmcp.com/apis/x/posts/quotes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `x.posts.quotes.list` | $0.0005 per item ($0.0005–0.01 a call) | Posts that quote a post: text, author, time, views, likes, replies and reposts, about 20 a page, newest first |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Douyin video comments](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `douyin.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `xiaohongshu.notes.comments.list` | $0.03 ($0.07 / $0.10 on automatic fallback) | Comments under a note: text, time, commenter, likes and reply count, page by page |
+| [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.get` | $0.03 ($0.05 / $0.06 / $0.08 on automatic fallback) | One WeChat article: title, account, author, publish time, cover, digest and body text |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -39,14 +39,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559006" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.0003 and up (pay per call, no subscription) |
+| Starting price | $0.0005 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -56,11 +56,11 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559
 
 ### How much does a social media data API cost? Is there a pay-per-call option?
 
-FeedMCP uses **pure pay-per-call pricing with no monthly subscription** and balances that never expire. Endpoints start at **$0.0003** (most global platforms plus Douyin, Weibo, Zhihu and Bilibili are **$0.002/call**; Xiaohongshu and WeChat are **$0.02/call**), and all failed, timed-out or not-found calls are free.
+FeedMCP uses **pure pay-per-call pricing with no monthly subscription** and balances that never expire. Endpoints start at **$0.0005** (most global platforms plus Douyin, Weibo, Zhihu and Bilibili are **$0.003/call**; Xiaohongshu and WeChat are **$0.03/call**), and all failed, timed-out or not-found calls are free.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.0003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.0005 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

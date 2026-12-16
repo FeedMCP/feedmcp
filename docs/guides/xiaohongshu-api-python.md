@@ -1,6 +1,6 @@
 ---
 title: "Xiaohongshu (RedNote) API in Python (2026): No Cookies | FeedMCP"
-description: "Working Python code for the Xiaohongshu (RedNote) API—no cookies, login or 461 blocks. Search notes ($0.04) and export comments ($0.02); $0.10 free trial."
+description: "Working Python code for the Xiaohongshu (RedNote) API—no cookies, login or 461 blocks. Search notes ($0.04) and export comments ($0.03); $0.10 free trial."
 canonical: "https://feedmcp.com/guides/xiaohongshu-api-python/"
 ---
 [Guides](../guides.md)
@@ -8,16 +8,16 @@ canonical: "https://feedmcp.com/guides/xiaohongshu-api-python/"
 
 # Xiaohongshu (RedNote) API in Python (2026): No Cookies
 
-Call the Xiaohongshu (RedNote) API in under 40 lines of Python—no account login, no residential proxies, no `xsec_token` or 461 captcha handling. Search notes ($0.04/call), read post details ($0.02/call) and paginate comments to CSV with `X-Max-Price` guardrails and zero charge on failed calls. Browse all [22 Xiaohongshu & PGY endpoints](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
+Call the Xiaohongshu (RedNote) API in under 40 lines of Python—no account login, no residential proxies, no `xsec_token` or 461 captcha handling. Search notes ($0.04/call), read post details ($0.03/call) and paginate comments to CSV with `X-Max-Price` guardrails and zero charge on failed calls. Browse all [22 Xiaohongshu & PGY endpoints](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
 ## Endpoints used
 
 | Endpoint | Path | Price |
 | --- | --- | --- |
-| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 |
-| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/get` | $0.02 ($0.03 when the backup route serves it) |
-| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.02 |
-| [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/replies/list` | $0.02 |
+| [Xiaohongshu note search](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/search` | $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) |
+| [Xiaohongshu note](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/get` | $0.03 ($0.07 / $0.10 on automatic fallback) |
+| [Xiaohongshu note comments](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/list` | $0.03 ($0.07 / $0.10 on automatic fallback) |
+| [Xiaohongshu comment replies](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) | `GET /v1/xiaohongshu/notes/comments/replies/list` | $0.03 |
 
 ## Steps
 
@@ -31,7 +31,7 @@ Call `GET /v1/xiaohongshu/notes/search` ($0.04/call) to list top matching notes.
 
 ### 3. Paginate comments into CSV
 
-Loop over `GET /v1/xiaohongshu/notes/comments/list` ($0.02/page) passing `page.next_cursor` until you hit your page cap.
+Loop over `GET /v1/xiaohongshu/notes/comments/list` ($0.03/page) passing `page.next_cursor` until you hit your page cap.
 
 ## Complete code
 
@@ -78,16 +78,16 @@ if __name__ == "__main__":
 
 ## Cost estimate
 
-One full run (1 note search at $0.04 + 3 comment pages at $0.06 = 4 calls) costs **$0.10**, fully covered by the $0.10 free sign-up credit (no card required). Fetching 100 comments on a known note ID takes ~5–10 pages (**$0.10–$0.20**).
+At base rates, one sample run costs about **$0.13**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ## Real-world budget examples (Xiaohongshu / RedNote)
 
 | Workload | Endpoints | Estimated calls | Estimated cost |
 | --- | --- | --- | --- |
-| 1 keyword search + 3 pages of comments | `notes.search` + `notes.comments.list` | 4 calls | **$0.10** (covered by free trial) |
-| Export ~100 top-level comments on one note | `notes.comments.list` ($0.02/page) | 5–10 pages | **$0.10 – $0.20** |
-| Pull recent notes from 10 creator profiles | `users.notes.list` ($0.02/call) | 10 calls | **$0.20** |
-| PGY creator metrics + keyword trend check | `pgy.creators.metrics` + `pgy.keywords.metrics` | 2 calls | **$0.08** |
+| 1 keyword search + 3 pages of comments | `notes.search` + `notes.comments.list` | 4 calls | **$0.13** |
+| Export ~100 top-level comments on one note | `notes.comments.list` ($0.03/page) | 5–10 pages | **$0.15 – $0.30** |
+| Pull recent notes from 10 creator profiles | `users.notes.list` ($0.03/call) | 10 calls | **$0.30** |
+| PGY creator metrics + keyword trend check | `pgy.creators.metrics` + `pgy.keywords.metrics` | 2 calls | **$0.12** |
 
 Migrating from Playwright or MediaCrawler? Read [Fixing Xiaohongshu 461 & xsec_token errors](https://feedmcp.com/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) and our [Xiaohongshu API comparison](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
@@ -95,7 +95,7 @@ Migrating from Playwright or MediaCrawler? Read [Fixing Xiaohongshu 461 & xsec_t
 
 ### How much does it cost to run this guide?
 
-One full run (1 note search at $0.04 + 3 comment pages at $0.06 = 4 calls) costs **$0.10**, fully covered by the $0.10 free sign-up credit (no card required). Fetching 100 comments on a known note ID takes ~5–10 pages (**$0.10–$0.20**).
+At base rates, one sample run costs about **$0.13**. Pagination and automatic backup rates can change the total. Check meta.billing for actual charges.
 
 ### Does Xiaohongshu (RedNote) have an official public API?
 
@@ -122,7 +122,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
-- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0003/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Does Bilibili Have an API? Python Guide for Video Search, Coins, Favorites & Comments (2026)](https://feedmcp.com/guides/bilibili-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

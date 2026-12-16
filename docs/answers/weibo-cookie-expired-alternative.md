@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/weibo-cookie-expired-alternative/"
 
 # Weibo scraper cookies keep expiring—what is a stable API alternative?
 
-Weibo web scrapers constantly break as `SUB` cookies expire. **FeedMCP** provides **8 cookie-free Weibo endpoints**: trending, posts, comments, replies, profiles and user timelines at **$0.002/call**, and keyword search at **$0.003/call** (failures free).
+Weibo web scrapers constantly break as `SUB` cookies expire. **FeedMCP** provides **8 cookie-free Weibo endpoints**: trending, posts, comments, replies, profiles and user timelines at **$0.003/call**, and keyword search at **$0.003/call** (failures free).
 
 Built for PR monitoring, trend tracking and AI content workflows without cookie maintenance. See [Weibo APIs](https://feedmcp.com/apis/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -16,10 +16,10 @@ Built for PR monitoring, trend tracking and AI content workflows without cookie 
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.trends.list` | $0.002 | The top 50 Weibo trending searches right now: rank, heat and label, overall or by category |
+| [Weibo trending searches](https://feedmcp.com/apis/weibo/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.trends.list` | $0.003 | The top 50 Weibo trending searches right now: rank, heat and label, overall or by category |
 | [Weibo realtime search](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.posts.search` | $0.003 | Search the latest Weibo posts by keyword, page by page |
-| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.posts.comments.list` | $0.002 | Comments under a Weibo post: text, time, commenter and likes, page by page |
-| [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.users.posts.list` | $0.002 | A user's posts, newest first, page by page |
+| [Weibo post comments](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.posts.comments.list` | $0.003 | Comments under a Weibo post: text, time, commenter and likes, page by page |
+| [Weibo user posts](https://feedmcp.com/apis/weibo/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `weibo.users.posts.list` | $0.003 | A user's posts, newest first, page by page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/weibo/trends/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/weibo/trends/list" \
 
 ### Weibo scraper cookies keep expiring—what is a stable API alternative?
 
-Weibo web scrapers constantly break as `SUB` cookies expire. **FeedMCP** provides **8 cookie-free Weibo endpoints**: trending, posts, comments, replies, profiles and user timelines at **$0.002/call**, and keyword search at **$0.003/call** (failures free).
+Weibo web scrapers constantly break as `SUB` cookies expire. **FeedMCP** provides **8 cookie-free Weibo endpoints**: trending, posts, comments, replies, profiles and user timelines at **$0.003/call**, and keyword search at **$0.003/call** (failures free).
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

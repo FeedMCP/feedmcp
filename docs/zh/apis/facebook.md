@@ -1,6 +1,6 @@
 ---
 title: "Facebook API：4 个接口，按次付费 | FeedMCP"
-description: "Facebook 数据接口：内容、评论和账号，每次 $0.004 起，失败不收费，不需要 Facebook 账号。"
+description: "Facebook 数据接口：内容、评论和账号，每次 $0.006 起，失败不收费，不需要 Facebook 账号。"
 canonical: "https://feedmcp.com/zh/apis/facebook/"
 ---
 [数据接口](../apis.md) / Facebook
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 
 # Facebook 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 4 个 Facebook 公开数据接口，覆盖内容、评论和账号，每次 **$0.004 起**，纯按次付费（无月费）、**失败不收费**。不需要 Facebook 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 4 个 Facebook 公开数据接口，覆盖内容、评论和账号，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Facebook 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 4 个接口
 
@@ -16,24 +16,24 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Facebook 主页的帖子](https://feedmcp.com/zh/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开主页发的帖子：正文、时间、表情回应、评论、分享和播放数，每页 3 条，可往后翻页 | $0.004 |
-| [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条公开帖子的正文、图片、作者、时间，以及表情回应、评论、分享和播放数 | $0.004 |
+| [Facebook 主页的帖子](https://feedmcp.com/zh/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开主页发的帖子：正文、时间、表情回应、评论、分享和播放数，每页 3 条，可往后翻页 | $0.006 |
+| [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条公开帖子的正文、图片、作者、时间，以及表情回应、评论、分享和播放数 | $0.006 |
 
 ### 评论（1）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条公开帖子下的评论：内容、时间、评论者、表情回应和回复数，每页 10 条 | $0.004 |
+| [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一条公开帖子下的评论：内容、时间、评论者、表情回应和回复数，每页 10 条 | $0.006 |
 
 ### 账号（1）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
-| [Facebook 公开主页](https://feedmcp.com/zh/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开主页的名字、头像、简介、类别、官网、粉丝数和点赞数 | $0.004 |
+| [Facebook 公开主页](https://feedmcp.com/zh/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开主页的名字、头像、简介、类别、官网、粉丝数和点赞数 | $0.006 |
 
 ## 一个典型用法和它的花费
 
-取一条 Facebook 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.004，翻几页付几次。
+取一条 Facebook 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.006，翻几页付几次。
 
 ## 在 AI 里用
 
@@ -47,7 +47,7 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 
 ### Facebook 接口多少钱？
 
-每次 $0.004 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.006 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Facebook 账号或者登录吗？
 

@@ -1,6 +1,6 @@
 ---
 title: "YouTube 官方 API 收费吗（2026）？10,000 配额、100 次搜索上限与字幕限制全解析 | FeedMCP"
-description: "2026 年 YouTube Data API v3 配额费用详解：免费，搜索和上传各有默认 100 次/天的独立配额，其他接口共享 10,000 单位，下载字幕要求有编辑权限，对比 FeedMCP 按次付费（$0.002 起、字幕 $0.006）。"
+description: "2026 年 YouTube Data API v3 配额费用详解：免费，搜索和上传各有默认 100 次/天的独立配额，其他接口共享 10,000 单位，下载字幕要求有编辑权限，对比 FeedMCP 按次付费（$0.003 起、字幕 $0.006）。"
 canonical: "https://feedmcp.com/zh/official-api-pricing/youtube/"
 ---
 [官方 API 价格与限制](../official-api-pricing.md) / YouTube
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/youtube/"
 
 # YouTube 官方 API 收费吗（2026）？10,000 配额、100 次搜索上限与字幕限制全解析
 
-**YouTube Data API v3 不收调用费（$0）**。每个项目默认每天有 100 次 `search.list`、100 次 `videos.insert`，其他接口合计共享 10,000 配额单位，按太平洋时间午夜重置。字幕下载耗 200 单位并要求对视频有编辑权限，扩容需经 Google 合规审核。使用 **FeedMCP** 无需 Google Cloud 项目或配额申请：YouTube 搜索、视频详情、频道列表和评论均为 **$0.002/次**，公开视频字幕/逐字稿为 **$0.006/次**；注册送 $0.10 试用额度（可调 50 次搜索），失败、超时和对象不存在全部不收费。
+**YouTube Data API v3 不收调用费（$0）**。每个项目默认每天有 100 次 `search.list`、100 次 `videos.insert`，其他接口合计共享 10,000 配额单位，按太平洋时间午夜重置。字幕下载耗 200 单位并要求对视频有编辑权限，扩容需经 Google 合规审核。使用 **FeedMCP** 无需 Google Cloud 项目或配额申请：YouTube 搜索、视频详情、频道列表和评论均为 **$0.003/次**，公开视频字幕/逐字稿为 **$0.006/次**；注册送 $0.10 试用额度（可调 33 次搜索），失败、超时和对象不存在全部不收费。
 
-核对日期：2026-12-14 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-15 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## YouTube官方 API 怎么收费？配额与门槛一览
 
@@ -42,12 +42,12 @@ FeedMCP 提供 8 个 YouTube 公开数据接口，按次付费、无每日配额
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 按关键词搜索视频（每页约 20 条） | [`youtube.videos.search`](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ $0.10 / 千条视频 | 失败/超时免费；空搜索计 1 次 |
-| 获取单个视频详情与播放/点赞统计 | [`youtube.videos.get`](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 1,000 条视频 = $2.00 | 失败/超时/404 全部免费 |
-| 拉取视频评论列表（按页） | [`youtube.videos.comments.list`](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 50 页 ≈ $0.10 / 千条评论 | 失败/超时/404 全部免费 |
-| 提取任意公开视频逐字稿与时间戳字幕 | [`youtube.videos.transcript.get`](https://feedmcp.com/zh/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 条视频 = $6.00（无字幕免费） | 失败/超时/404 全部免费 |
-| 获取频道最新/热门视频列表 | [`youtube.channels.videos.list`](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 约 34 页 ≈ $0.068 / 千条视频 | 失败/超时/404 全部免费 |
-| 获取频道资料与订阅数 | [`youtube.channels.get`](https://feedmcp.com/zh/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.002** | 1,000 个频道 = $2.00 | 失败/超时/404 全部免费 |
+| 按关键词搜索视频（每页约 20 条） | [`youtube.videos.search`](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时免费；空搜索计 1 次 |
+| 获取单个视频详情与播放/点赞统计 | [`youtube.videos.get`](https://feedmcp.com/zh/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 拉取视频评论列表（按页） | [`youtube.videos.comments.list`](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 提取任意公开视频逐字稿与时间戳字幕 | [`youtube.videos.transcript.get`](https://feedmcp.com/zh/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.006** | 1,000 次基础调用 $6.00 | 失败/超时/404 全部免费 |
+| 获取频道最新/热门视频列表 | [`youtube.channels.videos.list`](https://feedmcp.com/zh/apis/youtube/channels/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
+| 获取频道资料与订阅数 | [`youtube.channels.get`](https://feedmcp.com/zh/apis/youtube/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.003** | 1,000 次基础调用 $3.00 | 失败/超时/404 全部免费 |
 
 ## 3 行代码或 MCP 直接调用
 
@@ -84,7 +84,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=Hz033eUq6Qw" \
 
 ### 超过每天 100 次 YouTube 搜索怎么办？
 
-要么向 Google 提交 Audit and Quota Extension Form 等待人工审核扩容，要么使用按次付费接口：FeedMCP 的 `youtube.videos.search` 每次 $0.002，没有每日配额上限，也不需要配置 Google Cloud。
+要么向 Google 提交 Audit and Quota Extension Form 等待人工审核扩容，要么使用按次付费接口：FeedMCP 的 `youtube.videos.search` 每次 $0.003，没有每日配额上限，也不需要配置 Google Cloud。
 
 ### 通过 FeedMCP 调 YouTube 接口，失败或没有字幕会扣钱吗？
 
@@ -92,7 +92,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=Hz033eUq6Qw" \
 
 ## 官方参考来源
 
-本页关于YouTube官方规则的说明核对于 2026-12-14，原始文档见：
+本页关于YouTube官方规则的说明核对于 2026-12-15，原始文档见：
 
 - [YouTube Data API：快速入门与配额说明](https://developers.google.com/youtube/v3/getting-started)
 - [YouTube Data API：各接口配额消耗计算表](https://developers.google.com/youtube/v3/determine_quota_cost)

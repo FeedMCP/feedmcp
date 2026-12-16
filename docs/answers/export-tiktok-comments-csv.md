@@ -1,6 +1,6 @@
 ---
 title: "How do I export TikTok video comments to CSV for product research? | FeedMCP"
-description: "Call tiktok.videos.comments.list ($0.002/page, 20 comments per page — $0.01 per 100 comments) and paginate with page.next_cursor straight to CSV, plus…"
+description: "Call tiktok.videos.comments.list ($0.003/page, 20 comments per page — $0.01 per 100 comments) and paginate with page.next_cursor straight to CSV, plus…"
 canonical: "https://feedmcp.com/answers/export-tiktok-comments-csv/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/export-tiktok-comments-csv/"
 
 # How do I export TikTok video comments to CSV for product research?
 
-Call `tiktok.videos.comments.list` (**$0.002/page**, 20 comments per page — **$0.01 per 100 comments**) and paginate with `page.next_cursor` straight to CSV, plus `tiktok.videos.comments.replies.list` (**$0.002/page**) for nested replies.
+Call `tiktok.videos.comments.list` (**$0.003/page**, 20 comments per page — **$0.01 per 100 comments**) and paginate with `page.next_cursor` straight to CSV, plus `tiktok.videos.comments.replies.list` (**$0.003/page**) for nested replies.
 
 Ideal for e-commerce teams spotting high-intent buyer questions ("where to buy", sizing, shipping) and pairing them with `tiktok.shop.products.reviews.list` product reviews.
 
@@ -16,9 +16,9 @@ Ideal for e-commerce teams spotting high-intent buyer questions ("where to buy",
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.002 | Comments under a video: text, time, commenter, likes and reply count, page by page |
-| [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.replies.list` | $0.002 | Replies under one TikTok comment: text, time, author and likes, page by page |
-| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.reviews.list` | $0.004 | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page |
+| [TikTok video comments](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.list` | $0.003 | Comments under a video: text, time, commenter, likes and reply count, page by page |
+| [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.videos.comments.replies.list` | $0.003 | Replies under one TikTok comment: text, time, author and likes, page by page |
+| [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.reviews.list` | $0.006 | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -37,14 +37,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559006" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.002"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.002 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -54,11 +54,11 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559
 
 ### How do I export TikTok video comments to CSV for product research?
 
-Call `tiktok.videos.comments.list` (**$0.002/page**, 20 comments per page — **$0.01 per 100 comments**) and paginate with `page.next_cursor` straight to CSV, plus `tiktok.videos.comments.replies.list` (**$0.002/page**) for nested replies.
+Call `tiktok.videos.comments.list` (**$0.003/page**, 20 comments per page — **$0.01 per 100 comments**) and paginate with `page.next_cursor` straight to CSV, plus `tiktok.videos.comments.replies.list` (**$0.003/page**) for nested replies.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.002 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

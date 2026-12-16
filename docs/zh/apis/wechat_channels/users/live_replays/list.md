@@ -1,6 +1,6 @@
 ---
-title: "视频号直播回放 API：每次 $0.05 | FeedMCP"
-description: "一个视频号的直播回放：标题、开播时间、时长、封面，以及点赞、评论、转发和收藏数，可往后翻页。 成功取到数据一次 $0.05。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "视频号直播回放 API：每次 $0.09 | FeedMCP"
+description: "一个视频号的直播回放：标题、开播时间、时长、封面，以及点赞、评论、转发和收藏数，可往后翻页。 成功取到数据一次 $0.09。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/"
 ---
 [数据接口](../../../../apis.md) / [视频号](../../../wechat_channels.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/wechat_channels/users/live_replays/list` |
 | ID | `wechat_channels.users.live_replays.list` |
-| 价格 | **$0.05** / 次 |
+| 价格 | **$0.09** / 次 |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -58,7 +58,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.05。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.09。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -106,7 +106,7 @@ console.log(await res.json());
   "params": {
     "id": "v2_060000231003b20faec8c6e4811dc1d4c602ee30b0771bbcf220c67926bb76ab7702ac335a53@finder"
   },
-  "max_price": "0.05"
+  "max_price": "0.09"
 }
 ```
 
@@ -153,10 +153,10 @@ console.log(await res.json());
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.05",
+      "amount": "0.09",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -168,18 +168,18 @@ console.log(await res.json());
 
 ## 视频号的其他接口
 
-- [视频号账号资料](https://feedmcp.com/zh/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [视频号作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.02
-- [视频号评论的回复](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.015
+- [视频号账号资料](https://feedmcp.com/zh/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [视频号作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [视频号评论的回复](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 
 ## 常见问题
 
 ### 视频号直播回放接口多少钱？
 
-成功取到数据一次 $0.05。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.09。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

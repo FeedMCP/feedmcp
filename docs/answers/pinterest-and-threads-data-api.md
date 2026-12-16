@@ -1,6 +1,6 @@
 ---
 title: "Is there a unified API for Pinterest pins/boards and Threads public posts? | FeedMCP"
-description: "Yes. FeedMCP includes 3 Pinterest endpoints (pin search, pin details and board pins at $0.004/call) and 5 Threads endpoints (post search, post details,…"
+description: "Yes. FeedMCP includes 3 Pinterest endpoints (pin search, pin details and board pins at $0.006/call) and 5 Threads endpoints (post search, post details,…"
 canonical: "https://feedmcp.com/answers/pinterest-and-threads-data-api/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/pinterest-and-threads-data-api/"
 
 # Is there a unified API for Pinterest pins/boards and Threads public posts?
 
-Yes. FeedMCP includes **3 Pinterest endpoints** (pin search, pin details and board pins at **$0.004/call**) and **5 Threads endpoints** (post search, post details, replies and profiles at **$0.003/call**, user posts at **$0.004/call**) behind one API key.
+Yes. FeedMCP includes **3 Pinterest endpoints** (pin search, pin details and board pins at **$0.006/call**) and **5 Threads endpoints** (post search, post details, replies and profiles at **$0.003/call**, user posts at **$0.006/call**) behind one API key.
 
 Use Pinterest for home, fashion and design trend research alongside Threads for real-time consumer and tech conversations—all from one MCP server.
 
@@ -16,10 +16,10 @@ Use Pinterest for home, fashion and design trend research alongside Threads for 
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [Pinterest search](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `pinterest.pins.search` | $0.004 | Search pins by keyword: title, description, image and pinner, page by page |
-| [Pinterest board pins](https://feedmcp.com/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `pinterest.boards.pins.list` | $0.004 | A board's pins: title, description, image, pinner and saves, page by page |
-| [Threads post search](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `threads.posts.search` | $0.003 | Search posts by keyword, with likes, replies, reposts and quotes |
-| [Threads post replies](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `threads.posts.replies.list` | $0.003 | The first batch of replies under a post: text, time, author and likes |
+| [Pinterest search](https://feedmcp.com/apis/pinterest/pins/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `pinterest.pins.search` | $0.006 | Search pins by keyword: title, description, image and pinner, page by page |
+| [Pinterest board pins](https://feedmcp.com/apis/pinterest/boards/pins/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `pinterest.boards.pins.list` | $0.006 | A board's pins: title, description, image, pinner and saves, page by page |
+| [Threads post search](https://feedmcp.com/apis/threads/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `threads.posts.search` | $0.006 | Search posts by keyword, with likes, replies, reposts and quotes |
+| [Threads post replies](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `threads.posts.replies.list` | $0.006 | The first batch of replies under a post: text, time, author and likes |
 
 Pay per call with failed calls free. Verify live prices for free via `GET https://api.feedmcp.com/v1/catalog/prices` and cap per-call spend with `X-Max-Price`.
 
@@ -38,14 +38,14 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ```bash
 curl "https://api.feedmcp.com/v1/pinterest/pins/search" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.004"
+  -H "X-Max-Price: 0.006"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.003 and up (pay per call, no subscription) |
+| Starting price | $0.006 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +55,11 @@ curl "https://api.feedmcp.com/v1/pinterest/pins/search" \
 
 ### Is there a unified API for Pinterest pins/boards and Threads public posts?
 
-Yes. FeedMCP includes **3 Pinterest endpoints** (pin search, pin details and board pins at **$0.004/call**) and **5 Threads endpoints** (post search, post details, replies and profiles at **$0.003/call**, user posts at **$0.004/call**) behind one API key.
+Yes. FeedMCP includes **3 Pinterest endpoints** (pin search, pin details and board pins at **$0.006/call**) and **5 Threads endpoints** (post search, post details, replies and profiles at **$0.003/call**, user posts at **$0.006/call**) behind one API key.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.006 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

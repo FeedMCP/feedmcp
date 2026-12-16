@@ -1,6 +1,6 @@
 ---
-title: "Telegram 单条消息 API：每次 $0.002 | FeedMCP"
-description: "公开频道里的一条消息：正文、图片或视频、浏览量和表情回应。 成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "Telegram 单条消息 API：每次 $0.003 | FeedMCP"
+description: "公开频道里的一条消息：正文、图片或视频、浏览量和表情回应。 成功取到数据一次 $0.003。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/telegram/posts/get/"
 ---
 [数据接口](../../../apis.md) / [Telegram](../../telegram.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/telegram/posts/get/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/telegram/posts/get` |
 | ID | `telegram.posts.get` |
-| 价格 | **$0.002** / 次 |
+| 价格 | **$0.003** / 次 |
 | 返回 | 一个 内容（帖子）对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ canonical: "https://feedmcp.com/zh/apis/telegram/posts/get/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.003。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -108,7 +108,7 @@ console.log(await res.json());
   "params": {
     "url": "https://t.me/durov/566"
   },
-  "max_price": "0.002"
+  "max_price": "0.003"
 }
 ```
 
@@ -147,10 +147,10 @@ console.log(await res.json());
     "platform": "telegram",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -162,14 +162,14 @@ console.log(await res.json());
 
 ## Telegram的其他接口
 
-- [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
-- [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.002
+- [Telegram 频道资料](https://feedmcp.com/zh/apis/telegram/channels/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [Telegram 频道消息](https://feedmcp.com/zh/apis/telegram/channels/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 
 ## 常见问题
 
 ### Telegram 单条消息接口多少钱？
 
-成功取到数据一次 $0.002。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+成功取到数据一次 $0.003。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

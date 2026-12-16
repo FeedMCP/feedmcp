@@ -1,6 +1,6 @@
 ---
-title: "Meta 广告主的广告 API：每次 $0.004 | FeedMCP"
-description: "一个广告主（Facebook 主页）在 Meta 广告库里的广告：文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条。 成功调用一次 $0.004，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
+title: "Meta 广告主的广告 API：每次 $0.006 | FeedMCP"
+description: "一个广告主（Facebook 主页）在 Meta 广告库里的广告：文案、图片视频、落地页、投放起止日期和投放平台，每页 30 条。 成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/meta/advertisers/ads/list/"
 ---
 [数据接口](../../../../apis.md) / [Meta 广告库](../../../meta.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/meta/advertisers/ads/list/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/meta/advertisers/ads/list` |
 | ID | `meta.advertisers.ads.list` |
-| 价格 | **$0.004** / 次 |
+| 价格 | **$0.006** / 次 |
 | 返回 | 一页 广告对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -59,7 +59,7 @@ canonical: "https://feedmcp.com/zh/apis/meta/advertisers/ads/list/"
 
 ## 什么时候扣费
 
-成功调用一次 $0.004，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -107,7 +107,7 @@ console.log(await res.json());
   "params": {
     "id": "22437985072"
   },
-  "max_price": "0.004"
+  "max_price": "0.006"
 }
 ```
 
@@ -193,10 +193,10 @@ console.log(await res.json());
     "platform": "meta",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "3431c595e152802e",
+    "catalog_revision": "5d60b2d4883dedb9",
     "billing": {
       "charged": true,
-      "amount": "0.004",
+      "amount": "0.006",
       "currency": "USD",
       "balance": "9.98"
     }
@@ -208,16 +208,16 @@ console.log(await res.json());
 
 ## Meta 广告库的其他接口
 
-- [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
-- [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.004
+- [Meta 广告搜索](https://feedmcp.com/zh/apis/meta/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Meta 广告详情](https://feedmcp.com/zh/apis/meta/ads/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Meta 广告主搜索](https://feedmcp.com/zh/apis/meta/advertisers/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [Meta 广告视频字幕](https://feedmcp.com/zh/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题
 
 ### Meta 广告主的广告接口多少钱？
 
-成功调用一次 $0.004，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
+成功调用一次 $0.006，空结果也算一次（搜索的空结果也是答案）。参数错误、平台出错、超时都不收费。
 
 ### 需要平台账号吗？
 

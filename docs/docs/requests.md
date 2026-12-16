@@ -36,7 +36,7 @@ Every endpoint answers in the same envelope:
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "billing": {
       "charged": true,
-      "amount": "0.002",
+      "amount": "0.003",
       "currency": "USD",
       "balance": "9.98"
     }

@@ -25,7 +25,7 @@ canonical: "https://feedmcp.com/compare/social-media-mcp-servers/"
 | Tools | 4: `find` an endpoint, `describe` its parameters and price, `call` it, `account` for the balance | 990+ in total; 329 for Douyin alone, 163 for TikTok | Three kinds: search endpoints, get schema, call endpoint | Twenty-odd generic browser actions (open, click, type, screenshot and so on) | A few to a dozen per project |
 | Platforms | 21 Chinese and global platforms, 193 endpoints | 16 platforms, 1,000+ endpoints | Social, e-commerce, local services and more; about 390 endpoints in its docs | Any web page, but Xiaohongshu, Douyin, X and others often block with login walls and risk checks | Usually 1–6 platforms |
 | Sign-in | OAuth, or an API key | API key (an `Authorization` header) | OAuth, or an API token | Your own platform account | QR-code login; cookies expire and accounts risk bans |
-| Billing | Per call; `find`, `describe` and `account` are free; having the agent review one Douyin creator costs about $0.066 | Per call (unit prices on its pricing page) | Shown after sign-in | Free software, but pages burn tokens and often need proxies | Free software; proxies and upkeep cost time |
+| Billing | Per call; `find`, `describe` and `account` are free; having the agent review one Douyin creator costs about $0.099 | Per call (unit prices on its pricing page) | Shown after sign-in | Free software, but pages burn tokens and often need proxies | Free software; proxies and upkeep cost time |
 | Failed calls | Free | Not stated on the pricing page | Not stated on its site or docs | — | — |
 | Spend control | A price cap on every call (`max_price`) and a spending limit per key | No per-call cap documented | No per-call cap documented | — | — |
 | Output | Every platform maps to the same compact post, comment and account objects, light on tokens | Common `code / message / data` envelope; fields inside vary by platform and API version | Defined per endpoint; the schema can be checked before calling | Page DOM or screenshots, heavy on tokens | Varies by project |
@@ -41,10 +41,10 @@ A few common jobs on FeedMCP, computed from the current prices on the [pricing p
 
 | You ask the agent | What it calls | FeedMCP cost |
 | --- | --- | --- |
-| "Review this Douyin creator's latest 30 videos and their comments" | Profile, video list and comments, 33 calls | **$0.066** |
-| "Now get their Xingtu rate card" | Xingtu ID lookup and rate card, 2 calls | **$0.042** |
+| "Review this Douyin creator's latest 30 videos and their comments" | Profile, video list and comments, 33 calls | **$0.099** |
+| "Now get their Xingtu rate card" | Xingtu ID lookup and rate card, 2 calls | **$0.063** |
 | "What are people saying about this face cream on Xiaohongshu?" | 1 page of Xiaohongshu note search | **$0.04** |
-| "Find 1,000 recent X posts on this topic" | 50 pages of X post search (20 a page) | **$0.25** |
+| "Find 1,000 recent X posts on this topic" | 50 pages of X post search (20 a page) | **$0.50** |
 
 Every call can carry a price cap (`max_price`): above it, nothing is called or charged. Every key can also have a spending limit, so an agent that keeps calling cannot overspend.
 
@@ -99,11 +99,11 @@ MCP is for AI agents: the agent finds the endpoint, fills in parameters, calls i
 
 ### Does querying through MCP cost money?
 
-On FeedMCP, `find`, `describe` and `account` are free; only `call` is billed at the endpoint's published price, and failed calls are free. Having the agent review a Douyin creator's latest 30 videos and comments costs about $0.066, and a page of Xiaohongshu note search $0.04; sign-up includes $0.10. TikHub lists unit prices on its pricing page; JustOneAPI shows prices after sign-in.
+On FeedMCP, `find`, `describe` and `account` are free; only `call` is billed at the endpoint's published price, and failed calls are free. Having the agent review a Douyin creator's latest 30 videos and comments costs about $0.099, and a page of Xiaohongshu note search $0.04; sign-up includes $0.10. TikHub lists unit prices on its pricing page; JustOneAPI shows prices after sign-in.
 
 ### Can I test FeedMCP data quality before paying?
 
-Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 50 calls to $0.002 endpoints or 5 calls to $0.02 endpoints.
+Yes. Sign up in the [console](https://feedmcp.com/console/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare) with your email for $0.10 free trial credit (no card)—enough for 33 calls to $0.003 endpoints or 3 calls to $0.03 endpoints.
 
 ## More comparisons
 
