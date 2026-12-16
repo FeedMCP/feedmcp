@@ -14,12 +14,12 @@
 - **国内平台**：抖音（含星图达人报价 & 巨量算数）、小红书（含蒲公英达人 & 关键词热度）、微博、B站（哔哩哔哩）、知乎、微信公众号、微信视频号、微信搜一搜与微信指数、快手
 - **海外与广告平台**：TikTok（含广告库 & TikTok Shop）、YouTube、Instagram、X（Twitter）、Threads、Reddit、LinkedIn、Facebook、Pinterest、Telegram、Meta 广告库、Google 广告透明中心
 
-- **官网**：<https://feedmcp.com/zh/?utm_source=github-python-sdk>
-- **免费领取 $0.10 试用 Key（无需绑卡）**：<https://feedmcp.com/zh/console/keys/?utm_source=github-python-sdk>
+- **官网 / Website**：<https://feedmcp.com/?utm_source=pypi-python-sdk>（[中文页](https://feedmcp.com/zh/?utm_source=pypi-python-sdk)）
+- **免费领取 $0.10 试用 Key（无需绑卡）**：<https://feedmcp.com/console/keys/?utm_source=pypi-python-sdk>
 - **GitHub 独立 SDK 仓库**：<https://github.com/FeedMCP/feedmcp-python>
 - **Apifox 中文在线调试文档**：<https://feedmcp.apifox.cn>
-- **公开定价表**：<https://feedmcp.com/zh/pricing/?utm_source=github-python-sdk>
-- **实时运行状态页**：<https://feedmcp.com/zh/status/?utm_source=github-python-sdk>
+- **公开定价表**：<https://feedmcp.com/pricing/?utm_source=pypi-python-sdk>
+- **实时运行状态页**：<https://feedmcp.com/status/?utm_source=pypi-python-sdk>
 - **远程 MCP 地址**：`https://api.feedmcp.com/mcp`（支持 ChatGPT / Claude OAuth 2.1 免 Key 授权登录，以及 Cursor、Claude Code、Codex、WorkBuddy）
 
 ---

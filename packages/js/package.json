@@ -1,7 +1,7 @@
 {
   "name": "feedmcp",
-  "version": "0.1.1",
-  "description": "Official JavaScript/TypeScript SDK and CLI for FeedMCP — unified social media, creator marketing, ad library and e-commerce public data across 21 platforms (193 endpoints).",
+  "version": "0.1.2",
+  "description": "Official JS/TS SDK & CLI for FeedMCP — live social media, creator & ad library data across 21 global and Chinese platforms (193 endpoints).",
   "type": "module",
   "license": "MIT",
   "homepage": "https://feedmcp.com/?utm_source=npm&utm_medium=sdk_docs&utm_campaign=feedmcp-js",

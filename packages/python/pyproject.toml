@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "feedmcp-sdk"
-version = "0.2.3"
-description = "Official Python SDK for FeedMCP: live public social media & 4 ad libraries across 21 platforms (YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Xiaohongshu, Douyin, WeChat) / FeedMCP 官方 Python SDK：一个 Key 查小红书、抖音、微博、B站、快手、公众号、视频号、知乎、TikTok、YouTube、Instagram、X、Reddit、LinkedIn 等 21 个平台公开数据，支持跨平台关键词搜索。"
+version = "0.2.4"
+description = "Official zero-dependency Python SDK for FeedMCP — live public social media, transcripts & 4 ad libraries across 21 platforms (193 endpoints)."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
