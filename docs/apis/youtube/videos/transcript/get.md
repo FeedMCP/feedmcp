@@ -158,6 +158,10 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
+## Step-by-step use cases
+
+- [YouTube Transcript API](https://feedmcp.com/youtube-transcript-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
 ## Questions
 
 ### How much does the YouTube transcript endpoint cost?

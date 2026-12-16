@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-15)
+## Douyin Hot Search (2026-12-16)
 
-0. 习近平提出这些重要主张
-1. 甘肃会宁救援持续进行中 (12.0M)
-2. 哈尔滨网红大雪人限定回归 (11.6M)
-3. 三个维度读懂明年经济工作 (11.1M)
-4. 我的英伦角色加载中 (11.0M)
-5. 民航局拟升级充电宝乘机要求 (10.4M)
-6. 睿宝辉宝启程回国 (10.2M)
-7. 76人不敌魔术惨遭四连败 (9.1M)
-8. 武汉暴雪 (9.1M)
-9. 培育和激发内需潜力 (9.1M)
+0. 加强全球能源合作共创清洁美丽世界
+1. 习近平同特朗普举行会晤 (12.1M)
+2. 国防部批日本推进新型军国主义 (12.1M)
+3. 数看11月国民经济成绩单 (11.2M)
+4. 国防部：美国民众不会为台湾而战 (11.1M)
+5. 我的年度总结是吃好玩好 (10.6M)
+6. 被一口肥嘟嘟鱼火锅香晕了 (10.5M)
+7. 人类对于奶酪的开发不足1% (9.4M)
+8. 风景这边独好热播 (9.4M)
+9. 消费税后移对消费者有何影响 (9.4M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-15)
+## Weibo Hot Search (2026-12-16)
 
-0. 习近平出席G20峰会高清大图
-1. 特朗普送的东道主礼物曝光 (1.1M)
-2. 中美元首海湖庄园再相聚 (768.3K)
-3. 中央经济工作会议权威解读 (765.7K)
-4. 苹果国行Siri变跑马灯 (762.0K)
-5. 云初令3天断更
-6. 特朗普亲自安排G20领导人晚宴座次 (753.8K)
-7. DeepSeek发布V4.1新模型 (746.7K)
-8. 现在就出发5 原班人马
-9. 1.3万件中央救灾物资运抵灾区 (737.9K)
+0. 习主席迈阿密之行
+1. 特朗普称英伟达损害了经济 (1.1M)
+2. 钢铁侠 复活
+3. 2026大国重器名场面 (622.1K)
+4. 复仇者联盟5
+5. 中国人把毛乌素沙漠种没了 (346.3K)
+6. 黄景瑜隔着金晨给王楚然夹菜 (345.9K)
+7. 龙餐馆进入奥斯卡国际影片短名单
+8. 复联5彩蛋
+9. 救援物资陆续抵达会宁地震灾区 (341.8K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-15)
+## Bilibili Hot Search (2026-12-16)
 
-1. 中美元首海湖庄园再相聚 (2.0M)
-2. DeepSeek新模型价格不变 (1.9M)
-3. 王菲时隔23年发布新专辑 (927.3K)
-4. 猎鹰会签下frozen吗 (700.2K)
-5. 神界社区更新 (631.7K)
-6. DeepSeek新模型生成奶蛙骑车 (630.9K)
-7. 假如曼联上春晚 (629.0K)
-8. 三大内存厂DRAM投资暴增 (622.9K)
-9. ChatGPT正式合并Chat和Work (543.2K)
-10. DeepSeek和GPT新模型同题实测 (542.5K)
+1. 习近平同特朗普举行会晤 (2.4M)
+2. 浙大博士生称解决JEPA可信吗 (2.2M)
+3. 莱文特的数学成果能超过OpenAI吗 (1.7M)
+4. AI提出的科研方案能落地吗 (607.1K)
+5. 76人四连败暴露哪些问题 (599.5K)
+6. 复联5口碑两极分化 (599.0K)
+7. 师生互扇风波背后的处理困境在哪 (597.0K)
+8. 丝之歌DLC讲了什么故事 (558.1K)
+9. 从夯到拉锐评复联5英雄战力 (540.1K)
+10. 大规模暴雨暴雪又在酝酿中 (470.8K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-15)
+## Zhihu Hot List (2026-12-16)
 
-1. G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？ (19.0M)
-2. 浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU ，血糖「爆表」真是无糖可乐的锅吗？ (8.6M)
-3. 男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？ (3.9M)
-4. 如何看待中芯国际谢志峰称：中国不需要千百家AI芯片公司，华为寒武纪足矣? (3.7M)
-5. 武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？ (2.4M)
-6. 为什么如今姥姥带娃的现象越来越普遍？ (1.6M)
-7. 携带充电宝乘机新规征求意见，不只要求 3C 认证，还要符合新国标，新规将带来哪些影响？ (1.5M)
-8. 如何看待AI每次推出新模型都有人要眩晕瘫坐这种现象? (1.5M)
-9. 美国新版甲状腺癌指南遭154位中国专家质疑，体检查出 1 厘米以下的可疑甲状腺结节，到底要不要做穿刺？ (1.4M)
-10. 我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？ (1.4M)
+1. G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？ (15.4M)
+2. 宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？ (5.5M)
+3. 红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？ (4.5M)
+4. 家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？ (3.5M)
+5. 女儿高一物化学得很吃力，政史地靠听课分却挺高，我让女儿学文，老公坚决反对让学理，女儿没主意，怎么办？ (2.7M)
+6. 媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题？ (2.3M)
+7. 如何评价电影《复仇者联盟5：毁灭之日》（Avengers: Doomsday）？ (2.1M)
+8. 于东来称胖东来保洁月薪达到八、九千元，最低员工工资可能在六千元，为啥胖东来能给保洁开这么高的工资？ (1.9M)
+9. 湖北一企业拟用AI降低员工工作时长，称不降薪不减员，鼓励大家少工作多旅游，这个做法咋样？能长期落地吗？ (1.4M)
+10. 英伟达暂停对华出货 L20、RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？ (1.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-15)
+## Kuaishou Trending (2026-12-16)
 
-0. 习近平提出这些重要主张
-1. 习近平出席G20峰会欢迎晚宴 (11.9M)
-2. 甘肃地震安置点空地立体监测 (11.9M)
-3. 前十一月人民币贷款增超万亿元 (11.9M)
-4. 李某某拒服兵役遭终身惩戒 (11.9M)
-5. 日本野心勃勃毫不掩饰 (11.4M)
-6. 特朗普亲自安排G20晚宴座次 (11.2M)
-7. 海天创始人张静章逝世 (11.0M)
-8. 9.2万只候鸟离京南迁 (10.5M)
-9. 七旬老人独居半山腰需转移 (10.3M)
+0. 习近平主席把脉全球经济肌体健康
+1. 习近平同美国总统特朗普举行会晤 (11.3M)
+2. 吉林省统战部部长邱江被查 (11.3M)
+3. 从这些展会读懂中国机遇 (11.3M)
+4. 哈尔滨冰雪大世界今日开园 (11.3M)
+5. 高市早苗每次出国都给日本丢脸 (11.1M)
+6. 江西抚州发生交通事故致6人死亡 (11.0M)
+7. 女子长发卷入搅拌机头皮撕脱 (10.8M)
+8. 广东或现雨夹雪 (10.6M)
+9. 前11个月我国市场销售规模扩大 (10.5M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-15)
+## X (Twitter) Trends (2026-12-16)
 
-1. #JohnCenaClassic
-2. Steelers
-3. Mason Rudolph
-4. Travis Hunter
-5. Jags
-6. Zilla
-7. Shiloh
-8. #WWERaw
-9. Marcus Smart
-10. Mike McCarthy
+1. Cavs
+2. Pretti
+3. Tamara
+4. NCAA
+5. Bucky Irving
+6. Infinity Vision
+7. Harden
+8. Rotten Tomatoes
+9. Donovan Mitchell
+10. Doomsday
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

@@ -116,7 +116,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock1",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 1",
-        "created_at": "2026-12-15T01:34:58.567Z",
+        "created_at": "2026-12-16T04:57:05.271Z",
         "author": {
           "id": "UCmockViewer1",
           "name": "@viewer1"
@@ -129,7 +129,7 @@ The data below is made up; the shape is the real one.
         "id": "Ugyv6rkt-mock2",
         "platform": "youtube",
         "text": "Spend on the sleeping bag first 2",
-        "created_at": "2026-12-15T01:34:58.567Z",
+        "created_at": "2026-12-16T04:57:05.271Z",
         "author": {
           "id": "UCmockViewer2",
           "name": "@viewer2"
@@ -172,6 +172,10 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [YouTube channel search](https://feedmcp.com/apis/youtube/channels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [YouTube transcript](https://feedmcp.com/apis/youtube/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+
+## Step-by-step use cases
+
+- [YouTube Comments API: Comments and Nested Replies](https://feedmcp.com/youtube-comments-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
 
 ## Questions
 

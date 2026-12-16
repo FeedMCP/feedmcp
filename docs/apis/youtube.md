@@ -59,6 +59,11 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 - "How did this YouTube account's last 10 posts do?"
 - "Search YouTube for camping gear and give me the 10 posts with the most engagement."
 
+## Step-by-step use cases
+
+- [YouTube Transcript API](https://feedmcp.com/youtube-transcript-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [YouTube Comments API: Comments and Nested Replies](https://feedmcp.com/youtube-comments-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
 ## Questions
 
 ### How much does the YouTube API cost?

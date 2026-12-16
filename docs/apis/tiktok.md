@@ -81,6 +81,11 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 - "How did this TikTok account's last 10 posts do?"
 - "What is trending on TikTok right now?"
 
+## Step-by-step use cases
+
+- [TikTok Search API for Commercial Products](https://feedmcp.com/tiktok-search-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [TikTok Comments API: Comments and Replies](https://feedmcp.com/tiktok-comments-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
 ## Questions
 
 ### How much does the TikTok API cost?

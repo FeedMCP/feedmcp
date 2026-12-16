@@ -153,6 +153,10 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [Instagram comment replies](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Instagram account search](https://feedmcp.com/apis/instagram/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
+## Step-by-step use cases
+
+- [Instagram Reels Search API](https://feedmcp.com/instagram-reels-search-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
 ## Questions
 
 ### How much does the Instagram transcript endpoint cost?

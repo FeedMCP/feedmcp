@@ -1,25 +1,25 @@
 ---
-title: "2026-12-15 X (Twitter) Trends | FeedMCP"
-description: "2026-12-15 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
+title: "2026-12-16 X (Twitter) Trends | FeedMCP"
+description: "2026-12-16 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/x/"
 ---
 
-# 2026-12-15 X (Twitter) Trends | FeedMCP
+# 2026-12-16 X (Twitter) Trends | FeedMCP
 
-Fetched at: 2026-12-15T04:00:31.166Z · API: `x.trends.list` ($0.002/call)
+Fetched at: 2026-12-16T04:00:38.602Z · API: `x.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | #JohnCenaClassic | — |
-| 2 | Steelers | — |
-| 3 | Mason Rudolph | — |
-| 4 | Travis Hunter | — |
-| 5 | Jags | — |
-| 6 | Zilla | — |
-| 7 | Shiloh | — |
-| 8 | #WWERaw | — |
-| 9 | Marcus Smart | — |
-| 10 | Mike McCarthy | — |
+| 1 | Cavs | — |
+| 2 | Pretti | — |
+| 3 | Tamara | — |
+| 4 | NCAA | — |
+| 5 | Bucky Irving | — |
+| 6 | Infinity Vision | — |
+| 7 | Harden | — |
+| 8 | Rotten Tomatoes | — |
+| 9 | Donovan Mitchell | — |
+| 10 | Doomsday | — |
 
 HTML: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

@@ -60,6 +60,11 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 - "How did this Instagram account's last 10 posts do?"
 - "Search Instagram for camping gear and give me the 10 posts with the most engagement."
 
+## Step-by-step use cases
+
+- [Instagram Reels Search API](https://feedmcp.com/instagram-reels-search-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+- [Instagram Comments API: Comments and Replies](https://feedmcp.com/instagram-comments-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
 ## Questions
 
 ### How much does the Instagram API cost?

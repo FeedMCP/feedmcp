@@ -1,35 +1,35 @@
 ---
-title: "2026-12-15 Bilibili Hot Search | FeedMCP"
-description: "2026-12-15 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-16 Bilibili Hot Search | FeedMCP"
+description: "2026-12-16 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-15 Bilibili Hot Search | FeedMCP
+# 2026-12-16 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-15T04:00:27.550Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-16T04:00:27.447Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 中美元首海湖庄园再相聚 | 2.0M |
-| 2 | DeepSeek新模型价格不变 | 1.9M |
-| 3 | 王菲时隔23年发布新专辑 | 927.3K |
-| 4 | 猎鹰会签下frozen吗 | 700.2K |
-| 5 | 神界社区更新 | 631.7K |
-| 6 | DeepSeek新模型生成奶蛙骑车 | 630.9K |
-| 7 | 假如曼联上春晚 | 629.0K |
-| 8 | 三大内存厂DRAM投资暴增 | 622.9K |
-| 9 | ChatGPT正式合并Chat和Work | 543.2K |
-| 10 | DeepSeek和GPT新模型同题实测 | 542.5K |
-| 11 | 许飞在声生不息舞台表现 | 537.6K |
-| 12 | 苹果国行AI正式上线 | 488.0K |
-| 13 | 莱文特公开1400万行Lean代码 | 487.6K |
-| 14 | 白银之城收集一条龙 | 487.6K |
-| 15 | DeepSeek正式发布新模型 | 487.6K |
-| 16 | GPT6.3 Astra零基础使用教程 | 487.6K |
-| 17 | 窦文涛三人行限时合体聊黄仁勋 | 487.6K |
-| 18 | UP主用1w张卡纸做出星月夜 | 487.6K |
-| 19 | 湘黔迎来大范围雨雪冰冻 | 487.6K |
-| 20 | 机构预测内存下跌66% | 487.6K |
+| 1 | 习近平同特朗普举行会晤 | 2.4M |
+| 2 | 浙大博士生称解决JEPA可信吗 | 2.2M |
+| 3 | 莱文特的数学成果能超过OpenAI吗 | 1.7M |
+| 4 | AI提出的科研方案能落地吗 | 607.1K |
+| 5 | 76人四连败暴露哪些问题 | 599.5K |
+| 6 | 复联5口碑两极分化 | 599.0K |
+| 7 | 师生互扇风波背后的处理困境在哪 | 597.0K |
+| 8 | 丝之歌DLC讲了什么故事 | 558.1K |
+| 9 | 从夯到拉锐评复联5英雄战力 | 540.1K |
+| 10 | 大规模暴雨暴雪又在酝酿中 | 470.8K |
+| 11 | 异环妮夏角色PV | 470.8K |
+| 12 | 珠海航展向世界传递什么信号 | 470.8K |
+| 13 | 李维刚探秘废弃游乐场 | 470.8K |
+| 14 | 纯路人如何看懂复联5 | 470.8K |
+| 15 | 原神冰之女皇值得抽吗 | 470.8K |
+| 16 | 从复联5看AI对电影行业的影响 | 470.8K |
+| 17 | 赖导锦州三天三顿小烧烤 | 470.8K |
+| 18 | 原神安娜丝塔夏全方位测评 | 470.8K |
+| 19 | OK哥驱车南澳寻巨型青边鲍 | 470.8K |
+| 20 | 小学生手表交友规则有多苛刻 | 470.8K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

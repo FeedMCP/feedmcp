@@ -199,6 +199,10 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
+## Step-by-step use cases
+
+- [TikTok Search API for Commercial Products](https://feedmcp.com/tiktok-search-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)
+
 ## Questions
 
 ### How much does the TikTok account search endpoint cost?
