@@ -1,25 +1,25 @@
 ---
-title: "2026-12-16 X (Twitter) 热门趋势 | FeedMCP"
-description: "2026-12-16 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
+title: "2026-12-17 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-17 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
 
-# 2026-12-16 X (Twitter) 热门趋势 | FeedMCP
+# 2026-12-17 X (Twitter) 热门趋势 | FeedMCP
 
-抓取时间: 2026-12-16T04:00:38.602Z · API: `x.trends.list` ($0.002/call)
+抓取时间: 2026-12-17T04:00:43.468Z · API: `x.trends.list` ($0.002/call)
 
 | # | 热搜词 | 热度 |
 | --- | --- | --- |
-| 1 | Cavs | — |
-| 2 | Pretti | — |
-| 3 | Tamara | — |
-| 4 | NCAA | — |
-| 5 | Bucky Irving | — |
-| 6 | Infinity Vision | — |
-| 7 | Harden | — |
-| 8 | Rotten Tomatoes | — |
-| 9 | Donovan Mitchell | — |
-| 10 | Doomsday | — |
+| 1 | Luka | — |
+| 2 | #Survivor51 | — |
+| 3 | Aaron Gordon | — |
+| 4 | Clippers | — |
+| 5 | Sharonda | — |
+| 6 | Nuggets | — |
+| 7 | #AEWDynamite | — |
+| 8 | Devin | — |
+| 9 | Eric | — |
+| 10 | Dunn | — |
 
 HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 

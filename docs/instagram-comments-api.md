@@ -28,7 +28,7 @@ With the Instagram Graph API you can read comment text only on media owned by th
 | [Instagram post](https://feedmcp.com/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/instagram/posts/get` | $0.006 a call | Caption, likes, comment count and plays of the post |
 | [Instagram account posts](https://feedmcp.com/apis/instagram/users/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/instagram/users/posts/list` | $0.006 a page | An account’s latest posts and Reels, to collect comments across a profile |
 
-Prices come from the live catalog (2026-12-16).
+Prices come from the live catalog (2026-12-17).
 
 ## What you can build
 

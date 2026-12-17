@@ -28,7 +28,7 @@ The official YouTube Data API charges quota units for every request and gives a 
 | [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/youtube/videos/get` | $0.003 a call | Views, likes and comment count, to estimate pages before you export |
 | [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/youtube/videos/search` | $0.003 a page | Find videos by keyword, upload window, country and language |
 
-Prices come from the live catalog (2026-12-16).
+Prices come from the live catalog (2026-12-17).
 
 ## What you can build
 
