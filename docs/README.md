@@ -118,12 +118,12 @@
 
 - [Douyin (Chinese TikTok) Comment Exporter (Free): CSV, Excel & Replies](./tools/douyin-comment-export.md)
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-17 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-17 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-17 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-17 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-17 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-17 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-18 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-18 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-18 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-18 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-18 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-18 Zhihu Hot List](./tools/hot-search/zhihu.md)
 - [WeChat Official Account Article Exporter (Markdown) & Read Count Lookup](./tools/wechat-article-export.md)
 - [WeChat Index Online Lookup: 30-Day Daily Trend & CSV / Excel Export](./tools/wechat-index.md)
 - [Xiaohongshu (RedNote) Comment Exporter (Free): Export CSV, Excel & Replies](./tools/xiaohongshu-comment-export.md)
@@ -375,7 +375,7 @@
 ### WeChat Search API: 3 endpoints, pay per call (3 endpoints)
 
 - **[Platform overview](./apis/wechat.md)** · **[MCP guide](./mcp/wechat.md)**
-- [WeChat account search API: $0.03 a call](./apis/wechat/accounts/search.md)
+- [WeChat account search API: from $0.03 a call](./apis/wechat/accounts/search.md)
 - [WeChat Index API: $0.22 a call](./apis/wechat/index/history.md)
 - [WeChat Search suggestions API: $0.22 a call](./apis/wechat/keywords/related.md)
 
@@ -393,7 +393,7 @@
 ### WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments (8 endpoints)
 
 - **[Platform overview](./apis/wechat_mp.md)** · **[MCP guide](./mcp/wechat_mp.md)**
-- [WeChat Official Account articles API: $0.03 a call](./apis/wechat_mp/accounts/articles/list.md)
+- [WeChat Official Account articles API: from $0.03 a call](./apis/wechat_mp/accounts/articles/list.md)
 - [WeChat Official Account profile API: $0.03 a call](./apis/wechat_mp/accounts/get.md)
 - [WeChat account owner API: $0.22 a call](./apis/wechat_mp/accounts/owner/get.md)
 - [WeChat article comments API: $0.03 a call](./apis/wechat_mp/articles/comments/list.md)

@@ -18,8 +18,8 @@ Call 8 public WeChat Official Accounts endpoints over one unified REST API and h
 | --- | --- | --- |
 | [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One WeChat article: title, account, author, publish time, cover, digest and body text | $0.03 ($0.05 / $0.06 / $0.08 on automatic fallback) |
 | [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Reads, likes, "wow"s, shares and comments of one WeChat article | $0.03 ($0.05 on automatic fallback) |
-| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An Official Account's articles: title, link, cover, digest and time, newest first, page by page | $0.03 |
-| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page | $0.03 ($0.11 on automatic fallback) |
+| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An Official Account's articles: title, link, cover, digest and time, newest first, page by page | $0.03 ($0.06 on automatic fallback) |
+| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page | $0.03 ($0.05 / $0.11 on automatic fallback) |
 
 ### Comments (2)
 

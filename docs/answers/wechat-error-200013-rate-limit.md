@@ -16,7 +16,7 @@ For scheduled monitoring of competitor accounts and article stats, pay-per-call 
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.accounts.articles.list` | $0.03 | An Official Account's articles: title, link, cover, digest and time, newest first, page by page |
+| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.accounts.articles.list` | $0.03 ($0.06 on automatic fallback) | An Official Account's articles: title, link, cover, digest and time, newest first, page by page |
 | [WeChat article full text](https://feedmcp.com/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.get` | $0.03 ($0.05 / $0.06 / $0.08 on automatic fallback) | One WeChat article: title, account, author, publish time, cover, digest and body text |
 | [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_mp.articles.stats` | $0.03 ($0.05 on automatic fallback) | Reads, likes, "wow"s, shares and comments of one WeChat article |
 

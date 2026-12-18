@@ -40,7 +40,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
-| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.accounts.search` | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 | $0.03 |
+| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.accounts.search` | 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类 | $0.03（自动选择备用线路时 $0.05） |
 | [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.index.history` | 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分） | $0.22 |
 | [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat.keywords.related` | 在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序 | $0.22 |
 

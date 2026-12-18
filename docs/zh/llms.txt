@@ -2,7 +2,7 @@
 
 > FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。193 个公开数据接口按次付费，共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 5d60b2d4883dedb9, price book 11. English: https://feedmcp.com/llms.txt
+目录版本 86e97e91c0c2a91a, price book 11. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
@@ -240,9 +240,9 @@
 - [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/): `wechat_mp.articles.stats`, $0.03（自动选择备用线路时 $0.05）. 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数
 - [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/): `wechat_mp.articles.comments.list`, $0.03. 一篇公众号文章下的精选留言：内容、时间、留言者和点赞数
 - [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/): `wechat_mp.accounts.get`, $0.03. 公众号的名称、简介、头像和认证主体
-- [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/): `wechat_mp.accounts.articles.list`, $0.03. 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页
+- [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/): `wechat_mp.accounts.articles.list`, $0.03（自动选择备用线路时 $0.06）. 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页
 - [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/): `wechat_mp.articles.comments.replies.list`, $0.03. 公众号文章里一条留言下面的回复（包括作者回复）：内容、时间和回复者
-- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03（自动选择备用线路时 $0.11）. 通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页
+- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03（自动选择备用线路时 $0.05 / $0.11）. 通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页
 - [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/): `wechat_mp.accounts.owner.get`, $0.22. 一个公众号的注册主体：公司名、主体类型、注册国家、认证状态和日期、注册时间，以及授权的第三方服务
 
 ### 视频号
@@ -257,7 +257,7 @@
 
 ### 微信搜一搜
 
-- [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/): `wechat.accounts.search`, $0.03. 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类
+- [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/): `wechat.accounts.search`, $0.03（自动选择备用线路时 $0.05）. 通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类
 - [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/): `wechat.index.history`, $0.22. 一个关键词最近 30 天每天的微信指数（微信对这个词在搜索、文章、朋友圈等处热度的综合评分）
 - [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/): `wechat.keywords.related`, $0.22. 在微信搜一搜里输入一个词时下拉框给出的联想词，约 10 个，按显示顺序
 

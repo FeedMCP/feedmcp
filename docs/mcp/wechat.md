@@ -40,7 +40,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `wechat.accounts.search` | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only | $0.03 |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `wechat.accounts.search` | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only | $0.03 ($0.05 on automatic fallback) |
 | [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `wechat.index.history` | A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more) | $0.22 |
 | [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `wechat.keywords.related` | The suggestions WeChat Search lists as a keyword is typed, about 10, in the order shown | $0.22 |
 

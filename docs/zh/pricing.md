@@ -298,9 +298,9 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.stats` | $0.03（自动选择备用线路时 $0.05） |
 | [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.comments.list` | $0.03 |
 | [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.get` | $0.03 |
-| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.articles.list` | $0.03 |
+| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.articles.list` | $0.03（自动选择备用线路时 $0.06） |
 | [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.comments.replies.list` | $0.03 |
-| [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.search` | $0.03（自动选择备用线路时 $0.11） |
+| [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.articles.search` | $0.03（自动选择备用线路时 $0.05 / $0.11） |
 | [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_mp.accounts.owner.get` | $0.22 |
 
 ### 视频号
@@ -319,7 +319,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 | 接口 | ID | 每次 |
 | --- | --- | --- |
-| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.accounts.search` | $0.03 |
+| [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.accounts.search` | $0.03（自动选择备用线路时 $0.05） |
 | [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.index.history` | $0.22 |
 | [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat.keywords.related` | $0.22 |
 

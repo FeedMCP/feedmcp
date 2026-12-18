@@ -180,7 +180,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "5d60b2d4883dedb9",
+    "catalog_revision": "86e97e91c0c2a91a",
     "billing": {
       "charged": true,
       "amount": "0.006",

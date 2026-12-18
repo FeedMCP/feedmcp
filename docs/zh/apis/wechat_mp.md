@@ -18,8 +18,8 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/"
 | --- | --- | --- |
 | [公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一篇公众号文章的标题、公众号、作者、发布时间、封面、摘要和正文 | $0.03（自动选择备用线路时 $0.05 / $0.06 / $0.08） |
 | [公众号文章阅读数和互动](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一篇公众号文章的阅读数、点赞数、在看数、分享数、收藏数和评论数 | $0.03（自动选择备用线路时 $0.05） |
-| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 | $0.03 |
-| [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页 | $0.03（自动选择备用线路时 $0.11） |
+| [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页 | $0.03（自动选择备用线路时 $0.06） |
+| [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页 | $0.03（自动选择备用线路时 $0.05 / $0.11） |
 
 ### 评论（2）
 

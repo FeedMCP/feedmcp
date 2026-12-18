@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "5d60b2d4883dedb9",
+    "version": "86e97e91c0c2a91a",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -1364,11 +1364,12 @@
       "get": {
         "operationId": "wechat_mp.accounts.articles.list",
         "summary": "WeChat Official Account articles",
-        "description": "An Official Account's articles: title, link, cover, digest and time, newest first, page by page\n\n一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页\n\nPrice: $0.03 per call. Docs: https://feedmcp.com/apis/wechat_mp/accounts/articles/list/",
+        "description": "An Official Account's articles: title, link, cover, digest and time, newest first, page by page\n\n一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页\n\nPrice: $0.03 ($0.06 on automatic fallback) per call. Docs: https://feedmcp.com/apis/wechat_mp/accounts/articles/list/",
         "tags": [
           "wechat_mp"
         ],
         "x-price-usd": "0.03",
+        "x-price-backup-usd": "0.06",
         "parameters": [
           {
             "name": "id",
@@ -14341,7 +14342,7 @@
       "get": {
         "operationId": "wechat_mp.articles.search",
         "summary": "WeChat article search",
-        "description": "Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page\n\n通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页\n\nPrice: $0.03 ($0.11 on automatic fallback) per call. Docs: https://feedmcp.com/apis/wechat_mp/articles/search/",
+        "description": "Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page\n\n通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页\n\nPrice: $0.03 ($0.05 / $0.11 on automatic fallback) per call. Docs: https://feedmcp.com/apis/wechat_mp/articles/search/",
         "tags": [
           "wechat_mp"
         ],
@@ -14588,11 +14589,12 @@
       "get": {
         "operationId": "wechat.accounts.search",
         "summary": "WeChat account search",
-        "description": "Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only\n\n通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类\n\nPrice: $0.03 per call. Docs: https://feedmcp.com/apis/wechat/accounts/search/",
+        "description": "Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only\n\n通过微信搜一搜按关键词找公众号、服务号、视频号和小程序：原始 ID、微信号、名字、简介、头像、认证主体和账号类型，可只看其中一类\n\nPrice: $0.03 ($0.05 on automatic fallback) per call. Docs: https://feedmcp.com/apis/wechat/accounts/search/",
         "tags": [
           "wechat"
         ],
         "x-price-usd": "0.03",
+        "x-price-backup-usd": "0.05",
         "parameters": [
           {
             "name": "keyword",

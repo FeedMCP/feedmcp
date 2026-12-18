@@ -1,6 +1,6 @@
 ---
-title: "公众号历史文章 API：每次 $0.03 | FeedMCP"
-description: "一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页。 成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "公众号历史文章 API：每次 $0.03 起 | FeedMCP"
+description: "一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页。 $0.03（自动选择备用线路时 $0.06）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。没有数据不收费。"
 canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/"
 ---
 [数据接口](../../../../apis.md) / [微信公众号](../../../wechat_mp.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/wechat_mp/accounts/articles/list` |
 | ID | `wechat_mp.accounts.articles.list` |
-| 价格 | **$0.03** / 次 |
+| 价格 | **$0.03（自动选择备用线路时 $0.06）** |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+$0.03（自动选择备用线路时 $0.06）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。没有数据不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -108,7 +108,7 @@ console.log(await res.json());
   "params": {
     "id": "gh_xxxxxxxxxxxx"
   },
-  "max_price": "0.03"
+  "max_price": "0.06"
 }
 ```
 
@@ -166,7 +166,7 @@ console.log(await res.json());
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "5d60b2d4883dedb9",
+    "catalog_revision": "86e97e91c0c2a91a",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -186,14 +186,14 @@ console.log(await res.json());
 - [公众号文章留言](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
 - [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
 - [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
-- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.11）
+- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.05 / $0.11）
 - [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.22
 
 ## 常见问题
 
 ### 公众号历史文章接口多少钱？
 
-成功取到数据一次 $0.03。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+$0.03（自动选择备用线路时 $0.06）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。没有数据不收费。
 
 ### 需要平台账号吗？
 

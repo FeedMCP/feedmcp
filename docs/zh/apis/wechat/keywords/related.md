@@ -129,7 +129,7 @@ console.log(await res.json());
     "platform": "wechat",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "5d60b2d4883dedb9",
+    "catalog_revision": "86e97e91c0c2a91a",
     "billing": {
       "charged": true,
       "amount": "0.22",
@@ -144,7 +144,7 @@ console.log(await res.json());
 
 ## 微信搜一搜的其他接口
 
-- [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.05）
 - [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.22
 
 ## 常见问题

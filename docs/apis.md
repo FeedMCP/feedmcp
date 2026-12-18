@@ -241,9 +241,9 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Reads, likes, "wow"s, shares and comments of one WeChat article | $0.03 ($0.05 on automatic fallback) |
 | [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Featured comments under a WeChat article: text, time, commenter and likes | $0.03 |
 | [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | An Official Account: name, description, avatar and verified owner | $0.03 |
-| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | An Official Account's articles: title, link, cover, digest and time, newest first, page by page | $0.03 |
+| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | An Official Account's articles: title, link, cover, digest and time, newest first, page by page | $0.03 ($0.06 on automatic fallback) |
 | [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Replies under one comment on a WeChat article, including the author’s: text, time and author | $0.03 |
-| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page | $0.03 ($0.11 on automatic fallback) |
+| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page | $0.03 ($0.05 / $0.11 on automatic fallback) |
 | [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services | $0.22 |
 
 ## [WeChat Channels](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
@@ -262,7 +262,7 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only | $0.03 |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only | $0.03 ($0.05 on automatic fallback) |
 | [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more) | $0.22 |
 | [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | The suggestions WeChat Search lists as a keyword is typed, about 10, in the order shown | $0.22 |
 

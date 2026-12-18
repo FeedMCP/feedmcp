@@ -1,35 +1,35 @@
 ---
-title: "2026-12-17 Bilibili Hot Search | FeedMCP"
-description: "2026-12-17 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-18 Bilibili Hot Search | FeedMCP"
+description: "2026-12-18 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-17 Bilibili Hot Search | FeedMCP
+# 2026-12-18 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-17T04:00:27.763Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-18T04:00:28.541Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 第一序列第二季开播 | 3.4M |
-| 2 | 东北人童年白月光碳烤毛蛋 | 2.2M |
-| 3 | 羊年春晚主题主标识发布 | 1.5M |
-| 4 | 东契奇单节狂轰31分破生涯纪录 | 1.4M |
-| 5 | 大牙考研分析题抄材料教程发布 | 1.2M |
-| 6 | 毁灭博士VS影视全明星 | 1.2M |
-| 7 | 逆天复联5 | 1.1M |
-| 8 | 南方多地12月下起暴雪 | 751.5K |
-| 9 | 2026年即将通关 | 724.9K |
-| 10 | 复联5 那我所有的经济损失呢 | 655.4K |
-| 11 | 奶龙把奶蛙告了   | 655.4K |
-| 12 | 火影青年弥彦全技能玩法演示 | 655.4K |
-| 13 | 洛克王国S6赛季PV | 655.4K |
-| 14 | 意大利靠吃能解决梭子蟹入侵吗 | 655.4K |
-| 15 | 张家齐把鲁豫聊哭了 | 655.4K |
-| 16 | 复联5真的那么烂吗 | 655.4K |
-| 17 | 复联5看了会让人失望吗 | 653.5K |
-| 18 | 异人之下游戏正式开服PV | 646.5K |
-| 19 | F1十一支车队年度总结 | 613.9K |
-| 20 | 复联5首映第一波评价来了 | 588.9K |
+| 1 | 羊年春晚主题主标识为何是它 | 2.9M |
+| 2 | 人间异想计划首测PV | 2.7M |
+| 3 | 徐静雨评弗拉格首次四双 | 1.9M |
+| 4 | 如何看待AI突防加密体系 | 1.7M |
+| 5 | 盘点BLG年度十大精彩团战 | 1.3M |
+| 6 | 沈腾 我是钢铁侠我摊牌啦 | 1.2M |
+| 7 | 2027研考在即 | 1.0M |
+| 8 | 76人马克西压哨三分锁定胜局 | 983.6K |
+| 9 | 复联5全剧透激情吐槽 | 861.7K |
+| 10 | 镇魂街项昆仑救场 | 826.1K |
+| 11 | 异人之下游戏原谅雀巢了 | 818.3K |
+| 12 | 全剧透评价复联5为何翻车 | 809.6K |
+| 13 | UP主自制亚连全新机制 | 768.1K |
+| 14 | 日食记回应未使用AI | 622.7K |
+| 15 | 浙江将迎来暴雪 | 614.2K |
+| 16 | 震后跨越2000多公里的新疆抓饭 | 587.3K |
+| 17 | 南方暴雪会影响农作物吗 | 569.4K |
+| 18 | 毁灭博士 为什么你要骗我 | 564.1K |
+| 19 | 考研数学最后一课 | 561.3K |
+| 20 | UP主回应白虎宫百万争议 | 529.4K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

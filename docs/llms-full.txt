@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 5d60b2d4883dedb9, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 86e97e91c0c2a91a, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -240,9 +240,9 @@ Catalog revision 5d60b2d4883dedb9, price book 11. 中文：https://feedmcp.com/z
 - [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/): `wechat_mp.articles.stats`, $0.03 ($0.05 on automatic fallback). Reads, likes, "wow"s, shares and comments of one WeChat article
 - [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/): `wechat_mp.articles.comments.list`, $0.03. Featured comments under a WeChat article: text, time, commenter and likes
 - [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/): `wechat_mp.accounts.get`, $0.03. An Official Account: name, description, avatar and verified owner
-- [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/): `wechat_mp.accounts.articles.list`, $0.03. An Official Account's articles: title, link, cover, digest and time, newest first, page by page
+- [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/): `wechat_mp.accounts.articles.list`, $0.03 ($0.06 on automatic fallback). An Official Account's articles: title, link, cover, digest and time, newest first, page by page
 - [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/): `wechat_mp.articles.comments.replies.list`, $0.03. Replies under one comment on a WeChat article, including the author’s: text, time and author
-- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03 ($0.11 on automatic fallback). Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page
+- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03 ($0.05 / $0.11 on automatic fallback). Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page
 - [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/): `wechat_mp.accounts.owner.get`, $0.22. Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services
 
 ### WeChat Channels
@@ -257,7 +257,7 @@ Catalog revision 5d60b2d4883dedb9, price book 11. 中文：https://feedmcp.com/z
 
 ### WeChat Search
 
-- [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/): `wechat.accounts.search`, $0.03. Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only
+- [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/): `wechat.accounts.search`, $0.03 ($0.05 on automatic fallback). Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only
 - [WeChat Index](https://feedmcp.com/apis/wechat/index/history/): `wechat.index.history`, $0.22. A keyword’s WeChat Index for each of the last 30 days (WeChat’s score of attention across search, articles, Moments and more)
 - [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/): `wechat.keywords.related`, $0.22. The suggestions WeChat Search lists as a keyword is typed, about 10, in the order shown
 
@@ -500,7 +500,7 @@ WeChat Official Account profile (公众号资料). An Official Account: name, de
 WeChat Official Account articles (公众号历史文章). An Official Account's articles: title, link, cover, digest and time, newest first, page by page
 
 - `GET https://api.feedmcp.com/v1/wechat_mp/accounts/articles/list`
-- Price: $0.03 per call; nothing when nothing is found
+- Price: $0.03 ($0.06 on automatic fallback) per call; nothing when nothing is found
 - Returns: a page of post objects
 - Parameters: `id` (required): The gh_… ID or the WeChat ID; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/wechat_mp/accounts/articles/list/
@@ -1990,7 +1990,7 @@ Douyin account daily figures (抖音账号每日数据). A Douyin account’s ne
 WeChat article search (公众号文章搜索). Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page
 
 - `GET https://api.feedmcp.com/v1/wechat_mp/articles/search`
-- Price: $0.03 ($0.11 on automatic fallback) per call, also when empty
+- Price: $0.03 ($0.05 / $0.11 on automatic fallback) per call, also when empty
 - Returns: a page of post objects
 - Parameters: `keyword` (required): Search keyword; `sort` [relevance|latest|hot]: relevance, latest or hot; `time` [any|day|week|half_year]: Published within: any, day, week or half_year; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/wechat_mp/articles/search/
@@ -2010,7 +2010,7 @@ WeChat Channels video search (视频号视频搜索). Search WeChat Channels vid
 WeChat account search (微信账号搜索). Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only
 
 - `GET https://api.feedmcp.com/v1/wechat/accounts/search`
-- Price: $0.03 per call, also when empty
+- Price: $0.03 ($0.05 on automatic fallback) per call, also when empty
 - Returns: a page of account objects
 - Parameters: `keyword` (required): Search keyword; `type` [all|official|channels|miniprogram]: all, official (Official and service accounts), channels or miniprogram; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/wechat/accounts/search/

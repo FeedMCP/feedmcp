@@ -298,9 +298,9 @@ Every $100 in net payments across orders, including past payments, earns another
 | [WeChat article reads and engagement](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.stats` | $0.03 ($0.05 on automatic fallback) |
 | [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.comments.list` | $0.03 |
 | [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.get` | $0.03 |
-| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.articles.list` | $0.03 |
+| [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.articles.list` | $0.03 ($0.06 on automatic fallback) |
 | [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.comments.replies.list` | $0.03 |
-| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.search` | $0.03 ($0.11 on automatic fallback) |
+| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.search` | $0.03 ($0.05 / $0.11 on automatic fallback) |
 | [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.owner.get` | $0.22 |
 
 ### WeChat Channels
@@ -319,7 +319,7 @@ Every $100 in net payments across orders, including past payments, earns another
 
 | Endpoint | ID | Per call |
 | --- | --- | --- |
-| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat.accounts.search` | $0.03 |
+| [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat.accounts.search` | $0.03 ($0.05 on automatic fallback) |
 | [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat.index.history` | $0.22 |
 | [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat.keywords.related` | $0.22 |
 

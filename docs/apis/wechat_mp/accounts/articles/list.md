@@ -1,6 +1,6 @@
 ---
-title: "WeChat Official Account articles API: $0.03 a call | FeedMCP"
-description: "An Official Account's articles: title, link, cover, digest and time, newest first, page by page. $0.03 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "WeChat Official Account articles API: from $0.03 a call | FeedMCP"
+description: "An Official Account's articles: title, link, cover, digest and time, newest first, page by page. $0.03 ($0.06 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. No data is free."
 canonical: "https://feedmcp.com/apis/wechat_mp/accounts/articles/list/"
 ---
 [Data APIs](../../../../apis.md) / [WeChat Official Accounts](../../../wechat_mp.md)
@@ -14,7 +14,7 @@ An Official Account's articles: title, link, cover, digest and time, newest firs
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat_mp/accounts/articles/list` |
 | ID | `wechat_mp.accounts.articles.list` |
-| Price | **$0.03** / call |
+| Price | **$0.03 ($0.06 on automatic fallback)** |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -60,7 +60,7 @@ An Official Account's articles: title, link, cover, digest and time, newest firs
 
 ## When you are charged
 
-$0.03 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.03 ($0.06 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. No data is free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -108,7 +108,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "gh_xxxxxxxxxxxx"
   },
-  "max_price": "0.03"
+  "max_price": "0.06"
 }
 ```
 
@@ -166,7 +166,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "5d60b2d4883dedb9",
+    "catalog_revision": "86e97e91c0c2a91a",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -186,14 +186,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [WeChat article comments](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
 - [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
 - [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
-- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.11 on automatic fallback)
+- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03 ($0.05 / $0.11 on automatic fallback)
 - [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.22
 
 ## Questions
 
 ### How much does the WeChat Official Account articles endpoint cost?
 
-$0.03 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.03 ($0.06 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. No data is free.
 
 ### Do I need a platform account?
 

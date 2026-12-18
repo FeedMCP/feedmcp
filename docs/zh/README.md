@@ -117,12 +117,12 @@
 
 - [抖音评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/douyin-comment-export.md)
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-17 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-17 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-17 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-17 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-17 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-17 知乎热榜](./tools/hot-search/zhihu.md)
+- [2026-12-18 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-18 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-18 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-18 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-18 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-18 知乎热榜](./tools/hot-search/zhihu.md)
 - [微信公众号文章导出 Markdown 与阅读数查询（查点赞/在看/刷量）](./tools/wechat-article-export.md)
 - [微信指数在线查询：查近 30 天逐日历史趋势与 CSV / Excel 导出](./tools/wechat-index.md)
 - [小红书评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/xiaohongshu-comment-export.md)
@@ -374,7 +374,7 @@
 ### 微信搜一搜 API：3 个接口，按次付费（3 个接口）
 
 - **[平台总览](./apis/wechat.md)** · **[MCP 接入](./mcp/wechat.md)**
-- [微信账号搜索 API：每次 $0.03](./apis/wechat/accounts/search.md)
+- [微信账号搜索 API：每次 $0.03 起](./apis/wechat/accounts/search.md)
 - [微信指数 API：每次 $0.22](./apis/wechat/index/history.md)
 - [微信搜一搜联想词 API：每次 $0.22](./apis/wechat/keywords/related.md)
 
@@ -392,7 +392,7 @@
 ### 微信公众号数据 API（2026 第三方）：关键词搜文章、正文、阅读数与精选留言（8 个接口）
 
 - **[平台总览](./apis/wechat_mp.md)** · **[MCP 接入](./mcp/wechat_mp.md)**
-- [公众号历史文章 API：每次 $0.03](./apis/wechat_mp/accounts/articles/list.md)
+- [公众号历史文章 API：每次 $0.03 起](./apis/wechat_mp/accounts/articles/list.md)
 - [公众号资料 API：每次 $0.03](./apis/wechat_mp/accounts/get.md)
 - [公众号主体信息 API：每次 $0.22](./apis/wechat_mp/accounts/owner/get.md)
 - [公众号文章留言 API：每次 $0.03](./apis/wechat_mp/articles/comments/list.md)

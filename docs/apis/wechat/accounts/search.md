@@ -1,6 +1,6 @@
 ---
-title: "WeChat account search API: $0.03 a call | FeedMCP"
-description: "Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only. $0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "WeChat account search API: from $0.03 a call | FeedMCP"
+description: "Find WeChat Official Accounts, service accounts, Channels accounts and mini programs by keyword through WeChat Search: ID, WeChat ID, name, bio, avatar, verified owner and type, optionally one type only. $0.03 ($0.05 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed."
 canonical: "https://feedmcp.com/apis/wechat/accounts/search/"
 ---
 [Data APIs](../../../apis.md) / [WeChat Search](../../wechat.md)
@@ -14,7 +14,7 @@ Find WeChat Official Accounts, service accounts, Channels accounts and mini prog
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat/accounts/search` |
 | ID | `wechat.accounts.search` |
-| Price | **$0.03** / call |
+| Price | **$0.03 ($0.05 on automatic fallback)** |
 | Returns | A page of Account objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -64,7 +64,7 @@ Find WeChat Official Accounts, service accounts, Channels accounts and mini prog
 
 ## When you are charged
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.03 ($0.05 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -112,7 +112,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "露营"
   },
-  "max_price": "0.03"
+  "max_price": "0.05"
 }
 ```
 
@@ -164,7 +164,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "5d60b2d4883dedb9",
+    "catalog_revision": "86e97e91c0c2a91a",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -186,7 +186,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the WeChat account search endpoint cost?
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.03 ($0.05 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
 
 ### Do I need a platform account?
 
