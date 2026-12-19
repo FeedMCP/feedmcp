@@ -1,6 +1,6 @@
 # FeedMCP Authentication for AI Agents
 
-FeedMCP (https://feedmcp.com) is a social media data MCP server and HTTP API covering 21 platforms (193 endpoints).
+FeedMCP (https://feedmcp.com) is a social media data MCP server and HTTP API covering 21 platforms (194 endpoints).
 
 There are two ways to sign in. Both bill the same FeedMCP balance, per call, and failed calls are free:
 

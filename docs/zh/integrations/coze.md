@@ -15,7 +15,7 @@ canonical: "https://feedmcp.com/zh/integrations/coze/"
 | 支持方式 | MCP 插件（资源库），或环境变量 + REST API（TRAE 编程轻量版） |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| 覆盖范围 | 21 个平台 · 193 个接口 |
+| 覆盖范围 | 21 个平台 · 194 个接口 |
 | 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
@@ -70,7 +70,7 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 ## 注意事项
 
 - 插件里保存的是你自己的 Key，**别把这个插件上架到插件商店**，否则别人调用会花你的余额。给这把 Key 设好花费上限。
-- 不建议把 `openapi.json` 整份导入成扣子插件：它有 193 个接口，而 MCP 插件只有 4 个工具，模型先用 `find` 找到接口再用 `call` 取数，更容易选对。
+- 不建议把 `openapi.json` 整份导入成扣子插件：它有 194 个接口，而 MCP 插件只有 4 个工具，模型先用 `find` 找到接口再用 `call` 取数，更容易选对。
 
 ## 常见问题
 
@@ -84,7 +84,7 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 
 ### 在 扣子（Coze，现 TRAE 轻量版） 里能读哪些平台的数据？
 
-全部 21 个平台、193 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+全部 21 个平台、194 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
 
 ### 在中国大陆网络环境下，扣子（Coze，现 TRAE 轻量版） 能正常连接 FeedMCP MCP 吗？
 
@@ -97,6 +97,7 @@ FeedMCP（`https://api.feedmcp.com/mcp`）托管在 Cloudflare 全球边缘网�
 - [Cursor](https://feedmcp.com/zh/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`~/.cursor/mcp.json`）
 - [OpenAI Codex CLI](https://feedmcp.com/zh/integrations/codex/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`~/.codex/config.toml`）
 - [Windsurf](https://feedmcp.com/zh/integrations/windsurf/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`mcp_config.json`）
+- [Google Antigravity](https://feedmcp.com/zh/integrations/antigravity/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`mcp_config.json` 或 `agy mcp add`）
 - [Cherry Studio](https://feedmcp.com/zh/integrations/cherry-studio/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：可视化远程 MCP（可流式传输的 HTTP）
 - [ChatGPT（连接器 / Custom GPT Actions）](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：远程 MCP 连接器（OAuth 登录），或 OpenAPI Actions 导入（`/openapi.json`）
 - [DeepSeek](https://feedmcp.com/zh/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：MCP 客户端（Cherry Studio / Cline）或 Function Calling

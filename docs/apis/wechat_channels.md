@@ -18,7 +18,7 @@ Call 7 public WeChat Channels endpoints over one unified REST API and hosted MCP
 | --- | --- | --- |
 | [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account's videos, newest first, with likes, saves, forwards and comments, page by page | $0.03 |
 | [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One video: caption, cover, duration, author, likes, saves, forwards and comments | $0.03 |
-| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page | $0.03 |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page | $0.03 ($0.11 on automatic fallback) |
 | [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Channels account’s live replays: title, start time, length, cover, likes, comments, shares and saves, page by page | $0.09 |
 
 ### Comments (2)

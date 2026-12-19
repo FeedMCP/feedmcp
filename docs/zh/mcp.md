@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/zh/mcp/"
 
 一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor 直接读取小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录授权（不用填 API Key），不需要平台账号，注册送 $0.10 试用，失败不收费。
 
-在 **ChatGPT、Claude（网页版 / 桌面版）或豆包工作**中只填一个地址 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**，或在 Cursor、Claude Code、Codex、Cherry Studio、WorkBuddy 中接入同一地址，直接说你要什么数据，AI 就能自动找到接口、查看价格并调用。共 193 个接口，按次付费、失败不收费。
+在 **ChatGPT、Claude（网页版 / 桌面版）或豆包工作**中只填一个地址 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**，或在 Cursor、Claude Code、Codex、Cherry Studio、WorkBuddy 中接入同一地址，直接说你要什么数据，AI 就能自动找到接口、查看价格并调用。共 194 个接口，按次付费、失败不收费。
 
 | 项目 | 值 |
 | --- | --- |
@@ -28,7 +28,7 @@ canonical: "https://feedmcp.com/zh/mcp/"
 
 ## 第二步：装进你的 AI
 
-以下是常用客户端的极简配置；如果你在用 **ChatGPT、DeepSeek、WorkBuddy、豆包工作、通义千问、Windsurf、Dify 或 n8n**，请直接看 [12 个客户端详细接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
+以下是常用客户端的极简配置；如果你在用 **ChatGPT、DeepSeek、WorkBuddy、豆包工作、通义千问、Windsurf、Dify 或 n8n**，请直接看 [15 个客户端详细接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
 ### ChatGPT、Claude（网页版 / 桌面版）连接器
 
@@ -106,7 +106,7 @@ http_headers = { Authorization = "Bearer fmk_live_你的Key" }
 | [Telegram MCP](https://feedmcp.com/zh/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.003 |
 | [Reddit MCP](https://feedmcp.com/zh/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 6 | $0.006 |
 | [LinkedIn MCP](https://feedmcp.com/zh/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | $0.006 |
-| [Facebook MCP](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 4 | $0.006 |
+| [Facebook MCP](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | $0.006 |
 | [Pinterest MCP](https://feedmcp.com/zh/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.006 |
 | [Meta 广告库 MCP](https://feedmcp.com/zh/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | $0.006 |
 | [Google 广告透明中心 MCP](https://feedmcp.com/zh/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.006 |

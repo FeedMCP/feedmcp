@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/zh/roadmap/"
 ---
 # 路线图和需求
 
-现在有 21 个平台、193 个接口。接下来做什么没有固定日期：要的人越多，越先做；做好的当天会写进[更新日志](https://feedmcp.com/zh/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
+现在有 21 个平台、194 个接口。接下来做什么没有固定日期：要的人越多，越先做；做好的当天会写进[更新日志](https://feedmcp.com/zh/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
 ## 正在考虑的
 

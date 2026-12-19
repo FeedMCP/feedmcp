@@ -1,6 +1,6 @@
 ---
-title: "WeChat Channels video search API: $0.03 a call | FeedMCP"
-description: "Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page. $0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free."
+title: "WeChat Channels video search API: from $0.03 a call | FeedMCP"
+description: "Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page. $0.03 ($0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed."
 canonical: "https://feedmcp.com/apis/wechat_channels/videos/search/"
 ---
 [Data APIs](../../../apis.md) / [WeChat Channels](../../wechat_channels.md)
@@ -14,7 +14,7 @@ Search WeChat Channels videos through WeChat Search: caption, author, time, leng
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat_channels/videos/search` |
 | ID | `wechat_channels.videos.search` |
-| Price | **$0.03** / call |
+| Price | **$0.03 ($0.11 on automatic fallback)** |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -63,7 +63,7 @@ Search WeChat Channels videos through WeChat Search: caption, author, time, leng
 
 ## When you are charged
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.03 ($0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -111,7 +111,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "keyword": "露营"
   },
-  "max_price": "0.03"
+  "max_price": "0.11"
 }
 ```
 
@@ -173,7 +173,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "86e97e91c0c2a91a",
+    "catalog_revision": "463fb47a69a3763b",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -199,7 +199,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the WeChat Channels video search endpoint cost?
 
-$0.03 per successful call, including an empty result (an empty search is still an answer). Bad parameters, platform errors and timeouts are free.
+$0.03 ($0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
 
 ### Do I need a platform account?
 

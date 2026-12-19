@@ -1,8 +1,8 @@
 # FeedMCP
 
-> FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 193 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
+> FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 86e97e91c0c2a91a, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 463fb47a69a3763b, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -145,6 +145,7 @@ Catalog revision 86e97e91c0c2a91a, price book 11. 中文：https://feedmcp.com/z
 - [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/): `facebook.pages.posts.list`, $0.006. A public page's posts: text, time, reactions, comments, shares and video views, 3 a page, page by page
 - [Facebook post](https://feedmcp.com/apis/facebook/posts/get/): `facebook.posts.get`, $0.006. One public post: text, image, author, time, reactions, comments, shares and views
 - [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/): `facebook.posts.comments.list`, $0.006. Comments under a public post: text, time, author, reactions and reply count, 10 a page
+- [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/): `facebook.posts.transcript.get`, $0.006. What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise
 
 ### Pinterest
 
@@ -203,11 +204,11 @@ Catalog revision 86e97e91c0c2a91a, price book 11. 中文：https://feedmcp.com/z
 - [Douyin account search](https://feedmcp.com/apis/douyin/users/search/): `douyin.users.search`, $0.003. Find Douyin accounts by keyword: sec_user_id, name, avatar, followers, likes and videos, 30 a page
 - [Douyin account to Xingtu ID](https://feedmcp.com/apis/douyin/xingtu/creators/lookup/): `douyin.xingtu.creators.lookup`, $0.003. Look up a Douyin account's Xingtu creator ID by its sec_user_id or profile link; every Xingtu endpoint takes that ID
 - [Xingtu creator search](https://feedmcp.com/apis/douyin/xingtu/creators/search/): `douyin.xingtu.creators.search`, $0.006. Search Xingtu creators by name or content: followers, rates, expected views, interaction and completion rates, CPM and star index, 20 a page, with follower filters
-- [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/): `douyin.xingtu.creators.get`, $0.006. A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account
+- [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/): `douyin.xingtu.creators.get`, $0.006 ($0.07 on automatic fallback). A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account
 - [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/): `douyin.xingtu.creators.rates.get`, $0.06. What a creator charges on Xingtu for each kind of work (integrated, custom, short drama, co-creation), with list price and settlement, in CNY
 - [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/): `douyin.xingtu.creators.followers.get`, $0.006. Who follows a creator: gender, age, province, city, city tier, device, interests and Douyin's eight consumer groups, with counts and shares
 - [Xingtu creator viewer profile](https://feedmcp.com/apis/douyin/xingtu/creators/audience/get/): `douyin.xingtu.creators.audience.get`, $0.006. Who watches a creator's videos: gender, age, region, city tier, device, interests and consumer groups
-- [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/): `douyin.xingtu.creators.metrics`, $0.006. A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE
+- [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/): `douyin.xingtu.creators.metrics`, $0.006 ($0.15 on automatic fallback). A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE
 - [Xingtu creator cost estimate](https://feedmcp.com/apis/douyin/xingtu/creators/costs/get/): `douyin.xingtu.creators.costs.get`, $0.01. Xingtu's estimated views, CPM and CPE for a creator (21-60s and 60s+ videos, CNY)
 - [Xingtu creator content mix](https://feedmcp.com/apis/douyin/xingtu/creators/content_mix/get/): `douyin.xingtu.creators.content_mix.get`, $0.006. What a creator's recent videos are about: count and share per content type
 - [Xingtu creator videos](https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/): `douyin.xingtu.creators.videos.list`, $0.006. A creator's videos with the views, likes, comments, completion and interaction rates Xingtu shows, 20 a page
@@ -251,7 +252,7 @@ Catalog revision 86e97e91c0c2a91a, price book 11. 中文：https://feedmcp.com/z
 - [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/): `wechat_channels.users.videos.list`, $0.03. An account's videos, newest first, with likes, saves, forwards and comments, page by page
 - [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/): `wechat_channels.videos.get`, $0.03. One video: caption, cover, duration, author, likes, saves, forwards and comments
 - [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/): `wechat_channels.videos.comments.list`, $0.03. Comments under a video: text, time, commenter, region and likes, page by page
-- [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/): `wechat_channels.videos.search`, $0.03. Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page
+- [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/): `wechat_channels.videos.search`, $0.03 ($0.11 on automatic fallback). Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page
 - [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/): `wechat_channels.videos.comments.replies.list`, $0.025. Replies under one WeChat Channels comment: text, time, author and likes, page by page
 - [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/): `wechat_channels.users.live_replays.list`, $0.09. A Channels account’s live replays: title, start time, length, cover, likes, comments, shares and saves, page by page
 
@@ -296,6 +297,70 @@ Catalog revision 86e97e91c0c2a91a, price book 11. 中文：https://feedmcp.com/z
 - [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/): `bilibili.videos.comments.replies.list`, $0.003. Replies under one Bilibili comment: text, time, author and likes, page by page
 - [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/): `bilibili.users.search`, $0.003. Find Bilibili accounts by keyword: UID, name, avatar and followers, 20 a page
 
+## Agent Skills
+
+- 60 Agent Skills that teach agents common jobs step by step (comment analysis, competitor monitoring, influencer search, transcripts, per-platform data). Overview: https://feedmcp.com/skills/
+- Index (Agent Skills discovery): https://feedmcp.com/.well-known/agent-skills/index.json
+- [Comment analysis](https://feedmcp.com/skills/comment-analysis/): `comment-analysis` · https://feedmcp.com/.well-known/agent-skills/comment-analysis/SKILL.md
+- [Competitor content monitoring](https://feedmcp.com/skills/competitor-monitoring/): `competitor-monitoring` · https://feedmcp.com/.well-known/agent-skills/competitor-monitoring/SKILL.md
+- [Brand mentions](https://feedmcp.com/skills/brand-mentions/): `brand-mentions` · https://feedmcp.com/.well-known/agent-skills/brand-mentions/SKILL.md
+- [Trending topics](https://feedmcp.com/skills/trending-topics/): `trending-topics` · https://feedmcp.com/.well-known/agent-skills/trending-topics/SKILL.md
+- [Account audit](https://feedmcp.com/skills/account-audit/): `account-audit` · https://feedmcp.com/.well-known/agent-skills/account-audit/SKILL.md
+- [Viral post breakdown](https://feedmcp.com/skills/viral-post-breakdown/): `viral-post-breakdown` · https://feedmcp.com/.well-known/agent-skills/viral-post-breakdown/SKILL.md
+- [Influencer search](https://feedmcp.com/skills/influencer-search/): `influencer-search` · https://feedmcp.com/.well-known/agent-skills/influencer-search/SKILL.md
+- [Video transcripts](https://feedmcp.com/skills/video-transcripts/): `video-transcripts` · https://feedmcp.com/.well-known/agent-skills/video-transcripts/SKILL.md
+- [Ad library research](https://feedmcp.com/skills/ad-library-research/): `ad-library-research` · https://feedmcp.com/.well-known/agent-skills/ad-library-research/SKILL.md
+- [Product research](https://feedmcp.com/skills/product-research/): `product-research` · https://feedmcp.com/.well-known/agent-skills/product-research/SKILL.md
+- [Creator video transcripts](https://feedmcp.com/skills/creator-video-transcripts/): `creator-video-transcripts` · https://feedmcp.com/.well-known/agent-skills/creator-video-transcripts/SKILL.md
+- [Cross-platform search](https://feedmcp.com/skills/cross-platform-search/): `cross-platform-search` · https://feedmcp.com/.well-known/agent-skills/cross-platform-search/SKILL.md
+- [Creator rates and reach](https://feedmcp.com/skills/kol-pricing/): `kol-pricing` · https://feedmcp.com/.well-known/agent-skills/kol-pricing/SKILL.md
+- [Keyword heat](https://feedmcp.com/skills/keyword-heat/): `keyword-heat` · https://feedmcp.com/.well-known/agent-skills/keyword-heat/SKILL.md
+- [Xiaohongshu note search](https://feedmcp.com/skills/xiaohongshu-note-search/): `xiaohongshu-note-search` · https://feedmcp.com/.well-known/agent-skills/xiaohongshu-note-search/SKILL.md
+- [Xiaohongshu comments](https://feedmcp.com/skills/xiaohongshu-comments/): `xiaohongshu-comments` · https://feedmcp.com/.well-known/agent-skills/xiaohongshu-comments/SKILL.md
+- [Xiaohongshu creator](https://feedmcp.com/skills/xiaohongshu-creator/): `xiaohongshu-creator` · https://feedmcp.com/.well-known/agent-skills/xiaohongshu-creator/SKILL.md
+- [Xiaohongshu keyword index](https://feedmcp.com/skills/xiaohongshu-keyword-index/): `xiaohongshu-keyword-index` · https://feedmcp.com/.well-known/agent-skills/xiaohongshu-keyword-index/SKILL.md
+- [Douyin video search](https://feedmcp.com/skills/douyin-video-search/): `douyin-video-search` · https://feedmcp.com/.well-known/agent-skills/douyin-video-search/SKILL.md
+- [Douyin video detail](https://feedmcp.com/skills/douyin-video-detail/): `douyin-video-detail` · https://feedmcp.com/.well-known/agent-skills/douyin-video-detail/SKILL.md
+- [Douyin comments](https://feedmcp.com/skills/douyin-comments/): `douyin-comments` · https://feedmcp.com/.well-known/agent-skills/douyin-comments/SKILL.md
+- [Douyin creator and videos](https://feedmcp.com/skills/douyin-creator/): `douyin-creator` · https://feedmcp.com/.well-known/agent-skills/douyin-creator/SKILL.md
+- [Douyin index](https://feedmcp.com/skills/douyin-index/): `douyin-index` · https://feedmcp.com/.well-known/agent-skills/douyin-index/SKILL.md
+- [Douyin hot search](https://feedmcp.com/skills/douyin-hot-search/): `douyin-hot-search` · https://feedmcp.com/.well-known/agent-skills/douyin-hot-search/SKILL.md
+- [Douyin Xingtu creators](https://feedmcp.com/skills/douyin-xingtu/): `douyin-xingtu` · https://feedmcp.com/.well-known/agent-skills/douyin-xingtu/SKILL.md
+- [WeChat article export](https://feedmcp.com/skills/wechat-article-export/): `wechat-article-export` · https://feedmcp.com/.well-known/agent-skills/wechat-article-export/SKILL.md
+- [WeChat search](https://feedmcp.com/skills/wechat-search/): `wechat-search` · https://feedmcp.com/.well-known/agent-skills/wechat-search/SKILL.md
+- [WeChat Channels videos](https://feedmcp.com/skills/wechat-channels-videos/): `wechat-channels-videos` · https://feedmcp.com/.well-known/agent-skills/wechat-channels-videos/SKILL.md
+- [WeChat Index](https://feedmcp.com/skills/wechat-index/): `wechat-index` · https://feedmcp.com/.well-known/agent-skills/wechat-index/SKILL.md
+- [Weibo search and trending](https://feedmcp.com/skills/weibo-search/): `weibo-search` · https://feedmcp.com/.well-known/agent-skills/weibo-search/SKILL.md
+- [Bilibili video search](https://feedmcp.com/skills/bilibili-video-search/): `bilibili-video-search` · https://feedmcp.com/.well-known/agent-skills/bilibili-video-search/SKILL.md
+- [Bilibili comments](https://feedmcp.com/skills/bilibili-comments/): `bilibili-comments` · https://feedmcp.com/.well-known/agent-skills/bilibili-comments/SKILL.md
+- [Zhihu search and answers](https://feedmcp.com/skills/zhihu-search/): `zhihu-search` · https://feedmcp.com/.well-known/agent-skills/zhihu-search/SKILL.md
+- [Kuaishou video search](https://feedmcp.com/skills/kuaishou-video-search/): `kuaishou-video-search` · https://feedmcp.com/.well-known/agent-skills/kuaishou-video-search/SKILL.md
+- [TikTok video search](https://feedmcp.com/skills/tiktok-video-search/): `tiktok-video-search` · https://feedmcp.com/.well-known/agent-skills/tiktok-video-search/SKILL.md
+- [YouTube transcripts and video data](https://feedmcp.com/skills/youtube-transcript/): `youtube-transcript` · https://feedmcp.com/.well-known/agent-skills/youtube-transcript/SKILL.md
+- [Instagram Reels search](https://feedmcp.com/skills/instagram-reels-search/): `instagram-reels-search` · https://feedmcp.com/.well-known/agent-skills/instagram-reels-search/SKILL.md
+- [X (Twitter) post search](https://feedmcp.com/skills/x-search/): `x-search` · https://feedmcp.com/.well-known/agent-skills/x-search/SKILL.md
+- [TikTok data](https://feedmcp.com/skills/feedmcp-tiktok/): `feedmcp-tiktok` · https://feedmcp.com/.well-known/agent-skills/feedmcp-tiktok/SKILL.md
+- [YouTube data](https://feedmcp.com/skills/feedmcp-youtube/): `feedmcp-youtube` · https://feedmcp.com/.well-known/agent-skills/feedmcp-youtube/SKILL.md
+- [Instagram data](https://feedmcp.com/skills/feedmcp-instagram/): `feedmcp-instagram` · https://feedmcp.com/.well-known/agent-skills/feedmcp-instagram/SKILL.md
+- [X (Twitter) data](https://feedmcp.com/skills/feedmcp-x/): `feedmcp-x` · https://feedmcp.com/.well-known/agent-skills/feedmcp-x/SKILL.md
+- [Threads data](https://feedmcp.com/skills/feedmcp-threads/): `feedmcp-threads` · https://feedmcp.com/.well-known/agent-skills/feedmcp-threads/SKILL.md
+- [Telegram data](https://feedmcp.com/skills/feedmcp-telegram/): `feedmcp-telegram` · https://feedmcp.com/.well-known/agent-skills/feedmcp-telegram/SKILL.md
+- [Reddit data](https://feedmcp.com/skills/feedmcp-reddit/): `feedmcp-reddit` · https://feedmcp.com/.well-known/agent-skills/feedmcp-reddit/SKILL.md
+- [LinkedIn data](https://feedmcp.com/skills/feedmcp-linkedin/): `feedmcp-linkedin` · https://feedmcp.com/.well-known/agent-skills/feedmcp-linkedin/SKILL.md
+- [Facebook data](https://feedmcp.com/skills/feedmcp-facebook/): `feedmcp-facebook` · https://feedmcp.com/.well-known/agent-skills/feedmcp-facebook/SKILL.md
+- [Pinterest data](https://feedmcp.com/skills/feedmcp-pinterest/): `feedmcp-pinterest` · https://feedmcp.com/.well-known/agent-skills/feedmcp-pinterest/SKILL.md
+- [Meta Ad Library data](https://feedmcp.com/skills/feedmcp-meta/): `feedmcp-meta` · https://feedmcp.com/.well-known/agent-skills/feedmcp-meta/SKILL.md
+- [Google Ads Transparency data](https://feedmcp.com/skills/feedmcp-google/): `feedmcp-google` · https://feedmcp.com/.well-known/agent-skills/feedmcp-google/SKILL.md
+- [Xiaohongshu (RedNote) data](https://feedmcp.com/skills/feedmcp-xiaohongshu/): `feedmcp-xiaohongshu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-xiaohongshu/SKILL.md
+- [Douyin data](https://feedmcp.com/skills/feedmcp-douyin/): `feedmcp-douyin` · https://feedmcp.com/.well-known/agent-skills/feedmcp-douyin/SKILL.md
+- [Kuaishou data](https://feedmcp.com/skills/feedmcp-kuaishou/): `feedmcp-kuaishou` · https://feedmcp.com/.well-known/agent-skills/feedmcp-kuaishou/SKILL.md
+- [WeChat Official Accounts data](https://feedmcp.com/skills/feedmcp-wechat-mp/): `feedmcp-wechat-mp` · https://feedmcp.com/.well-known/agent-skills/feedmcp-wechat-mp/SKILL.md
+- [WeChat Channels data](https://feedmcp.com/skills/feedmcp-wechat-channels/): `feedmcp-wechat-channels` · https://feedmcp.com/.well-known/agent-skills/feedmcp-wechat-channels/SKILL.md
+- [WeChat Search data](https://feedmcp.com/skills/feedmcp-wechat/): `feedmcp-wechat` · https://feedmcp.com/.well-known/agent-skills/feedmcp-wechat/SKILL.md
+- [Weibo data](https://feedmcp.com/skills/feedmcp-weibo/): `feedmcp-weibo` · https://feedmcp.com/.well-known/agent-skills/feedmcp-weibo/SKILL.md
+- [Zhihu data](https://feedmcp.com/skills/feedmcp-zhihu/): `feedmcp-zhihu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-zhihu/SKILL.md
+- [Bilibili data](https://feedmcp.com/skills/feedmcp-bilibili/): `feedmcp-bilibili` · https://feedmcp.com/.well-known/agent-skills/feedmcp-bilibili/SKILL.md
+
 ## Docs & Resources
 
 - [Quickstart](https://feedmcp.com/docs/quickstart/)
@@ -317,7 +382,7 @@ Catalog revision 86e97e91c0c2a91a, price book 11. 中文：https://feedmcp.com/z
 - [No API Key: Connect Claude & ChatGPT to Live Reddit, X, YouTube & LinkedIn via OAuth 2.1 MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/)
 - [Terms of Service (commercial SaaS & AI agent usage)](https://feedmcp.com/terms/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
-- [Live Status (21 platforms, 193 endpoints)](https://feedmcp.com/status/)
+- [Live Status (21 platforms, 194 endpoints)](https://feedmcp.com/status/)
 - [No API Key: Connect ChatGPT & Claude to Xiaohongshu & Douyin via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
 - [Apifox Interactive Chinese Docs (193 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
 - [Official Python SDK: pip install feedmcp-sdk (PyPI)](https://pypi.org/project/feedmcp-sdk/)
@@ -1650,7 +1715,7 @@ Xingtu creator search (星图达人搜索). Search Xingtu creators by name or co
 Xingtu creator profile (星图达人资料). A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account
 
 - `GET https://api.feedmcp.com/v1/douyin/xingtu/creators/get`
-- Price: $0.006 per call; nothing when nothing is found
+- Price: $0.006 ($0.07 on automatic fallback) per call; nothing when nothing is found
 - Returns: one creator object
 - Parameters: `id` (required): Xingtu creator ID (from douyin.xingtu.creators.lookup or the creator search)
 - Docs: https://feedmcp.com/apis/douyin/xingtu/creators/get/
@@ -1690,7 +1755,7 @@ Xingtu creator viewer profile (星图达人观众画像). Who watches a creator'
 Xingtu creator performance (星图达人传播数据). A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE
 
 - `GET https://api.feedmcp.com/v1/douyin/xingtu/creators/metrics`
-- Price: $0.006 per call; nothing when nothing is found
+- Price: $0.006 ($0.15 on automatic fallback) per call; nothing when nothing is found
 - Returns: one stats object
 - Parameters: `id` (required): Xingtu creator ID (from douyin.xingtu.creators.lookup or the creator search)
 - Docs: https://feedmcp.com/apis/douyin/xingtu/creators/metrics/
@@ -2000,7 +2065,7 @@ WeChat article search (公众号文章搜索). Search WeChat Official Account ar
 WeChat Channels video search (视频号视频搜索). Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page
 
 - `GET https://api.feedmcp.com/v1/wechat_channels/videos/search`
-- Price: $0.03 per call, also when empty
+- Price: $0.03 ($0.11 on automatic fallback) per call, also when empty
 - Returns: a page of post objects
 - Parameters: `keyword` (required): Search keyword; `sort` [relevance|latest|hot]: relevance, latest or hot; `time` [any|day|week|half_year]: Published within: any, day, week or half_year; `duration` [all|short|medium|long]: Length: all, short (under 5 min), medium (5–10 min) or long (20 min+); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/wechat_channels/videos/search/
@@ -2274,6 +2339,16 @@ Meta ad transcript (Meta 广告视频字幕). What is said in a Meta Ad Library 
 - Returns: one transcript object
 - Parameters: `id` (one of the group): Library ID (the number after id=); `url` (one of the group): Video or post link
 - Docs: https://feedmcp.com/apis/meta/ads/transcript/get/
+
+## facebook.posts.transcript.get
+
+Facebook video transcript (Facebook 视频字幕). What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise
+
+- `GET https://api.feedmcp.com/v1/facebook/posts/transcript/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one transcript object
+- Parameters: `url` (required): Link to the video post or reel (facebook.com/reel/… or …/videos/…)
+- Docs: https://feedmcp.com/apis/facebook/posts/transcript/get/
 
 # Objects
 

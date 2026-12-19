@@ -1,6 +1,6 @@
 ---
-title: "Xingtu creator profile API: $0.006 a call | FeedMCP"
-description: "A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account. $0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+title: "Xingtu creator profile API: from $0.006 a call | FeedMCP"
+description: "A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account. $0.006 ($0.07 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.006 for base rates only. Failures are free. No data is free."
 canonical: "https://feedmcp.com/apis/douyin/xingtu/creators/get/"
 ---
 [Data APIs](../../../../apis.md) / [Douyin](../../../douyin.md)
@@ -14,7 +14,7 @@ A Xingtu creator: name, avatar, gender, location, followers, content tags and th
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/douyin/xingtu/creators/get` |
 | ID | `douyin.xingtu.creators.get` |
-| Price | **$0.006** / call |
+| Price | **$0.006 ($0.07 on automatic fallback)** |
 | Returns | One Creator object |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -56,7 +56,7 @@ A Xingtu creator: name, avatar, gender, location, followers, content tags and th
 
 ## When you are charged
 
-$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 ($0.07 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.006 for base rates only. Failures are free. No data is free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -104,7 +104,7 @@ From an AI with FeedMCP installed, the `call` tool:
   "params": {
     "id": "7439277672863105076"
   },
-  "max_price": "0.006"
+  "max_price": "0.07"
 }
 ```
 
@@ -146,7 +146,7 @@ The data below is made up; the shape is the real one.
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "86e97e91c0c2a91a",
+    "catalog_revision": "463fb47a69a3763b",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -174,7 +174,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.06
 - [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Xingtu creator viewer profile](https://feedmcp.com/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
-- [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006 ($0.15 on automatic fallback)
 - [Xingtu creator cost estimate](https://feedmcp.com/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
 - [Xingtu creator content mix](https://feedmcp.com/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Xingtu creator videos](https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
@@ -194,7 +194,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the Xingtu creator profile endpoint cost?
 
-$0.006 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+$0.006 ($0.07 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.006 for base rates only. Failures are free. No data is free.
 
 ### Do I need a platform account?
 

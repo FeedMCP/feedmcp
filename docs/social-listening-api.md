@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/social-listening-api/"
 
 ## What each platform supports
 
-Generated from the live catalog (2026-12-18); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
+Generated from the live catalog (2026-12-19); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
 
 | Platform | Keyword search | Newest only | Comments | Replies to comments |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Generated from the live catalog (2026-12-18); prices are current, and each link 
 | **Bilibili** | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **Zhihu** | [✓ $0.003](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **WeChat Official Accounts** | [✓ $0.03 ($0.05 / $0.11 on automatic fallback)](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.03](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **WeChat Channels** | [✓ $0.03](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.025](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **WeChat Channels** | [✓ $0.03 ($0.11 on automatic fallback)](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.025](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **TikTok** | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **YouTube** | [✓ $0.003](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.003](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **Instagram** | [✓ $0.006](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.006](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.006](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
@@ -54,7 +54,7 @@ Base rates match individual searches. Xiaohongshu and WeChat articles may automa
 | Bilibili | $0.003 | $0.003 |
 | Zhihu | $0.003 | $0.003 |
 | WeChat Official Accounts | $0.03 | $0.11 |
-| WeChat Channels | $0.03 | $0.03 |
+| WeChat Channels | $0.03 | $0.11 |
 | TikTok | $0.003 | $0.003 |
 | YouTube | $0.003 | $0.003 |
 | Instagram | $0.006 | $0.006 |
@@ -63,9 +63,9 @@ Base rates match individual searches. Xiaohongshu and WeChat articles may automa
 | Reddit | $0.006 | $0.006 |
 | LinkedIn | $0.006 | $0.006 |
 | Pinterest | $0.006 | $0.006 |
-| **cn (8 in China)** | **$0.169** | $0.329 |
+| **cn (8 in China)** | **$0.169** | $0.409 |
 | **global (8 outside China)** | **$0.046** | $0.046 |
-| **all (all 16)** | **$0.215** | $0.375 |
+| **all (all 16)** | **$0.215** | $0.455 |
 
 ## Compared with raw scraping APIs or your own scrapers
 

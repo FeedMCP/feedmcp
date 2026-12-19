@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 ---
 # 社媒数据 API 定价
 
-纯按次付费，单次 **$0.0005 起**，无月费、余额永不过期、**失败调用扣费 $0.00**。新用户邮箱注册即送 **$0.10 免费试用额度**（免绑卡，最多可调 33 次 `$0.003` 接口）；在线自助 **$10 起充**（支持支付宝、信用卡、Apple Pay），单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。
+纯按次付费，单次 **$0.0005 起**，无月费、余额永不过期、**失败调用扣费 $0.00**。新用户邮箱注册即送 **$0.10 免费试用额度**（免绑卡，最多可调 33 次 `$0.003` 接口）；在线自助 **$10 起充**（支持微信支付、支付宝、信用卡、Apple Pay），单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。
 
 > **第 11 版价格** · 下方示例按基础价计算。部分接口会自动切换到更高的备用价，试用账户可能优先使用稳定线路。设置 X-Max-Price 或 MCP 的 max_price 可限制费用。未设置时，按余额和 Key 上限允许的档位自动切换，实际扣费见 meta.billing。
 
@@ -15,8 +15,8 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | --- | --- |
 | 按次基础价 | $0.003 / $0.006 / $0.01 / $0.025 / $0.03 / $0.04 / $0.06 / $0.09 / $0.22 |
 | 按条单价 | $0.0005 / $0.0006 |
-| 备用价 | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12（各接口适用档位见下表） |
-| 跨平台搜索 | 16 个平台全部成功，基础价合计 $0.215，含自动备用最高 $0.375。只收成功分项。 |
+| 备用价 | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12 / $0.15（各接口适用档位见下表） |
+| 跨平台搜索 | 16 个平台全部成功，基础价合计 $0.215，含自动备用最高 $0.455。只收成功分项。 |
 | 免费试用 | 注册送 **$0.10**（免绑卡）：可调 33 次 `$0.003` 接口（抖音评论/热榜、微博、知乎、B 站、TikTok、YouTube），或 3 次 `$0.03` 接口（小红书评论、公众号、视频号、抖音搜索） |
 | 最低起充与支付 | **$10 起充**（余额永不过期，无月费），支持支付宝、信用卡、Apple Pay、Google Pay，付款后数秒自动到账 |
 | 充值赠送 | 第一次单笔充 $25 以上额外送 **$5**；单笔 $25 起再享 **5%–20%** 阶梯赠送（如首充 $25 到账 $31.25） |
@@ -64,7 +64,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | 列表翻页 | 每页单独收 |
 | 按条计费的接口 | 按返回的条数收，每次有下限和上限 |
 
-## 全部 193 个接口的价格
+## 全部 194 个接口的价格
 
 ### TikTok
 
@@ -189,6 +189,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [Facebook 主页的帖子](https://feedmcp.com/zh/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.pages.posts.list` | $0.006 |
 | [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.posts.get` | $0.006 |
 | [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.posts.comments.list` | $0.006 |
+| [Facebook 视频字幕](https://feedmcp.com/zh/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `facebook.posts.transcript.get` | $0.006 |
 
 ### Pinterest
 
@@ -257,11 +258,11 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [抖音账号搜索](https://feedmcp.com/zh/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.search` | $0.003 |
 | [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.lookup` | $0.003 |
 | [星图达人搜索](https://feedmcp.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.search` | $0.006 |
-| [星图达人资料](https://feedmcp.com/zh/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.get` | $0.006 |
+| [星图达人资料](https://feedmcp.com/zh/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.get` | $0.006（自动选择备用线路时 $0.07） |
 | [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.rates.get` | $0.06 |
 | [星图达人粉丝画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.followers.get` | $0.006 |
 | [星图达人观众画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.audience.get` | $0.006 |
-| [星图达人传播数据](https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.metrics` | $0.006 |
+| [星图达人传播数据](https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.metrics` | $0.006（自动选择备用线路时 $0.15） |
 | [星图达人性价比](https://feedmcp.com/zh/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.costs.get` | $0.01 |
 | [星图达人内容分布](https://feedmcp.com/zh/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.content_mix.get` | $0.006 |
 | [星图达人的作品](https://feedmcp.com/zh/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.xingtu.creators.videos.list` | $0.006 |
@@ -311,7 +312,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.videos.list` | $0.03 |
 | [视频号作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.get` | $0.03 |
 | [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.comments.list` | $0.03 |
-| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.search` | $0.03 |
+| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.search` | $0.03（自动选择备用线路时 $0.11） |
 | [视频号评论的回复](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.videos.comments.replies.list` | $0.025 |
 | [视频号直播回放](https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `wechat_channels.users.live_replays.list` | $0.09 |
 
@@ -382,7 +383,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 
 ### 怎么充值？
 
-在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)可以直接在线自助充值（最低 $10 起，支持支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账，余额永不过期）。单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。如需大额对公或开票，也可以在同页留言或写信到 support@feedmcp.com。
+在[控制台的充值页](https://feedmcp.com/zh/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)可以直接在线自助充值（最低 $10 起，支持微信支付、支付宝、信用卡、Apple Pay、Google Pay，付款后几秒内自动到账，余额永不过期）。单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。如需大额对公或开票，也可以在同页留言或写信到 support@feedmcp.com。
 
 ### 充得多有优惠吗？
 

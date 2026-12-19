@@ -34,7 +34,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 }
 ```
 
-还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [12 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
+还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
 ## 2. 在 AI 里可以覆盖的 7 个视频号接口
 
@@ -44,7 +44,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 | [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat_channels.users.videos.list` | 一个视频号发过的作品，从新到旧，带点赞、收藏、转发和评论数，可翻页 | $0.03 |
 | [视频号作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat_channels.videos.get` | 一条作品的文案、封面、时长、作者，以及点赞、收藏、转发和评论数 | $0.03 |
 | [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat_channels.videos.comments.list` | 一条作品下的评论：内容、时间、评论者、地区和点赞数，可翻页 | $0.03 |
-| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat_channels.videos.search` | 通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页 | $0.03 |
+| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat_channels.videos.search` | 通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页 | $0.03（自动选择备用线路时 $0.11） |
 | [视频号评论的回复](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat_channels.videos.comments.replies.list` | 一条视频号评论下面的回复：内容、时间、回复者和点赞数，可往后翻页 | $0.025 |
 | [视频号直播回放](https://feedmcp.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `wechat_channels.users.live_replays.list` | 一个视频号的直播回放：标题、开播时间、时长、封面，以及点赞、评论、转发和收藏数，可往后翻页 | $0.09 |
 

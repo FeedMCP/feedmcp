@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/roadmap/"
 ---
 # Roadmap and requests
 
-193 endpoints on 21 platforms today. No fixed dates for what comes next: the more people ask, the sooner; each lands in the [changelog](https://feedmcp.com/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) the day it ships.
+194 endpoints on 21 platforms today. No fixed dates for what comes next: the more people ask, the sooner; each lands in the [changelog](https://feedmcp.com/changelog/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) the day it ships.
 
 ## Under consideration
 

@@ -1,6 +1,6 @@
 ---
-title: "Facebook MCP 服务：4 个接口，让 Claude、Cursor 读 Facebook | FeedMCP"
-description: "Facebook 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 4 个 Facebook 接口，每次 $0.006 起，免登录无封号风险。"
+title: "Facebook MCP 服务：5 个接口，让 Claude、Cursor 读 Facebook | FeedMCP"
+description: "Facebook 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 5 个 Facebook 接口，每次 $0.006 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/facebook/"
 ---
 [MCP](../mcp.md) / [Facebook](../apis/facebook.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/facebook/"
 
 # Facebook MCP 服务：让 Claude、Cursor 与 AI 直接读 Facebook 数据
 
-一行配置把 **Facebook MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **4 个 Facebook 公开数据接口**。每次 **$0.006 起**，按次付费，失败不收费，无需 Facebook 账号或 Cookie。
+一行配置把 **Facebook MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **5 个 Facebook 公开数据接口**。每次 **$0.006 起**，按次付费，失败不收费，无需 Facebook 账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -34,9 +34,9 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 }
 ```
 
-还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [12 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
+还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
-## 2. 在 AI 里可以覆盖的 4 个 Facebook 接口
+## 2. 在 AI 里可以覆盖的 5 个 Facebook 接口
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 | [Facebook 主页的帖子](https://feedmcp.com/zh/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `facebook.pages.posts.list` | 公开主页发的帖子：正文、时间、表情回应、评论、分享和播放数，每页 3 条，可往后翻页 | $0.006 |
 | [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `facebook.posts.get` | 一条公开帖子的正文、图片、作者、时间，以及表情回应、评论、分享和播放数 | $0.006 |
 | [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `facebook.posts.comments.list` | 一条公开帖子下的评论：内容、时间、评论者、表情回应和回复数，每页 10 条 | $0.006 |
+| [Facebook 视频字幕](https://feedmcp.com/zh/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `facebook.posts.transcript.get` | Facebook 视频帖或 Reel 说了什么，全文；先用平台字幕，没有就 AI 转写（2 分钟以内的视频） | $0.006 |
 
 ## 3. 装好后直接对 AI 这样说
 

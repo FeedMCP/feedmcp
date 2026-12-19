@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/integrations/"
 ---
 # Connect FeedMCP to your AI client or workflow
 
-Connect FeedMCP's remote MCP server (`https://api.feedmcp.com/mcp`) or OpenAPI spec (`https://feedmcp.com/openapi.json`) to your favorite AI assistant or automation tool to query 193 endpoints across 21 social platforms.
+Connect FeedMCP's remote MCP server (`https://api.feedmcp.com/mcp`) or OpenAPI spec (`https://feedmcp.com/openapi.json`) to your favorite AI assistant or automation tool to query 194 endpoints across 21 social platforms.
 
 | Client / Tool | Method | Guide |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ Connect FeedMCP's remote MCP server (`https://api.feedmcp.com/mcp`) or OpenAPI s
 | Cursor | Native remote MCP (`~/.cursor/mcp.json`) | [Read guide →](https://feedmcp.com/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | OpenAI Codex CLI | Native remote MCP (`~/.codex/config.toml`) | [Read guide →](https://feedmcp.com/integrations/codex/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | Windsurf | Native remote MCP (`mcp_config.json`) | [Read guide →](https://feedmcp.com/integrations/windsurf/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| Google Antigravity | Native remote MCP (`mcp_config.json` or `agy mcp add`) | [Read guide →](https://feedmcp.com/integrations/antigravity/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | Cherry Studio | GUI remote MCP (Streamable HTTP) | [Read guide →](https://feedmcp.com/integrations/cherry-studio/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | ChatGPT (connectors / Custom GPT Actions) | Remote MCP connector (OAuth sign-in), or Custom GPT Actions (`/openapi.json`) | [Read guide →](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | DeepSeek | MCP client (Cherry Studio / Cline) or Function Calling | [Read guide →](https://feedmcp.com/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |

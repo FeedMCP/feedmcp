@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-18)
+## Douyin Hot Search (2026-12-19)
 
-0. 习近平主席的G20峰会时间
-1. 76人111:108险胜独行侠 (11.1M)
-2. 东北冰浮堪称抗冻挑战 (11.0M)
-3. 海南自贸港发布“成绩单” (10.9M)
-4. 卢拉回应拒绝签署G20宣言 (10.8M)
-5. 就好像你曾在我隔壁的班级 (10.2M)
-6. 明天考研 (10.0M)
-7. 吴宜泽4:0张安达 (8.9M)
-8. 东北猫冬美食大赏 (8.9M)
-9. 伦纳德接受左膝关节镜手术 (8.8M)
+0. 80秒回顾习近平美国之行重要时刻
+1. 2027考研开考 (12.0M)
+2. 小个子的跨年穿搭 (12.0M)
+3. 工业经济持续向新向优发展 (11.9M)
+4. “尊界V800事件”调查结果发布 (11.2M)
+5. 冬天的鲜香麻辣都在锅里 (10.6M)
+6. 特朗普与李在明举行会晤 (10.3M)
+7. 一人留一句考研祝福 (9.2M)
+8. 羽球人的神图单发 (8.8M)
+9. Claude提出270项生物学猜想 (8.5M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-18)
+## Weibo Hot Search (2026-12-19)
 
-0. 习主席的迈阿密时间
-1. 字节TikTok被欧盟罚137亿 (2.0M)
-2. 库迪门店回应女生向服务员泼咖啡 (967.1K)
-3. 塑造合作共赢新格局 (728.7K)
-4. 剖腹产签字时在同意书上多写一句 (719.0K)
-5. 美国会压倒性推翻特朗普否决 (519.1K)
-6. 吉林大学 (491.2K)
-7. 暮光之城
-8. 律师谈LGD老板发文 (487.9K)
-9. 上海女子买54元彩票中1717万大奖 (367.3K)
+0. 习主席赴美国出席G20峰会纪实
+1. 考研政治 (3.4M)
+2. 尊界V800调查结果公布 (2.5M)
+3. 推动农业农村现代化迈出坚实步伐 (1.7M)
+4. 世界第一例试管婴儿怎么样了 (1.0M)
+5. 考研政治答案 (905.9K)
+6. 顺丰回应王自如丢件 (774.1K)
+7. 考研管综 (604.4K)
+8. 漫威提前上映从造势变埋雷 (416.4K)
+9. 四部门约谈哈尔滨政府主要负责人 (410.5K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-18)
+## Bilibili Hot Search (2026-12-19)
 
-1. 羊年春晚主题主标识为何是它 (2.9M)
-2. 人间异想计划首测PV (2.7M)
-3. 徐静雨评弗拉格首次四双 (1.9M)
-4. 如何看待AI突防加密体系 (1.7M)
-5. 盘点BLG年度十大精彩团战 (1.3M)
-6. 沈腾 我是钢铁侠我摊牌啦 (1.2M)
-7. 2027研考在即 (1.0M)
-8. 76人马克西压哨三分锁定胜局 (983.6K)
-9. 复联5全剧透激情吐槽 (861.7K)
-10. 镇魂街项昆仑救场 (826.1K)
+1. 2026你登陆B站多少天 (26.0M)
+2. 韩立被困血罗罩 (23.8M)
+3. 央视披露尊界V800调查细节 (9.1M)
+4. 尊界V800踏板支架断裂原因查明 (5.1M)
+5. 在B站就能玩到的搜打撤 (2.8M)
+6. BLG庆功宴上有哪些趣事 (2.3M)
+7. B站跨年五月天阿信笑忘歌 (2.1M)
+8. 德爷吃蝌蚪喷射性呕吐 (2.0M)
+9. ChatGPT Skydive登陆Windows (1.9M)
+10. AI冲击数学能转专业吗 (1.6M)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-18)
+## Zhihu Hot List (2026-12-19)
 
-1. 00后交大「本质哥」全网求见梁文锋，声称让周受资当CFO，如何看待其创业构想？为何引发创投圈热议？ (24.0M)
-2. 如何看待美国总统特朗普在《爱泼斯坦档案透明法案II》即将生效前几分钟将其否决？ (7.0M)
-3. 欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？ (5.4M)
-4. 如何看待媒体曝美国科学家为了研究悲伤，杀死了十二只郊狼的终生伴侣？ (4.7M)
-5. 雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？ (2.7M)
-6. 周杰伦以前能捧红蔡依林、南拳妈妈等人，现在为何捧不红曹杨、派伟俊等人？ (2.6M)
-7. 程序员1年迟到2852分钟被辞退，迟到时长折算为旷工有何依据？零散的加班时间能否累计计算加班费？ (2.5M)
-8. 怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？ (2.2M)
-9. 鱼类一生都在水中，为什么它们的皮肤不会泡胀腐烂？ (2.1M)
-10. 水谷隼投资失败称「8000万奖金一瞬间就没了，速度和孙颖莎拉球一样快」，亏钱真能和孙颖莎拉球一样快吗？ (2.1M)
+1. 三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？ (140.0M)
+2. 南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？ (9.8M)
+3. 路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？ (8.7M)
+4. 西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？ (7.3M)
+5. 2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？ (6.7M)
+6. 江淮汽车因制动踏板设计问题召回25321辆尊界，尊界发布召回补偿方案，能保护尊界车主的权益吗？ (6.0M)
+7. 复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？ (3.1M)
+8. 大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？ (2.4M)
+9. 如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？ (2.3M)
+10. 如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？ (2.1M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-18)
+## Kuaishou Trending (2026-12-19)
 
-0. 习近平主席的G20峰会时间
-1. 武契奇重任塞尔维亚前进党主席 (11.1M)
-2. 羊年春晚吉祥物发布 (11.1M)
-3. 数看2026“三农”成绩单 (11.1M)
-4. 用平淡幸福文案记录2026 (11.1M)
-5. TikTok被欧盟委员会罚款 (11.1M)
-6. 黑色羽绒服选美大赛 (0)
-7. 直击海南自贸港封关一周年 (11.1M)
-8. 考研倒计时1天我们一“研”为定 (11.0M)
-9. 爱德黎的2026世界存档 (10.9M)
+0. 习近平主席同多国领导人广泛接触
+1. 尊界V800调查结果公布 (11.3M)
+2. 2027考研今日正式启幕 (11.3M)
+3. 中央农村工作会议释放三个信号 (11.3M)
+4. 江淮召回部分尊界汽车 (11.3M)
+5. 湖人客场再胜森林狼 (11.3M)
+6. 铁铁超火播 吃喝日用团购特惠 (0)
+7. 四部门约谈哈尔滨政府主要负责人 (11.1M)
+8. 结构强度设计究竟指的是什么 (10.9M)
+9. 男子订婚后因是试管婴儿被退婚 (10.7M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-18)
+## X (Twitter) Trends (2026-12-19)
 
-1. Chargers
-2. Herbert
-3. #AvengersDoomsday
-4. Quentin Johnston
-5. Mike Evans
-6. Purdy
-7. Ladd McConkey
-8. #FTTB
-9. Deebo
-10. #SFvsLAC
+1. Indiana
+2. Nick Marsh
+3. Charlie Becker
+4. Hoover
+5. #SmackDown
+6. Cignetti
+7. Matt Turner
+8. Luka
+9. #iufb
+10. Bear Bachmeier
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

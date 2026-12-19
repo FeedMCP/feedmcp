@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/answers/can-ai-read-wechat-channels/"
 
 | 接口 | ID | 单价 | 用途 |
 | --- | --- | --- | --- |
-| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.videos.search` | $0.03 | 通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页 |
+| [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.videos.search` | $0.03（自动选择备用线路时 $0.11） | 通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页 |
 | [视频号账号资料](https://feedmcp.com/zh/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.get` | $0.03 | 视频号的名字、简介、头像、地区、认证和作品数 |
 | [视频号账号的作品](https://feedmcp.com/zh/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.users.videos.list` | $0.03 | 一个视频号发过的作品，从新到旧，带点赞、收藏、转发和评论数，可翻页 |
 | [视频号作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) | `wechat_channels.videos.comments.list` | $0.03 | 一条作品下的评论：内容、时间、评论者、地区和点赞数，可翻页 |

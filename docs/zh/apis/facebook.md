@@ -1,5 +1,5 @@
 ---
-title: "Facebook API：4 个接口，按次付费 | FeedMCP"
+title: "Facebook API：5 个接口，按次付费 | FeedMCP"
 description: "Facebook 数据接口：内容、评论和账号，每次 $0.006 起，失败不收费，不需要 Facebook 账号。"
 canonical: "https://feedmcp.com/zh/apis/facebook/"
 ---
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 
 # Facebook 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 4 个 Facebook 公开数据接口，覆盖内容、评论和账号，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Facebook 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 5 个 Facebook 公开数据接口，覆盖内容、评论和账号，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Facebook 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
-## 4 个接口
+## 5 个接口
 
 ### 内容（2）
 
@@ -30,6 +30,12 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
 | [Facebook 公开主页](https://feedmcp.com/zh/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 公开主页的名字、头像、简介、类别、官网、粉丝数和点赞数 | $0.006 |
+
+### 字幕（1）
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [Facebook 视频字幕](https://feedmcp.com/zh/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Facebook 视频帖或 Reel 说了什么，全文；先用平台字幕，没有就 AI 转写（2 分钟以内的视频） | $0.006 |
 
 ## 一个典型用法和它的花费
 

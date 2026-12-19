@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/zh/social-listening-api/"
 
 ## 每个平台能做什么
 
-下表按接口目录自动生成，价格是实时价格（2026-12-18），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
+下表按接口目录自动生成，价格是实时价格（2026-12-19），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
 
 | 平台 | 关键词搜索内容 | 只看新内容 | 评论 | 二级回复 |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ canonical: "https://feedmcp.com/zh/social-listening-api/"
 | **B 站** | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **知乎** | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **微信公众号** | [✓ $0.03（自动选择备用线路时 $0.05 / $0.11）](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **视频号** | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.025](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **视频号** | [✓ $0.03（自动选择备用线路时 $0.11）](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.025](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **TikTok** | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **YouTube** | [✓ $0.003](https://feedmcp.com/zh/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **Instagram** | [✓ $0.006](https://feedmcp.com/zh/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.006](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.006](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
@@ -54,7 +54,7 @@ curl "https://api.feedmcp.com/v1/search/posts?keyword=iPhone%2017&platforms=weib
 | B 站 | $0.003 | $0.003 |
 | 知乎 | $0.003 | $0.003 |
 | 微信公众号 | $0.03 | $0.11 |
-| 视频号 | $0.03 | $0.03 |
+| 视频号 | $0.03 | $0.11 |
 | TikTok | $0.003 | $0.003 |
 | YouTube | $0.003 | $0.003 |
 | Instagram | $0.006 | $0.006 |
@@ -63,9 +63,9 @@ curl "https://api.feedmcp.com/v1/search/posts?keyword=iPhone%2017&platforms=weib
 | Reddit | $0.006 | $0.006 |
 | LinkedIn | $0.006 | $0.006 |
 | Pinterest | $0.006 | $0.006 |
-| **cn（国内 8 个）** | **$0.169** | $0.329 |
+| **cn（国内 8 个）** | **$0.169** | $0.409 |
 | **global（海外 8 个）** | **$0.046** | $0.046 |
-| **all（全部 16 个）** | **$0.215** | $0.375 |
+| **all（全部 16 个）** | **$0.215** | $0.455 |
 
 ## 和直接接原始接口、自己写爬虫比
 

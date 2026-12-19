@@ -16,7 +16,7 @@ Raw social media APIs often offer several Web and App variants per platform, wit
 | --- | --- | --- |
 | Upstream coverage | Combines **multiple global & Chinese sources**: China social + WeChat Index + global social + 4 Ad Libraries + TikTok Shop + transcripts | Usually platform-specific, with ad library and specialized feature coverage varying by service |
 | Response JSON shape | **Unified schema across all 21 platforms** (compact, predictable fields; saves >85% LLM tokens) | Raw internal App/Web payloads (hundreds of deeply nested fields that bloat LLM context) |
-| Endpoint curation | **1 canonical, live-verified endpoint per action** (193 total) | Multiple Web and App variants may require continued evaluation and adaptation |
+| Endpoint curation | **1 canonical, live-verified endpoint per action** (194 total) | Multiple Web and App variants may require continued evaluation and adaptation |
 | MCP & Agent UX | Hosted `https://api.feedmcp.com/mcp` with 4 compact tools (`find`, `describe`, `call`, `account`) | Agent integrations often require a wrapper and a curated tool list |
 | Spend safety | `X-Max-Price` ceiling + 24h `Idempotency-Key` replay + per-key budget caps | Per-call caps and idempotency depend on the service |
 
@@ -32,7 +32,7 @@ Raw social media APIs often offer several Web and App variants per platform, wit
 ## Next steps
 
 - [Unified object schemas](https://feedmcp.com/docs/objects/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [12 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [15 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Full price book](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
 ## Questions

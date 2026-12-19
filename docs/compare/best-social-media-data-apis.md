@@ -8,13 +8,13 @@ canonical: "https://feedmcp.com/compare/best-social-media-data-apis/"
 
 # Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators
 
-If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 193 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
+If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 194 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
 
 ## Side-by-side comparison
 
 | Criteria | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | Raw API aggregators |
 | --- | --- | --- | --- | --- | --- |
-| Focus & schema | 21 platforms, 193 endpoints, **unified JSON schema** (multi-source live-verified) | 21 platforms, 252 endpoints, unified schema | 21 platforms, 165 endpoints + search + 175 datasets | 120+ LLMs + 37 providers (6,000+ **unnormalized raw endpoints**) | Hundreds of **raw Web/App scraper endpoints** (no unified schema) |
+| Focus & schema | 21 platforms, 194 endpoints, **unified JSON schema** (multi-source live-verified) | 21 platforms, 252 endpoints, unified schema | 21 platforms, 165 endpoints + search + 175 datasets | 120+ LLMs + 37 providers (6,000+ **unnormalized raw endpoints**) | Hundreds of **raw Web/App scraper endpoints** (no unified schema) |
 | WeChat Search & WeChat Index | ✅ Both supported (+ verified owner & article stats) | ✅ Both supported | ❌ Not listed | ❌ Not normalized | ⭕ Basic search only; no WeChat Index/owner |
 | Douyin Xingtu, Ocean Engine & XHS PGY | ✅ All three covered (12 Xingtu + 9 Index + 15 PGY) | ✅ All three covered | ⭕ Xingtu & PGY; no Ocean Engine Index | ⭕ Raw pass-through only | ✅ Raw upstream endpoints |
 | Ad Libraries & Video Transcripts | ✅ Meta/Google/TikTok/LinkedIn Ads + 7-platform transcripts | ✅ Ad libraries + transcripts | ❌ No global ad libraries | ⭕ Third-party pass-through | ❌ No Meta/Google/LinkedIn ad libraries |
@@ -36,7 +36,7 @@ If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global 
 
 ## Next steps
 
-- [All 21 platforms & 193 endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [All 21 platforms & 194 endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Remote MCP setup](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Transparent pricing](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
@@ -44,7 +44,7 @@ If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global 
 
 ### Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators
 
-If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 193 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
+If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 194 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
 
 ### Can I test FeedMCP data quality before paying?
 

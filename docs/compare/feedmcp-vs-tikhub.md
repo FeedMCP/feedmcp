@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/compare/feedmcp-vs-tikhub/"
 
 # FeedMCP vs TikHub: multi-platform social media data API compared on price, platforms, MCP and cross-platform search
 
-**TikHub** lists 1,000+ endpoints across 16 platforms on its site (often several Web and App variants per platform) and charges per request. **FeedMCP** offers one curated endpoint per action (193 across 21 platforms), returns the same fields on every platform and does not charge failed calls. It can also **search 16 platforms by keyword in one request**, which fits "type a brand, see every platform" monitoring and AI agents that use one MCP address. Pick FeedMCP for merged cross-platform results, one schema and spend controls.
+**TikHub** lists 1,000+ endpoints across 16 platforms on its site (often several Web and App variants per platform) and charges per request. **FeedMCP** offers one curated endpoint per action (194 across 21 platforms), returns the same fields on every platform and does not charge failed calls. It can also **search 16 platforms by keyword in one request**, which fits "type a brand, see every platform" monitoring and AI agents that use one MCP address. Pick FeedMCP for merged cross-platform results, one schema and spend controls.
 
 ## Type a brand, search 8 Chinese platforms at once
 
@@ -26,7 +26,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 
 | Criteria | FeedMCP | TikHub |
 | --- | --- | --- |
-| Platforms & endpoints | 21 platforms, 193 endpoints, one endpoint per action | 16 platforms, 1,000+ endpoints, often several series per platform (Web, App V3…) |
+| Platforms & endpoints | 21 platforms, 194 endpoints, one endpoint per action | 16 platforms, 1,000+ endpoints, often several series per platform (Web, App V3…) |
 | Platforms only one side has | Telegram, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, WeChat Search and WeChat Index | Xigua, Lemon8, plus datasets and a Douyin / TikTok live-room WebSocket |
 | Response fields | Every platform maps to the same Post, Comment and Account objects | Common `code / message / data` envelope; fields inside `data` vary by platform and API series |
 | Cross-platform keyword search | ✅ `search.posts` searches up to 16 platforms in one request and merges the results | No merged cross-platform search listed on its site; call each platform separately |

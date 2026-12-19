@@ -1,6 +1,6 @@
 ---
 title: "Import the FeedMCP OpenAPI Spec into Postman or Apifox to Test Social Media Data APIs | FeedMCP"
-description: "All 193 FeedMCP data endpoints are described in one public OpenAPI 3.1 file (https://feedmcp.com/openapi.json). Import it by URL into Postman or Apifox to…"
+description: "All 194 FeedMCP data endpoints are described in one public OpenAPI 3.1 file (https://feedmcp.com/openapi.json). Import it by URL into Postman or Apifox to…"
 canonical: "https://feedmcp.com/integrations/postman-apifox/"
 ---
 [Integrations](../integrations.md) / Postman / Apifox
@@ -8,14 +8,14 @@ canonical: "https://feedmcp.com/integrations/postman-apifox/"
 
 # Import the FeedMCP OpenAPI Spec into Postman or Apifox to Test Social Media Data APIs
 
-All 193 FeedMCP data endpoints are described in one public OpenAPI 3.1 file (`https://feedmcp.com/openapi.json`). Import it by URL into Postman or Apifox to see every endpoint's parameters and response fields, set a Bearer key once, test TikTok, YouTube, Instagram, X, Reddit and Xiaohongshu calls, then generate Python, Node.js or curl code.
+All 194 FeedMCP data endpoints are described in one public OpenAPI 3.1 file (`https://feedmcp.com/openapi.json`). Import it by URL into Postman or Apifox to see every endpoint's parameters and response fields, set a Bearer key once, test TikTok, YouTube, Instagram, X, Reddit and Xiaohongshu calls, then generate Python, Node.js or curl code.
 
 | Item | Value |
 | --- | --- |
 | Method | Import OpenAPI 3.1 by URL (`/openapi.json`) |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| Coverage | 21 platforms · 193 endpoints |
+| Coverage | 21 platforms · 194 endpoints |
 | Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
@@ -70,11 +70,11 @@ Set a total spend cap on the API key in the console, and use `X-Max-Price` / `ma
 
 ### Which platforms can Postman / Apifox read through FeedMCP?
 
-All 21 platforms and 193 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
+All 21 platforms and 194 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
 
 ### How many requests does the import create?
 
-All 193 data endpoints, all GET requests. The free catalog endpoints for search, prices and status (`/v1/catalog/search`, `/v1/catalog/prices`, `/v1/catalog/status`) aren't in the file; add them as new requests if you need them.
+All 194 data endpoints, all GET requests. The free catalog endpoints for search, prices and status (`/v1/catalog/search`, `/v1/catalog/prices`, `/v1/catalog/status`) aren't in the file; add them as new requests if you need them.
 
 ## Other AI client guides
 
@@ -83,6 +83,7 @@ All 193 data endpoints, all GET requests. The free catalog endpoints for search,
 - [Cursor](https://feedmcp.com/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)：Native remote MCP (`~/.cursor/mcp.json`)
 - [OpenAI Codex CLI](https://feedmcp.com/integrations/codex/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)：Native remote MCP (`~/.codex/config.toml`)
 - [Windsurf](https://feedmcp.com/integrations/windsurf/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)：Native remote MCP (`mcp_config.json`)
+- [Google Antigravity](https://feedmcp.com/integrations/antigravity/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)：Native remote MCP (`mcp_config.json` or `agy mcp add`)
 - [Cherry Studio](https://feedmcp.com/integrations/cherry-studio/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)：GUI remote MCP (Streamable HTTP)
 - [ChatGPT (connectors / Custom GPT Actions)](https://feedmcp.com/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)：Remote MCP connector (OAuth sign-in), or Custom GPT Actions (`/openapi.json`)
 - [DeepSeek](https://feedmcp.com/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)：MCP client (Cherry Studio / Cline) or Function Calling

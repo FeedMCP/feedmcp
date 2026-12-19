@@ -26,7 +26,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 
 | 对比维度 | FeedMCP | JustOneAPI |
 | --- | --- | --- |
-| 定位 | 社交媒体数据：21 个国内外平台、193 个接口 | 社交媒体 + 电商 + 生活服务 + 房产数据 |
+| 定位 | 社交媒体数据：21 个国内外平台、194 个接口 | 社交媒体 + 电商 + 生活服务 + 房产数据 |
 | 电商 | TikTok Shop 商品搜索、详情、评价和店铺商品 | 淘宝天猫、京东、得物、闲鱼、1688、AliExpress、Shopee、亚马逊、抖音电商、小红书电商、TikTok Shop 等 |
 | 海外社媒 | TikTok、YouTube、Instagram、X、Threads、Reddit、LinkedIn、Facebook、Pinterest、Telegram | TikTok、YouTube、Instagram、X、Reddit、LinkedIn、Facebook |
 | 广告库 | Meta 广告库、Google 广告透明中心、TikTok 与 LinkedIn 广告 | 文档未列出海外广告库 |

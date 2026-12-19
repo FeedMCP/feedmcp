@@ -1,5 +1,5 @@
 ---
-title: "短视频与长视频字幕/逐字稿提取 API（7 个接口，$0.006 起） | FeedMCP"
+title: "短视频与长视频字幕/逐字稿提取 API（8 个接口，$0.006 起） | FeedMCP"
 description: "免下载视频文件：直接提取 TikTok、YouTube、Instagram Reels、X、Reddit、LinkedIn 及 Meta 广告视频的纯文本逐字稿与时间戳字幕。"
 canonical: "https://feedmcp.com/zh/roles/transcripts/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/roles/transcripts/"
 
 给 AI 喂一条视频最省 Token 的方式不是传几十 MB 的视频文件，而是直接读取它的逐字稿（Transcript）。FeedMCP 提供 7 个平台的统一字幕提取接口，返回完整文本 `text` 与分段时间戳 `segments`，每次调用 **$0.006**，无字幕或超出转写时长上限时不收费。
 
-## 全部 7 个接口与价格
+## 全部 8 个接口与价格
 
 | 平台 | 接口 | ID | 每次价格 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ canonical: "https://feedmcp.com/zh/roles/transcripts/"
 | [LinkedIn](https://feedmcp.com/zh/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [LinkedIn 视频字幕](https://feedmcp.com/zh/apis/linkedin/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `linkedin.posts.transcript.get` | $0.006 |
 | [Reddit](https://feedmcp.com/zh/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Reddit 视频字幕](https://feedmcp.com/zh/apis/reddit/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `reddit.posts.transcript.get` | $0.006 |
 | [Meta 广告库](https://feedmcp.com/zh/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Meta 广告视频字幕](https://feedmcp.com/zh/apis/meta/ads/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `meta.ads.transcript.get` | $0.006 |
+| [Facebook](https://feedmcp.com/zh/apis/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Facebook 视频字幕](https://feedmcp.com/zh/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `facebook.posts.transcript.get` | $0.006 |
 
 ## 在 AI（MCP）里直接这样说
 
@@ -32,7 +33,7 @@ canonical: "https://feedmcp.com/zh/roles/transcripts/"
 
 ### 短视频与长视频字幕/逐字稿提取 API覆盖哪些平台？多少钱一次？
 
-共包含 **7 个跨平台统一接口**，单次调用 **$0.006 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
+共包含 **8 个跨平台统一接口**，单次调用 **$0.006 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
 
 ### 不同平台返回的字段格式一样吗？
 

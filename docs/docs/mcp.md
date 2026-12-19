@@ -22,7 +22,7 @@ Install: see [MCP](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=do
 
 ## Why 4 compact tools instead of 100+ tool schemas?
 
-Connecting separate MCP servers for **YouTube, X (Twitter), Instagram, TikTok, LinkedIn and Reddit** loads dozens or hundreds of tool definitions into the LLM on every turn—bloating the context window and increasing wrong-tool selection. FeedMCP exposes **193 normalized endpoints across 21 platforms** (including Meta, Google, LinkedIn and TikTok Ad Libraries, Threads, Telegram, Pinterest and Chinese platforms) behind **4 compact discovery and execution tools**. Looking up endpoints (`find`) and inspecting schemas/prices (`describe`) cost **$0.00**.
+Connecting separate MCP servers for **YouTube, X (Twitter), Instagram, TikTok, LinkedIn and Reddit** loads dozens or hundreds of tool definitions into the LLM on every turn—bloating the context window and increasing wrong-tool selection. FeedMCP exposes **194 normalized endpoints across 21 platforms** (including Meta, Google, LinkedIn and TikTok Ad Libraries, Threads, Telegram, Pinterest and Chinese platforms) behind **4 compact discovery and execution tools**. Looking up endpoints (`find`) and inspecting schemas/prices (`describe`) cost **$0.00**.
 
 For backend scripts and hybrid pipelines, every MCP endpoint maps 1:1 to our REST API, the machine-readable **[OpenAPI 3.1 spec](https://feedmcp.com/openapi.json)**, and zero-dependency official SDKs (**Python**: `pip install feedmcp-sdk` · **TypeScript / Node.js**: `npm install feedmcp`).
 

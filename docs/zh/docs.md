@@ -19,7 +19,7 @@ canonical: "https://feedmcp.com/zh/docs/"
 
 ## 在线调试文档与官方 SDK
 
-- **Apifox 中文在线调试文档**（全部 193 个接口按 21 平台分组，支持在线试调与 Markdown/LLMs.txt）：[feedmcp.apifox.cn](https://feedmcp.apifox.cn)
+- **Apifox 中文在线调试文档**（全部 194 个接口按 21 平台分组，支持在线试调与 Markdown/LLMs.txt）：[feedmcp.apifox.cn](https://feedmcp.apifox.cn)
 - **官方 Python SDK（零依赖）**：`pip install feedmcp-sdk`（[PyPI](https://pypi.org/project/feedmcp-sdk/) · [GitHub](https://github.com/FeedMCP/feedmcp) · [193 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)）
 - **官方 JS / TS SDK（零依赖）**：`npm install feedmcp`（[npm](https://www.npmjs.com/package/feedmcp)）
 

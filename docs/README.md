@@ -1,4 +1,4 @@
-# FeedMCP Full Documentation Mirror (21 Platforms · 193 Endpoints)
+# FeedMCP Full Documentation Mirror (21 Platforms · 194 Endpoints)
 
 > Mirrored daily from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) (English & Simplified Chinese are mirrored in this repo; all 14 localized versions are live on feedmcp.com). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
 >
@@ -17,7 +17,7 @@
 
 - [Bilibili MCP Server: 8 Endpoints for AI Agents](./mcp/bilibili.md)
 - [Douyin MCP Server: 29 Endpoints for AI Agents](./mcp/douyin.md)
-- [Facebook MCP Server: 4 Endpoints for AI Agents](./mcp/facebook.md)
+- [Facebook MCP Server: 5 Endpoints for AI Agents](./mcp/facebook.md)
 - [Google Ads Transparency MCP Server: 3 Endpoints for AI Agents](./mcp/google.md)
 - [Instagram MCP Server (Hosted OAuth 2.1, No Login): 9 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/instagram.md)
 - [Kuaishou MCP Server: 8 Endpoints for AI Agents](./mcp/kuaishou.md)
@@ -39,6 +39,7 @@
 
 ## 2. AI Client Integrations (12 Clients)
 
+- [Connect FeedMCP to Google Antigravity (Social Media Data MCP & API)](./integrations/antigravity.md)
 - [Connect ChatGPT to Live Reddit, X, YouTube, TikTok, Instagram & LinkedIn via OAuth MCP](./integrations/chatgpt.md)
 - [Connect FeedMCP to Cherry Studio (Social Media Data MCP & API)](./integrations/cherry-studio.md)
 - [Chinese AI Clients for FeedMCP: Doubao Work, QwenWork, Coze, Trae, CodeBuddy, Lingma & Dify](./integrations/china-ai-clients.md)
@@ -72,7 +73,7 @@
 - [Creator Marketing & Influencer Rate Card API (Douyin Xingtu & Xiaohongshu PGY)（27 endpoints，$0.003 and up）](./roles/creators.md)
 - [Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop)（4 endpoints，$0.006 and up）](./roles/ecommerce.md)
 - [Multi-Platform Social Media Search & Brand Mention API（36 endpoints，$0.0006 and up）](./roles/search.md)
-- [Video Transcript & Subtitle Extraction API（7 endpoints，$0.006 and up）](./roles/transcripts.md)
+- [Video Transcript & Subtitle Extraction API（8 endpoints，$0.006 and up）](./roles/transcripts.md)
 - [Real-Time Trending Topics & Search Index API（19 endpoints，$0.003 and up）](./roles/trends.md)
 
 ## 5. Guides & Comparisons
@@ -117,13 +118,14 @@
 ## 6. Free Hot Search Tools
 
 - [Douyin (Chinese TikTok) Comment Exporter (Free): CSV, Excel & Replies](./tools/douyin-comment-export.md)
+- [Douyin Creator Videos Exporter (Free): Export a Creator’s Videos to CSV](./tools/douyin-creator-videos-export.md)
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-18 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-18 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-18 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-18 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-18 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-18 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-19 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-19 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-19 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-19 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-19 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-19 Zhihu Hot List](./tools/hot-search/zhihu.md)
 - [WeChat Official Account Article Exporter (Markdown) & Read Count Lookup](./tools/wechat-article-export.md)
 - [WeChat Index Online Lookup: 30-Day Daily Trend & CSV / Excel Export](./tools/wechat-index.md)
 - [Xiaohongshu (RedNote) Comment Exporter (Free): Export CSV, Excel & Replies](./tools/xiaohongshu-comment-export.md)
@@ -189,12 +191,12 @@
 - [How do I fix Xiaohongshu error 461 or missing xsec_token when fetching notes?](./answers/xiaohongshu-error-461-xsec-token.md)
 - [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](./answers/youtube-transcript-api-ip-blocked.md)
 
-## 8. All 193 Endpoints across 21 Platforms
+## 8. All 194 Endpoints across 21 Platforms
 
 ### Platform Hubs
 - [Bilibili Data API (2026): Video Search, Views/Coins/Favorites & Comments](./apis/bilibili.md)
 - [Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu](./apis/douyin.md)
-- [Facebook API: 4 endpoints, pay per call](./apis/facebook.md)
+- [Facebook API: 5 endpoints, pay per call](./apis/facebook.md)
 - [Google Ads Transparency API: 3 endpoints, pay per call](./apis/google.md)
 - [Instagram Public Data API (2026): Search Reels, Hashtag Posts, Profiles, Comments & Transcripts](./apis/instagram.md)
 - [Kuaishou API: 8 endpoints, pay per call](./apis/kuaishou.md)
@@ -250,22 +252,23 @@
 - [Xingtu creator content mix API: $0.006 a call](./apis/douyin/xingtu/creators/content_mix/get.md)
 - [Xingtu creator cost estimate API: $0.01 a call](./apis/douyin/xingtu/creators/costs/get.md)
 - [Xingtu creator follower profile API: $0.006 a call](./apis/douyin/xingtu/creators/followers/get.md)
-- [Xingtu creator profile API: $0.006 a call](./apis/douyin/xingtu/creators/get.md)
+- [Xingtu creator profile API: from $0.006 a call](./apis/douyin/xingtu/creators/get.md)
 - [Douyin account to Xingtu ID API: $0.003 a call](./apis/douyin/xingtu/creators/lookup.md)
-- [Xingtu creator performance API: $0.006 a call](./apis/douyin/xingtu/creators/metrics.md)
+- [Xingtu creator performance API: from $0.006 a call](./apis/douyin/xingtu/creators/metrics.md)
 - [Xingtu creator rates API: $0.06 a call](./apis/douyin/xingtu/creators/rates/get.md)
 - [Xingtu creator search API: $0.006 a call](./apis/douyin/xingtu/creators/search.md)
 - [Xingtu similar creators API: $0.003 a call](./apis/douyin/xingtu/creators/similar/list.md)
 - [Xingtu creator videos API: $0.006 a call](./apis/douyin/xingtu/creators/videos/list.md)
 - [Xingtu video report API: $0.006 a call](./apis/douyin/xingtu/videos/report/get.md)
 
-### Facebook API: 4 endpoints, pay per call (4 endpoints)
+### Facebook API: 5 endpoints, pay per call (5 endpoints)
 
 - **[Platform overview](./apis/facebook.md)** · **[MCP guide](./mcp/facebook.md)**
 - [Facebook page API: $0.006 a call](./apis/facebook/pages/get.md)
 - [Facebook page posts API: $0.006 a call](./apis/facebook/pages/posts/list.md)
 - [Facebook post comments API: $0.006 a call](./apis/facebook/posts/comments/list.md)
 - [Facebook post API: $0.006 a call](./apis/facebook/posts/get.md)
+- [Facebook video transcript API: $0.006 a call](./apis/facebook/posts/transcript/get.md)
 
 ### Google Ads Transparency API: 3 endpoints, pay per call (3 endpoints)
 
@@ -388,7 +391,7 @@
 - [WeChat Channels video comments API: $0.03 a call](./apis/wechat_channels/videos/comments/list.md)
 - [WeChat Channels comment replies API: $0.025 a call](./apis/wechat_channels/videos/comments/replies/list.md)
 - [WeChat Channels video API: $0.03 a call](./apis/wechat_channels/videos/get.md)
-- [WeChat Channels video search API: $0.03 a call](./apis/wechat_channels/videos/search.md)
+- [WeChat Channels video search API: from $0.03 a call](./apis/wechat_channels/videos/search.md)
 
 ### WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments (8 endpoints)
 

@@ -1,11 +1,11 @@
 ---
 title: "小红书、抖音、公众号 MCP 配置教程：ChatGPT、Claude、Cursor、DeepSeek、WorkBuddy、Cherry Studio | FeedMCP"
-description: "把小红书、抖音、公众号等 21 平台社媒数据接进 14 个主流 AI 客户端、工作流和接口调试工具（ChatGPT/Claude OAuth 免 Key、Cursor、Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、千问、Dify、n8n、Postman、Apifox），含中国大陆网络连接说明。"
+description: "把小红书、抖音、公众号等 21 平台社媒数据接进 15 个主流 AI 客户端、工作流和接口调试工具（ChatGPT/Claude OAuth 免 Key、Cursor、Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、千问、Dify、n8n、Postman、Apifox），含中国大陆网络连接说明。"
 canonical: "https://feedmcp.com/zh/integrations/"
 ---
 # AI 客户端接入小红书、抖音、公众号 MCP 配置教程
 
-把 FeedMCP 的远程 MCP（`https://api.feedmcp.com/mcp`，ChatGPT / Claude / 豆包工作支持 OAuth 免 Key 登录）或 OpenAPI（`https://feedmcp.com/openapi.json`）接入你正在用的 AI 客户端，就能用自然语言读取小红书、抖音、微信公众号、B站、知乎、微博、TikTok、YouTube 等 21 个社媒平台的 193 个公开数据接口。Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、通义千问、Dify/n8n 专页均附带**中国大陆网络访问与连接说明**。
+把 FeedMCP 的远程 MCP（`https://api.feedmcp.com/mcp`，ChatGPT / Claude / 豆包工作支持 OAuth 免 Key 登录）或 OpenAPI（`https://feedmcp.com/openapi.json`）接入你正在用的 AI 客户端，就能用自然语言读取小红书、抖音、微信公众号、B站、知乎、微博、TikTok、YouTube 等 21 个社媒平台的 194 个公开数据接口。Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、通义千问、Dify/n8n 专页均附带**中国大陆网络访问与连接说明**。
 
 | 客户端 / 工具 | 接入方式 | 接入指南 |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ canonical: "https://feedmcp.com/zh/integrations/"
 | Cursor | 原生远程 MCP（`~/.cursor/mcp.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | OpenAI Codex CLI | 原生远程 MCP（`~/.codex/config.toml`） | [查看步骤 →](https://feedmcp.com/zh/integrations/codex/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | Windsurf | 原生远程 MCP（`mcp_config.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/windsurf/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| Google Antigravity | 原生远程 MCP（`mcp_config.json` 或 `agy mcp add`） | [查看步骤 →](https://feedmcp.com/zh/integrations/antigravity/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | Cherry Studio | 可视化远程 MCP（可流式传输的 HTTP） | [查看步骤 →](https://feedmcp.com/zh/integrations/cherry-studio/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | ChatGPT（连接器 / Custom GPT Actions） | 远程 MCP 连接器（OAuth 登录），或 OpenAPI Actions 导入（`/openapi.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | DeepSeek | MCP 客户端（Cherry Studio / Cline）或 Function Calling | [查看步骤 →](https://feedmcp.com/zh/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |

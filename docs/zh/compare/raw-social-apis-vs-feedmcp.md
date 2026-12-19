@@ -16,7 +16,7 @@ canonical: "https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/"
 | --- | --- | --- |
 | 数据源覆盖 | 整合 **多家海内外数据源**：中国社媒 + 微信指数/主体 + 海外社媒 + 四大广告库 + TikTok Shop + 视频字幕 | 通常以特定平台的原始接口为主，广告库及垂直功能覆盖因服务而异 |
 | 返回 JSON 结构 | **所有平台统一 Schema**（`id, text, likes, author` 等字段一致），极省大模型 Token | 原样返回各平台 App/Web 内部私有 JSON（数百个嵌套字段，AI 极易超上下文） |
-| 接口选型成本 | 每个业务动作精选 **1 个最稳接口**（共 193 个，全部经真实返回核验） | 同一动作可能有多个 Web 和 App 版本，需要选型并维护适配 |
+| 接口选型成本 | 每个业务动作精选 **1 个最稳接口**（共 194 个，全部经真实返回核验） | 同一动作可能有多个 Web 和 App 版本，需要选型并维护适配 |
 | MCP 与 AI 接入 | 原生远程 `https://api.feedmcp.com/mcp`（仅 4 个精简元工具，任何客户端一行接入） | 如需接入 AI Agent，通常要另外封装与筛选工具 |
 | 防刷爆与幂等保护 | 支持 `X-Max-Price` 单次限价、`Idempotency-Key` 24h 防重扣、单 Key 预算上限 | 单次限价与幂等支持视服务而定 |
 
@@ -32,8 +32,8 @@ canonical: "https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/"
 ## 进一步了解
 
 - [查看统一返回对象字段定义](https://feedmcp.com/zh/docs/objects/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [12 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [全部 193 个接口价格表](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [全部 194 个接口价格表](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 
 ## 常见问题
 

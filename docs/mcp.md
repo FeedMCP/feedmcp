@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/mcp/"
 
 One hosted Streamable HTTP MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Cursor and Codex across 21 platforms including YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit and Ad Libraries. OAuth 2.1 one-click sign-in (no API key), 4 compact tools, $0.10 free trial, failed calls free.
 
-Connect **Claude (web / desktop) or ChatGPT** with just `https://api.feedmcp.com/mcp` via **OAuth 2.1 one-click sign-in (no API key needed)**, or add the same hosted endpoint to **Claude Code, Cursor, Codex or Windsurf**—no local Docker containers, Playwright browsers or social media cookies. Instead of loading 100+ tool schemas into your context window, your AI discovers, prices and executes all 193 endpoints across **YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit, Meta/Google/LinkedIn/TikTok Ad Libraries**, plus Chinese platforms (Xiaohongshu/RedNote, Douyin, WeChat) through 4 compact tools—pay per call, failures free.
+Connect **Claude (web / desktop) or ChatGPT** with just `https://api.feedmcp.com/mcp` via **OAuth 2.1 one-click sign-in (no API key needed)**, or add the same hosted endpoint to **Claude Code, Cursor, Codex or Windsurf**—no local Docker containers, Playwright browsers or social media cookies. Instead of loading 100+ tool schemas into your context window, your AI discovers, prices and executes all 194 endpoints across **YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit, Meta/Google/LinkedIn/TikTok Ad Libraries**, plus Chinese platforms (Xiaohongshu/RedNote, Douyin, WeChat) through 4 compact tools—pay per call, failures free.
 
 | Item | Value |
 | --- | --- |
@@ -28,7 +28,7 @@ Step-by-step zero-key OAuth setup for Claude and ChatGPT: [Connect to Reddit, X,
 
 ## Step 2: add it to your AI
 
-Quick configs below; for **ChatGPT, Windsurf, n8n, Dify, DeepSeek and more**, see all [12 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
+Quick configs below; for **ChatGPT, Windsurf, n8n, Dify, DeepSeek and more**, see all [15 AI client integration guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
 ### ChatGPT and Claude (web / desktop) connectors
 
@@ -106,7 +106,7 @@ Full details in the [MCP reference](https://feedmcp.com/docs/mcp/?utm_source=git
 | [Telegram MCP](https://feedmcp.com/mcp/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.003 |
 | [Reddit MCP](https://feedmcp.com/mcp/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 6 | $0.006 |
 | [LinkedIn MCP](https://feedmcp.com/mcp/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | $0.006 |
-| [Facebook MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 4 | $0.006 |
+| [Facebook MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | $0.006 |
 | [Pinterest MCP](https://feedmcp.com/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.006 |
 | [Meta Ad Library MCP](https://feedmcp.com/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | $0.006 |
 | [Google Ads Transparency MCP](https://feedmcp.com/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | $0.006 |

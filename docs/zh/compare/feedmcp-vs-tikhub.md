@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/compare/feedmcp-vs-tikhub/"
 
 # FeedMCP 和 TikHub 怎么选？多平台社交媒体数据 API 对比：价格、平台、MCP 与跨平台搜索
 
-**TikHub** 官网列出 16 个平台、1,000+ 个接口（同一平台常有 Web、App 等几套接口），按次计费。**FeedMCP** 每个动作精选一个接口（193 个、21 个平台），所有平台返回同一套字段，调用失败不收费。它还能**一次请求按关键词同时搜 16 个平台**，适合"输入品牌名查多个平台"这类舆情、聆听场景，也适合让 AI Agent 通过一个 MCP 地址调用。要跨平台合并结果、统一字段、控制花费，选 FeedMCP。
+**TikHub** 官网列出 16 个平台、1,000+ 个接口（同一平台常有 Web、App 等几套接口），按次计费。**FeedMCP** 每个动作精选一个接口（194 个、21 个平台），所有平台返回同一套字段，调用失败不收费。它还能**一次请求按关键词同时搜 16 个平台**，适合"输入品牌名查多个平台"这类舆情、聆听场景，也适合让 AI Agent 通过一个 MCP 地址调用。要跨平台合并结果、统一字段、控制花费，选 FeedMCP。
 
 ## 输入品牌名，一次查国内 8 个平台
 
@@ -26,7 +26,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 
 | 对比维度 | FeedMCP | TikHub |
 | --- | --- | --- |
-| 平台与接口数 | 21 个平台、193 个接口，每个动作只留一个接口 | 16 个平台、1,000+ 个接口，同一平台常有多套接口（Web、App V3 等） |
+| 平台与接口数 | 21 个平台、194 个接口，每个动作只留一个接口 | 16 个平台、1,000+ 个接口，同一平台常有多套接口（Web、App V3 等） |
 | 独有平台 | Telegram、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、微信搜一搜与微信指数 | 西瓜视频、Lemon8，另有数据集和抖音 / TikTok 直播间 WebSocket |
 | 返回字段 | 所有平台统一成帖子、评论、账号等对象，字段名一致 | 外层统一 `code / message / data`，`data` 里的字段随平台和接口系列不同 |
 | 跨平台关键词搜索 | ✅ `search.posts` 一次搜最多 16 个平台，结果合并成一个列表 | 官网未列出跨平台合并搜索接口，需要按平台分别调用 |
@@ -35,7 +35,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 | 花费控制 | 单次限价 `X-Max-Price`、24 小时 `Idempotency-Key` 防重复扣费、单个 Key 限额 | 默认每个接口 10 RPS，可按月购买更高 RPS |
 | MCP 接入 | 一个地址 `api.feedmcp.com/mcp` 覆盖全部平台，4 个工具（`find` / `describe` / `call` / `account`） | 每个平台一个 MCP 地址（`mcp.tikhub.io/{platform}/mcp`），共 990+ 个工具 |
 | 免费试用 | 注册送 $0.10，不用绑卡 | 注册送 $0.05（约 33 次），部分接口不能用免费额度 |
-| 付款方式 | 支付宝、银行卡、Apple Pay、Google Pay，最低充值 $10 | PayPal、支付宝（单日上限 $250）、USDT |
+| 付款方式 | 微信支付、支付宝、银行卡、Apple Pay、Google Pay，最低充值 $10 | PayPal、支付宝（单日上限 $250）、USDT |
 
 ## 资料来源
 

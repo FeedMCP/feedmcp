@@ -26,7 +26,7 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 
 | Criteria | FeedMCP | JustOneAPI |
 | --- | --- | --- |
-| Focus | Social media data: 21 Chinese and global platforms, 193 endpoints | Social media + e-commerce + local services + real estate |
+| Focus | Social media data: 21 Chinese and global platforms, 194 endpoints | Social media + e-commerce + local services + real estate |
 | E-commerce | TikTok Shop product search, details, reviews and shop listings | Taobao/Tmall, JD, Dewu, Xianyu, 1688, AliExpress, Shopee, Amazon, Douyin and Xiaohongshu shops, TikTok Shop and more |
 | Global social | TikTok, YouTube, Instagram, X, Threads, Reddit, LinkedIn, Facebook, Pinterest, Telegram | TikTok, YouTube, Instagram, X, Reddit, LinkedIn, Facebook |
 | Ad libraries | Meta Ad Library, Google Ads Transparency, TikTok and LinkedIn ads | No global ad libraries listed in its docs |

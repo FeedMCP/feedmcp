@@ -16,7 +16,7 @@ WeChat Channels does not offer an open public search API for general developers.
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
-| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.videos.search` | $0.03 | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.videos.search` | $0.03 ($0.11 on automatic fallback) | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page |
 | [WeChat Channels profile](https://feedmcp.com/apis/wechat_channels/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.get` | $0.03 | A Channels account: name, bio, avatar, region, verification and video count |
 | [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.users.videos.list` | $0.03 | An account's videos, newest first, with likes, saves, forwards and comments, page by page |
 | [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `wechat_channels.videos.comments.list` | $0.03 | Comments under a video: text, time, commenter, region and likes, page by page |

@@ -1,4 +1,4 @@
-# FeedMCP 中文完整文档索引（21 平台 · 193 接口）
+# FeedMCP 中文完整文档索引（21 平台 · 194 接口）
 
 > 本目录由 [FeedMCP 官网](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 每日自动镜像同步（GitHub 仓库保留中英双语核心文档，其余 12 种语言请直接访问官网对应语种版本）。
 >
@@ -16,7 +16,7 @@
 
 - [B 站 MCP 服务：8 个接口，让 Claude、Cursor 读 B 站](./mcp/bilibili.md)
 - [抖音 MCP 服务：29 个接口，让 Claude、Cursor 读抖音](./mcp/douyin.md)
-- [Facebook MCP 服务：4 个接口，让 Claude、Cursor 读 Facebook](./mcp/facebook.md)
+- [Facebook MCP 服务：5 个接口，让 Claude、Cursor 读 Facebook](./mcp/facebook.md)
 - [Google 广告透明中心 MCP 服务：3 个接口，让 Claude、Cursor 读 Google 广告透明中心](./mcp/google.md)
 - [Instagram MCP 服务：9 个接口，让 Claude、Cursor 读 Instagram](./mcp/instagram.md)
 - [快手 MCP 服务：8 个接口，让 Claude、Cursor 读快手](./mcp/kuaishou.md)
@@ -38,6 +38,7 @@
 
 ## 2. 12 个 AI 客户端接入指南（Claude / Cursor / Codex / DeepSeek / WorkBuddy / 豆包 / Dify / n8n）
 
+- [Google Antigravity 接入小红书、抖音、公众号 MCP 配置教程](./integrations/antigravity.md)
 - [ChatGPT 接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key）](./integrations/chatgpt.md)
 - [Cherry Studio 接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）](./integrations/cherry-studio.md)
 - [国产 AI 客户端 MCP 兼容清单：豆包工作、千问办公、扣子、Trae、CodeBuddy、通义灵码、Dify](./integrations/china-ai-clients.md)
@@ -71,7 +72,7 @@
 - [达人营销与博主报价 API（抖音星图 & 小红书蒲公英）（27 个接口，$0.003 起）](./roles/creators.md)
 - [社交电商商品与买家评价 API（TikTok Shop & 小红书商城）（4 个接口，$0.006 起）](./roles/ecommerce.md)
 - [多平台社媒关键词搜索与品牌提及监测 API（36 个接口，$0.0006 起）](./roles/search.md)
-- [短视频与长视频字幕/逐字稿提取 API（7 个接口，$0.006 起）](./roles/transcripts.md)
+- [短视频与长视频字幕/逐字稿提取 API（8 个接口，$0.006 起）](./roles/transcripts.md)
 - [全网实时热搜榜与关键词趋势指数 API（19 个接口，$0.003 起）](./roles/trends.md)
 
 ## 5. 实战教程与方案对比
@@ -116,13 +117,14 @@
 ## 6. 免费实时热搜榜与历史存档
 
 - [抖音评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/douyin-comment-export.md)
+- [抖音博主作品导出（免费）：免登录导出作品列表 CSV / Excel](./tools/douyin-creator-videos-export.md)
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-18 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-18 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-18 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-18 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-18 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-18 知乎热榜](./tools/hot-search/zhihu.md)
+- [2026-12-19 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-19 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-19 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-19 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-19 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-19 知乎热榜](./tools/hot-search/zhihu.md)
 - [微信公众号文章导出 Markdown 与阅读数查询（查点赞/在看/刷量）](./tools/wechat-article-export.md)
 - [微信指数在线查询：查近 30 天逐日历史趋势与 CSV / Excel 导出](./tools/wechat-index.md)
 - [小红书评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/xiaohongshu-comment-export.md)
@@ -188,12 +190,12 @@
 - [小红书接口报 461 或提示缺少 xsec_token 怎么解决？](./answers/xiaohongshu-error-461-xsec-token.md)
 - [云服务器跑 youtube-transcript-api 被封 IP 了怎么办？](./answers/youtube-transcript-api-ip-blocked.md)
 
-## 8. 21 平台 193 个数据接口明细
+## 8. 21 平台 194 个数据接口明细
 
 ### 平台总览页
 - [B站（Bilibili）数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论](./apis/bilibili.md)
 - [抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人](./apis/douyin.md)
-- [Facebook API：4 个接口，按次付费](./apis/facebook.md)
+- [Facebook API：5 个接口，按次付费](./apis/facebook.md)
 - [Google 广告透明中心 API：3 个接口，按次付费](./apis/google.md)
 - [Instagram API：9 个接口，按次付费](./apis/instagram.md)
 - [快手 API：8 个接口，按次付费](./apis/kuaishou.md)
@@ -249,22 +251,23 @@
 - [星图达人内容分布 API：每次 $0.006](./apis/douyin/xingtu/creators/content_mix/get.md)
 - [星图达人性价比 API：每次 $0.01](./apis/douyin/xingtu/creators/costs/get.md)
 - [星图达人粉丝画像 API：每次 $0.006](./apis/douyin/xingtu/creators/followers/get.md)
-- [星图达人资料 API：每次 $0.006](./apis/douyin/xingtu/creators/get.md)
+- [星图达人资料 API：每次 $0.006 起](./apis/douyin/xingtu/creators/get.md)
 - [抖音账号换星图 ID API：每次 $0.003](./apis/douyin/xingtu/creators/lookup.md)
-- [星图达人传播数据 API：每次 $0.006](./apis/douyin/xingtu/creators/metrics.md)
+- [星图达人传播数据 API：每次 $0.006 起](./apis/douyin/xingtu/creators/metrics.md)
 - [星图达人报价 API：每次 $0.06](./apis/douyin/xingtu/creators/rates/get.md)
 - [星图达人搜索 API：每次 $0.006](./apis/douyin/xingtu/creators/search.md)
 - [星图相似达人 API：每次 $0.003](./apis/douyin/xingtu/creators/similar/list.md)
 - [星图达人的作品 API：每次 $0.006](./apis/douyin/xingtu/creators/videos/list.md)
 - [星图视频数据报告 API：每次 $0.006](./apis/douyin/xingtu/videos/report/get.md)
 
-### Facebook API：4 个接口，按次付费（4 个接口）
+### Facebook API：5 个接口，按次付费（5 个接口）
 
 - **[平台总览](./apis/facebook.md)** · **[MCP 接入](./mcp/facebook.md)**
 - [Facebook 公开主页 API：每次 $0.006](./apis/facebook/pages/get.md)
 - [Facebook 主页的帖子 API：每次 $0.006](./apis/facebook/pages/posts/list.md)
 - [Facebook 帖子的评论 API：每次 $0.006](./apis/facebook/posts/comments/list.md)
 - [Facebook 帖子详情 API：每次 $0.006](./apis/facebook/posts/get.md)
+- [Facebook 视频字幕 API：每次 $0.006](./apis/facebook/posts/transcript/get.md)
 
 ### Google 广告透明中心 API：3 个接口，按次付费（3 个接口）
 
@@ -387,7 +390,7 @@
 - [视频号作品评论 API：每次 $0.03](./apis/wechat_channels/videos/comments/list.md)
 - [视频号评论的回复 API：每次 $0.025](./apis/wechat_channels/videos/comments/replies/list.md)
 - [视频号作品详情 API：每次 $0.03](./apis/wechat_channels/videos/get.md)
-- [视频号视频搜索 API：每次 $0.03](./apis/wechat_channels/videos/search.md)
+- [视频号视频搜索 API：每次 $0.03 起](./apis/wechat_channels/videos/search.md)
 
 ### 微信公众号数据 API（2026 第三方）：关键词搜文章、正文、阅读数与精选留言（8 个接口）
 

@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-reddit-x-you
 
 在 Claude（网页版 / Desktop）或 ChatGPT 的自定义连接器中填入托管地址 **`https://api.feedmcp.com/mcp`**，选择 **OAuth 登录并在浏览器点「允许」**（免复制 API Key、免本地跑爬虫或配浏览器 Cookie），即可用 4 个精简工具实时查询 **Reddit、X（Twitter）、YouTube、LinkedIn、TikTok、Instagram** 及四大广告库公开数据。新邮箱自动获赠 **$0.10 免费额度**，失败调用不扣费。
 
-相比把 6 个单平台 MCP 分别挂进客户端导致上百个工具定义撑爆上下文，FeedMCP 通过 RFC 9728 OAuth 2.1 动态客户端注册与 4 个元工具统一调度 21 个平台的 193 个归一化接口；如果你同时在用 Claude Code、Cursor 或 Python 脚本，也可以在控制台创建带花费上限（Spend Cap）的 API Key 共用同一账户余额。详见 [远程 MCP 总览](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 与 [4 工具 MCP 参考](https://feedmcp.com/zh/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
+相比把 6 个单平台 MCP 分别挂进客户端导致上百个工具定义撑爆上下文，FeedMCP 通过 RFC 9728 OAuth 2.1 动态客户端注册与 4 个元工具统一调度 21 个平台的 194 个归一化接口；如果你同时在用 Claude Code、Cursor 或 Python 脚本，也可以在控制台创建带花费上限（Spend Cap）的 API Key 共用同一账户余额。详见 [远程 MCP 总览](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 与 [4 工具 MCP 参考](https://feedmcp.com/zh/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
 ## 用到的接口与价格
 

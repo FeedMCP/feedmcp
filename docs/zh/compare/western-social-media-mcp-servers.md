@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/compare/western-social-media-mcp-servers/"
 
 # 2026 海外六大社媒托管 MCP 对比：FeedMCP vs SocialAPI、SocialCrawl、SocialTap 与 Apify
 
-如果你希望在 **Claude、ChatGPT、Claude Code、Cursor 或自建 Agent** 里通过一个远程 MCP 端点同时查询 **YouTube、X、Instagram、TikTok、LinkedIn、Reddit**，同时避免挂载多个 MCP 把上百个工具 Schema 塞满上下文窗口，**FeedMCP（`https://api.feedmcp.com/mcp`）** 用 **4 个精简元工具**（`find`、`describe`、`call`、`account`，前两个免费免 Key）覆盖 21 个平台与四大广告库的 193 个归一化接口，原生支持 **OAuth 2.1 免 Key 一键授权**、单次 `X-Max-Price` 限价头、24 小时幂等防重扣与失败 `$0.00` 计费，并提供一一对应的 REST API、[OpenAPI 3.1 规范](https://feedmcp.com/openapi.json) 及零依赖 Python/TS SDK。其他托管方案中，**SocialAPI** 默认暴露 3 个元工具并配齐 REST/SDK；**SocialCrawl** 提供 7 个元工具与跨平台集合采集；**SocialTap** 支持 `?tools=minimal` 7 工具精简模式与批量输入；**Apify Hosted MCP** 则适合自由组合社区爬虫 Actor。
+如果你希望在 **Claude、ChatGPT、Claude Code、Cursor 或自建 Agent** 里通过一个远程 MCP 端点同时查询 **YouTube、X、Instagram、TikTok、LinkedIn、Reddit**，同时避免挂载多个 MCP 把上百个工具 Schema 塞满上下文窗口，**FeedMCP（`https://api.feedmcp.com/mcp`）** 用 **4 个精简元工具**（`find`、`describe`、`call`、`account`，前两个免费免 Key）覆盖 21 个平台与四大广告库的 194 个归一化接口，原生支持 **OAuth 2.1 免 Key 一键授权**、单次 `X-Max-Price` 限价头、24 小时幂等防重扣与失败 `$0.00` 计费，并提供一一对应的 REST API、[OpenAPI 3.1 规范](https://feedmcp.com/openapi.json) 及零依赖 Python/TS SDK。其他托管方案中，**SocialAPI** 默认暴露 3 个元工具并配齐 REST/SDK；**SocialCrawl** 提供 7 个元工具与跨平台集合采集；**SocialTap** 支持 `?tools=minimal` 7 工具精简模式与批量输入；**Apify Hosted MCP** 则适合自由组合社区爬虫 Actor。
 
 ## 为什么工具数量对多平台 Agent 至关重要
 

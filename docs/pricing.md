@@ -15,8 +15,8 @@ Pure pay-per-call pricing from **$0.0005 per call** — no monthly subscription,
 | --- | --- |
 | Base rates per call | $0.003 / $0.006 / $0.01 / $0.025 / $0.03 / $0.04 / $0.06 / $0.09 / $0.22 |
 | Rates per item | $0.0005 / $0.0006 |
-| Backup rates | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12 (see each endpoint below) |
-| Cross-platform search | All 16 platforms at base rates $0.215, up to $0.375 with automatic fallback. Only successful platforms are billed. |
+| Backup rates | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12 / $0.15 (see each endpoint below) |
+| Cross-platform search | All 16 platforms at base rates $0.215, up to $0.455 with automatic fallback. Only successful platforms are billed. |
 | Free trial | **$0.10** on sign-up (no card): 33 calls to `$0.003` endpoints (TikTok, YouTube, Douyin comments/trends, Weibo, Zhihu, Bilibili) or 3 calls to `$0.03` endpoints (Xiaohongshu comments, WeChat, Douyin search) |
 | Minimum top-up | **$10 minimum** (never expires, no subscription) via card, Alipay, Apple Pay or Google Pay; instant credit |
 | Top-up bonuses | First top-up of $25+ gets **$5** extra, stacked with **5%–20%** tier bonuses (e.g. first $25 top-up credits $31.25) |
@@ -64,7 +64,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | Pagination | Each page is billed |
 | Per-item endpoints | Per item returned, with a floor and a cap per call |
 
-## Price of all 193 endpoints
+## Price of all 194 endpoints
 
 ### TikTok
 
@@ -189,6 +189,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.pages.posts.list` | $0.006 |
 | [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.posts.get` | $0.006 |
 | [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.posts.comments.list` | $0.006 |
+| [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `facebook.posts.transcript.get` | $0.006 |
 
 ### Pinterest
 
@@ -257,11 +258,11 @@ Every $100 in net payments across orders, including past payments, earns another
 | [Douyin account search](https://feedmcp.com/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.users.search` | $0.003 |
 | [Douyin account to Xingtu ID](https://feedmcp.com/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.lookup` | $0.003 |
 | [Xingtu creator search](https://feedmcp.com/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.search` | $0.006 |
-| [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.get` | $0.006 |
+| [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.get` | $0.006 ($0.07 on automatic fallback) |
 | [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.rates.get` | $0.06 |
 | [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.followers.get` | $0.006 |
 | [Xingtu creator viewer profile](https://feedmcp.com/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.audience.get` | $0.006 |
-| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.metrics` | $0.006 |
+| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.metrics` | $0.006 ($0.15 on automatic fallback) |
 | [Xingtu creator cost estimate](https://feedmcp.com/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.costs.get` | $0.01 |
 | [Xingtu creator content mix](https://feedmcp.com/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.content_mix.get` | $0.006 |
 | [Xingtu creator videos](https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.xingtu.creators.videos.list` | $0.006 |
@@ -311,7 +312,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.users.videos.list` | $0.03 |
 | [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.get` | $0.03 |
 | [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.comments.list` | $0.03 |
-| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.search` | $0.03 |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.search` | $0.03 ($0.11 on automatic fallback) |
 | [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.videos.comments.replies.list` | $0.025 |
 | [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_channels.users.live_replays.list` | $0.09 |
 

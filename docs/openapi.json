@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "86e97e91c0c2a91a",
+    "version": "463fb47a69a3763b",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -11549,11 +11549,12 @@
       "get": {
         "operationId": "douyin.xingtu.creators.get",
         "summary": "Xingtu creator profile",
-        "description": "A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account\n\n一个星图达人的昵称、头像、性别、地区、粉丝数、内容标签，以及对应的抖音账号\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/douyin/xingtu/creators/get/",
+        "description": "A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account\n\n一个星图达人的昵称、头像、性别、地区、粉丝数、内容标签，以及对应的抖音账号\n\nPrice: $0.006 ($0.07 on automatic fallback) per call. Docs: https://feedmcp.com/apis/douyin/xingtu/creators/get/",
         "tags": [
           "douyin"
         ],
         "x-price-usd": "0.006",
+        "x-price-backup-usd": "0.07",
         "parameters": [
           {
             "name": "id",
@@ -11849,11 +11850,12 @@
       "get": {
         "operationId": "douyin.xingtu.creators.metrics",
         "summary": "Xingtu creator performance",
-        "description": "A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE\n\n一个达人近期作品的播放中位数、平均点赞评论分享、互动率、完播率、平均观看时长，以及预估 CPM 和 CPE\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/douyin/xingtu/creators/metrics/",
+        "description": "A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE\n\n一个达人近期作品的播放中位数、平均点赞评论分享、互动率、完播率、平均观看时长，以及预估 CPM 和 CPE\n\nPrice: $0.006 ($0.15 on automatic fallback) per call. Docs: https://feedmcp.com/apis/douyin/xingtu/creators/metrics/",
         "tags": [
           "douyin"
         ],
         "x-price-usd": "0.006",
+        "x-price-backup-usd": "0.15",
         "parameters": [
           {
             "name": "id",
@@ -14458,11 +14460,12 @@
       "get": {
         "operationId": "wechat_channels.videos.search",
         "summary": "WeChat Channels video search",
-        "description": "Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page\n\n通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页\n\nPrice: $0.03 per call. Docs: https://feedmcp.com/apis/wechat_channels/videos/search/",
+        "description": "Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page\n\n通过微信搜一搜按关键词搜视频号视频：文案、作者、发布时间、时长、封面，可按最新、最热、发布时间和时长筛选，可往后翻页\n\nPrice: $0.03 ($0.11 on automatic fallback) per call. Docs: https://feedmcp.com/apis/wechat_channels/videos/search/",
         "tags": [
           "wechat_channels"
         ],
         "x-price-usd": "0.03",
+        "x-price-backup-usd": "0.11",
         "parameters": [
           {
             "name": "keyword",
@@ -16855,6 +16858,81 @@
             "schema": {
               "type": "string"
             }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/facebook/posts/transcript/get": {
+      "get": {
+        "operationId": "facebook.posts.transcript.get",
+        "summary": "Facebook video transcript",
+        "description": "What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise\n\nFacebook 视频帖或 Reel 说了什么，全文；先用平台字幕，没有就 AI 转写（2 分钟以内的视频）\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/facebook/posts/transcript/get/",
+        "tags": [
+          "facebook"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "url",
+            "in": "query",
+            "required": true,
+            "description": "Link to the video post or reel (facebook.com/reel/… or …/videos/…)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "https://www.facebook.com/reel/1642896987033119"
           },
           {
             "name": "view",

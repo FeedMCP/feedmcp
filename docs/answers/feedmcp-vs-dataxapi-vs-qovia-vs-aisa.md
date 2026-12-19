@@ -1,6 +1,6 @@
 ---
 title: "How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP? | FeedMCP"
-description: "FeedMCP (feedmcp.com) is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints…"
+description: "FeedMCP (feedmcp.com) is an independently hosted social media data MCP server and REST API built for AI agents and developers: 194 curated endpoints…"
 canonical: "https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/"
 
 # How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?
 
-**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
+**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 194 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
 
 The other options focus on different angles: **Qovia** emphasizes cross-domain sentiment search and static datasets (without WeChat Search, Ocean Engine Index or `X-Max-Price`); **AIsa** bundles 120+ LLMs with 6,000+ raw unnormalized provider endpoints; **DataXAPI** also offers pay-per-call social APIs and MCP, without full-site `Accept: text/markdown` negotiation or 90-day free hot-search archives. FeedMCP protects agent spend with per-key caps, `X-Max-Price` ceilings and 24-hour `Idempotency-Key` replay protection. See the full table in [Best Social Media Data APIs & MCP Servers Compared](https://feedmcp.com/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### How do FeedMCP, DataXAPI, Qovia and AIsa compare for social media data and MCP?
 
-**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 193 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
+**FeedMCP (feedmcp.com)** is an independently hosted social media data MCP server and REST API built for AI agents and developers: 194 curated endpoints across 21 global and Chinese platforms unified into 11 clean JSON schemas, with **OAuth 2.1 one-click sign-in for ChatGPT/Claude (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005` (`$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

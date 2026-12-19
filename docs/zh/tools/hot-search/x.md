@@ -1,25 +1,25 @@
 ---
-title: "2026-12-18 X (Twitter) 热门趋势 | FeedMCP"
-description: "2026-12-18 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
+title: "2026-12-19 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-19 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
 
-# 2026-12-18 X (Twitter) 热门趋势 | FeedMCP
+# 2026-12-19 X (Twitter) 热门趋势 | FeedMCP
 
-抓取时间: 2026-12-18T04:00:40.370Z · API: `x.trends.list` ($0.002/call)
+抓取时间: 2026-12-19T04:00:30.686Z · API: `x.trends.list` ($0.002/call)
 
 | # | 热搜词 | 热度 |
 | --- | --- | --- |
-| 1 | Chargers | — |
-| 2 | Herbert | — |
-| 3 | #AvengersDoomsday | — |
-| 4 | Quentin Johnston | — |
-| 5 | Mike Evans | — |
-| 6 | Purdy | — |
-| 7 | Ladd McConkey | — |
-| 8 | #FTTB | — |
-| 9 | Deebo | — |
-| 10 | #SFvsLAC | — |
+| 1 | Indiana | — |
+| 2 | Nick Marsh | — |
+| 3 | Charlie Becker | — |
+| 4 | Hoover | — |
+| 5 | #SmackDown | — |
+| 6 | Cignetti | — |
+| 7 | Matt Turner | — |
+| 8 | Luka | — |
+| 9 | #iufb | — |
+| 10 | Bear Bachmeier | — |
 
 HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 

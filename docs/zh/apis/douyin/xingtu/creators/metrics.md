@@ -1,6 +1,6 @@
 ---
-title: "星图达人传播数据 API：每次 $0.006 | FeedMCP"
-description: "一个达人近期作品的播放中位数、平均点赞评论分享、互动率、完播率、平均观看时长，以及预估 CPM 和 CPE。 成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+title: "星图达人传播数据 API：每次 $0.006 起 | FeedMCP"
+description: "一个达人近期作品的播放中位数、平均点赞评论分享、互动率、完播率、平均观看时长，以及预估 CPM 和 CPE。 $0.006（自动选择备用线路时 $0.15）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.006。失败免费。没有数据不收费。"
 canonical: "https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/"
 ---
 [数据接口](../../../../apis.md) / [抖音](../../../douyin.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/douyin/xingtu/creators/metrics` |
 | ID | `douyin.xingtu.creators.metrics` |
-| 价格 | **$0.006** / 次 |
+| 价格 | **$0.006（自动选择备用线路时 $0.15）** |
 | 返回 | 一个 数据指标对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -39,7 +39,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/xingtu/creators/metrics/"
 
 ## 什么时候扣费
 
-成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+$0.006（自动选择备用线路时 $0.15）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.006。失败免费。没有数据不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -87,7 +87,7 @@ console.log(await res.json());
   "params": {
     "id": "7439277672863105076"
   },
-  "max_price": "0.006"
+  "max_price": "0.15"
 }
 ```
 
@@ -127,7 +127,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "86e97e91c0c2a91a",
+    "catalog_revision": "463fb47a69a3763b",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -152,7 +152,7 @@ console.log(await res.json());
 - [抖音账号搜索](https://feedmcp.com/zh/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [抖音账号换星图 ID](https://feedmcp.com/zh/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [星图达人搜索](https://feedmcp.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
-- [星图达人资料](https://feedmcp.com/zh/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [星图达人资料](https://feedmcp.com/zh/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006（自动选择备用线路时 $0.07）
 - [星图达人报价](https://feedmcp.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.06
 - [星图达人粉丝画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [星图达人观众画像](https://feedmcp.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
@@ -175,7 +175,7 @@ console.log(await res.json());
 
 ### 星图达人传播数据接口多少钱？
 
-成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。
+$0.006（自动选择备用线路时 $0.15）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.006。失败免费。没有数据不收费。
 
 ### 需要平台账号吗？
 

@@ -1,6 +1,6 @@
 ---
 title: "Postman / Apifox 导入 OpenAPI：调试小红书、抖音、公众号数据接口 | FeedMCP"
-description: "FeedMCP 的 193 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众"
+description: "FeedMCP 的 194 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众"
 canonical: "https://feedmcp.com/zh/integrations/postman-apifox/"
 ---
 [客户端接入](../integrations.md) / Postman / Apifox
@@ -8,14 +8,14 @@ canonical: "https://feedmcp.com/zh/integrations/postman-apifox/"
 
 # Postman / Apifox 导入 OpenAPI：调试小红书、抖音、公众号数据接口
 
-FeedMCP 的 193 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众号、TikTok、YouTube 等平台的接口，调通后再生成 Python、Node.js 或 curl 代码。
+FeedMCP 的 194 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众号、TikTok、YouTube 等平台的接口，调通后再生成 Python、Node.js 或 curl 代码。
 
 | 项目 | 说明 |
 | --- | --- |
 | 支持方式 | URL 导入 OpenAPI 3.1（`/openapi.json`） |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| 覆盖范围 | 21 个平台 · 193 个接口 |
+| 覆盖范围 | 21 个平台 · 194 个接口 |
 | 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充支持支付宝） |
 
 ## 接入步骤
@@ -70,11 +70,11 @@ FeedMCP 的 193 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（
 
 ### 在 Postman / Apifox 里能读哪些平台的数据？
 
-全部 21 个平台、193 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+全部 21 个平台、194 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
 
 ### 导入后有多少个请求？
 
-全部 193 个数据接口，都是 GET 请求。免费的查接口、价格和状态接口（`/v1/catalog/search`、`/v1/catalog/prices`、`/v1/catalog/status`）不在文件里，需要时自己新建请求。
+全部 194 个数据接口，都是 GET 请求。免费的查接口、价格和状态接口（`/v1/catalog/search`、`/v1/catalog/prices`、`/v1/catalog/status`）不在文件里，需要时自己新建请求。
 
 ## 其他 AI 客户端接入
 
@@ -83,6 +83,7 @@ FeedMCP 的 193 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（
 - [Cursor](https://feedmcp.com/zh/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`~/.cursor/mcp.json`）
 - [OpenAI Codex CLI](https://feedmcp.com/zh/integrations/codex/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`~/.codex/config.toml`）
 - [Windsurf](https://feedmcp.com/zh/integrations/windsurf/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`mcp_config.json`）
+- [Google Antigravity](https://feedmcp.com/zh/integrations/antigravity/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：原生远程 MCP（`mcp_config.json` 或 `agy mcp add`）
 - [Cherry Studio](https://feedmcp.com/zh/integrations/cherry-studio/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：可视化远程 MCP（可流式传输的 HTTP）
 - [ChatGPT（连接器 / Custom GPT Actions）](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：远程 MCP 连接器（OAuth 登录），或 OpenAPI Actions 导入（`/openapi.json`）
 - [DeepSeek](https://feedmcp.com/zh/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)：MCP 客户端（Cherry Studio / Cline）或 Function Calling

@@ -1,6 +1,6 @@
 ---
 title: "MediaCrawler keeps breaking or requiring login—what is a reliable API alternative? | FeedMCP"
-description: "Open-source browser crawlers like MediaCrawler rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and…"
+description: "As of December 2026, the MediaCrawler repository on GitHub is archived: its description says the project is permanently discontinued and its source code…"
 canonical: "https://feedmcp.com/answers/mediacrawler-alternative/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/mediacrawler-alternative/"
 
 # MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?
 
-Open-source browser crawlers like MediaCrawler rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.003–$0.04/call**, failures free.
+As of December 2026, **the MediaCrawler repository on GitHub is archived**: its description says the project is permanently discontinued and its source code has been deleted, so broken scripts will not be fixed. Browser crawlers like it rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.003–$0.04/call**, failures free.
 
 For AI agents, analytics pipelines and recurring jobs, pay-per-call APIs eliminate proxy spend and maintenance overhead. Sign up with $0.10 free trial credit and migrate in minutes. See our [Xiaohongshu API comparison](https://feedmcp.com/compare/xiaohongshu-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/search" \
 
 ### MediaCrawler keeps breaking or requiring login—what is a reliable API alternative?
 
-Open-source browser crawlers like MediaCrawler rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.003–$0.04/call**, failures free.
+As of December 2026, **the MediaCrawler repository on GitHub is archived**: its description says the project is permanently discontinued and its source code has been deleted, so broken scripts will not be fixed. Browser crawlers like it rely on personal cookies, local browsers and fragile page signatures that trigger frequent login walls and IP blocks. **FeedMCP** replaces browser automation with a hosted REST API and MCP server covering Xiaohongshu, Douyin, Bilibili, Weibo, Kuaishou and Zhihu—**no login or proxies needed**, from **$0.003–$0.04/call**, failures free.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

@@ -37,7 +37,7 @@ When engineering, analytics, and AI agent teams evaluate a social media API or M
 
 ### Does FeedMCP require a LinkedIn, X, Instagram, or TikTok login or session cookie?
 
-Never. All 193 FeedMCP endpoints run cloud-side against publicly visible data only. You never supply a LinkedIn login, `li_at` cookie, X/Instagram session token, or local Playwright browser—eliminating personal and company social account ban risk.
+Never. All 194 FeedMCP endpoints run cloud-side against publicly visible data only. You never supply a LinkedIn login, `li_at` cookie, X/Instagram session token, or local Playwright browser—eliminating personal and company social account ban risk.
 
 ### Can I use FeedMCP data in a commercial SaaS product, agency workflow, or AI agent?
 

@@ -8,12 +8,12 @@ canonical: "https://feedmcp.com/zh/roles/"
 
 # 按数据类型与业务场景浏览 API
 
-FeedMCP 把 21 个平台的 193 个接口统一为相同的字段格式。你可以按业务目标（抓评论、提字幕、看热榜、查广告库、筛星图/蒲公英达人、全网搜索、电商选品）直接查看跨平台同类接口与价格。
+FeedMCP 把 21 个平台的 194 个接口统一为相同的字段格式。你可以按业务目标（抓评论、提字幕、看热榜、查广告库、筛星图/蒲公英达人、全网搜索、电商选品）直接查看跨平台同类接口与价格。
 
 | 数据能力专页 | 接口数 | 覆盖说明 |
 | --- | --- | --- |
 | [跨平台社媒评论与楼中楼回复提取 API](https://feedmcp.com/zh/roles/comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 27 | 用一个统一接口格式抓取小红书、抖音、公众号、视频号、B 站、微博、知乎、快手、TikTok、YouTube、Instagram、X、Reddit 等平台的评论与二级回复。 |
-| [短视频与长视频字幕/逐字稿提取 API](https://feedmcp.com/zh/roles/transcripts/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 7 | 免下载视频文件：直接提取 TikTok、YouTube、Instagram Reels、X、Reddit、LinkedIn 及 Meta 广告视频的纯文本逐字稿与时间戳字幕。 |
+| [短视频与长视频字幕/逐字稿提取 API](https://feedmcp.com/zh/roles/transcripts/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | 免下载视频文件：直接提取 TikTok、YouTube、Instagram Reels、X、Reddit、LinkedIn 及 Meta 广告视频的纯文本逐字稿与时间戳字幕。 |
 | [全网实时热搜榜与关键词趋势指数 API](https://feedmcp.com/zh/roles/trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 19 | 获取抖音、微博、小红书、B 站、知乎、快手、X（Twitter）、Reddit 实时热搜榜，以及抖音巨量算数与微信指数历史趋势。 |
 | [跨平台竞品广告库检索 API（Meta / Google / TikTok / LinkedIn）](https://feedmcp.com/zh/roles/ads/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 12 | 一把 Key 查询 Meta 广告资料库、Google 广告透明中心、TikTok 广告库与创意中心、LinkedIn 广告库中的在投素材、文案与广告主信息。 |
 | [达人营销与博主报价 API（抖音星图 & 小红书蒲公英）](https://feedmcp.com/zh/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 27 | 免 MCN 机构后台登录：按条件筛选抖音星图与小红书蒲公英达人，查询官方刊例报价、粉丝画像、互动中位数、性价比与近期商单作品。 |

@@ -92,7 +92,7 @@ Creator rates, search indices, cross-platform ad libraries and comment pain-poin
 
 ## Need something else?
 
-Browse [all 193 endpoints across 21 platforms](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site), check [AI client integrations](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site), or read our [guides](https://feedmcp.com/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) and [comparisons](https://feedmcp.com/compare/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
+Browse [all 194 endpoints across 21 platforms](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site), check [AI client integrations](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site), or read our [guides](https://feedmcp.com/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) and [comparisons](https://feedmcp.com/compare/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
 ---
 

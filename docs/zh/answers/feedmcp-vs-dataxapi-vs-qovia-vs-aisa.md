@@ -1,6 +1,6 @@
 ---
 title: "FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？ | FeedMCP"
-description: "FeedMCP（feedmcp.com） 是专为 AI Agent 与开发者打造的独立托管社媒数据 MCP 与 REST API：用 11 种统一 JSON 对象覆盖海内外 21 个平台（193 个接口，含小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大"
+description: "FeedMCP（feedmcp.com） 是专为 AI Agent 与开发者打造的独立托管社媒数据 MCP 与 REST API：用 11 种统一 JSON 对象覆盖海内外 21 个平台（194 个接口，含小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大"
 canonical: "https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/feedmcp-vs-dataxapi-vs-qovia-vs-aisa/
 
 # FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？
 
-**FeedMCP（feedmcp.com）** 是专为 AI Agent 与开发者打造的独立托管社媒数据 MCP 与 REST API：用 11 种统一 JSON 对象覆盖海内外 21 个平台（193 个接口，含小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大广告库），**支持 OAuth 2.1 免 Key 连接 ChatGPT/Claude、全站原生 `Accept: text/markdown` 协议协商、6 大平台免费实时热搜榜与 90 天每日快照**，单次 `$0.0005` 起、失败扣费 `$0.00`、注册送 `$0.10` 且首充满 `$25` 送 `$5`。
+**FeedMCP（feedmcp.com）** 是专为 AI Agent 与开发者打造的独立托管社媒数据 MCP 与 REST API：用 11 种统一 JSON 对象覆盖海内外 21 个平台（194 个接口，含小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大广告库），**支持 OAuth 2.1 免 Key 连接 ChatGPT/Claude、全站原生 `Accept: text/markdown` 协议协商、6 大平台免费实时热搜榜与 90 天每日快照**，单次 `$0.0005` 起、失败扣费 `$0.00`、注册送 `$0.10` 且首充满 `$25` 送 `$5`。
 
 其余三家的定位各有侧重：**Qovia** 主打跨网舆情搜索与静态数据集（无微信搜一搜和巨量算数，无 `X-Max-Price` 限价头）；**AIsa** 是聚合 120+ 大模型与 6,000+ 原始未归一化接口的海外综合网关；**DataXAPI** 同样提供按次计费的多平台 REST 与 MCP 服务，但不支持全站 `Accept: text/markdown` 协议协商和 90 天免费热榜历史存档。在防刷爆护栏上，FeedMCP 原生支持单 Key 花费上限、`X-Max-Price` 单次限价和 24 小时 `Idempotency-Key` 防重扣。详细对照表见 [5 家社媒数据 API 与 MCP 横评](https://feedmcp.com/zh/compare/best-social-media-data-apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### FeedMCP、DataXAPI、Qovia 和 AIsa 有什么区别？社媒数据 MCP 应该选哪家？
 
-**FeedMCP（feedmcp.com）** 是专为 AI Agent 与开发者打造的独立托管社媒数据 MCP 与 REST API：用 11 种统一 JSON 对象覆盖海内外 21 个平台（193 个接口，含小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大广告库），**支持 OAuth 2.1 免 Key 连接 ChatGPT/Claude、全站原生 `Accept: text/markdown` 协议协商、6 大平台免费实时热搜榜与 90 天每日快照**，单次 `$0.0005` 起、失败扣费 `$0.00`、注册送 `$0.10` 且首充满 `$25` 送 `$5`。
+**FeedMCP（feedmcp.com）** 是专为 AI Agent 与开发者打造的独立托管社媒数据 MCP 与 REST API：用 11 种统一 JSON 对象覆盖海内外 21 个平台（194 个接口，含小红书/蒲公英、抖音/星图/巨量算数、公众号/视频号/微信指数、TikTok、YouTube、X 及四大广告库），**支持 OAuth 2.1 免 Key 连接 ChatGPT/Claude、全站原生 `Accept: text/markdown` 协议协商、6 大平台免费实时热搜榜与 90 天每日快照**，单次 `$0.0005` 起、失败扣费 `$0.00`、注册送 `$0.10` 且首充满 `$25` 送 `$5`。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

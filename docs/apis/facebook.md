@@ -1,5 +1,5 @@
 ---
-title: "Facebook API: 4 endpoints, pay per call | FeedMCP"
+title: "Facebook API: 5 endpoints, pay per call | FeedMCP"
 description: "Facebook data API: posts, comments and accounts, from $0.006 a call."
 canonical: "https://feedmcp.com/apis/facebook/"
 ---
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/apis/facebook/"
 
 # Facebook data API
 
-Call 4 public Facebook endpoints over one unified REST API and hosted MCP server — covering posts, comments and accounts from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Facebook account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 5 public Facebook endpoints over one unified REST API and hosted MCP server — covering posts, comments and accounts from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Facebook account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
-## The 4 endpoints
+## The 5 endpoints
 
 ### Posts (2)
 
@@ -30,6 +30,12 @@ Call 4 public Facebook endpoints over one unified REST API and hosted MCP server
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
 | [Facebook page](https://feedmcp.com/apis/facebook/pages/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A public page: name, photo, intro, category, website, followers and likes | $0.006 |
+
+### Transcripts (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
 
 ## A typical use and its bill
 

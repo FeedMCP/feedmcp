@@ -23,7 +23,7 @@ canonical: "https://feedmcp.com/compare/social-media-mcp-servers/"
 | --- | --- | --- | --- | --- | --- |
 | Address | `https://api.feedmcp.com/mcp`, one address | One per platform: `mcp.tikhub.io/{platform}/mcp` | `mcp.justoneapi.com/mcp`, one address | Runs on your machine | Runs on your machine, usually one platform per project |
 | Tools | 4: `find` an endpoint, `describe` its parameters and price, `call` it, `account` for the balance | 990+ in total; 329 for Douyin alone, 163 for TikTok | Three kinds: search endpoints, get schema, call endpoint | Twenty-odd generic browser actions (open, click, type, screenshot and so on) | A few to a dozen per project |
-| Platforms | 21 Chinese and global platforms, 193 endpoints | 16 platforms, 1,000+ endpoints | Social, e-commerce, local services and more; about 390 endpoints in its docs | Any web page, but Xiaohongshu, Douyin, X and others often block with login walls and risk checks | Usually 1–6 platforms |
+| Platforms | 21 Chinese and global platforms, 194 endpoints | 16 platforms, 1,000+ endpoints | Social, e-commerce, local services and more; about 390 endpoints in its docs | Any web page, but Xiaohongshu, Douyin, X and others often block with login walls and risk checks | Usually 1–6 platforms |
 | Sign-in | OAuth, or an API key | API key (an `Authorization` header) | OAuth, or an API token | Your own platform account | QR-code login; cookies expire and accounts risk bans |
 | Billing | Per call; `find`, `describe` and `account` are free; having the agent review one Douyin creator costs about $0.099 | Per call (unit prices on its pricing page) | Shown after sign-in | Free software, but pages burn tokens and often need proxies | Free software; proxies and upkeep cost time |
 | Failed calls | Free | Not stated on the pricing page | Not stated on its site or docs | — | — |
@@ -33,7 +33,7 @@ canonical: "https://feedmcp.com/compare/social-media-mcp-servers/"
 
 ## Why the number of tools matters
 
-When an MCP client connects, it puts every tool's name, description and parameters into the AI's context. More tools take more context and make it easier for the AI to pick the wrong one. Adding 329 tools for one platform versus 4 tools for 21 platforms is where the difference lies. FeedMCP keeps its 193 endpoints in a catalog: the agent searches it with `find`, checks parameters and price with `describe`, then calls with `call`; the first two steps are free.
+When an MCP client connects, it puts every tool's name, description and parameters into the AI's context. More tools take more context and make it easier for the AI to pick the wrong one. Adding 329 tools for one platform versus 4 tools for 21 platforms is where the difference lies. FeedMCP keeps its 194 endpoints in a catalog: the agent searches it with `find`, checks parameters and price with `describe`, then calls with `call`; the first two steps are free.
 
 ## What a job costs through MCP
 

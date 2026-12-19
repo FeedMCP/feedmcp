@@ -1,11 +1,11 @@
 ---
 title: "Data APIs: TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin | FeedMCP"
-description: "193 social data endpoints for TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Pay per call; failures are free."
+description: "194 social data endpoints for TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Pay per call; failures are free."
 canonical: "https://feedmcp.com/apis/"
 ---
 # All data endpoints
 
-193 endpoints on 21 platforms, each with its price. One response shape and one error shape everywhere; billed per call, failures are free.
+194 endpoints on 21 platforms, each with its price. One response shape and one error shape everywhere; billed per call, failures are free.
 
 Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) and say what you need, or [browse endpoints by data type (comments, transcripts, trends, ad libraries, creator rates)](https://feedmcp.com/roles/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
@@ -132,6 +132,7 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A public page's posts: text, time, reactions, comments, shares and video views, 3 a page, page by page | $0.006 |
 | [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One public post: text, image, author, time, reactions, comments, shares and views | $0.006 |
 | [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Comments under a public post: text, time, author, reactions and reply count, 10 a page | $0.006 |
+| [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
 
 ## [Pinterest](https://feedmcp.com/apis/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
@@ -200,11 +201,11 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [Douyin account search](https://feedmcp.com/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Find Douyin accounts by keyword: sec_user_id, name, avatar, followers, likes and videos, 30 a page | $0.003 |
 | [Douyin account to Xingtu ID](https://feedmcp.com/apis/douyin/xingtu/creators/lookup/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Look up a Douyin account's Xingtu creator ID by its sec_user_id or profile link; every Xingtu endpoint takes that ID | $0.003 |
 | [Xingtu creator search](https://feedmcp.com/apis/douyin/xingtu/creators/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search Xingtu creators by name or content: followers, rates, expected views, interaction and completion rates, CPM and star index, 20 a page, with follower filters | $0.006 |
-| [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account | $0.006 |
+| [Xingtu creator profile](https://feedmcp.com/apis/douyin/xingtu/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A Xingtu creator: name, avatar, gender, location, followers, content tags and the linked Douyin account | $0.006 ($0.07 on automatic fallback) |
 | [Xingtu creator rates](https://feedmcp.com/apis/douyin/xingtu/creators/rates/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What a creator charges on Xingtu for each kind of work (integrated, custom, short drama, co-creation), with list price and settlement, in CNY | $0.06 |
 | [Xingtu creator follower profile](https://feedmcp.com/apis/douyin/xingtu/creators/followers/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Who follows a creator: gender, age, province, city, city tier, device, interests and Douyin's eight consumer groups, with counts and shares | $0.006 |
 | [Xingtu creator viewer profile](https://feedmcp.com/apis/douyin/xingtu/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Who watches a creator's videos: gender, age, region, city tier, device, interests and consumer groups | $0.006 |
-| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE | $0.006 |
+| [Xingtu creator performance](https://feedmcp.com/apis/douyin/xingtu/creators/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A creator's recent videos: median views, average likes, comments and shares, interaction and completion rates, average watch time, expected CPM and CPE | $0.006 ($0.15 on automatic fallback) |
 | [Xingtu creator cost estimate](https://feedmcp.com/apis/douyin/xingtu/creators/costs/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Xingtu's estimated views, CPM and CPE for a creator (21-60s and 60s+ videos, CNY) | $0.01 |
 | [Xingtu creator content mix](https://feedmcp.com/apis/douyin/xingtu/creators/content_mix/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What a creator's recent videos are about: count and share per content type | $0.006 |
 | [Xingtu creator videos](https://feedmcp.com/apis/douyin/xingtu/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A creator's videos with the views, likes, comments, completion and interaction rates Xingtu shows, 20 a page | $0.006 |
@@ -254,7 +255,7 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [WeChat Channels account videos](https://feedmcp.com/apis/wechat_channels/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | An account's videos, newest first, with likes, saves, forwards and comments, page by page | $0.03 |
 | [WeChat Channels video](https://feedmcp.com/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One video: caption, cover, duration, author, likes, saves, forwards and comments | $0.03 |
 | [WeChat Channels video comments](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Comments under a video: text, time, commenter, region and likes, page by page | $0.03 |
-| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page | $0.03 |
+| [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search WeChat Channels videos through WeChat Search: caption, author, time, length and cover, by latest or hottest, time posted and length, page by page | $0.03 ($0.11 on automatic fallback) |
 | [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Replies under one WeChat Channels comment: text, time, author and likes, page by page | $0.025 |
 | [WeChat Channels live replays](https://feedmcp.com/apis/wechat_channels/users/live_replays/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A Channels account’s live replays: title, start time, length, cover, likes, comments, shares and saves, page by page | $0.09 |
 

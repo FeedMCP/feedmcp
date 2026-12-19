@@ -1,6 +1,6 @@
 ---
-title: "Facebook MCP Server: 4 Endpoints for AI Agents | FeedMCP"
-description: "Facebook remote MCP server for Claude Code, Cursor & Codex: 4 endpoints from $0.006/call, set up with one command."
+title: "Facebook MCP Server: 5 Endpoints for AI Agents | FeedMCP"
+description: "Facebook remote MCP server for Claude Code, Cursor & Codex: 5 endpoints from $0.006/call, set up with one command."
 canonical: "https://feedmcp.com/mcp/facebook/"
 ---
 [MCP](../mcp.md) / [Facebook](../apis/facebook.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/facebook/"
 
 # Facebook MCP Server: Let Claude, Cursor & AI Agents Read Facebook Data
 
-Connect the **Facebook MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **4 Facebook public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.006/call**, failed calls free, no Facebook login or cookies needed.
+Connect the **Facebook MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **5 Facebook public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.006/call**, failed calls free, no Facebook login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 
@@ -34,9 +34,9 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 }
 ```
 
-Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [12 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
+Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [15 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
 
-## 2. All 4 Facebook endpoints available via MCP
+## 2. All 5 Facebook endpoints available via MCP
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 | [Facebook page posts](https://feedmcp.com/apis/facebook/pages/posts/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.pages.posts.list` | A public page's posts: text, time, reactions, comments, shares and video views, 3 a page, page by page | $0.006 |
 | [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.posts.get` | One public post: text, image, author, time, reactions, comments, shares and views | $0.006 |
 | [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.posts.comments.list` | Comments under a public post: text, time, author, reactions and reply count, 10 a page | $0.006 |
+| [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.posts.transcript.get` | What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
 
 ## 3. Example prompts to try
 

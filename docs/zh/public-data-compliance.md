@@ -37,7 +37,7 @@ canonical: "https://feedmcp.com/zh/public-data-compliance/"
 
 ### FeedMCP 需要我的 LinkedIn、X、Instagram 或 TikTok 登录态与 Cookie 吗？
 
-不需要。FeedMCP 所有 193 个接口均在云端只读取公开可见数据，绝不要求你提供任何社媒平台账号密码、浏览器 Cookie 或本地无头浏览器，因此不会给你的个人或企业社媒账号带来封号风险。
+不需要。FeedMCP 所有 194 个接口均在云端只读取公开可见数据，绝不要求你提供任何社媒平台账号密码、浏览器 Cookie 或本地无头浏览器，因此不会给你的个人或企业社媒账号带来封号风险。
 
 ### 可以把 FeedMCP 获取的数据用于商业 SaaS、营销分析或 AI Agent 吗？
 

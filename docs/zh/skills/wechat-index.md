@@ -1,0 +1,54 @@
+---
+title: "微信指数 Skill：让 AI 直接拉取数据 | FeedMCP"
+description: "FeedMCP 的「微信指数」Agent Skill：用户想查某个词的微信指数时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。"
+canonical: "https://feedmcp.com/zh/skills/wechat-index/"
+---
+# 微信指数（Agent Skill）
+
+FeedMCP 的「微信指数」Agent Skill：用户想查某个词的微信指数时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。
+
+## 用户会这样问
+
+- 查一下「年货」的微信指数
+- 这两个词哪个微信指数更高？
+- 和这个词相关的微信热词
+
+## 用到的接口
+
+| 接口 | 用途 | 价格 |
+| --- | --- | --- |
+| [`wechat.index.history`](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 微信指数 | $0.22 |
+| [`wechat.keywords.related`](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 微信搜一搜联想词 | $0.22 |
+
+## 做法
+
+1. 拉每个关键词的指数历史。
+2. 对比走势和峰值，补上相关词。
+
+## 不写代码先试试
+
+[免费在线工具 →](https://feedmcp.com/zh/tools/wechat-index/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills)
+
+## 安装
+
+- SKILL.md：[/.well-known/agent-skills/wechat-index/SKILL.md](https://feedmcp.com/.well-known/agent-skills/wechat-index/SKILL.md)
+- MCP 地址：`https://api.feedmcp.com/mcp`
+- [全部 Skill](https://feedmcp.com/zh/skills/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills)
+
+## 常见问题
+
+### 「微信指数」这个 Skill 怎么装？
+
+把 https://feedmcp.com/.well-known/agent-skills/wechat-index/SKILL.md 下载到 AI 客户端的 skills 目录（例如 Claude Code 的 ~/.claude/skills/wechat-index/SKILL.md），再接上 FeedMCP 的 MCP 地址 https://api.feedmcp.com/mcp。支持 Agent Skills 的客户端也可以从 https://feedmcp.com/.well-known/agent-skills/index.json 自动发现。
+
+### 用这个 Skill 要花多少钱？
+
+Skill 本身免费，只按实际调用的接口计费，价格见上表，失败不收费。新用户注册送 $0.10 试用金，不用绑卡。
+
+---
+
+网页版: https://feedmcp.com/zh/skills/wechat-index/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills
+
+---
+
+> 在线文档：[https://feedmcp.com/zh/skills/wechat-index/](https://feedmcp.com/zh/skills/wechat-index/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) · [免费获取 API Key（送 $0.10，免绑卡）](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills)

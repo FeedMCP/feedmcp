@@ -92,7 +92,7 @@ canonical: "https://feedmcp.com/zh/answers/"
 
 ## 还没找到你的问题？
 
-浏览 [全部 193 个接口（21 个平台）](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)、查看 [AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)，或阅读 [技术指南](https://feedmcp.com/zh/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) 与 [方案对比](https://feedmcp.com/zh/compare/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
+浏览 [全部 194 个接口（21 个平台）](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)、查看 [AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)，或阅读 [技术指南](https://feedmcp.com/zh/guides/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) 与 [方案对比](https://feedmcp.com/zh/compare/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
 ---
 

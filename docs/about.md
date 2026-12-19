@@ -9,7 +9,7 @@ AI can write reports and track competitors, but it cannot read TikTok, Instagram
 
 ## What we do
 
-- 193 endpoints on 21 platforms, one response shape
+- 194 endpoints on 21 platforms, one response shape
 - Pay per call, failures free, prices on every page
 - An MCP server so AI agents can ask in plain words
 
