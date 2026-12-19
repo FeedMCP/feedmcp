@@ -196,8 +196,13 @@ All 700+ English and Chinese documentation pages (21 platform MCP guides, 193 en
 - **[FeedMCP/n8n-nodes-feedmcp](https://github.com/FeedMCP/n8n-nodes-feedmcp)** — n8n community node covering Xiaohongshu, Douyin, WeChat, global platforms & all 193 endpoints
 - **[FeedMCP/dify-plugin-feedmcp](https://github.com/FeedMCP/dify-plugin-feedmcp)** — Dify 1.0 plugin with 17 ready-to-use tools + universal endpoint caller
 
-### Vertical Open-Source Tools & Agent Skills
-- **[FeedMCP/wechat-article-export](https://github.com/FeedMCP/wechat-article-export)** — 微信公众号历史文章批量导出 Markdown / CSV（含阅读/点赞/在看数据）
+### Vertical Open-Source Export CLIs & Free No-Login Browser Tools
+- **[FeedMCP/xiaohongshu-comments-export](https://github.com/FeedMCP/xiaohongshu-comments-export)** — 小红书笔记评论与楼中楼一键导出 Excel / CSV · **[免费网页版免登录试导](https://feedmcp.com/zh/tools/xiaohongshu-comment-export/?utm_source=github-feedmcp)**
+- **[FeedMCP/douyin-comments-export](https://github.com/FeedMCP/douyin-comments-export)** — 抖音视频评论与楼中楼一键导出 Excel / CSV · **[免费网页版免登录试导](https://feedmcp.com/zh/tools/douyin-comment-export/?utm_source=github-feedmcp)**
+- **[FeedMCP/douyin-user-videos-export](https://github.com/FeedMCP/douyin-user-videos-export)** — 抖音博主全部历史作品批量导出 Excel / CSV（含星图报价） · **[免费网页版免登录试导](https://feedmcp.com/zh/tools/douyin-creator-videos-export/?utm_source=github-feedmcp)**
+- **[FeedMCP/bilibili-comments-export](https://github.com/FeedMCP/bilibili-comments-export)** — B 站视频评论与楼中楼一键导出 Excel / CSV · **[免费网页版免登录试导](https://feedmcp.com/zh/tools/bilibili-comment-export/?utm_source=github-feedmcp)**
+- **[FeedMCP/wechat-article-export](https://github.com/FeedMCP/wechat-article-export)** — 微信公众号历史文章批量导出 Markdown / CSV / Excel（含阅读/点赞/在看） · **[免费网页版免登录试导](https://feedmcp.com/zh/tools/wechat-article-export/?utm_source=github-feedmcp)**
+- **[FeedMCP/wechat-rss](https://github.com/FeedMCP/wechat-rss)** — 微信公众号免扫码转标准 RSS 2.0 / OPML · **[免费微信指数查询](https://feedmcp.com/zh/tools/wechat-index/?utm_source=github-feedmcp)** · **[全网 6 大平台实时热搜](https://feedmcp.com/zh/tools/hot-search/?utm_source=github-feedmcp)**
 - **[FeedMCP/xiaohongshu-mcp](https://github.com/FeedMCP/xiaohongshu-mcp)** — 小红书（含蒲公英）免登录 MCP 配置与笔记/评论/博主检索 CLI
 - **[FeedMCP/douyin-api](https://github.com/FeedMCP/douyin-api)** — 抖音视频/评论/热榜 + 星图达人报价 + 巨量算数趋势指数 CLI & 示例
 - **[FeedMCP/wechat-api](https://github.com/FeedMCP/wechat-api)** — 微信公众号 + 微信视频号 + 微信指数公开数据工具集
