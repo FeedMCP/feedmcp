@@ -1,11 +1,12 @@
 # FeedMCP
 
-> FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 pay-per-call public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
+> FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (74% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 463fb47a69a3763b, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision b867e3038821c5a3, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
+- Pricing tiers at a glance: each call returns a normalized page of 20–50 items, with 74% of endpoints ≤ $0.006/call (TikTok, YouTube, Weibo, Zhihu, Bilibili search & Douyin comments/trends $0.003/call ≈ $0.0001/item; Reddit/LinkedIn/Facebook/Ad Libraries $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), and $0.00 on failures, timeouts or 404s.
 - Base URL `https://api.feedmcp.com`. The key goes in `Authorization: Bearer $FEEDMCP_API_KEY`, never in the URL. An OAuth access token (fmo_…) works in the same header and is billed the same way.
 - Get a free $0.10 trial API key (no card): https://feedmcp.com/console/keys/?utm_source=llms_txt
 - An endpoint ID with dots as slashes is its path: `douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`. Parameters in the query string, or POST JSON.

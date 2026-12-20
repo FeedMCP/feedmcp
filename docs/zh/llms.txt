@@ -1,11 +1,12 @@
 # FeedMCP
 
-> FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。194 个公开数据接口按次付费，共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
+> FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。纯按次付费、无月费，低至 $0.0005/条、$0.003/次起（74% 接口 ≤ $0.006/次：微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论/热榜均 $0.003/次；小红书/抖音主搜索/公众号按上游风控成本透明计价 $0.03–$0.04/次）。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。194 个公开数据接口共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 463fb47a69a3763b, price book 11. English: https://feedmcp.com/llms.txt
+目录版本 b867e3038821c5a3, price book 11. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
+- 价格分层速览：按页返回 20–50 条标准化数据，74% 接口 ≤ $0.006/次（微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论/热榜 $0.003/次，折合单条约 $0.0001；Reddit/LinkedIn/Facebook/广告库 $0.006/次；小红书/抖音主搜索/公众号按上游成本 $0.03–$0.04/次），失败、超时与空对象均 $0.00。
 - Base URL `https://api.feedmcp.com`. Key 放在请求头 `Authorization: Bearer $FEEDMCP_API_KEY`，不要放在网址里。 OAuth 访问令牌（fmo_…）也可以放在同一个请求头里，按同样的价格计费。
 - 免费领取 $0.10 试用 API Key（免绑卡）: https://feedmcp.com/zh/console/keys/?utm_source=llms_txt
 - 接口 ID 把点换成斜杠就是路径: `douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`. 参数放查询字符串，也可以 POST JSON。

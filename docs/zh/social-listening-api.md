@@ -1,24 +1,24 @@
 ---
 title: "社媒舆情 API：一把 Key 搜 16 个平台的公开内容，采集评论和二级回复 | FeedMCP"
-description: "给舆情看板和社媒监测用的数据 API：16 个平台按关键词搜公开内容，15 个平台取评论，11 个平台取二级回复。统一字段、统一翻页，$0.003/次起，失败不收费，也能用 MCP 接给 AI。"
+description: "给舆情看板和社媒监测用的数据 API：16 个平台按关键词搜公开内容，15 个平台取评论，11 个平台取二级回复。$0.003/次起（微博/B 站/知乎/TikTok/YouTube 搜索与抖音评论均 $0.003/次，单页 20–50 条折合单条约 $0.0001；小红书/抖音主搜索/公众号按上游成本 $0.03–$0.04/次），失败不收费，也能用 MCP 接给 AI。"
 canonical: "https://feedmcp.com/zh/social-listening-api/"
 ---
 # 社媒舆情 API：一把 Key 搜 16 个平台的公开内容，采集评论和二级回复
 
-**FeedMCP 是一个按次付费的社媒数据 API，适合小团队搭舆情看板：用一把 Key 按关键词搜索 16 个平台的公开内容，对感兴趣的内容采集评论（15 个平台）和二级回复（11 个平台）。** 所有平台返回同一套字段，翻页统一用 cursor，$0.003/次起，失败不收费；同一把 Key 也能通过 MCP 让 AI 直接取数据。
+**FeedMCP 是一个按次付费的社媒数据 API，适合小团队搭舆情看板：用一把 Key 按关键词搜索 16 个平台的公开内容，对感兴趣的内容采集评论（15 个平台）和二级回复（11 个平台）。** 所有平台返回同一套字段，翻页统一用 cursor，$0.003/次起（微博/B 站/知乎/TikTok/YouTube 搜索与抖音评论均 $0.003/次，单页 20–50 条折合单条约 $0.0001；小红书/抖音主搜索/公众号按上游成本透明计价 $0.03–$0.04/次），失败不收费；同一把 Key 也能通过 MCP 让 AI 直接取数据。
 
 ## 每个平台能做什么
 
-下表按接口目录自动生成，价格是实时价格（2026-12-19），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
+下表按接口目录自动生成，价格是实时价格（2026-12-20），点开可以看参数和返回示例。「只看新内容」指搜索接口能按最新排序或按时间范围筛选。
 
 | 平台 | 关键词搜索内容 | 只看新内容 | 评论 | 二级回复 |
 | --- | --- | --- | --- | --- |
 | **微博** | [✓ $0.003](https://feedmcp.com/zh/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 实时搜索，默认按最新 | [✓ $0.003](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **小红书** | [✓ $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03（自动选择备用线路时 $0.07 / $0.10）](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.03](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **抖音** | [✓ $0.03](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| **快手** | [✓ $0.03](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **B 站** | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **知乎** | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **抖音** | [✓ $0.03](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **小红书** | [✓ $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03（自动选择备用线路时 $0.07 / $0.10）](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.03](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| **快手** | [✓ $0.03](https://feedmcp.com/zh/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | — | [✓ $0.003](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **微信公众号** | [✓ $0.03（自动选择备用线路时 $0.05 / $0.11）](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **视频号** | [✓ $0.03（自动选择备用线路时 $0.11）](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | sort=latest · 时间范围 | [✓ $0.03](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.025](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | **TikTok** | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 时间范围 | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | [✓ $0.003](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
@@ -100,8 +100,8 @@ KEYWORDS = ["your brand", "competitor"]
 # platform: (search endpoint, comments endpoint, extra search params)
 PLATFORMS = {
     "weibo": ("/v1/weibo/posts/search", "/v1/weibo/posts/comments/list", {}),
-    "douyin": ("/v1/douyin/videos/search", "/v1/douyin/videos/comments/list", {"sort": "latest"}),
     "bilibili": ("/v1/bilibili/videos/search", "/v1/bilibili/videos/comments/list", {"sort": "latest"}),
+    "douyin": ("/v1/douyin/videos/search", "/v1/douyin/videos/comments/list", {"sort": "latest"}),
     "tiktok": ("/v1/tiktok/videos/search", "/v1/tiktok/videos/comments/list", {}),
     "youtube": ("/v1/youtube/videos/search", "/v1/youtube/videos/comments/list", {}),
 }
@@ -145,7 +145,7 @@ while True:
 
 | 项目 | 每天调用 | 每天费用 |
 | --- | --- | --- |
-| 搜索：10 个关键词 × 微博、抖音、B 站 × 每小时一次 | 720 | $8.64 |
+| 搜索：10 个关键词 × 微博、B 站、抖音 × 每小时一次 | 720 | $8.64 |
 | 评论：每天 300 条新内容 × 每条 2 页 | 600 | $1.80 |
 | **合计** | 1320 | **$10.44**（约 $313/月） |
 
@@ -166,7 +166,7 @@ while True:
 
 ### 能采集评论下面的二级回复吗？
 
-能，微博、小红书、抖音、快手、B 站、知乎、微信公众号、视频号、TikTok、YouTube、Instagram 都有「评论的回复」接口。X 和 Threads 的评论本身就是帖子的回复，用回复列表接口取。
+能，微博、B 站、知乎、抖音、小红书、快手、微信公众号、视频号、TikTok、YouTube、Instagram 都有「评论的回复」接口。X 和 Threads 的评论本身就是帖子的回复，用回复列表接口取。
 
 ### 能一次请求搜所有平台吗？
 
@@ -174,7 +174,7 @@ while True:
 
 ### 舆情监测大概要花多少钱？
 
-按次付费，没有月费。搜索 $0.003–$0.04/次，评论 $0.003–$0.03/页。上面有一个按 10 个关键词、3 个平台、每小时轮询算出的每天费用。可以给每把 Key 设花费上限，单次调用用 X-Max-Price 限价。
+按次付费，没有月费，$0.003/次起。微博、知乎、B 站、TikTok、YouTube 搜索与抖音评论均为 $0.003/次（每页 20–50 条折合单条约 $0.0001）；小红书、抖音主搜索、公众号按上游成本透明计价 $0.03–$0.04/次。上面有一个按 10 个关键词、3 个平台、每小时轮询算出的每天费用。可以给每把 Key 设花费上限，单次调用用 X-Max-Price 限价。
 
 ### 失败或没有结果会收费吗？
 

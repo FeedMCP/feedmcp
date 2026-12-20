@@ -1,11 +1,11 @@
 ---
-title: "Social Media API Pricing: From $0.0005, $0.10 Free Trial, $10 Min Top-Up, Failures Free | FeedMCP"
-description: "Pay-per-call social media API with no monthly subscription and balances that never expire. From $0.0005/call ($0.003 Douyin/TikTok/YouTube/Weibo/Bilibili; $0.03–$0.04 Xiaohongshu/WeChat). $0.10 free trial (no card, up to 33 calls), $10 min top-up, failed calls $0.00."
+title: "Social Media API Pricing: From $0.003/Call ($0.0005/Item), $0.10 Free Trial, Failures Free | FeedMCP"
+description: "Pay-per-call social media API with no monthly subscription and balances that never expire. From $0.0005/item and $0.003/call (74% ≤ $0.006: TikTok, YouTube, Weibo, Zhihu, Bilibili & Douyin comments $0.003; Xiaohongshu/WeChat $0.03–$0.04). $0.10 free trial (no card, up to 33 calls), $10 min top-up, failed calls $0.00."
 canonical: "https://feedmcp.com/pricing/"
 ---
 # Social Media Data API Pricing
 
-Pure pay-per-call pricing from **$0.0005 per call** — no monthly subscription, balances never expire, and **failed calls cost $0.00**. Sign up with email for **$0.10 free trial credit** (no card required, up to 33 calls on `$0.003` endpoints). Self-serve top-ups start at **$10** (card, Alipay, Apple Pay); top-ups from $25 get 5% extra, up to 20%, and your first top-up of $25+ gets another $5. Every $100 in net payments across orders, including past payments, earns another $5.
+Pure pay-per-call pricing from **$0.0005/item and $0.003/call (74% of endpoints ≤ $0.006/call)** — TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends are **$0.003/call** (~$0.0001/item across 20–50 normalized items/page), while Xiaohongshu, Douyin main search and WeChat are transparently priced by upstream cost ($0.03–$0.04/call). No monthly subscription, balances never expire, and **failed calls cost $0.00**. Sign up with email for **$0.10 free trial credit** (no card required, up to 33 calls on `$0.003` endpoints). Self-serve top-ups start at **$10** (card, WeChat Pay, Alipay, Apple Pay); top-ups from $25 get 5% extra, up to 20%, and your first top-up of $25+ gets another $5. Every $100 in net payments across orders, including past payments, earns another $5.
 
 > **Price book 11** · Examples use base rates. Some endpoints switch automatically to higher backup tiers. Trial accounts may use a higher tier first. Set X-Max-Price or MCP max_price to limit charges. Without a limit, available credit and key caps determine eligible tiers. See meta.billing for actual charges.
 
@@ -13,29 +13,29 @@ Pure pay-per-call pricing from **$0.0005 per call** — no monthly subscription,
 
 | Item | Details |
 | --- | --- |
-| Base rates per call | $0.003 / $0.006 / $0.01 / $0.025 / $0.03 / $0.04 / $0.06 / $0.09 / $0.22 |
-| Rates per item | $0.0005 / $0.0006 |
-| Backup rates | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12 / $0.15 (see each endpoint below) |
-| Cross-platform search | All 16 platforms at base rates $0.215, up to $0.455 with automatic fallback. Only successful platforms are billed. |
+| Popular base rates | Weibo/Zhihu/Bilibili (including search) **$0.003**; Douyin details/comments/trends/index video search **$0.003**, main search **$0.03**; TikTok/YouTube/Instagram base **$0.003**; Xiaohongshu comments **$0.03**, search **$0.04**; WeChat **$0.03** |
+| Starting & per-item cost | From **$0.0005/item** (X) and **$0.003/call** (**74% ≤ $0.006/call**); each page returns 20–50 normalized items (~**$0.0001/item** on $0.003 endpoints) |
 | Free trial | **$0.10** on sign-up (no card): 33 calls to `$0.003` endpoints (TikTok, YouTube, Douyin comments/trends, Weibo, Zhihu, Bilibili) or 3 calls to `$0.03` endpoints (Xiaohongshu comments, WeChat, Douyin search) |
-| Minimum top-up | **$10 minimum** (never expires, no subscription) via card, Alipay, Apple Pay or Google Pay; instant credit |
+| Minimum top-up | **$10 minimum** (never expires, no subscription) via card, WeChat Pay, Alipay, Apple Pay or Google Pay; instant credit |
 | Top-up bonuses | First top-up of $25+ gets **$5** extra, stacked with **5%–20%** tier bonuses (e.g. first $25 top-up credits $31.25) |
-| Popular base rates | Douyin details/comments/trends **$0.003**, search **$0.03**; Xiaohongshu comments **$0.03**, search **$0.04**; Weibo/Bilibili **$0.003–$0.003**; Zhihu **$0.003**; WeChat **$0.03** |
 | Failures & guardrails | **$0.00** on errors, timeouts and missing objects; protected by per-key spend caps, `X-Max-Price` and 24h `Idempotency-Key` |
+| Base rates per call | $0.003 / $0.006 / $0.01 / $0.025 / $0.03 / $0.04 / $0.06 / $0.09 / $0.22 (per-item $0.0005 / $0.0006) |
+| Cross-platform search | All 16 platforms at base rates $0.215, up to $0.455 with automatic fallback. Only successful platforms are billed. |
+| Backup rates | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12 / $0.15 (only when high-friction endpoints auto-failover; see below) |
 
 ## What real tasks cost
 
 | Typical workflow | Endpoints used | Estimated cost |
 | --- | --- | --- |
 | Daily 4-platform hot search digest (Weibo + Zhihu + Bilibili + Douyin) | `*.trends.list` × 4 | **$0.012 / run** (~**$0.36 / 30 days**) |
+| Bilibili, Weibo or Zhihu search + 10 pages of comments | `search` ($0.003) + `comments.list` × 10 | **$0.033** |
 | Douyin keyword video search + 5 pages of comments | `douyin.videos.search` + `comments.list` × 5 | **$0.045** |
-| Xiaohongshu note search + 3 pages of comments | `xiaohongshu.notes.search` + `comments.list` × 3 | **$0.13** |
 | WeChat article search + full text + stats + comments | `articles.search` + `get` + `stats` + `comments.list` | **$0.12** |
-| Bilibili or Weibo search + 10 pages of comments | `search` ($0.003) + `comments.list` × 10 | **$0.033** |
+| Xiaohongshu note search + 3 pages of comments | `xiaohongshu.notes.search` + `comments.list` × 3 | **$0.13** |
 
 ## Top up & bonuses
 
-Instant self-serve top-up is available in the [console](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at **$10** (card, Alipay, Apple Pay, Google Pay; credited within seconds). Enterprise top-ups and invoices can also be requested on the same page.
+Instant self-serve top-up is available in the [console](https://feedmcp.com/console/top-up/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) starting at **$10** (card, WeChat Pay, Alipay, Apple Pay, Google Pay; credited within seconds). Enterprise top-ups and invoices can also be requested on the same page.
 
 Larger single top-ups get extra credit at the same prices. Your first top-up of $25+ gets another **$5**. Bonus credit never expires, works on every endpoint, and cannot be withdrawn or transferred.
 

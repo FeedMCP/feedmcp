@@ -117,15 +117,16 @@
 
 ## 6. Free Hot Search Tools
 
+- [Bilibili Comment Exporter (Free): Export Video Comments to CSV / Excel](./tools/bilibili-comment-export.md)
 - [Douyin (Chinese TikTok) Comment Exporter (Free): CSV, Excel & Replies](./tools/douyin-comment-export.md)
 - [Douyin Creator Videos Exporter (Free): Export a Creator’s Videos to CSV](./tools/douyin-creator-videos-export.md)
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-19 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-19 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-19 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-19 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-20 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-20 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-20 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-20 Weibo Hot Search](./tools/hot-search/weibo.md)
 - [2026-12-19 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-19 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-20 Zhihu Hot List](./tools/hot-search/zhihu.md)
 - [WeChat Official Account Article Exporter (Markdown) & Read Count Lookup](./tools/wechat-article-export.md)
 - [WeChat Index Online Lookup: 30-Day Daily Trend & CSV / Excel Export](./tools/wechat-index.md)
 - [Xiaohongshu (RedNote) Comment Exporter (Free): Export CSV, Excel & Replies](./tools/xiaohongshu-comment-export.md)

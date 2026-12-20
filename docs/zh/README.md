@@ -116,15 +116,16 @@
 
 ## 6. 免费实时热搜榜与历史存档
 
+- [B 站评论导出（免费）：免登录导出哔哩哔哩视频评论 CSV / Excel](./tools/bilibili-comment-export.md)
 - [抖音评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/douyin-comment-export.md)
 - [抖音博主作品导出（免费）：免登录导出作品列表 CSV / Excel](./tools/douyin-creator-videos-export.md)
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-19 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-19 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-19 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-19 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-20 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-20 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-20 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-20 微博热搜榜](./tools/hot-search/weibo.md)
 - [2026-12-19 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-19 知乎热榜](./tools/hot-search/zhihu.md)
+- [2026-12-20 知乎热榜](./tools/hot-search/zhihu.md)
 - [微信公众号文章导出 Markdown 与阅读数查询（查点赞/在看/刷量）](./tools/wechat-article-export.md)
 - [微信指数在线查询：查近 30 天逐日历史趋势与 CSV / Excel 导出](./tools/wechat-index.md)
 - [小红书评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/xiaohongshu-comment-export.md)

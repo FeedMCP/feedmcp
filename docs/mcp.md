@@ -1,15 +1,15 @@
 ---
 title: "Remote Social Media MCP Server (OAuth 2.1): Connect Claude, ChatGPT & Cursor to YouTube, X, Instagram, TikTok, LinkedIn & Reddit | FeedMCP"
-description: "One hosted Streamable HTTP MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Cursor and Codex across 21 platforms including YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit and Ad Libraries. OAuth 2.1 one-click sign-in (no API key), 4 compact tools, $0.10 free trial, failed calls free."
+description: "One hosted Streamable HTTP MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Cursor and Codex across 21 platforms including YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit and Ad Libraries. OAuth 2.1 one-click sign-in (no API key), 4 compact tools, from $0.003/call (74% ≤ $0.006), $0.10 free trial, failed calls free."
 canonical: "https://feedmcp.com/mcp/"
 ---
 # FeedMCP MCP Server (OAuth 2.1, No API Key): Connect Claude, ChatGPT & Cursor to YouTube, X, Instagram, TikTok, LinkedIn, Reddit & 15 More Platforms
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-One hosted Streamable HTTP MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Cursor and Codex across 21 platforms including YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit and Ad Libraries. OAuth 2.1 one-click sign-in (no API key), 4 compact tools, $0.10 free trial, failed calls free.
+One hosted Streamable HTTP MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Cursor and Codex across 21 platforms including YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit and Ad Libraries. OAuth 2.1 one-click sign-in (no API key), 4 compact tools, from $0.003/call (74% ≤ $0.006), $0.10 free trial, failed calls free.
 
-Connect **Claude (web / desktop) or ChatGPT** with just `https://api.feedmcp.com/mcp` via **OAuth 2.1 one-click sign-in (no API key needed)**, or add the same hosted endpoint to **Claude Code, Cursor, Codex or Windsurf**—no local Docker containers, Playwright browsers or social media cookies. Instead of loading 100+ tool schemas into your context window, your AI discovers, prices and executes all 194 endpoints across **YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit, Meta/Google/LinkedIn/TikTok Ad Libraries**, plus Chinese platforms (Xiaohongshu/RedNote, Douyin, WeChat) through 4 compact tools—pay per call, failures free.
+Connect **Claude (web / desktop) or ChatGPT** with just `https://api.feedmcp.com/mcp` via **OAuth 2.1 one-click sign-in (no API key needed)**, or add the same hosted endpoint to **Claude Code, Cursor, Codex or Windsurf**—no local Docker containers, Playwright browsers or social media cookies. Instead of loading 100+ tool schemas into your context window, your AI discovers, prices and executes all 194 endpoints across **YouTube, X (Twitter), Instagram, TikTok, LinkedIn, Reddit, Meta/Google/LinkedIn/TikTok Ad Libraries**, plus Chinese platforms (Weibo, Zhihu, Bilibili, Xiaohongshu/RedNote, Douyin, WeChat) through 4 compact tools—pay per call from **$0.0005/item & $0.003/call** (74% ≤ $0.006/call), failures free.
 
 | Item | Value |
 | --- | --- |
@@ -18,6 +18,7 @@ Connect **Claude (web / desktop) or ChatGPT** with just `https://api.feedmcp.com
 | Auth | OAuth 2.1 one-click sign-in (PKCE S256 + dynamic client registration, no key), or `Authorization: Bearer fmk_live_…` |
 | OAuth discovery (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` · `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 | Tools | `find` · `describe` · `call` · `account` |
+| Pricing | From $0.0005/item & **$0.003/call** (74% ≤ $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), $0.00 on failures — see [Pricing](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 
 Step-by-step zero-key OAuth setup for Claude and ChatGPT: [Connect to Reddit, X, YouTube & LinkedIn](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) · [Connect to Xiaohongshu & Douyin](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 

@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/privacy/"
 ---
 # Privacy policy
 
-Effective: 2026-11-24. Updated 2026-12-07.
+Effective: 2026-11-24. Updated 2026-12-20.
 
 ## What we collect
 
@@ -19,6 +19,7 @@ Effective: 2026-11-24. Updated 2026-12-07.
 | The first IP address observed in each web session | Understanding visit sources and investigating session issues | Encrypted for 30 days, with access limited to administrators on demand |
 | The client name your MCP client sends when it first connects (e.g. Claude, Cursor) | Learning which tools people use | While the account exists |
 | Call records: endpoint, time, status, charge | Billing, statements, support | 12 months |
+| API requests without a valid key: country, network operator, client identifier (User-Agent) and a hash of the IP address | Spotting abnormal access and limiting request rates | 90 days |
 | What you send when asking to top up | Handling the top-up | 24 months |
 
 Site visit records go to our collection endpoint. When your browser sends Global Privacy Control, we skip collection of the session IP, device information, and browsing activity.

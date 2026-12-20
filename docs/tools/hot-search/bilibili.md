@@ -1,35 +1,35 @@
 ---
-title: "2026-12-19 Bilibili Hot Search | FeedMCP"
-description: "2026-12-19 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-20 Bilibili Hot Search | FeedMCP"
+description: "2026-12-20 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-19 Bilibili Hot Search | FeedMCP
+# 2026-12-20 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-19T04:00:26.853Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-20T04:00:28.002Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 2026你登陆B站多少天 | 26.0M |
-| 2 | 韩立被困血罗罩 | 23.8M |
-| 3 | 央视披露尊界V800调查细节 | 9.1M |
-| 4 | 尊界V800踏板支架断裂原因查明 | 5.1M |
-| 5 | 在B站就能玩到的搜打撤 | 2.8M |
-| 6 | BLG庆功宴上有哪些趣事 | 2.3M |
-| 7 | B站跨年五月天阿信笑忘歌 | 2.1M |
-| 8 | 德爷吃蝌蚪喷射性呕吐 | 2.0M |
-| 9 | ChatGPT Skydive登陆Windows | 1.9M |
-| 10 | AI冲击数学能转专业吗 | 1.6M |
-| 11 | 球迷的年度挚爱UP主会是谁 | 1.3M |
-| 12 | 莱文特回应故意混淆Lean代码 | 1.2M |
-| 13 | 年底内娱闹剧来袭 | 862.2K |
-| 14 | 霍格沃兹东北校区开学典礼 | 844.6K |
-| 15 | 日本北海道发生7.2级地震 | 843.3K |
-| 16 | chilichill原神再出神曲 | 837.3K |
-| 17 | 韦正发爱情公寓全新花絮 | 835.5K |
-| 18 | 解锁你的2026宝藏博物馆 | 833.8K |
-| 19 | 库里升至NBA历史得分榜第15位 | 831.4K |
-| 20 | 这组实拍图震撼到被说一眼AI | 825.3K |
+| 1 | 再看亿遍你的B站年度报告 | 5.3M |
+| 2 | 被OpenAI攻克的BSD猜想是什么 | 4.9M |
+| 3 | OpenAI宣布攻克BSD猜想 | 3.3M |
+| 4 | 秃秃看了勇哥8452分钟 | 2.0M |
+| 5 | 秦牧父子相认 | 1.7M |
+| 6 | 食事史馆316次饭点打开B站 | 1.2M |
+| 7 | 2026电影烂片终极盘点 | 757.0K |
+| 8 | 本轮降雪为何集中在南方 | 737.4K |
+| 9 | 显卡出货量为何暴跌56% | 696.0K |
+| 10 | 广东为什么能降到零下6度 | 685.7K |
+| 11 | 鸣潮共鸣者安娜PV | 685.7K |
+| 12 | 解锁你的2026宝藏博物馆 | 685.7K |
+| 13 | 电诈团伙为何向马达加斯加转移 | 685.7K |
+| 14 | 复联5漫威的绝望 | 685.5K |
+| 15 | 我们跟毁灭博士拼了吧 | 685.0K |
+| 16 | 考研数学考前急救 | 676.1K |
+| 17 | 2026年度难绷歌曲TOP10 | 672.5K |
+| 18 | 从人物和战略重看复联5剧情 | 671.5K |
+| 19 | 拉宏桑走到欧洲了 | 664.4K |
+| 20 | 今年你在B站全勤了吗 | 660.4K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

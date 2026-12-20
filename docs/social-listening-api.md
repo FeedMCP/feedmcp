@@ -1,24 +1,24 @@
 ---
 title: "Social Listening API: Search Public Posts on 16 Platforms, Collect Comments and Replies | FeedMCP"
-description: "A data API for social listening dashboards: keyword search on 16 platforms, comments on 15 and replies on 11, in one schema with one kind of paging. From $0.003 a call, failed calls free, also over MCP."
+description: "A data API for social listening dashboards: keyword search on 16 platforms, comments on 15 and replies on 11, in one schema with one kind of paging. From $0.003/call (Weibo, Bilibili, Zhihu, TikTok and YouTube search plus Douyin comments $0.003/call, ~$0.0001/item; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), failed calls free, also over MCP."
 canonical: "https://feedmcp.com/social-listening-api/"
 ---
 # Social Listening API: Search Public Posts on 16 Platforms, Collect Comments and Replies
 
-**FeedMCP is a pay-per-call social media data API for small teams building social listening dashboards: one key searches public posts by keyword on 16 platforms, then collects comments (15 platforms) and replies to comments (11 platforms).** Every platform returns the same fields and pages with a cursor. From $0.003 a call, failed calls free, and the same key works over MCP for AI agents.
+**FeedMCP is a pay-per-call social media data API for small teams building social listening dashboards: one key searches public posts by keyword on 16 platforms, then collects comments (15 platforms) and replies to comments (11 platforms).** Every platform returns the same fields and pages with a cursor. From $0.003/call (Weibo, Bilibili, Zhihu, TikTok and YouTube search plus Douyin comments are $0.003/call, ~$0.0001/item across 20–50 items/page; Xiaohongshu, Douyin main search and WeChat are $0.03–$0.04/call based on upstream cost), failed calls free, and the same key works over MCP for AI agents.
 
 ## What each platform supports
 
-Generated from the live catalog (2026-12-19); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
+Generated from the live catalog (2026-12-20); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
 
 | Platform | Keyword search | Newest only | Comments | Replies to comments |
 | --- | --- | --- | --- | --- |
 | **Weibo** | [✓ $0.003](https://feedmcp.com/apis/weibo/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | real-time, newest first | [✓ $0.003](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Xiaohongshu (RedNote)** | [✓ $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback)](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03 ($0.07 / $0.10 on automatic fallback)](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.03](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Douyin** | [✓ $0.03](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.003](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| **Kuaishou** | [✓ $0.03](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **Bilibili** | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **Zhihu** | [✓ $0.003](https://feedmcp.com/apis/zhihu/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Douyin** | [✓ $0.03](https://feedmcp.com/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.003](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Xiaohongshu (RedNote)** | [✓ $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback)](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03 ($0.07 / $0.10 on automatic fallback)](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.03](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| **Kuaishou** | [✓ $0.03](https://feedmcp.com/apis/kuaishou/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | — | [✓ $0.003](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **WeChat Official Accounts** | [✓ $0.03 ($0.05 / $0.11 on automatic fallback)](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.03](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **WeChat Channels** | [✓ $0.03 ($0.11 on automatic fallback)](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | sort=latest · time range | [✓ $0.03](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.025](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | **TikTok** | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | time range | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | [✓ $0.003](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
@@ -100,8 +100,8 @@ KEYWORDS = ["your brand", "competitor"]
 # platform: (search endpoint, comments endpoint, extra search params)
 PLATFORMS = {
     "weibo": ("/v1/weibo/posts/search", "/v1/weibo/posts/comments/list", {}),
-    "douyin": ("/v1/douyin/videos/search", "/v1/douyin/videos/comments/list", {"sort": "latest"}),
     "bilibili": ("/v1/bilibili/videos/search", "/v1/bilibili/videos/comments/list", {"sort": "latest"}),
+    "douyin": ("/v1/douyin/videos/search", "/v1/douyin/videos/comments/list", {"sort": "latest"}),
     "tiktok": ("/v1/tiktok/videos/search", "/v1/tiktok/videos/comments/list", {}),
     "youtube": ("/v1/youtube/videos/search", "/v1/youtube/videos/comments/list", {}),
 }
@@ -145,7 +145,7 @@ See the [quickstart](https://feedmcp.com/docs/quickstart/?utm_source=github-docs
 
 | Item | Calls a day | Cost a day |
 | --- | --- | --- |
-| Search: 10 keywords × Weibo, Douyin, Bilibili × hourly | 720 | $8.64 |
+| Search: 10 keywords × Weibo, Bilibili, Douyin × hourly | 720 | $8.64 |
 | Comments: 300 new posts a day × 2 pages each | 600 | $1.80 |
 | **Total** | 1320 | **$10.44** (about $313 a month) |
 
@@ -166,7 +166,7 @@ Yes. With one key you can search public posts by keyword on 16 platforms (Weibo,
 
 ### Can I collect replies to comments?
 
-Yes, on Weibo, Xiaohongshu (RedNote), Douyin, Kuaishou, Bilibili, Zhihu, WeChat Official Accounts, WeChat Channels, TikTok, YouTube, Instagram. On X and Threads, comments are replies to the post and come from the replies endpoint.
+Yes, on Weibo, Bilibili, Zhihu, Douyin, Xiaohongshu (RedNote), Kuaishou, WeChat Official Accounts, WeChat Channels, TikTok, YouTube, Instagram. On X and Threads, comments are replies to the post and come from the replies endpoint.
 
 ### Can one request search every platform?
 
@@ -174,7 +174,7 @@ Yes. [Cross-platform search](#cross-platform-search) (`/v1/search/posts`, `searc
 
 ### What does social listening cost?
 
-Pay per call, no subscription. Search is $0.003–$0.04 a call and comments $0.003–$0.03 a page. The table above works out a daily cost for 10 keywords on 3 platforms polled hourly. Each key can have a spend cap, and X-Max-Price caps a single call.
+Pay per call, no subscription, from $0.003/call. Search on Weibo, Zhihu, Bilibili, TikTok and YouTube plus Douyin comments are $0.003 a call (20–50 items/page, about $0.0001/item); Xiaohongshu, Douyin main search and WeChat are $0.03–$0.04 a call based on upstream cost. The table above works out a daily cost for 10 keywords on 3 platforms polled hourly. Each key can have a spend cap, and X-Max-Price caps a single call.
 
 ### Am I charged for failures or empty results?
 

@@ -1,15 +1,15 @@
 ---
 title: "社媒数据 MCP 服务（OAuth 免 Key）：让 ChatGPT、Claude、Cursor 读小红书、抖音、公众号 | FeedMCP"
-description: "一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor 直接读取小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录授权（不用填 API Key），不需要平台账号，注册送 $0.10 试用，失败不收费。"
+description: "一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor、WorkBuddy 直接读取微博、知乎、B 站、小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录（不用填 API Key），低至 $0.003/次起（74% 接口 ≤ $0.006/次，小红书/公众号按上游成本 $0.03–$0.04/次），注册送 $0.10 试用，失败不收费。"
 canonical: "https://feedmcp.com/zh/mcp/"
 ---
 # 社媒数据 MCP 服务（OAuth 免 Key）：让 ChatGPT、Claude、Cursor 读小红书、抖音、公众号
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor 直接读取小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录授权（不用填 API Key），不需要平台账号，注册送 $0.10 试用，失败不收费。
+一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor、WorkBuddy 直接读取微博、知乎、B 站、小红书、抖音、公众号、TikTok 等 21 个平台公开数据。支持 OAuth 2.1 一键登录（不用填 API Key），低至 $0.003/次起（74% 接口 ≤ $0.006/次，小红书/公众号按上游成本 $0.03–$0.04/次），注册送 $0.10 试用，失败不收费。
 
-在 **ChatGPT、Claude（网页版 / 桌面版）或豆包工作**中只填一个地址 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**，或在 Cursor、Claude Code、Codex、Cherry Studio、WorkBuddy 中接入同一地址，直接说你要什么数据，AI 就能自动找到接口、查看价格并调用。共 194 个接口，按次付费、失败不收费。
+在 **ChatGPT、Claude（网页版 / 桌面版）或豆包工作**中只填一个地址 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**，或在 Cursor、Claude Code、Codex、Cherry Studio、WorkBuddy 中接入同一地址，直接说你要什么数据，AI 就能自动找到接口、查看价格并调用。共 194 个接口，按次付费低至 **$0.0005/条、$0.003/次起**（74% 接口 ≤ $0.006/次，微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论均 $0.003/次；小红书/抖音主搜索/公众号按上游风控成本透明计价 $0.03–$0.04/次），失败不收费。
 
 | 项目 | 值 |
 | --- | --- |
@@ -18,6 +18,7 @@ canonical: "https://feedmcp.com/zh/mcp/"
 | 认证 | OAuth 2.1 一键登录（PKCE S256 + 动态注册，不用填 Key），或 `Authorization: Bearer fmk_live_…` |
 | OAuth 发现元数据 | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` · `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 | 工具 | `find` · `describe` · `call` · `account` |
+| 参考单价 | 低至 $0.0005/条、**$0.003/次起**（74% 接口 ≤ $0.006/次；小红书/抖音主搜索/公众号 $0.03–$0.04/次），失败 $0.00，详见[定价](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 
 专门看 ChatGPT / Claude 免 Key 读小红书和抖音步骤：[不用填 API Key：用 OAuth 让 ChatGPT、Claude 读小红书和抖音（2026）](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 

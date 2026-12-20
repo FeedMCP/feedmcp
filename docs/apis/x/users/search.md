@@ -169,7 +169,7 @@ The data below is made up; the shape is the real one.
     "platform": "x",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "463fb47a69a3763b",
+    "catalog_revision": "b867e3038821c5a3",
     "billing": {
       "charged": true,
       "amount": "0.0012",
