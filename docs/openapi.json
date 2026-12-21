@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "b867e3038821c5a3",
+    "version": "8bd8434b57eaa0be",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"

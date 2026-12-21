@@ -28,7 +28,7 @@ The official YouTube Data API only downloads captions for videos you own, and th
 | [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/youtube/videos/search` | $0.003 a page | Find videos by keyword, upload window, country and language |
 | [YouTube video](https://feedmcp.com/apis/youtube/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/youtube/videos/get` | $0.003 a call | Title, description, duration, views, likes and comment count of one video |
 
-Prices come from the live catalog (2026-12-20).
+Prices come from the live catalog (2026-12-21).
 
 ## What you can build
 

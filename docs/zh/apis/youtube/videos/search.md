@@ -132,7 +132,7 @@ console.log(await res.json());
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn1",
         "title": "Watch this before you buy camping gear 1",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-18T09:09:23.012Z",
+        "created_at": "2026-12-19T13:01:09.675Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -153,7 +153,7 @@ console.log(await res.json());
         "url": "https://www.youtube.com/watch?v=x0nzap53Nn2",
         "title": "Watch this before you buy camping gear 2",
         "text": "What I would buy again, and what I would skip.",
-        "created_at": "2026-12-18T09:09:23.012Z",
+        "created_at": "2026-12-19T13:01:09.676Z",
         "author": {
           "id": "UCmockChannel0000000000",
           "name": "Trail Notes",
@@ -179,7 +179,7 @@ console.log(await res.json());
     "platform": "youtube",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b867e3038821c5a3",
+    "catalog_revision": "8bd8434b57eaa0be",
     "billing": {
       "charged": true,
       "amount": "0.003",

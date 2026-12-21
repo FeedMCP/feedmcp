@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/privacy/"
 ---
 # Privacy policy
 
-Effective: 2026-11-24. Updated 2026-12-20.
+Effective: 2026-11-24. Updated 2026-12-21.
 
 ## What we collect
 
@@ -33,6 +33,8 @@ We **do not keep** the data you fetch, only metadata about each call. To support
 - No third-party ads or trackers on the site
 
 ## Processors
+
+Cloudflare Turnstile may analyze browser and network signals during signup, sign-in or password recovery to prevent automated abuse.
 
 We use Cloudflare to host the site, API and database, and Resend to send sign-in emails.
 

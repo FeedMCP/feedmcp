@@ -31,7 +31,7 @@ TikTok’s Research API is limited to approved non-profit researchers and can’
 | [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/tiktok/videos/get` | $0.003 a call | One video: caption, hashtags, views, likes, comments, shares and saves |
 | [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/tiktok/videos/transcript/get` | $0.006 a call | What is said in a video: TikTok captions first, AI transcription for videos up to two minutes otherwise |
 
-Prices come from the live catalog (2026-12-20).
+Prices come from the live catalog (2026-12-21).
 
 ## What you can build
 

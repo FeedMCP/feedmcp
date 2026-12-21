@@ -152,7 +152,7 @@ console.log(await res.json());
     "platform": "facebook",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b867e3038821c5a3",
+    "catalog_revision": "8bd8434b57eaa0be",
     "billing": {
       "charged": true,
       "amount": "0.006",

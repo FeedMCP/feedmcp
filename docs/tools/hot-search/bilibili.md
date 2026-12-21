@@ -1,35 +1,35 @@
 ---
-title: "2026-12-20 Bilibili Hot Search | FeedMCP"
-description: "2026-12-20 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-21 Bilibili Hot Search | FeedMCP"
+description: "2026-12-21 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-20 Bilibili Hot Search | FeedMCP
+# 2026-12-21 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-20T04:00:28.002Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-21T04:00:28.578Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 再看亿遍你的B站年度报告 | 5.3M |
-| 2 | 被OpenAI攻克的BSD猜想是什么 | 4.9M |
-| 3 | OpenAI宣布攻克BSD猜想 | 3.3M |
-| 4 | 秃秃看了勇哥8452分钟 | 2.0M |
-| 5 | 秦牧父子相认 | 1.7M |
-| 6 | 食事史馆316次饭点打开B站 | 1.2M |
-| 7 | 2026电影烂片终极盘点 | 757.0K |
-| 8 | 本轮降雪为何集中在南方 | 737.4K |
-| 9 | 显卡出货量为何暴跌56% | 696.0K |
-| 10 | 广东为什么能降到零下6度 | 685.7K |
-| 11 | 鸣潮共鸣者安娜PV | 685.7K |
-| 12 | 解锁你的2026宝藏博物馆 | 685.7K |
-| 13 | 电诈团伙为何向马达加斯加转移 | 685.7K |
-| 14 | 复联5漫威的绝望 | 685.5K |
-| 15 | 我们跟毁灭博士拼了吧 | 685.0K |
-| 16 | 考研数学考前急救 | 676.1K |
-| 17 | 2026年度难绷歌曲TOP10 | 672.5K |
-| 18 | 从人物和战略重看复联5剧情 | 671.5K |
-| 19 | 拉宏桑走到欧洲了 | 664.4K |
-| 20 | 今年你在B站全勤了吗 | 660.4K |
+| 1 | 来看年度挚爱想对你说的话 | 4.8M |
+| 2 | OpenAI声称实验AI虚拟办婚礼 | 4.4M |
+| 3 | JEE与Zero赛后相拥落泪 | 1.1M |
+| 4 | 复联5但新三国台词 | 918.6K |
+| 5 | 2026年度字词揭晓 | 905.4K |
+| 6 | 100T零封FNC拿下冠军 | 756.2K |
+| 7 | OpenAI宣称证明BSD猜想的秩等式 | 587.1K |
+| 8 | AI用独创理论连破五道难题 | 582.3K |
+| 9 | 锐评星光大赏红毯造型 | 582.2K |
+| 10 | 以色列再次发生骚乱 | 562.0K |
+| 11 | 食事史馆316次饭点打开B站 | 562.0K |
+| 12 | 菲律宾老杜女儿为何遭弹劾 | 561.9K |
+| 13 | 弗拉格和同龄詹姆斯谁更强 | 561.4K |
+| 14 | 东北超级碗现场 | 536.1K |
+| 15 | 曼联跌至英超垫底 | 533.2K |
+| 16 | 原神全角色二创手书 | 529.2K |
+| 17 | AI花3小时独立自制西游短片 | 529.1K |
+| 18 | 毁灭大专气哭钢铁侠 | 524.7K |
+| 19 | Anthropic限AI研究引众怒 | 513.6K |
+| 20 | 从人物和战略重看复联5剧情 | 513.2K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (74% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision b867e3038821c5a3, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 8bd8434b57eaa0be, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 

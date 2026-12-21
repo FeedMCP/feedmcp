@@ -28,7 +28,7 @@ Self-hosted TikTok comment scrapers need request signing, proxies and constant f
 | [TikTok video](https://feedmcp.com/apis/tiktok/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/tiktok/videos/get` | $0.003 a call | Views, likes, comment count, shares and saves of the video |
 | [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/tiktok/videos/search` | $0.003 a page | Find videos by keyword and region to collect comments from |
 
-Prices come from the live catalog (2026-12-20).
+Prices come from the live catalog (2026-12-21).
 
 ## What you can build
 
