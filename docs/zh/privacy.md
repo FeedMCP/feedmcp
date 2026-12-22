@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/zh/privacy/"
 ---
 # 隐私政策
 
-生效日期：2026-11-24（更新于 2026-12-21）
+生效日期：2026-11-24（更新于 2026-12-22）
 
 ## 我们收集的信息
 
@@ -36,7 +36,7 @@ canonical: "https://feedmcp.com/zh/privacy/"
 
 注册、登录或找回密码时，Cloudflare Turnstile 可能会分析浏览器和网络信号，以防止自动化滥用。
 
-我们用 Cloudflare 托管网站、接口和数据库，用 Resend 发送验证码邮件。
+Cloudflare 托管我们的网站、接口和数据库，并发送验证码邮件。Resend 负责备用发信和管理通知。
 
 ## 你的权利
 

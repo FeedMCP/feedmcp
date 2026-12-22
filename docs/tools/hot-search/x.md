@@ -1,25 +1,25 @@
 ---
-title: "2026-12-21 X (Twitter) Trends | FeedMCP"
-description: "2026-12-21 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
+title: "2026-12-22 X (Twitter) Trends | FeedMCP"
+description: "2026-12-22 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/x/"
 ---
 
-# 2026-12-21 X (Twitter) Trends | FeedMCP
+# 2026-12-22 X (Twitter) Trends | FeedMCP
 
-Fetched at: 2026-12-21T04:00:31.265Z · API: `x.trends.list` ($0.002/call)
+Fetched at: 2026-12-22T04:00:43.419Z · API: `x.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | Vikings | 32.8K |
-| 2 | Gibbs | 17.6K |
-| 3 | Kirk Cousins | — |
-| 4 | Lions | 47.6K |
-| 5 | #TheGildedAge | — |
-| 6 | #Skol | — |
-| 7 | #OnePride | — |
-| 8 | #RHOP | — |
-| 9 | DJ REED | — |
-| 10 | Broncos | 38.9K |
+| 1 | Chiefs | 69.6K |
+| 2 | DeVito | — |
+| 3 | Mahomes | 23.6K |
+| 4 | Patriots | 57.6K |
+| 5 | Pats | 13.6K |
+| 6 | #NEvsKC | — |
+| 7 | Nike | 74.4K |
+| 8 | #WWERaw | 19.3K |
+| 9 | Chris Jones | — |
+| 10 | Red Cross | 17.5K |
 
 HTML: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

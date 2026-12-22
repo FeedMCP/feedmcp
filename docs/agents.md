@@ -2,12 +2,24 @@
 
 FeedMCP (social media data MCP & API, not an RSS tool) gives public data from TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili, billed per call. Follow these steps.
 
-## 1. Pick how to sign in
+## 0. The user already gave you a key
+
+If the user's message contains a key that starts with `fmk_live_`, use it and skip step 1. Do not send them back to sign up. If there is no key, or only a placeholder such as `fmk_live_YOUR_KEY`, go to step 1.
+
+1. Check the key now, free: `GET https://api.feedmcp.com/v1/me` with the header `Authorization: Bearer <key>`. The user's FeedMCP console shows "connected" as soon as this arrives.
+2. You can use the HTTP API right away with the same header: no MCP install, no config file, no restart. Find an endpoint for free with `GET https://api.feedmcp.com/v1/catalog/search?q=…`, then `GET https://api.feedmcp.com/v1/<platform>/<resource>/<action>?…`. An endpoint ID with dots as slashes is its path: `douyin.trends.list` → `/v1/douyin/trends/list`.
+3. If the user also asked for data, get it and answer now. If not, make no paid call: reply in the shape shown in step 3 and let the user pick.
+4. If this app cannot send HTTP requests with a header (ChatGPT, Claude on the web, Doubao Work), the key is not needed: tell the user to add a custom connector with the URL `https://api.feedmcp.com/mcp` and sign in.
+5. Make it last: save the key where this agent keeps secrets (environment variable `FEEDMCP_API_KEY`, or its MCP config as in step 2), so later chats can use it. Tell the user if a restart is needed.
+
+Do not repeat the key in your replies, put it in a URL, or write it into a file that is committed or shared.
+
+## 1. No key yet: pick how to sign in
 
 There are two ways. Both bill the same account, per call.
 
 - **OAuth (no key)**: if this agent's MCP client supports OAuth for remote servers (ChatGPT and Claude connectors, Claude Code, MCP Inspector, `mcp-remote`), just add the URL below. On the first request the server answers 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`; the client registers itself, opens the browser, the user signs in to FeedMCP (email code, $0.10 free trial, no card) and clicks Allow. Nothing to copy or store.
-- **API key**: ask the user to sign up at https://feedmcp.com/console/keys/?utm_source=agents_md and create a key **for this agent with a spend cap**. The key starts with `fmk_live_`. Have the user put it in the environment as `FEEDMCP_API_KEY`. Never print it or put it in a URL.
+- **API key**: ask the user to sign in at https://feedmcp.com/console/quickstart/?utm_source=agents_md (new accounts get $0.10 free, no card) and click **Create key and copy** (生成 Key 并复制). That creates a key with a $5 spend cap and copies a message that contains it. The user pastes that message back here, or puts the key in the environment as `FEEDMCP_API_KEY`. The key starts with `fmk_live_`. Never print it or put it in a URL.
 
 ## 2. Connect
 
@@ -23,7 +35,7 @@ Otherwise call the HTTP API directly: `GET https://api.feedmcp.com/v1/<platform>
 
 Free, no key: `GET https://api.feedmcp.com/v1/catalog/search?q=douyin%20trending` lists matching endpoints and prices (MCP `find` does the same once connected, also free).
 
-Once signed in: call MCP `account` or `GET https://api.feedmcp.com/v1/me` (free) to verify the connection and read the balance. Do not make a paid call just to test connectivity.
+Once signed in: call MCP `account` or `GET https://api.feedmcp.com/v1/me` (free) to verify the connection and read the balance. Do not make a paid call just to test connectivity; a call the user asked for is fine.
 
 Once verified, reply to the user in their language using this shape (fill `{topic}` and `{brand}` from what you know about the user's repo, product, or task):
 

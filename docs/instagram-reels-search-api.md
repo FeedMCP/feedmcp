@@ -30,7 +30,7 @@ The Instagram Graph API needs your own Business account and a reviewed Meta app,
 | [Instagram post](https://feedmcp.com/apis/instagram/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/instagram/posts/get` | $0.006 a call | One post or Reel: caption, likes, comments, reposts and plays |
 | [Instagram transcript](https://feedmcp.com/apis/instagram/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `GET /v1/instagram/posts/transcript/get` | $0.006 a call | What is said in a Reel (AI transcription, videos up to two minutes) |
 
-Prices come from the live catalog (2026-12-21).
+Prices come from the live catalog (2026-12-22).
 
 ## What you can build
 
