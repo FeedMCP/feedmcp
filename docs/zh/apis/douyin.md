@@ -10,6 +10,17 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 
 通过统一第三方 REST API 和远程 MCP 调用 29 个抖音公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要抖音账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
+## 按关键词搜抖音视频，拿评论、点赞和播放量
+
+| 要做的事 | 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- | --- |
+| 按关键词搜视频 | [抖音视频搜索](https://feedmcp.com/zh/apis/douyin/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 作品 ID、文案、作者、发布时间，以及点赞、评论、分享、收藏数；可按最多点赞或最新发布排序 | $0.03 |
+| 读视频下的评论 | [抖音作品评论](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 评论内容、时间、评论者、点赞数和回复数，每页默认 20 条，可翻页 | $0.003 |
+| 查播放量和完播率 | [星图视频数据报告](https://feedmcp.com/zh/apis/douyin/xingtu/videos/report/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 播放量、完播率、互动率，按作品 ID 查 | $0.006 |
+| 查作者账号 | [抖音账号资料](https://feedmcp.com/zh/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 昵称、抖音号、简介，以及粉丝、获赞和作品数 | $0.003 |
+
+抖音不公开播放量，所以搜索和详情接口里的 `metrics.views` 是 `null`。需要播放量时，用作品 ID 再查一次星图视频数据报告，查不到不收费。
+
 ## 29 个接口
 
 ### 内容（3）
@@ -71,9 +82,91 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 | --- | --- | --- |
 | [抖音热榜](https://feedmcp.com/zh/apis/douyin/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 抖音热榜此刻的热点词：排名、热度和标签 | $0.003 |
 
-## 一个典型用法和它的花费
+## 用 Python 跑通：搜视频、读评论、查播放量
 
-取一条抖音内容下面的前 100 条评论：每页 20 条，翻 5 页，5 × $0.003 = **$0.015**。
+先在[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)建一把 Key，执行 `export FEEDMCP_API_KEY="fmk_live_…"`，然后运行：
+
+```python
+import os
+import requests
+
+API = "https://api.feedmcp.com/v1/douyin"
+AUTH = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"}
+
+def get(path, **params):
+    r = requests.get(f"{API}/{path}", params=params, headers=AUTH, timeout=60)
+    r.raise_for_status()
+    return r.json()["data"]
+
+# 1. 按关键词搜最近一周点赞最多的视频
+videos = get("videos/search", keyword="露营", sort="likes", time="week")["items"]
+
+# 2. 读前 5 条视频的评论
+for v in videos[:5]:
+    m = v["metrics"]
+    print(v["text"], "点赞", m["likes"], "评论", m["comments"], "收藏", m["favorites"])
+    for c in get("videos/comments/list", id=v["id"])["items"]:
+        print("  ", c["author"]["name"], c["likes"], c["text"])
+
+# 3. 查第一条视频的播放量和完播率
+report = get("xingtu/videos/report/get", id=videos[0]["id"])["item"]
+print("播放量", report["metrics"]["views"], "完播率", report["metrics"]["completion_rate"])
+```
+
+搜索返回的 `data.items` 里，每条视频是这样的结构：
+
+```json
+{
+  "id": "作品 ID",
+  "type": "video",
+  "url": "作品链接",
+  "text": "视频文案",
+  "created_at": "发布时间",
+  "author": {
+    "id": "sec_user_id",
+    "name": "作者昵称"
+  },
+  "metrics": {
+    "likes": 1234,
+    "comments": 56,
+    "shares": 7,
+    "favorites": 89
+  },
+  "duration_seconds": 35,
+  "tags": [
+    "话题"
+  ]
+}
+```
+
+每条评论的结构：
+
+```json
+{
+  "id": "评论 ID",
+  "text": "评论内容",
+  "created_at": "评论时间",
+  "author": {
+    "id": "sec_user_id",
+    "name": "评论者昵称"
+  },
+  "likes": 12,
+  "reply_count": 3
+}
+```
+
+要继续翻页，把返回里的 `page.next_cursor` 作为 `cursor` 传回来。完整的 CSV 导出脚本见[抖音 Python 教程](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+
+## 抖音 API 花费怎么算
+
+| 任务 | 调用 | 花费 |
+| --- | --- | --- |
+| 搜 1 个关键词，读前 5 条视频的评论（各 1 页），再查这 5 条的播放量 | $0.03 + 5 × $0.003 + 5 × $0.006 | **$0.075** |
+| 导出一条视频的前 100 条评论 | 5 页 × $0.003 | **$0.015** |
+| 查 100 个抖音账号的粉丝和获赞 | 100 × $0.003 | **$0.30** |
+| 每天盯 10 个关键词，每个词搜 1 页，连续 30 天 | 10 × 30 × $0.03 | **$9.00** |
+
+没有月费。平台出错、超时不收费；搜索成功但没有结果，也算一次调用。
 
 ## 在 AI 里用
 
@@ -84,6 +177,18 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 - 「抖音现在的热榜前 10 是什么」
 
 ## 常见问题
+
+### 抖音 API 能拿到播放量吗？
+
+能。搜索和详情接口返回点赞、评论、分享和收藏数；播放量和完播率用[星图视频数据报告](https://feedmcp.com/zh/apis/douyin/xingtu/videos/report/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)按作品 ID 查，每次 $0.006，查不到不收费。
+
+### 爬虫的 Cookie、msToken 和 a_bogus 老是失效，换成 API 要改什么？
+
+把爬虫里请求抖音的部分换成一次 HTTP 请求，传关键词或作品 ID 就行。不用登录抖音，也不用再维护 Cookie、msToken、a_bogus 签名和代理。
+
+### 个人开发者预算少，有免费额度吗？
+
+有。注册送 $0.10 试用额度，不用绑卡；没有月费，按成功的调用次数扣费，余额不过期。
 
 ### 抖音接口多少钱？
 
@@ -126,7 +231,3 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 ---
 
 网页版: https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis
-
----
-
-> 在线文档：[https://feedmcp.com/zh/apis/douyin/](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) · [免费获取 API Key（送 $0.10，免绑卡）](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

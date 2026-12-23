@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-22)
+## Douyin Hot Search (2026-12-23)
 
-0. 总书记对基层群众的深情牵挂
-1. 耐克终止与杜兰特合作 (11.9M)
-2. 我的饺子肥嘟嘟的 (11.6M)
-3. 中央农村工作会议释放多重信号 (11.3M)
-4. 一般不外传的冬至饺子配方 (11.3M)
-5. 星舰第16次试飞发射成功 (10.6M)
-6. A股开盘 (10.5M)
-7. 黄蜂107:96战胜76人 (9.4M)
-8. 阿斯顿维拉2:0切尔西 (9.4M)
-9. 冬至我就这样发 (9.4M)
+0. 甘肃会宁抗震救灾取得阶段性成效
+1. 美国著名演员伊斯特伍德去世 (11.7M)
+2. NBA新球队落户拉斯维加斯 (11.7M)
+3. 中国制造进阶记 (11.6M)
+4. 京东决定向追觅科技注资 (11.5M)
+5. 喜羊羊与灰太狼的年终回信 (10.8M)
+6. 远航Y6方向盘加热被指另收费 (10.6M)
+7. 马拉多纳死亡案宣判 (9.4M)
+8. 拉齐奥夺得意大利超级杯冠军 (9.4M)
+9. 纽约市长携保镖乘地铁出行 (9.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-22)
+## Weibo Hot Search (2026-12-23)
 
-0. 踏雪送暖
-1. 白小纯芭莎男士开售 (1.5M)
-2. 公司让41名员工替公司贷款5000万 (904.5K)
-3. 中央农村工作会议释放多重信号 (699.7K)
-4. 曝杜兰特粗口回复耐克 (597.4K)
-5. 朋友圈把所有人塞进一个观众席 (547.7K)
-6. PEL处罚该公开依据 (464.8K)
-7. 冬至 (401.8K)
-8. 咸鱼飞升
-9. iPhone18工艺开倒车换来不涨价 (296.4K)
+0. 和合共生美美与共
+1. 31岁女子做游戏陪玩被父亲送戒瘾机构 (1.3M)
+2. 京东上线追觅清仓专题页 (881.0K)
+3. 数说2026年身边新变化 (697.3K)
+4. 我从未如此讨厌AI (640.6K)
+5. 原来断掉的腿是这样接回去的 (565.3K)
+6. 白小纯芭莎男士销售额破3500万 (555.8K)
+7. NBA第31支球队落户拉斯维加斯 (492.5K)
+8. 成毅李乃文对词走戏完整过程
+9. 追觅年入400亿为何陷入困境 (450.1K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-22)
+## Bilibili Hot Search (2026-12-23)
 
-1. 来看年度挚爱想对你说的话 (3.8M)
-2. Kimi发布首个Flash模型 (3.5M)
-3. 蔡琴来B站了 (2.2M)
-4. DeepSeek将向普通用户收费 (1.7M)
-5. 视频拆解星舰V3助推器回收流程 (1.6M)
-6. 冬至该听什么歌 (490.8K)
-7. 毁灭博士在复联里战力如何 (487.9K)
-8. 詹姆斯首节三分4投全中 (465.0K)
-9. B站跨晚首波阵容有多夯 (457.5K)
-10. 长征九号研制进展如何 (457.4K)
+1. Anthropic回应限制AI能力 (5.5M)
+2. B站2026年度弹幕公布 (2.4M)
+3. LCK将强制出售DK席位 (1.9M)
+4. 刚加入复联就发现3个问题了 (1.7M)
+5. 耐克解约杜兰特背后有隐情吗 (1.3M)
+6. 揭秘星舰如何实现双级回收 (1.3M)
+7. JDG官宣About加入 (1.1M)
+8. 开箱我的B站年度收藏 (953.5K)
+9. 三体短篇集开播 (915.2K)
+10. 詹姆斯退出未来联赛保耐克合约 (727.2K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-22)
+## Zhihu Hot List (2026-12-23)
 
-1. 如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？ (10.6M)
-2. 日本东京房价大崩盘，中心二手房挂牌价创21年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久？ (8.8M)
-3. 民航局建议「非必要不携带充电宝乘机」，2025 年买的 3C 充电宝，2027 年还能带上飞机吗？ (3.3M)
-4. 邓炫疯疯、吴半饱等多位百万粉丝级吃播遭禁言，账号内吃播内容已清空，美食内容的流量逻辑要变了吗？ (2.3M)
-5. 为什么今天仍有很多人认为Win11很垃圾？ (2.2M)
-6. 媒体谈发朋友圈幸福者退让，称「幸福何须退让，攀比心才该退场」，反映了怎样的心态？你发圈前会反复掂量吗？ (2.1M)
-7. 河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？ (2.1M)
-8. 如何看待耐克终止与凯文·杜兰特近20年的代言及终身合同？背后有哪些商业考量？ (2.0M)
-9. 今年打羽毛球的人是不是大幅下降了？热度过去了吗？ (2.0M)
-10. 有哪些事，即使 AI 做得比你好，你也不愿意交给 AI？ (2.0M)
+1. 为什么中国人能占据着世界最好的一块土地？ (15.8M)
+2. 如何看待人大高瓴「AI 天才」董冠t(卡比)多篇论文涉嫌造假？ (6.3M)
+3. 宫百万主人否认「畏罪潜逃」，称「回来只是为了更好的应诉，回国期间所有动物均有人照顾」，这说法可信吗？ (5.4M)
+4. 京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？ (4.5M)
+5. 如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？ (3.3M)
+6. 一颗只有韩国大小的陨石以三十分之一c的速度撞击东京，会怎么样，人类该怎么拦，如果是半个印度大小的呢？ (1.9M)
+7. 为啥小孩会被叫做"吞金巨兽"，"行走的碎钞机"? (1.9M)
+8. 一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？ (1.9M)
+9. 两度获得奥斯卡最佳导演奖的克林特·伊斯特伍德去世，享年 96 岁，你对他的电影有哪些难忘的回忆？ (1.9M)
+10. 2026，重新认识一下自己：你的知乎个人年度报告里藏着哪些关键词、反差和难忘数据？ (1.9M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-22)
+## Kuaishou Trending (2026-12-23)
 
-0. 三个关键词看习主席迈阿密之行
-1. 今日冬至 (12.3M)
-2. 耐克终止与杜兰特合作 (12.3M)
-3. 中央农村工作会议定了几件大事 (12.2M)
-4. 徐州一订婚宴被民警到场叫停 (12.2M)
-5. 高市早苗跑了 (11.2M)
-6. 厄尔尼诺致厄瓜多尔30万人受灾 (11.0M)
-7. 南方人吃饺子vs北方人吃饺子 (10.8M)
-8. 用一首歌总结我的2026 (10.7M)
-9. 刚果金埃博拉死亡6800人 (10.6M)
+0. 甘肃会宁抗震救灾取得阶段性成效
+1. 美国著名演员伊斯特伍德去世 (12.6M)
+2. 京东决定向追觅科技注资 (12.6M)
+3. 数说天路二十载 (12.6M)
+4. 厄尔尼诺现象预计于1月达到峰值 (12.6M)
+5. NBA第31支球队将落户拉斯维加斯 (12.2M)
+6. 用写给自己的文案让2026幸福收尾 (12.0M)
+7. 78年前的今天7名甲级战犯被绞死 (11.8M)
+8. 北京地铁22号线即将开通试运营 (11.6M)
+9. 吒宝没有一个人要吗 (11.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-22)
+## X (Twitter) Trends (2026-12-23)
 
-1. Chiefs (69.6K)
-2. DeVito
-3. Mahomes (23.6K)
-4. Patriots (57.6K)
-5. Pats (13.6K)
-6. #NEvsKC
-7. Nike (74.4K)
-8. #WWERaw (19.3K)
-9. Chris Jones
-10. Red Cross (17.5K)
+1. Clint Eastwood (331.8K)
+2. Gran Torino
+3. The Good (60.3K)
+4. Unforgiven
+5. The Outlaw Josey Wales
+6. Carmel
+7. Pale Rider
+8. Heartbreak Ridge
+9. Million Dollar Baby
+10. Rawhide
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

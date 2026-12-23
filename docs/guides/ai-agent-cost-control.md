@@ -1,12 +1,12 @@
 ---
-title: "Production guardrails for AI agents: spend caps, X-Max-Price & idempotency | FeedMCP"
+title: "Social Media Data API & MCP Cost Control for AI Agents: Per-Key Spend Caps, Failed Calls Free | FeedMCP"
 description: "Three built-in guardrails in FeedMCP to prevent autonomous AI agents from overspending or double-billing on retries."
 canonical: "https://feedmcp.com/guides/ai-agent-cost-control/"
 ---
 [Guides](../guides.md)
 
 
-# Production guardrails for AI agents: spend caps, X-Max-Price & idempotency
+# Social Media Data API & MCP Cost Control for AI Agents: Per-Key Spend Caps, Failed Calls Free
 
 When autonomous agents call paid APIs, two failure modes matter most: runaway pagination loops and duplicate charges on retry. FeedMCP enforces three hard guardrails at the API gateway.
 

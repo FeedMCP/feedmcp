@@ -1,12 +1,12 @@
 ---
-title: "生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key | FeedMCP"
+title: "AI Agent 调用社媒数据 API 与 MCP 防花超：每个 Key 花费上限、单次限价、失败不扣费 | FeedMCP"
 description: "给自主运行的 AI Agent 接入外部付费 API 时，如何通过三层防线彻底杜绝死循环扣费和重复扣费。"
 canonical: "https://feedmcp.com/zh/guides/ai-agent-cost-control/"
 ---
 [技术指南](../guides.md)
 
 
-# 生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key
+# AI Agent 调用社媒数据 API 与 MCP 防花超：每个 Key 花费上限、单次限价、失败不扣费
 
 让 Claude、Cursor 或自研 Agent 自主调用外部付费接口时，开发者最担心两件事：**Agent 陷入翻页死循环把余额刷空**，以及**网络超时重试导致重复扣费**。FeedMCP 在网关层内置了三道硬防线。
 

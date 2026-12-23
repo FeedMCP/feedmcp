@@ -48,7 +48,7 @@
 - [扣子（Coze）接入小红书、抖音、公众号 MCP 插件教程（现 TRAE 轻量版）](./integrations/coze.md)
 - [Cursor 接入小红书、抖音、公众号 MCP 配置教程](./integrations/cursor.md)
 - [DeepSeek 接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）](./integrations/deepseek.md)
-- [Dify 与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明）](./integrations/dify-n8n.md)
+- [Dify 插件与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明）](./integrations/dify-n8n.md)
 - [豆包工作接入小红书、抖音、公众号 MCP 配置教程（OAuth 免 Key + 国内网络说明）](./integrations/doubao.md)
 - [Postman / Apifox 导入 OpenAPI：调试小红书、抖音、公众号数据接口](./integrations/postman-apifox.md)
 - [通义千问接入小红书、抖音、公众号 MCP 配置教程（含中国大陆网络说明）](./integrations/qwen.md)
@@ -78,7 +78,7 @@
 ## 5. 实战教程与方案对比
 
 ### 实战指南
-- [生产级 AI Agent 防花超指南：Key 上限、X-Max-Price 与 Idempotency-Key](./guides/ai-agent-cost-control.md)
+- [AI Agent 调用社媒数据 API 与 MCP 防花超：每个 Key 花费上限、单次限价、失败不扣费](./guides/ai-agent-cost-control.md)
 - [B 站有 API 吗？用 Python 搜视频、拉播放投币收藏与导出评论 CSV（2026）](./guides/bilibili-api-python.md)
 - [消费品牌声量周报怎么用 API 自动生成？小红书、微博、公众号讨论量 + 微信指数（2026）](./guides/brand-share-of-voice-wechat-index-api.md)
 - [跨平台竞品广告监控指南：一套脚本盯 Meta、Google、LinkedIn 和 TikTok 广告库](./guides/competitor-ad-library-monitor.md)
@@ -120,13 +120,13 @@
 - [抖音评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/douyin-comment-export.md)
 - [抖音博主作品导出（免费）：免登录导出作品列表 CSV / Excel](./tools/douyin-creator-videos-export.md)
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-22 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-22 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-22 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-22 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-22 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-22 知乎热榜](./tools/hot-search/zhihu.md)
-- [微信公众号文章导出 Markdown 与阅读数查询（查点赞/在看/刷量）](./tools/wechat-article-export.md)
+- [2026-12-23 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2026-12-23 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2026-12-23 快手热榜](./tools/hot-search/kuaishou.md)
+- [2026-12-23 微博热搜榜](./tools/hot-search/weibo.md)
+- [2026-12-23 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2026-12-23 知乎热榜](./tools/hot-search/zhihu.md)
+- [微信公众号文章导出：历史文章批量下载、转 Markdown、查阅读数和点赞在看](./tools/wechat-article-export.md)
 - [微信指数在线查询：查近 30 天逐日历史趋势与 CSV / Excel 导出](./tools/wechat-index.md)
 - [小红书评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/xiaohongshu-comment-export.md)
 

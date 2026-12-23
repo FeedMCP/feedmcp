@@ -1,5 +1,5 @@
 ---
-title: "微信公众号文章导出 Markdown 与阅读数查询（查点赞/在看/刷量）| FeedMCP"
+title: "微信公众号文章导出：历史文章批量下载、转 Markdown、查阅读数和点赞在看 | FeedMCP"
 description: "粘贴微信公众号文章链接，一键查阅读数、点赞、在看、分享、收藏与互动率（辅助查刷量），或转纯净 Markdown / TXT 喂给 AI 与 Obsidian；支持批量导出公众号历史文章。"
 canonical: "https://feedmcp.com/zh/tools/wechat-article-export/"
 ---

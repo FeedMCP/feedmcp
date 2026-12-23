@@ -22,7 +22,7 @@ canonical: "https://feedmcp.com/zh/integrations/"
 | 豆包工作 | 桌面端自定义连接器（HTTP / OAuth） | [查看步骤 →](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | 扣子（Coze，现 TRAE 轻量版） | MCP 插件（资源库），或环境变量 + REST API（TRAE 编程轻量版） | [查看步骤 →](https://feedmcp.com/zh/integrations/coze/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | 通义千问（Qwen / 百炼 / 千问办公） | 远程 MCP（Streamable HTTP）或百炼自定义 HTTP 工具 | [查看步骤 →](https://feedmcp.com/zh/integrations/qwen/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| Dify 与 n8n 自动化工作流 | OpenAPI 导入 / HTTP Request 节点 / MCP 节点 | [查看步骤 →](https://feedmcp.com/zh/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| Dify 与 n8n 自动化工作流 | Dify 插件（Marketplace 安装）/ OpenAPI 导入 / HTTP Request 节点 / MCP 节点 | [查看步骤 →](https://feedmcp.com/zh/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | Postman / Apifox | URL 导入 OpenAPI 3.1（`/openapi.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/postman-apifox/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 
 Trae、CodeBuddy、千问办公、通义灵码等国产客户端的配置，以及各家支持的登录方式，见[国产 AI 客户端兼容清单](https://feedmcp.com/zh/integrations/china-ai-clients/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。

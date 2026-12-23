@@ -10,6 +10,16 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 
 通过统一第三方 REST API 和远程 MCP 调用 22 个小红书公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.03 起**，纯按次付费（无月费）、**失败不收费**。不需要小红书账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
+## 按关键词搜小红书笔记，拿评论、点赞和收藏
+
+| 要做的事 | 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- | --- |
+| 按关键词搜笔记 | [小红书笔记搜索](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 笔记 ID、标题、正文、作者、发布时间，以及点赞、收藏、评论、分享数；可按最多点赞或最新排序 | $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12） |
+| 读笔记下的评论 | [小红书笔记评论](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 评论内容、时间、评论者、点赞数和回复数，可翻页 | $0.03（自动选择备用线路时 $0.07 / $0.10） |
+| 读评论的回复（楼中楼） | [小红书评论的回复](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 回复内容、时间、回复者和点赞数，可翻页 | $0.03 |
+| 查博主资料 | [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 昵称、简介，以及粉丝、获赞与收藏数 | $0.03 |
+| 看关键词热度变化 | [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动 | $0.06 |
+
 ## 22 个接口
 
 ### 内容（3）
@@ -54,9 +64,87 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 | [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动 | $0.06 |
 | [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费 | $0.06 |
 
-## 一个典型用法和它的花费
+## 用 Python 跑通：搜笔记、读评论
 
-取一条小红书内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.03 ($0.07 / $0.10 on automatic fallback)，翻几页付几次。
+先在[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)建一把 Key，执行 `export FEEDMCP_API_KEY="fmk_live_…"`，然后运行：
+
+```python
+import os
+import requests
+
+API = "https://api.feedmcp.com/v1/xiaohongshu"
+AUTH = {"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"}
+
+def get(path, **params):
+    r = requests.get(f"{API}/{path}", params=params, headers=AUTH, timeout=60)
+    r.raise_for_status()
+    return r.json()["data"]
+
+# 1. 按关键词搜最近一周点赞最多的笔记
+notes = get("notes/search", keyword="露营", sort="likes", time="week")["items"]
+
+# 2. 读前 3 篇笔记的评论
+for n in notes[:3]:
+    m = n["metrics"]
+    print(n["title"], "点赞", m["likes"], "收藏", m["favorites"], "评论", m["comments"])
+    for c in get("notes/comments/list", id=n["id"])["items"]:
+        print("  ", c["author"]["name"], c["likes"], c["text"])
+```
+
+搜索返回的 `data.items` 里，每篇笔记是这样的结构：
+
+```json
+{
+  "id": "笔记 ID",
+  "type": "note",
+  "url": "笔记链接",
+  "title": "笔记标题",
+  "text": "笔记正文",
+  "created_at": "发布时间",
+  "author": {
+    "id": "博主 ID",
+    "name": "博主昵称"
+  },
+  "metrics": {
+    "likes": 1234,
+    "comments": 56,
+    "favorites": 789,
+    "shares": 12
+  },
+  "tags": [
+    "话题"
+  ]
+}
+```
+
+每条评论的结构：
+
+```json
+{
+  "id": "评论 ID",
+  "text": "评论内容",
+  "created_at": "评论时间",
+  "author": {
+    "id": "用户 ID",
+    "name": "评论者昵称"
+  },
+  "likes": 12,
+  "reply_count": 3
+}
+```
+
+要继续翻页，把返回里的 `page.next_cursor` 作为 `cursor` 传回来。完整的 CSV 导出脚本见[小红书 Python 教程](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+
+## 小红书 API 花费怎么算
+
+| 任务 | 调用 | 花费 |
+| --- | --- | --- |
+| 搜 1 个关键词，读前 3 篇笔记的评论（各 1 页） | $0.04 + 3 × $0.03 | **$0.13** |
+| 导出一篇笔记的 10 页评论 | 10 × $0.03 | **$0.30** |
+| 查 100 个博主的粉丝和获赞 | 100 × $0.03 | **$3.00** |
+| 每天盯 10 个关键词，每个词搜 1 页，连续 30 天 | 10 × 30 × $0.04 | **$12.00** |
+
+没有月费。平台出错、超时不收费；搜索成功但没有结果，也算一次调用。上表按基础价计算；自动改走备用线路时单价会高一些，想只按基础价调用，把请求头 `X-Max-Price` 设成基础价即可。
 
 ## 在 AI 里用
 
@@ -67,6 +155,18 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 - 「小红书现在的热榜前 10 是什么」
 
 ## 常见问题
+
+### 自己抓小红书老是遇到 461 或 xsec_token 失效，换成 API 要改什么？
+
+把爬虫里请求小红书的部分换成一次 HTTP 请求，传关键词或笔记 ID 就行。不用登录小红书，也不用再处理滑块验证、xsec_token 和 Cookie。
+
+### 除了笔记和评论，还能查关键词热度和达人数据吗？
+
+能。同一把 Key 可以调用蒲公英接口，查[关键词热度变化](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、达人报价、粉丝画像和笔记表现，每次 $0.06。
+
+### 个人开发者预算少，有免费额度吗？
+
+有。注册送 $0.10 试用额度，不用绑卡；没有月费，按成功的调用次数扣费，余额不过期。
 
 ### 小红书接口多少钱？
 
@@ -111,7 +211,3 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 ---
 
 网页版: https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis
-
----
-
-> 在线文档：[https://feedmcp.com/zh/apis/xiaohongshu/](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) · [免费获取 API Key（送 $0.10，免绑卡）](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)

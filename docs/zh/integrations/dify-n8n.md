@@ -1,18 +1,18 @@
 ---
-title: "Dify 与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明） | FeedMCP"
-description: "在 Dify 中可直接导入 `https://feedmcp.com/openapi.json` 生成自定义工具；在 n8n 中用标准 HTTP Request 节点或 MCP Client 节点即可定时监控社媒热榜、竞品广告、评论和公众号更新。"
+title: "Dify 插件与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明） | FeedMCP"
+description: "在 Dify Marketplace 安装 FeedMCP 插件，填入 API Key，工作流和 Agent 就能直接查小红书、抖音、公众号、视频号等平台的公开数据。n8n 用 HTTP Request 或 MCP Client 节点接入，可以定时监控热榜、竞品广告、评论和公众号更新。"
 canonical: "https://feedmcp.com/zh/integrations/dify-n8n/"
 ---
 [客户端接入](../integrations.md) / Dify 与 n8n 自动化工作流
 
 
-# Dify 与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明）
+# Dify 插件与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明）
 
-在 Dify 中可直接导入 `https://feedmcp.com/openapi.json` 生成自定义工具；在 n8n 中用标准 HTTP Request 节点或 MCP Client 节点即可定时监控社媒热榜、竞品广告、评论和公众号更新。
+在 Dify Marketplace 安装 FeedMCP 插件，填入 API Key，工作流和 Agent 就能直接查小红书、抖音、公众号、视频号等平台的公开数据。n8n 用 HTTP Request 或 MCP Client 节点接入，可以定时监控热榜、竞品广告、评论和公众号更新。
 
 | 项目 | 说明 |
 | --- | --- |
-| 支持方式 | OpenAPI 导入 / HTTP Request 节点 / MCP 节点 |
+| 支持方式 | Dify 插件（Marketplace 安装）/ OpenAPI 导入 / HTTP Request 节点 / MCP 节点 |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | 覆盖范围 | 21 个平台 · 194 个接口 |
@@ -26,10 +26,24 @@ canonical: "https://feedmcp.com/zh/integrations/dify-n8n/"
 
 ### 2. 在 Dify 与 n8n 自动化工作流 中填入 FeedMCP 配置
 
-### Dify 接入
-1. 进入 **工具 → 自定义 → 创建自定义工具**。
-2. Schema 处点击「从 URL 导入」填写 `https://feedmcp.com/openapi.json`。
-3. 鉴权选择 **API Key → Bearer**，填入 `fmk_live_你的Key`。
+### Dify：安装 FeedMCP 插件（推荐）
+1. 打开 [Dify Marketplace 的 FeedMCP 插件页](https://marketplace.dify.ai/plugin/feedmcp/feedmcp)，点击安装，装到你的工作空间（需要 Dify 1.0 或更高版本）。
+2. 进入 **集成 → 工具 → 工具插件**，打开「FeedMCP 社媒与内容数据」，填入 `fmk_live_你的Key` 并保存。Dify 会用免费接口验证 Key，不扣费。
+3. 在工作流里添加工具节点，或在 Agent 的工具列表里添加，选择 FeedMCP 的工具。
+
+插件自带 17 个工具：
+
+| 平台 | 工具 |
+| --- | --- |
+| 小红书、蒲公英 | 搜索笔记、笔记详情、笔记评论、搜索博主、关键词热度 |
+| 抖音、星图、巨量算数 | 搜索视频、视频评论、实时热榜、达人报价、关键词趋势指数 |
+| 微信公众号、视频号 | 历史文章列表、文章正文、阅读点赞在看数据、搜索视频号视频 |
+| YouTube | 提取视频字幕 |
+| 全部 21 个平台 | 搜索接口与单价（免费）、调用任意接口（可用 `max_price` 限制单次花费） |
+
+### Dify：导入 OpenAPI 或连接 MCP
+- **OpenAPI**：进入 **集成 → 工具 → Swagger API** 新建工具，从 URL 导入 `https://feedmcp.com/openapi.json`，鉴权选 **API Key → Bearer**，填入 `fmk_live_你的Key`。
+- **MCP**：进入 **集成 → 工具 → MCP** 添加服务器 `https://api.feedmcp.com/mcp`，可以用 OAuth 登录，不用填 Key。步骤见[国产 AI 客户端接入](https://feedmcp.com/zh/integrations/china-ai-clients/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations#dify)。
 
 ### n8n 接入
 在 **HTTP Request** 节点配置：
@@ -44,7 +58,7 @@ canonical: "https://feedmcp.com/zh/integrations/dify-n8n/"
 
 ### 3. 验证连通性
 
-在 Dify 测试工具或在 n8n 点 Execute Node，返回 `code: "ok"` 且包含 `meta.billing` 即表示成功。
+在 Dify 里运行一次免费的「搜索 FeedMCP 接口与单价」工具，能返回接口和价格就表示插件装好了。在 n8n 点 Execute Node，返回 `code: "ok"` 且包含 `meta.billing` 即表示成功。
 
 ## 中国大陆网络访问与连接说明
 
@@ -89,6 +103,10 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 ### 在中国大陆网络环境下，Dify 与 n8n 自动化工作流 能正常连接 FeedMCP MCP 吗？
 
 FeedMCP（`https://api.feedmcp.com/mcp`）托管在 Cloudflare 全球边缘网络（标准 HTTPS 443 端口），所有平台抓取均在云端完成，**不需要本机爬虫、小红书/抖音/公众号账号或住宅代理池**。配置前可先免费访问 `GET https://api.feedmcp.com/v1/catalog/status` 验证连通性；若当地运营商访问 Cloudflare 偶发波动或超时，在客户端开启系统代理/HTTPS 代理并将单次超时设为 30 秒即可（重试带同一个 `Idempotency-Key` 不重复扣费）。在线充值 $10 起且直接支持支付宝。
+
+### Dify 和扣子工作流里怎么调用小红书、抖音数据？
+
+Dify 直接安装 [FeedMCP 插件](https://marketplace.dify.ai/plugin/feedmcp/feedmcp)，填入 API Key，在工作流里选「小红书：搜索笔记」「抖音：搜索视频」等工具。扣子把 FeedMCP 的 MCP 接成插件，或者用环境变量加 REST API，步骤见[扣子接入教程](https://feedmcp.com/zh/integrations/coze/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。两边用同一个账号的余额，失败的调用不扣费。
 
 ## 其他 AI 客户端接入
 

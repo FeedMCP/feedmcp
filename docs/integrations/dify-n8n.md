@@ -1,18 +1,18 @@
 ---
-title: "Connect FeedMCP to Dify & n8n Workflows (Social Media Data MCP & API) | FeedMCP"
-description: "Import https://feedmcp.com/openapi.json directly into Dify as a custom tool, or wire FeedMCP into n8n via HTTP Request or MCP Client nodes for scheduled…"
+title: "FeedMCP Dify Plugin & n8n Setup: Social Media Data API and MCP | FeedMCP"
+description: "Install the FeedMCP plugin from the Dify Marketplace and add your API key to query social media data in workflows and agents. In n8n, use HTTP Request or…"
 canonical: "https://feedmcp.com/integrations/dify-n8n/"
 ---
 [Integrations](../integrations.md) / Dify & n8n Workflows
 
 
-# Connect FeedMCP to Dify & n8n Workflows (Social Media Data MCP & API)
+# FeedMCP Dify Plugin & n8n Setup: Social Media Data API and MCP
 
-Import `https://feedmcp.com/openapi.json` directly into Dify as a custom tool, or wire FeedMCP into n8n via HTTP Request or MCP Client nodes for scheduled monitoring.
+Install the FeedMCP plugin from the Dify Marketplace and add your API key to query social media data in workflows and agents. In n8n, use HTTP Request or MCP Client nodes for scheduled monitoring.
 
 | Item | Value |
 | --- | --- |
-| Method | OpenAPI import / HTTP Request node / MCP node |
+| Method | Dify plugin (Marketplace) / OpenAPI import / HTTP Request node / MCP node |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 194 endpoints |
@@ -26,10 +26,26 @@ Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-doc
 
 ### 2. Configure FeedMCP in Dify & n8n Workflows
 
-### Dify
-1. Open **Tools → Custom → Create Custom Tool**.
-2. Import Schema from URL: `https://feedmcp.com/openapi.json`.
-3. Set Auth to **API Key → Bearer** with `fmk_live_YOUR_KEY`.
+### Dify: install the FeedMCP plugin (recommended)
+1. **Install the plugin:** [FeedMCP on the Dify Marketplace](https://marketplace.dify.ai/plugin/feedmcp/feedmcp) (Dify 1.0 or later).
+2. **Add your API key:** go to Integrations → Tools → Tool Plugin, open FeedMCP Social & Market Data, enter the key and save. Dify checks it with a free endpoint, so this costs nothing.
+3. **Use it:** add a tool node in your workflow, or add a tool to your agent, and pick a FeedMCP tool.
+
+The plugin includes 17 tools:
+
+| Platform | Tools |
+| --- | --- |
+| All 21 platforms | Find endpoints and prices (free); call any endpoint, with an optional maximum price per call |
+| YouTube | Video transcripts |
+| Xiaohongshu and PGY | Search notes, note details, note comments, creator search, keyword metrics |
+| Douyin, Xingtu and Ocean Engine Index | Search videos, video comments, live trends, creator rates, keyword trend history |
+| WeChat Official Accounts and Channels | Account article list, article full text, read and like stats, Channels video search |
+
+Use the call-any-endpoint tool for TikTok, Instagram, X, Reddit, LinkedIn, Meta Ad Library and the other platforms.
+
+### Dify: import OpenAPI or connect MCP
+- **OpenAPI**: go to Integrations → Tools → Swagger API and import this URL: `https://feedmcp.com/openapi.json`. Set auth to API Key → Bearer and paste your key.
+- **MCP**: go to Integrations → Tools → MCP and add this server URL: `https://api.feedmcp.com/mcp`. You can sign in with OAuth instead of pasting a key. [Dify MCP steps](https://feedmcp.com/integrations/china-ai-clients/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations#dify)
 
 ### n8n
 In an **HTTP Request** node:
@@ -44,7 +60,7 @@ In an **HTTP Request** node:
 
 ### 3. Verify the connection
 
-Run a test call in Dify or Execute Node in n8n and verify `code: "ok"` with `meta.billing`.
+In Dify, run the free Find FeedMCP Endpoints tool; the plugin works if it returns endpoints and prices. In n8n, click Execute Node; a successful response includes these fields: `code: "ok"`, `meta.billing`.
 
 ## Mainland China network & connectivity notes
 
@@ -87,6 +103,10 @@ All 21 platforms and 194 endpoints: TikTok, YouTube, Instagram, X, Threads, Tele
 ### How should users in mainland China connect Dify & n8n Workflows to FeedMCP?
 
 FeedMCP (`https://api.feedmcp.com/mcp`) runs on Cloudflare's global edge over standard HTTPS (port 443). All platform fetching runs server-side—no local browser scraper, platform cookies or residential proxy pool is needed. Test connectivity first with the free `GET https://api.feedmcp.com/v1/catalog/status` endpoint; if a local carrier or corporate network drops Cloudflare connections, route the client through an HTTPS/system proxy with a 30s timeout and reuse `Idempotency-Key` on retries. Top-ups start at $10 with Alipay supported.
+
+### How do I get social media data into Dify and Coze workflows?
+
+In Dify, install the FeedMCP plugin from the Dify Marketplace, add your API key and pick a FeedMCP tool in your workflow. In Coze, connect the FeedMCP MCP server as a plugin, or call the REST API with the key in an environment variable. Both use the same account balance, and failed calls are free. [Coze setup guide](https://feedmcp.com/integrations/coze/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)
 
 ## Other AI client guides
 

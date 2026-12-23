@@ -19,7 +19,7 @@ canonical: "https://feedmcp.com/guides/"
 | [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Build an automated competitor ad tracker across Meta, Google, LinkedIn and TikTok Ad Libraries at $0.006 per call. |
 | [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Practical MCP workflow and prompt template to extract Voice-of-Customer pain points across global and Chinese social comments. |
 | [Low-cost X (Twitter) monitoring with per-item pricing ($0.0005/item)](https://feedmcp.com/guides/x-twitter-pay-per-item-guide/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Build an affordable X monitoring pipeline using FeedMCP's $0.0005/item for quotes, mentions and threads, and $0.0006/item for user search. |
-| [Production guardrails for AI agents: spend caps, X-Max-Price & idempotency](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Three built-in guardrails in FeedMCP to prevent autonomous AI agents from overspending or double-billing on retries. |
+| [Social Media Data API & MCP Cost Control for AI Agents: Per-Key Spend Caps, Failed Calls Free](https://feedmcp.com/guides/ai-agent-cost-control/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Three built-in guardrails in FeedMCP to prevent autonomous AI agents from overspending or double-billing on retries. |
 
 ## Cross-Border China Social Guides (RedNote, Douyin, WeChat, Bilibili, Weibo, Zhihu)
 

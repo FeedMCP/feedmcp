@@ -22,7 +22,7 @@ Connect FeedMCP's remote MCP server (`https://api.feedmcp.com/mcp`) or OpenAPI s
 | Doubao Work | Desktop custom connector (HTTP / OAuth) | [Read guide →](https://feedmcp.com/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | Coze China (now TRAE Lite) | MCP plugin (Resource library), or env variable + REST API (TRAE Lite coding) | [Read guide →](https://feedmcp.com/integrations/coze/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | Qwen (Tongyi / Model Studio) | Remote MCP (Streamable HTTP) or HTTP tool calling | [Read guide →](https://feedmcp.com/integrations/qwen/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
-| Dify & n8n Workflows | OpenAPI import / HTTP Request node / MCP node | [Read guide →](https://feedmcp.com/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
+| Dify & n8n Workflows | Dify plugin (Marketplace) / OpenAPI import / HTTP Request node / MCP node | [Read guide →](https://feedmcp.com/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 | Postman / Apifox | Import OpenAPI 3.1 by URL (`/openapi.json`) | [Read guide →](https://feedmcp.com/integrations/postman-apifox/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) |
 
 For Trae, CodeBuddy, QwenWork, Lingma and other Chinese clients, and the sign-in methods each supports, see the [Chinese AI clients compatibility list](https://feedmcp.com/integrations/china-ai-clients/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
