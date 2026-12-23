@@ -9,7 +9,7 @@
 1. 在 GitHub 新建组织 `feedmcp`（若已被占，可用 `feedmcp-hq` 或你的个人账号并同步替换 `README.md`、`server.json`、`pyproject.toml`、`package.json` 中的仓库 URL）。
 2. 创建公开仓库 `feedmcp`，推送本目录：
    ```bash
-   cd /Users/fuhaikui/Downloads/大数据项目/创业项目/feedmcp-public
+   cd feedmcp-public
    git init -b main
    git add .
    git commit -m "Initial public release: FeedMCP docs, MCP manifest, Python & JS SDKs v0.1.0"
@@ -26,7 +26,7 @@
 ## 2. 发布 Python SDK 到 PyPI（`pip install feedmcp`）
 
 ```bash
-cd /Users/fuhaikui/Downloads/大数据项目/创业项目/feedmcp-public/packages/python
+cd feedmcp-public/packages/python
 python3 -m pip install --upgrade build twine
 python3 -m build
 python3 -m twine upload dist/*
@@ -38,7 +38,7 @@ python3 -m twine upload dist/*
 ## 3. 发布 JS/TS SDK & CLI 到 npm（`npm install feedmcp` / `npx feedmcp`）
 
 ```bash
-cd /Users/fuhaikui/Downloads/大数据项目/创业项目/feedmcp-public/packages/js
+cd feedmcp-public/packages/js
 npm login
 npm publish --access public
 ```
