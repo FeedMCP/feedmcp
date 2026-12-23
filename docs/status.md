@@ -7,7 +7,7 @@ canonical: "https://feedmcp.com/status/"
 
 Computed from the last 30 minutes of real calls, updated every 10 minutes. Only platform and service errors count, never bad parameters.
 
-Monitoring **21 platforms and 194 endpoints**: **15 / 21 platforms normal** (**83.3%** normal across 18 active platforms), 3 degraded; checked 2026-12-23 13:50 UTC; failed calls cost **$0.00**.
+Monitoring **21 platforms and 194 endpoints**: **16 / 21 platforms normal** (**88.9%** normal across 18 active platforms), 2 degraded; checked 2026-12-23 14:00 UTC; failed calls cost **$0.00**.
 
 | Platform | Endpoints | Live status | Checked |
 | --- | --- | --- | --- |
@@ -18,16 +18,16 @@ Monitoring **21 platforms and 194 endpoints**: **15 / 21 platforms normal** (**8
 | [Threads](https://feedmcp.com/apis/threads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | Degraded | 2026-12-23 08:38 UTC |
 | [Telegram](https://feedmcp.com/apis/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | Normal | 2026-12-18 17:53 UTC |
 | [Reddit](https://feedmcp.com/apis/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 6 | Normal | 2026-12-23 08:38 UTC |
-| [LinkedIn](https://feedmcp.com/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | No recent calls | 2026-12-23 13:50 UTC |
+| [LinkedIn](https://feedmcp.com/apis/linkedin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | No recent calls | 2026-12-23 14:00 UTC |
 | [Facebook](https://feedmcp.com/apis/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | Normal | 2026-12-23 10:44 UTC |
-| [Pinterest](https://feedmcp.com/apis/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | No recent calls | 2026-12-23 13:50 UTC |
+| [Pinterest](https://feedmcp.com/apis/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | No recent calls | 2026-12-23 14:00 UTC |
 | [Meta Ad Library](https://feedmcp.com/apis/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 5 | Normal | 2026-12-18 09:02 UTC |
-| [Google Ads Transparency](https://feedmcp.com/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | No recent calls | 2026-12-23 13:50 UTC |
-| [Xiaohongshu (RedNote)](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 22 | Normal | 2026-12-23 12:02 UTC |
-| [Douyin](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 29 | Normal | 2026-12-23 13:50 UTC |
+| [Google Ads Transparency](https://feedmcp.com/apis/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | No recent calls | 2026-12-23 14:00 UTC |
+| [Xiaohongshu (RedNote)](https://feedmcp.com/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 22 | Normal | 2026-12-23 14:00 UTC |
+| [Douyin](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 29 | Normal | 2026-12-23 14:00 UTC |
 | [Kuaishou](https://feedmcp.com/apis/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | Normal | 2026-12-23 11:50 UTC |
-| [WeChat Official Accounts](https://feedmcp.com/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | Normal | 2026-12-23 13:00 UTC |
-| [WeChat Channels](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 7 | Degraded | 2026-12-23 12:15 UTC |
+| [WeChat Official Accounts](https://feedmcp.com/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | Normal | 2026-12-23 14:00 UTC |
+| [WeChat Channels](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 7 | Normal | 2026-12-23 12:15 UTC |
 | [WeChat Search](https://feedmcp.com/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 3 | Normal | 2026-12-23 11:45 UTC |
 | [Weibo](https://feedmcp.com/apis/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 8 | Normal | 2026-12-23 12:10 UTC |
 | [Zhihu](https://feedmcp.com/apis/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | 10 | Degraded | 2026-12-23 11:52 UTC |

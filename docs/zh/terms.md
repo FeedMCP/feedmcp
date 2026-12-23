@@ -5,13 +5,13 @@ canonical: "https://feedmcp.com/zh/terms/"
 ---
 # 服务条款
 
-生效日期：2026-11-19（更新于 2026-12-18）
+生效日期：2026-11-19（更新于 2026-12-23）
 
 使用 FeedMCP（「本服务」）即表示你同意以下条款。
 
 ## 1. 服务内容与运营主体
 
-FeedMCP（「本服务」）由位于中国的独立开发者 Hairui Fu 个人运营，联系邮箱：[support@feedmcp.com](mailto:support@feedmcp.com)。
+FeedMCP（「本服务」）由在美国怀俄明州注册的公司 Feedvane LLC 运营，联系邮箱：[support@feedmcp.com](mailto:support@feedmcp.com)。
 
 本服务通过 API 和 MCP 提供社交媒体平台上的公开数据。本服务不是这些平台的官方服务，和它们没有隶属关系。我们会尽力保持服务可用，但平台改版、风控等原因可能导致部分接口暂时不可用，我们不保证任何接口持续可用。
 

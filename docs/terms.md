@@ -5,13 +5,13 @@ canonical: "https://feedmcp.com/terms/"
 ---
 # Terms of service
 
-Effective: 2026-11-19. Updated 2026-12-18.
+Effective: 2026-11-19. Updated 2026-12-23.
 
 By using FeedMCP (the "Service") you agree to these terms.
 
 ## 1. The Service and Operator
 
-FeedMCP (the "Service") is independently operated by Hairui Fu (sole proprietor / independent developer based in China, "we"). Contact: [support@feedmcp.com](mailto:support@feedmcp.com).
+FeedMCP (the "Service") is operated by Feedvane LLC, a limited liability company registered in Wyoming, United States ("we"). Contact: [support@feedmcp.com](mailto:support@feedmcp.com).
 
 The Service provides public data from social platforms via an API and MCP. It is not affiliated with those platforms. We work to keep it available, but platform changes may make some endpoints temporarily unavailable; no endpoint is guaranteed to stay available.
 
