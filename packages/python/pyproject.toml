@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "feedmcp-sdk"
-version = "0.2.4"
+version = "0.2.5"
 description = "Official zero-dependency Python SDK for FeedMCP — live public social media, transcripts & 4 ad libraries across 21 platforms (194 endpoints)."
 readme = "README.md"
 license = "MIT"

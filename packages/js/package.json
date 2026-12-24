@@ -1,6 +1,6 @@
 {
   "name": "feedmcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Official JS/TS SDK & CLI for FeedMCP — live social media, creator & ad library data across 21 global and Chinese platforms (194 endpoints).",
   "type": "module",
   "license": "MIT",
