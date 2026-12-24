@@ -158,6 +158,10 @@ canonical: "https://feedmcp.com/zh/docs/objects/"
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
 | `shop.sold_count` | number \| null | 店铺总销量（只有商品详情） |
 | `country` | string \| null | 国家站，例如 US |
+| `description` | string \| null | 商品描述（只有商品详情） |
+| `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
+| `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
+| `variants[].stock` | number \| null | 这个规格的库存 |
 
 ## 达人 <code>creator</code>
 

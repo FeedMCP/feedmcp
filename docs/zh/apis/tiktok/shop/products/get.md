@@ -1,6 +1,6 @@
 ---
 title: "TikTok Shop 商品详情 API：每次 $0.006 | FeedMCP"
-description: "一个 TikTok Shop 商品的标题、图片、价格、原价、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量。 成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
+description: "一个 TikTok Shop 商品的标题、描述、图片、价格、原价、各规格的价格和库存、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量。 成功取到数据一次 $0.006。对象不存在、没取到数据、参数错误、平台出错、超时都不收费。"
 canonical: "https://feedmcp.com/zh/apis/tiktok/shop/products/get/"
 ---
 [数据接口](../../../../apis.md) / [TikTok](../../../tiktok.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/products/get/"
 
 # TikTok Shop 商品详情 API
 
-一个 TikTok Shop 商品的标题、图片、价格、原价、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量。
+一个 TikTok Shop 商品的标题、描述、图片、价格、原价、各规格的价格和库存、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量。
 
 | 项目 | 值 |
 | --- | --- |
@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/products/get/"
 | 返回 | 一个 商品对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> TikTok 不给商品描述正文；有标题、图片、价格、销量、评分、类目和店铺数据。
+> 价格用商品所在国家站的币种，见 `price.currency`；详情的价格可能和搜索结果里显示的不同。美国站以外一般要 10–20 秒，超时时间建议设 60 秒。
 
 ## 参数
 
@@ -26,7 +26,7 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/products/get/"
 | --- | --- | --- | --- |
 | `id` | string | <span class="nw">二选一</span> | 商品 ID（链接 /pdp/ 或 /product/ 后面的数字） |
 | `url` | string | <span class="nw">二选一</span> | 商品链接 |
-| `country` | `US` / `GB` / `DE` / `FR` / `IT` / `ES` / `IE` / `MX` / `BR` / `JP` / `ID` / `MY` / `PH` / `SG` / `TH` / `VN` | 否 | 商品所在的国家站，默认 US，默认 `US` |
+| `country` | `US` / `MX` / `JP` / `ID` / `MY` / `PH` / `SG` / `TH` / `VN` | 否 | 商品所在的国家站，默认 US；链接里带国家（如 /mx/）时以链接为准，默认 `US` |
 
 ## 返回字段
 
@@ -52,6 +52,10 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/products/get/"
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
 | `shop.sold_count` | number \| null | 店铺总销量（只有商品详情） |
 | `country` | string \| null | 国家站，例如 US |
+| `description` | string \| null | 商品描述（只有商品详情） |
+| `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
+| `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
+| `variants[].stock` | number \| null | 这个规格的库存 |
 
 ## 什么时候扣费
 
@@ -132,7 +136,7 @@ console.log(await res.json());
       "rating": 4.7,
       "review_count": 136,
       "sold_count": 1843,
-      "category": "Pop-Up Tents",
+      "category": "Sports & Outdoor",
       "shop": {
         "id": "7495128284160625473",
         "name": "Trail Outfitters",
@@ -140,9 +144,21 @@ console.log(await res.json());
         "followers": 211339,
         "sold_count": 1406901,
         "products": 61,
-        "url": "https://shop.tiktok.com/us/store/trail-outfitters/7495128284160625473"
+        "url": null
       },
-      "country": "US"
+      "country": "US",
+      "description": "Sets up in 60 seconds.",
+      "variants": [
+        {
+          "id": "1729479848395445057",
+          "options": {
+            "Color": "Green"
+          },
+          "price": 149.99,
+          "original": 199.99,
+          "stock": 427
+        }
+      ]
     }
   },
   "page": null,
@@ -152,7 +168,7 @@ console.log(await res.json());
     "platform": "tiktok",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "8bd8434b57eaa0be",
+    "catalog_revision": "703c8be9809d98ce",
     "billing": {
       "charged": true,
       "amount": "0.006",

@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_channels/videos/search/"
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> `id` 是视频号的 export_id，和[作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)要的数字 ID 不一样；搜索结果里没有作者 ID。
+> `id` 是视频号的 export_id，可以直接传给[作品详情](https://feedmcp.com/zh/apis/wechat_channels/videos/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)和[作品评论](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。搜索结果里没有作者 ID，用作品详情取。
 
 ## 参数
 
@@ -173,7 +173,7 @@ console.log(await res.json());
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "8bd8434b57eaa0be",
+    "catalog_revision": "703c8be9809d98ce",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -207,7 +207,7 @@ $0.03（自动选择备用线路时 $0.11）。未限价时会在余额和 Key �
 
 ### ID 或链接怎么找？
 
-账号用 v2_ 开头、@finder 结尾的视频号 ID；作品用纯数字的作品 ID（账号作品列表里的 id）。
+账号用 v2_ 开头、@finder 结尾的视频号 ID；作品用纯数字的作品 ID（账号作品列表里的 id），或视频搜索结果里的 id（export/ 开头）。
 
 ### 怎么取更多条？
 

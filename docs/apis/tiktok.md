@@ -59,7 +59,7 @@ Call 15 public TikTok endpoints over one unified REST API and hosted MCP server 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
 | [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page | $0.006 |
-| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales | $0.006 |
+| [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One TikTok Shop product: title, description, images, price, list price, price and stock of each variant, units sold, rating, reviews, category, and the shop's rating, followers and total sales | $0.006 |
 | [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page | $0.006 |
 | [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page | $0.006 |
 

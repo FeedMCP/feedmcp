@@ -58,7 +58,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_channels/"
 
 ### ID 怎么找？
 
-账号用 v2_ 开头、@finder 结尾的视频号 ID；作品用纯数字的作品 ID（账号作品列表里的 id）。
+账号用 v2_ 开头、@finder 结尾的视频号 ID；作品用纯数字的作品 ID（账号作品列表里的 id），或视频搜索结果里的 id（export/ 开头）。
 
 ### 数据多新？
 

@@ -158,6 +158,10 @@ Returned by: [`tiktok.shop.products.search`](https://feedmcp.com/apis/tiktok/sho
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
 | `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
 | `country` | string \| null | Country store, such as US |
+| `description` | string \| null | Description (product endpoint only) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
+| `variants[].stock` | number \| null | Units in stock for this variant |
 
 ## Creator <code>creator</code>
 

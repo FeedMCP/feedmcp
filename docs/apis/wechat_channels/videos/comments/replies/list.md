@@ -23,7 +23,7 @@ Replies under one WeChat Channels comment: text, time, author and likes, page by
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
 | `id` | string | yes | Comment ID (id in the comment list) |
-| `post_id` | string | yes | ID of the video the comment is under |
+| `post_id` | string | yes | ID of the video the comment is under, the same one you passed to get the comments |
 | `cursor` | string | no | Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own |
 
 ## Returned fields
@@ -147,7 +147,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "8bd8434b57eaa0be",
+    "catalog_revision": "703c8be9809d98ce",
     "billing": {
       "charged": true,
       "amount": "0.025",
@@ -181,7 +181,7 @@ No. Only public data is read.
 
 ### Where do I find the ID or link?
 
-An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list).
+An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list) or the id in video search results (export/…).
 
 ### How do I get more items?
 

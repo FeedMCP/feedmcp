@@ -128,7 +128,7 @@
       "charge_rule": "Each platform that answers is charged at price_by_platform or a listed automatic backup tier within the total limit, even with no results; platforms that fail or time out are free."
     }
   ],
-  "revision": "8bd8434b57eaa0be",
+  "revision": "703c8be9809d98ce",
   "price_book": 11,
   "currency": "USD",
   "base_url": "https://api.feedmcp.com",

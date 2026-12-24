@@ -79,7 +79,7 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 | Prompt | Estimated cost |
 | --- | --- |
 | Daily 9 AM sweep of competitor Meta + TikTok ads summarized to Slack | ~$0.012/day |
-| Monitor 5 industry WeChat accounts and archive new articles into Notion/Airtable | Billed per new article |
+| Monitor 5 industry WeChat accounts and archive new articles into Notion/Airtable | ~$0.15/day, plus $0.03 per new article |
 | Weekly TikTok Shop buyer review digest emailed to your product team | ~$0.03/week |
 
 ## Tips & guardrails

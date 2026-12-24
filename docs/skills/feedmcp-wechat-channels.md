@@ -27,7 +27,7 @@ FeedMCP's WeChat Channels data Agent Skill: use it when the user needs public We
 
 ## Steps
 
-1. Identify what the user gave you. An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list)
+1. Identify what the user gave you. An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list) or the id in video search results (export/…)
 2. Pick the endpoint from the table that matches the question; over MCP, `describe` shows its parameters for free.
 3. For lists, page with the returned cursor only as far as the user needs.
 4. Answer with the numbers and links from the results, and say what was spent.

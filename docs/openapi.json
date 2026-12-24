@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "8bd8434b57eaa0be",
+    "version": "703c8be9809d98ce",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -3295,7 +3295,7 @@
       "get": {
         "operationId": "tiktok.shop.products.get",
         "summary": "TikTok Shop product",
-        "description": "One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales\n\n一个 TikTok Shop 商品的标题、图片、价格、原价、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/tiktok/shop/products/get/",
+        "description": "One TikTok Shop product: title, description, images, price, list price, price and stock of each variant, units sold, rating, reviews, category, and the shop's rating, followers and total sales\n\n一个 TikTok Shop 商品的标题、描述、图片、价格、原价、各规格的价格和库存、销量、评分、评价数、类目，以及店铺的评分、粉丝数和总销量\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/tiktok/shop/products/get/",
         "tags": [
           "tiktok"
         ],
@@ -3324,19 +3324,12 @@
             "name": "country",
             "in": "query",
             "required": false,
-            "description": "The product's country store, default US",
+            "description": "The product's country store, default US; a country in the link (such as /mx/) takes precedence",
             "schema": {
               "type": "string",
               "enum": [
                 "US",
-                "GB",
-                "DE",
-                "FR",
-                "IT",
-                "ES",
-                "IE",
                 "MX",
-                "BR",
                 "JP",
                 "ID",
                 "MY",
@@ -8869,7 +8862,7 @@
             "name": "id",
             "in": "query",
             "required": true,
-            "description": "Video object ID (numeric)",
+            "description": "Video object ID (numeric), or the export/… id from video search",
             "schema": {
               "type": "string"
             },
@@ -8944,7 +8937,7 @@
             "name": "id",
             "in": "query",
             "required": true,
-            "description": "Video object ID (numeric)",
+            "description": "Video object ID (numeric), or the export/… id from video search",
             "schema": {
               "type": "string"
             },
@@ -14947,7 +14940,7 @@
             "name": "post_id",
             "in": "query",
             "required": true,
-            "description": "ID of the video the comment is under",
+            "description": "ID of the video the comment is under, the same one you passed to get the comments",
             "schema": {
               "type": "string"
             },

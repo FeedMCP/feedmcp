@@ -18,7 +18,7 @@ Search WeChat Channels videos through WeChat Search: caption, author, time, leng
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> `id` is the Channels export_id, not the numeric ID the video endpoint takes; search results carry no author ID.
+> `id` is the Channels export_id; pass it straight to the video and comments endpoints. Search results carry no author ID; the video endpoint returns it.
 
 ## Parameters
 
@@ -173,7 +173,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "8bd8434b57eaa0be",
+    "catalog_revision": "703c8be9809d98ce",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -207,7 +207,7 @@ No. Only public data is read.
 
 ### Where do I find the ID or link?
 
-An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list).
+An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list) or the id in video search results (export/…).
 
 ### How do I get more items?
 

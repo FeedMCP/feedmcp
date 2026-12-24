@@ -24,7 +24,7 @@ One video: caption, cover, duration, author, likes, saves, forwards and comments
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| `id` | string | yes | Video object ID (numeric) |
+| `id` | string | yes | Video object ID (numeric), or the export/… id from video search |
 
 ## Returned fields
 
@@ -153,7 +153,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "8bd8434b57eaa0be",
+    "catalog_revision": "703c8be9809d98ce",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -187,7 +187,7 @@ No. Only public data is read.
 
 ### Where do I find the ID or link?
 
-An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list).
+An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list) or the id in video search results (export/…).
 
 ### How do I use it from an AI?
 

@@ -52,6 +52,10 @@ Search TikTok Shop products by keyword: title, price, rating, review count, unit
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
 | `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
 | `country` | string \| null | Country store, such as US |
+| `description` | string \| null | Description (product endpoint only) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
+| `variants[].stock` | number \| null | Units in stock for this variant |
 
 ## When you are charged
 
@@ -175,7 +179,7 @@ The data below is made up; the shape is the real one.
     "platform": "tiktok",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "8bd8434b57eaa0be",
+    "catalog_revision": "703c8be9809d98ce",
     "billing": {
       "charged": true,
       "amount": "0.006",

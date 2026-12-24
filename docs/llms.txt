@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (74% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 8bd8434b57eaa0be, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 703c8be9809d98ce, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -52,7 +52,7 @@ Catalog revision 8bd8434b57eaa0be, price book 11. 中文：https://feedmcp.com/z
 - [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/): `tiktok.ads.search`, $0.006. Search TikTok's public Ads Library (ads shown in Europe) by keyword or advertiser: advertiser, copy, video, first and last shown, reach range, 12 a page
 - [TikTok ad](https://feedmcp.com/apis/tiktok/ads/get/): `tiktok.ads.get`, $0.006. One ad in the TikTok Ads Library: advertiser, video, cover, countries, first and last shown and reach range
 - [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/): `tiktok.shop.products.search`, $0.006. Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page
-- [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/): `tiktok.shop.products.get`, $0.006. One TikTok Shop product: title, images, price, list price, units sold, rating, reviews, category, and the shop's rating, followers and total sales
+- [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/): `tiktok.shop.products.get`, $0.006. One TikTok Shop product: title, description, images, price, list price, price and stock of each variant, units sold, rating, reviews, category, and the shop's rating, followers and total sales
 - [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/): `tiktok.shop.products.reviews.list`, $0.006. A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page
 - [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/): `tiktok.shop.sellers.products.list`, $0.006. A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page
 - [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/): `tiktok.videos.comments.replies.list`, $0.003. Replies under one TikTok comment: text, time, author and likes, page by page

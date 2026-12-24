@@ -1,35 +1,35 @@
 ---
-title: "2026-12-23 Bilibili Hot Search | FeedMCP"
-description: "2026-12-23 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-24 Bilibili Hot Search | FeedMCP"
+description: "2026-12-24 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-23 Bilibili Hot Search | FeedMCP
+# 2026-12-24 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-23T04:00:28.738Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-24T04:00:27.433Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | Anthropic回应限制AI能力 | 5.5M |
-| 2 | B站2026年度弹幕公布 | 2.4M |
-| 3 | LCK将强制出售DK席位 | 1.9M |
-| 4 | 刚加入复联就发现3个问题了 | 1.7M |
-| 5 | 耐克解约杜兰特背后有隐情吗 | 1.3M |
-| 6 | 揭秘星舰如何实现双级回收 | 1.3M |
-| 7 | JDG官宣About加入 | 1.1M |
-| 8 | 开箱我的B站年度收藏 | 953.5K |
-| 9 | 三体短篇集开播 | 915.2K |
-| 10 | 詹姆斯退出未来联赛保耐克合约 | 727.2K |
-| 11 | 好莱坞传奇伊斯特伍德去世 | 682.3K |
-| 12 | 和平精英喜羊羊与灰太狼联动预告 | 674.5K |
-| 13 | DeepSeek将向普通用户收费 | 582.7K |
-| 14 | 根本没有这样的复联 | 572.5K |
-| 15 | Claude拒绝研究哥德巴赫猜想 | 500.9K |
-| 16 | 用AI制作鬼灭三柱大战上弦之一 | 474.2K |
-| 17 | 韩国年末盛典舞台锐评 | 468.9K |
-| 18 | 贾冰开饭啦入驻B站  | 457.4K |
-| 19 | 拉齐奥拿下意超杯冠军 | 456.3K |
-| 20 | 复联5正反派居然联手了 | 426.6K |
+| 1 | 歼-35AE为何受外贸市场关注 | 988.9K |
+| 2 | 篮球少女雪原直播 | 514.7K |
+| 3 | C罗夺得沙特超级杯冠军 | 512.7K |
+| 4 | 持刀闯驻日使馆凶犯获刑18个月 | 512.6K |
+| 5 | 三国志王道天下公测视频 | 512.5K |
+| 6 | 漫画版复联5观后感 | 510.8K |
+| 7 | 林子祥叶倩文即兴唱敢爱敢做 | 507.3K |
+| 8 | AI时代我们如何读书 | 497.6K |
+| 9 | 巴黎签下哈兰德可能性多大 | 418.9K |
+| 10 | 温瑞博首夺全锦赛男单冠军 | 415.4K |
+| 11 | dem0n获CS年度TOP20选手 | 410.7K |
+| 12 | 2026哪些笔记本电脑争议大 | 406.0K |
+| 13 | UP主深入时尚行业打工纪实 | 405.3K |
+| 14 | 贾冰冷面本面教程来了 | 404.3K |
+| 15 | UP主自制动画望父成龙 | 404.3K |
+| 16 | 根本没有这样的复联 | 403.5K |
+| 17 | 刚加入复联就发现3个问题了 | 402.4K |
+| 18 | 羊村第六季先导片来了 | 394.4K |
+| 19 | 三体短篇集火鸡反杀人类 | 378.1K |
+| 20 | 毁灭大专是什么梗 | 364.5K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

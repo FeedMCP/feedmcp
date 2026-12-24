@@ -1,6 +1,6 @@
 ---
 title: "Dify 插件与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明） | FeedMCP"
-description: "在 Dify Marketplace 安装 FeedMCP 插件，填入 API Key，工作流和 Agent 就能直接查小红书、抖音、公众号、视频号等平台的公开数据。n8n 用 HTTP Request 或 MCP Client 节点接入，可以定时监控热榜、竞品广告、评论和公众号更新。"
+description: "在 Dify Marketplace 安装 FeedMCP 插件，填入 API Key，工作流和 Agent 就能直接查小红书、抖音、公众号、视频号等平台的公开数据。n8n 用 HTTP Request 或 MCP Client 节点接入，可以每天定时监控指定抖音博主和公众号的新内容，也能监控热榜、竞品广告和"
 canonical: "https://feedmcp.com/zh/integrations/dify-n8n/"
 ---
 [客户端接入](../integrations.md) / Dify 与 n8n 自动化工作流
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/integrations/dify-n8n/"
 
 # Dify 插件与 n8n 接入小红书、抖音、公众号 API 与 MCP 工作流教程（含国内网络说明）
 
-在 Dify Marketplace 安装 FeedMCP 插件，填入 API Key，工作流和 Agent 就能直接查小红书、抖音、公众号、视频号等平台的公开数据。n8n 用 HTTP Request 或 MCP Client 节点接入，可以定时监控热榜、竞品广告、评论和公众号更新。
+在 Dify Marketplace 安装 FeedMCP 插件，填入 API Key，工作流和 Agent 就能直接查小红书、抖音、公众号、视频号等平台的公开数据。n8n 用 HTTP Request 或 MCP Client 节点接入，可以每天定时监控指定抖音博主和公众号的新内容，也能监控热榜、竞品广告和评论。
 
 | 项目 | 说明 |
 | --- | --- |
@@ -60,6 +60,83 @@ canonical: "https://feedmcp.com/zh/integrations/dify-n8n/"
 
 在 Dify 里运行一次免费的「搜索 FeedMCP 接口与单价」工具，能返回接口和价格就表示插件装好了。在 n8n 点 Execute Node，返回 `code: "ok"` 且包含 `meta.billing` 即表示成功。
 
+## 每天监控指定抖音博主和公众号的新内容
+
+每天定时查一遍名单里每个账号最近的作品或文章，只把新发的推到飞书、钉钉或企业微信。适合盯竞品账号、合作达人和行业公众号。不用登录抖音或微信，也不用挂一台手机。
+
+### 用哪些接口，一个月多少钱
+
+按 20 个账号、每天各查一次、一个月 30 天算：
+
+| 监控什么 | 单价 | 一个月 |
+| --- | --- | --- |
+| 抖音博主的新作品：[抖音用户作品列表](https://feedmcp.com/zh/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations) | $0.003/页 | **$1.80** |
+| 公众号的新文章：[公众号历史文章列表](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations) | $0.03/页（备用线路最高 $0.06） | **$18.00**（全部走备用线路时 $36.00） |
+| 新文章的正文（可选）：[公众号文章全文](https://feedmcp.com/zh/apis/wechat_mp/articles/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations) | $0.03/篇（备用线路最高 $0.08） | 按新文章篇数 |
+| 新文章的阅读、点赞、在看（可选）：[公众号文章阅读数](https://feedmcp.com/zh/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations) | $0.03/篇（备用线路最高 $0.05） | 按新文章篇数 |
+
+每查一个账号收一页的钱，和当天有没有更新无关；没查到或出错不收费。公众号改成隔天查一次，费用就减半。
+
+### 先准备账号 ID
+
+- **抖音**：博主主页链接里 `/user/` 后面那一串（sec_user_id），不是抖音号。只知道名字时，用[抖音账号搜索](https://feedmcp.com/zh/apis/douyin/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)查一次，$0.003/次。
+- **公众号**：微信号，或 `gh_` 开头的原始 ID。只知道名称时，用[微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)查一次，$0.03/次（备用线路最高 $0.05）。
+
+查到的 ID 记下来，以后每天直接用，不用再搜。
+
+### 在 n8n 里搭
+
+1. **Schedule Trigger**：设成每天 9:00。搭完要发布（Publish）工作流，定时才会生效。
+2. **Code**：把账号名单写进去，一个账号输出一行，代码见下面。
+3. **HTTP Request**：Method 选 `GET`，URL 填 `https://api.feedmcp.com/v1/{{ $json.path }}`，Query 参数加 `id` = `{{ $json.id }}`，鉴权和上面的 n8n 接入一样。Header 加 `X-Max-Price` = `{{ $json.max }}` 和 `Idempotency-Key` = `{{ $execution.id }}-{{ $json.id }}`。再到 Settings 把 On Error 改成 Continue，一个账号查不到不影响其他账号。
+4. **Split Out**：字段填 `data.items`，把每条作品、每篇文章拆成一行。
+5. **Remove Duplicates**：Operation 选 Remove Items Processed in Previous Executions，比对值填 `{{ $json.platform === 'douyin' ? $json.id : $json.title }}`，以前推过的会自动去掉。
+6. **HTTP Request**：把标题 `{{ $json.title ?? $json.text }}` 和链接 `{{ $json.url }}` 发到群机器人的 Webhook。
+
+```javascript
+const douyin = ['博主A的sec_user_id', '博主B的sec_user_id'];
+const wechat = ['公众号A的微信号', '公众号B的gh_原始ID'];
+
+return [
+  ...douyin.map((id) => ({ json: { path: 'douyin/users/videos/list', id, max: '0.003' } })),
+  ...wechat.map((id) => ({ json: { path: 'wechat_mp/accounts/articles/list', id, max: '0.06' } })),
+];
+```
+
+第一次运行时，每个账号最近一页都算新内容。先不接第 6 步手动跑一次，从第二天起推送的就只有新发的了。
+
+### 在 Dify 里搭
+
+1. 新建 **Workflow** 应用，开始节点选**定时触发器**，设成每天 9:00（只有 Workflow 应用能用触发器）。
+2. 加一个**代码执行**节点，返回抖音和公众号两个账号 ID 列表，后面各接一个**迭代**节点。
+3. 抖音的迭代里放 FeedMCP 的**调用任意 FeedMCP 接口**：接口编号 `douyin.users.videos.list`，参数 `{"id":"迭代里的账号 ID"}`，最高单价 `0.003`。公众号的迭代里放**微信公众号：历史文章列表**，把账号 ID 传给它。
+4. 迭代里再接一个**代码执行**节点，输入变量 `resp` 选上一步工具输出的 `json`，用下面的代码只留昨天发布的。按日期筛选，不用另外存推送记录。
+5. 最后用 **HTTP 请求**节点把结果发到群机器人的 Webhook，也可以先接一个 LLM 节点写成日报。
+
+```python
+from datetime import datetime, timedelta, timezone
+
+CN = timezone(timedelta(hours=8))
+
+def main(resp: list) -> dict:
+    yesterday = (datetime.now(CN) - timedelta(days=1)).date()
+    items = resp[0]["data"]["items"] if resp else []
+    new_items = []
+    for x in items:
+        if not x.get("created_at"):
+            continue
+        at = datetime.fromisoformat(x["created_at"].replace("Z", "+00:00")).astimezone(CN)
+        if at.date() == yesterday:
+            new_items.append({
+                "time": at.strftime("%m-%d %H:%M"),
+                "title": x.get("title") or x.get("text") or "",
+                "url": x["url"],
+            })
+    return {"new_items": new_items}
+```
+
+博主置顶的旧作品也会出现在列表里，所以要按 ID 或日期筛选，不能只看第一条。只想临时导出一次，用网页版的[抖音博主作品导出](https://feedmcp.com/zh/tools/douyin-creator-videos-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)或[公众号文章导出](https://feedmcp.com/zh/tools/wechat-article-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)就行。
+
 ## 中国大陆网络访问与连接说明
 
 - **免本地爬虫与代理池**：`https://api.feedmcp.com/mcp` 与 `https://api.feedmcp.com/v1/*` 托管在 Cloudflare 全球边缘网络（标准 HTTPS 443 端口、无状态 Streamable HTTP）。小红书、抖音、公众号、B站、知乎、微博的数据获取全部在服务端完成，**无需本机运行爬虫、无需登录任何社媒账号，也无需自备住宅代理**。
@@ -79,7 +156,7 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 | 可以直接复制的问题 | 预计花费 |
 | --- | --- |
 | 每早 9 点自动抓竞品 Meta + TikTok 新广告，用 LLM 总结后发到飞书/Slack | 每天约 $0.012 |
-| 监听 5 个行业公众号更新，有新文章自动抓正文和阅读数写入飞书多维表格 | 按新增文章扣费 |
+| 每天查 5 个行业公众号，有新文章就抓正文和阅读数写入飞书多维表格 | 每天约 $0.15，每篇新文章另加 $0.06 |
 | 每周自动拉取指定 TikTok Shop 商品差评，生成产品迭代周报 | 每周约 $0.03 |
 
 ## 注意事项
@@ -107,6 +184,10 @@ FeedMCP（`https://api.feedmcp.com/mcp`）托管在 Cloudflare 全球边缘网�
 ### Dify 和扣子工作流里怎么调用小红书、抖音数据？
 
 Dify 直接安装 [FeedMCP 插件](https://marketplace.dify.ai/plugin/feedmcp/feedmcp)，填入 API Key，在工作流里选「小红书：搜索笔记」「抖音：搜索视频」等工具。扣子把 FeedMCP 的 MCP 接成插件，或者用环境变量加 REST API，步骤见[扣子接入教程](https://feedmcp.com/zh/integrations/coze/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。两边用同一个账号的余额，失败的调用不扣费。
+
+### 怎么每天自动监控指定抖音博主和公众号有没有更新？一个月多少钱？
+
+用 n8n 的 Schedule Trigger 或 Dify 的定时触发器每天跑一次：抖音查用户作品列表（$0.003/页），公众号查历史文章列表（$0.03/页），按 ID 或发布日期只留新内容，再推到飞书、钉钉或企业微信。20 个账号每天查一次，30 天的费用：抖音 $1.80，公众号 $18.00（全部走备用线路时 $36.00）。
 
 ## 其他 AI 客户端接入
 

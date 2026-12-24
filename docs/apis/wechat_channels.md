@@ -58,7 +58,7 @@ No. Only public data is read; no platform account, cookie or authorisation is ne
 
 ### Where do I find the IDs?
 
-An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list).
+An account is the v2_…@finder ID; a video is the numeric object ID (id in an account's video list) or the id in video search results (export/…).
 
 ### How fresh is the data?
 

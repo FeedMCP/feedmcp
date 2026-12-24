@@ -19,7 +19,7 @@ Do not repeat the key in your replies, put it in a URL, or write it into a file 
 There are two ways. Both bill the same account, per call.
 
 - **OAuth (no key)**: if this agent's MCP client supports OAuth for remote servers (ChatGPT and Claude connectors, Claude Code, MCP Inspector, `mcp-remote`), just add the URL below. On the first request the server answers 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`; the client registers itself, opens the browser, the user signs in to FeedMCP (email code, $0.10 free trial, no card) and clicks Allow. Nothing to copy or store.
-- **API key**: ask the user to sign in at https://feedmcp.com/console/quickstart/?utm_source=agents_md (new accounts get $0.10 free, no card) and click **Create key and copy** (生成 Key 并复制). That creates a key with a $5 spend cap and copies a message that contains it. The user pastes that message back here, or puts the key in the environment as `FEEDMCP_API_KEY`. The key starts with `fmk_live_`. Never print it or put it in a URL.
+- **API key**: ask the user to sign in at https://feedmcp.com/console/quickstart/?utm_source=agents_md (new accounts get $0.10 free, no card) and click **Create key and copy** (生成 Key 并复制). That creates a key and copies a message that contains it. The user pastes that message back here, or puts the key in the environment as `FEEDMCP_API_KEY`. The key starts with `fmk_live_`. Never print it or put it in a URL.
 
 ## 2. Connect
 
