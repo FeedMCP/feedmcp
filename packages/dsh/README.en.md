@@ -2,9 +2,9 @@
 
 [中文](README.md) | English
 
-Query live public social media, creator marketing, ad library, and e-commerce data across **21 global and Chinese platforms (193 endpoints)** directly inside **DeepSeek Harness (dsh)**: TikTok (+ Ads Library & TikTok Shop), YouTube, Instagram, X (Twitter), Threads, Telegram, Reddit, LinkedIn (+ Ads), Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote + PGY), Douyin (+ Xingtu & Ocean Engine index), Kuaishou, WeChat Official Accounts/Channels/Search, Weibo, Zhihu, and Bilibili.
+Query live public social media, creator marketing, ad library, and e-commerce data across **21 global and Chinese platforms (194 endpoints)** directly inside **DeepSeek Harness (dsh)**: TikTok (+ Ads Library & TikTok Shop), YouTube, Instagram, X (Twitter), Threads, Telegram, Reddit, LinkedIn (+ Ads), Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote + PGY), Douyin (+ Xingtu & Ocean Engine index), Kuaishou, WeChat Official Accounts/Channels/Search, Weibo, Zhihu, and Bilibili.
 
-**Nothing to self-host, no platform logins or cookies, pay per call from $0.0003 (failed, timed-out, and 404 calls are always free).**
+**Nothing to self-host, no platform logins or cookies, pay per call from $0.003 (failed, timed-out, and 404 calls are always free).**
 
 ## What this plugin does
 

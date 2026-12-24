@@ -29,11 +29,11 @@ def export_bilibili(
         return 0
 
     bvid = videos[0]["id"]
-    detail = (cli.call("bilibili.videos.get", {"id": bvid}, max_price="0.002").get("data") or {}).get("item") or videos[0]
+    detail = (cli.call("bilibili.videos.get", {"id": bvid}, max_price="0.003").get("data") or {}).get("item") or videos[0]
     m = detail.get("metrics") or {}
 
     rows = []
-    for c in cli.iter_items("bilibili.videos.comments.list", {"id": bvid}, max_pages=max_pages, max_price="0.002"):
+    for c in cli.iter_items("bilibili.videos.comments.list", {"id": bvid}, max_pages=max_pages, max_price="0.003"):
         rows.append({
             "bvid": bvid,
             "video_title": detail.get("title") or "",
@@ -65,7 +65,7 @@ def export_bilibili(
 def main() -> None:
     parser = argparse.ArgumentParser(description="B 站视频搜索、互动数据与评论导出 CSV")
     parser.add_argument("--keyword", default="机械键盘测评", help="搜索关键词")
-    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.002）")
+    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.003）")
     parser.add_argument("--out", default="bilibili_comments.csv", help="输出 CSV 文件路径")
     args = parser.parse_args()
     export_bilibili(args.keyword, args.pages, args.out)

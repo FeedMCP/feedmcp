@@ -40,7 +40,7 @@ def export_xiaohongshu(
         "xiaohongshu.notes.comments.list",
         {"id": note["id"], "sort": "likes"},
         max_pages=max_pages,
-        max_price="0.02",
+        max_price="0.03",
     ):
         rows.append({
             "level": "一级评论",
@@ -61,7 +61,7 @@ def export_xiaohongshu(
                 "xiaohongshu.notes.comments.replies.list",
                 {"id": c["id"], "post_id": note["id"]},
                 max_pages=1,
-                max_price="0.02",
+                max_price="0.03",
             ):
                 rows.append({
                     "level": "二级回复",
@@ -92,7 +92,7 @@ def export_xiaohongshu(
 def main() -> None:
     parser = argparse.ArgumentParser(description="小红书关键词搜索笔记并导出评论 CSV")
     parser.add_argument("--keyword", default="敏感肌防晒", help="搜索关键词")
-    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.02）")
+    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.03）")
     parser.add_argument("--with-replies", action="store_true", help="同时拉取有回复评论的二级楼中楼")
     parser.add_argument("--out", default="xiaohongshu_comments.csv", help="输出 CSV 文件路径")
     args = parser.parse_args()

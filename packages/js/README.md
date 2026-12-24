@@ -1,6 +1,6 @@
 # feedmcp (JavaScript / TypeScript SDK & CLI)
 
-Official zero-dependency Node.js/TypeScript client and CLI for [FeedMCP](https://feedmcp.com/?utm_source=npm) — unified public social media, creator marketing, ad library, and e-commerce data across 21 global and Chinese platforms (193 endpoints).
+Official zero-dependency Node.js/TypeScript client and CLI for [FeedMCP](https://feedmcp.com/?utm_source=npm) — unified public social media, creator marketing, ad library, and e-commerce data across 21 global and Chinese platforms (194 endpoints).
 
 > Note: FeedMCP (`feedmcp.com`) is a social media data MCP server and HTTP API, not an RSS feed reader.
 
@@ -27,12 +27,12 @@ const spec = await client.describe("tiktok.videos.comments.list");
 const res = await client.call(
   "tiktok.videos.comments.list",
   { id: "7700200904678559006" },
-  { maxPrice: "0.002" },
+  { maxPrice: "0.003" },
 );
 console.log(res.data.items, res.meta.billing);
 
 // 3. Auto-paginate
-for await (const page of client.paginate("douyin.videos.comments.list", { id: "7372484719365098803" }, { maxPages: 3, maxPrice: "0.002" })) {
+for await (const page of client.paginate("douyin.videos.comments.list", { id: "7372484719365098803" }, { maxPages: 3, maxPrice: "0.003" })) {
   console.log(page.data.items.length);
 }
 ```
@@ -44,7 +44,7 @@ npx feedmcp find "xiaohongshu comments"
 npx feedmcp describe douyin.trends.list
 npx feedmcp prices --platform tiktok
 npx feedmcp status
-npx feedmcp call douyin.trends.list --max-price 0.002
+npx feedmcp call douyin.trends.list --max-price 0.003
 npx feedmcp account
 ```
 

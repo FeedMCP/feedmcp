@@ -25,7 +25,7 @@ if (!platform || !id || !ENDPOINTS[platform]) {
 
 const client = new FeedMCPClient();
 try {
-  const res = await client.call(ENDPOINTS[platform], { id }, { maxPrice: "0.002" });
+  const res = await client.call(ENDPOINTS[platform], { id }, { maxPrice: "0.006" });
   const item = res.data.item;
   console.log("Source:", item.source, "| Cost: $" + res.meta.billing.amount);
   console.log(item.text);

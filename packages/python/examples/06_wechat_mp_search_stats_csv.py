@@ -22,7 +22,7 @@ def export_wechat_mp(
     client: FeedMCPClient | None = None,
 ) -> int:
     cli = client or FeedMCPClient()
-    search = cli.call("wechat_mp.articles.search", {"keyword": keyword, "sort": "hot"}, max_price="0.02")
+    search = cli.call("wechat_mp.articles.search", {"keyword": keyword, "sort": "hot"}, max_price="0.03")
     articles = (search.get("data") or {}).get("items") or []
     if not articles:
         print("未搜到相关公众号文章。")
@@ -30,10 +30,10 @@ def export_wechat_mp(
 
     article = articles[0]
     url = article.get("url") or ""
-    stats = (cli.call("wechat_mp.articles.stats", {"url": url}, max_price="0.02").get("data") or {}).get("item") or {}
+    stats = (cli.call("wechat_mp.articles.stats", {"url": url}, max_price="0.03").get("data") or {}).get("item") or {}
 
     rows = []
-    for c in cli.iter_items("wechat_mp.articles.comments.list", {"url": url}, max_pages=max_pages, max_price="0.02"):
+    for c in cli.iter_items("wechat_mp.articles.comments.list", {"url": url}, max_pages=max_pages, max_price="0.03"):
         rows.append({
             "article_title": article.get("title") or "",
             "article_url": url,
@@ -64,7 +64,7 @@ def export_wechat_mp(
 def main() -> None:
     parser = argparse.ArgumentParser(description="微信公众号文章搜索、阅读数与精选留言导出 CSV")
     parser.add_argument("--keyword", default="AI Agent", help="搜索关键词")
-    parser.add_argument("--pages", type=int, default=2, help="最多拉取留言页数（每页 $0.02）")
+    parser.add_argument("--pages", type=int, default=2, help="最多拉取留言页数（每页 $0.03）")
     parser.add_argument("--out", default="wechat_mp_comments.csv", help="输出 CSV 文件路径")
     args = parser.parse_args()
     export_wechat_mp(args.keyword, args.pages, args.out)

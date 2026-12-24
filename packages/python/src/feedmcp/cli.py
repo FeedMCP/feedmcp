@@ -23,7 +23,7 @@ def _parse_kv(pairs: List[str]) -> Dict[str, str]:
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="feedmcp",
-        description="FeedMCP CLI — query 21 social media & ad library platforms (193 endpoints).",
+        description="FeedMCP CLI — query 21 social media & ad library platforms (194 endpoints).",
     )
     parser.add_argument("--api-key", help="API key (defaults to FEEDMCP_API_KEY)")
     parser.add_argument("--base-url", help="Override API base URL (defaults to https://api.feedmcp.com)")

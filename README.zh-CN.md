@@ -2,11 +2,11 @@
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-[English README](./README.md) · [Apifox 中文在线调试](https://feedmcp.apifox.cn) · [193 接口单页速查](./docs/reference.md) · [官网](https://feedmcp.com/zh/?utm_source=github) · [接口与定价](https://feedmcp.com/zh/pricing/?utm_source=github) · [21 平台实时状态](https://feedmcp.com/zh/status/?utm_source=github) · [文档](https://feedmcp.com/zh/docs/?utm_source=github) · [AI 客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github) · [中文 `llms.txt`](https://feedmcp.com/zh/llms.txt)
+[English README](./README.md) · [Apifox 中文在线调试](https://feedmcp.apifox.cn) · [194 接口单页速查](./docs/reference.md) · [官网](https://feedmcp.com/zh/?utm_source=github) · [接口与定价](https://feedmcp.com/zh/pricing/?utm_source=github) · [21 平台实时状态](https://feedmcp.com/zh/status/?utm_source=github) · [文档](https://feedmcp.com/zh/docs/?utm_source=github) · [AI 客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github) · [中文 `llms.txt`](https://feedmcp.com/zh/llms.txt)
 
-**官网 14 语种直达**：[简体中文](https://feedmcp.com/zh/?utm_source=github) · [English](https://feedmcp.com/?utm_source=github) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github) · [日本語](https://feedmcp.com/ja/?utm_source=github) · [한국어](https://feedmcp.com/ko/?utm_source=github) · [Español](https://feedmcp.com/es/?utm_source=github) · [Português](https://feedmcp.com/pt/?utm_source=github) · [Français](https://feedmcp.com/fr/?utm_source=github) · [Deutsch](https://feedmcp.com/de/?utm_source=github) · [Русский](https://feedmcp.com/ru/?utm_source=github) · [Bahasa Indonesia](https://feedmcp.com/id/?utm_source=github) · [Tiếng Việt](https://feedmcp.com/vi/?utm_source=github) · [Türkçe](https://feedmcp.com/tr/?utm_source=github) · [Italiano](https://feedmcp.com/it/?utm_source=github)
+**官网**：[简体中文](https://feedmcp.com/zh/?utm_source=github) · [English](https://feedmcp.com/?utm_source=github) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github)
 
-**一把 API Key、一套统一返回格式，提供小红书、抖音、微博、微信公众号/视频号、B站（哔哩哔哩）、知乎、快手及 X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、四大广告库等 21 个平台（193 个公开接口）的公开帖子搜索、评论采集、跨平台舆情监控 REST API 与远程 MCP 服务。** 纯按次付费（每次 **$0.0003** 起，无月费、余额永不过期），失败、超时和对象不存在的调用**全部免费**。
+**一把 API Key、一套统一返回格式，提供小红书、抖音、微博、微信公众号/视频号、B站（哔哩哔哩）、知乎、快手及 X（Twitter）、YouTube、TikTok、Instagram、Reddit、Telegram、四大广告库等 21 个平台（194 个公开接口）的公开帖子搜索、评论采集、跨平台舆情监控 REST API 与远程 MCP 服务。** 纯按次付费（每次 **$0.003** 起，无月费、余额永不过期），失败、超时和对象不存在的调用**全部免费**。
 
 > **说明**：FeedMCP（`feedmcp.com`）是托管式**社媒数据 MCP 服务器和 HTTP API**，与 GitHub 上用于解析 RSS 订阅源的开源项目 `feed-mcp` 无关。
 
@@ -14,8 +14,8 @@
 
 ## 核心特性
 
-- **21 个平台、193 个接口统一 Schema**：海外平台（TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta/Google 广告库、TikTok Shop）与中国平台（小红书 + 蒲公英、抖音 + 星图 + 巨量算数、快手、微信公众号、视频号、微信搜一搜/微信指数、微博、知乎、B 站）全部统一字段格式。
-- **按次付费，失败不收费**：大部分平台基础接口 **$0.002/次**，小红书详情/评论与公众号 **$0.02/次**（小红书搜索含双上游自动兜底 **$0.04/次**），X 引用/提及/对话串按条 **$0.0003/条**。新用户邮箱注册即送 **$0.10 试用额度**（无需绑卡）。
+- **21 个平台、194 个接口统一 Schema**：海外平台（TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta/Google 广告库、TikTok Shop）与中国平台（小红书 + 蒲公英、抖音 + 星图 + 巨量算数、快手、微信公众号、视频号、微信搜一搜/微信指数、微博、知乎、B 站）全部统一字段格式。
+- **按次付费，失败不收费**：大部分平台基础接口 **$0.003/次** 起，小红书详情/评论与公众号文章 **$0.03/次** 起（小红书搜索含双上游自动兜底 **$0.04/次**），X 引用/提及/对话串按条 **$0.0005/条**。新用户邮箱注册即送 **$0.10 试用额度**（无需绑卡）。
 - **专为 AI Agent 设计的三层预算护栏**：单把 Key 可设总花费上限 + 单次请求 `X-Max-Price`/`max_price` + 24 小时 `Idempotency-Key` 幂等防重扣。
 - **零账号风险**：只提供公开数据，不需要你的平台账号、Cookie 或本地代理池。
 
@@ -73,7 +73,7 @@ client = FeedMCPClient()  # 自动读取环境变量 FEEDMCP_API_KEY
 print(client.find("小红书评论"))
 
 # 带单次限价调用
-res = client.call("douyin.trends.list", max_price="0.002")
+res = client.call("douyin.trends.list", max_price="0.003")
 print(res["data"]["items"][:5])
 ```
 
@@ -82,7 +82,7 @@ print(res["data"]["items"][:5])
 feedmcp find "小红书 评论"
 feedmcp describe xiaohongshu.notes.comments.list
 feedmcp status
-feedmcp call douyin.trends.list --max-price 0.002
+feedmcp call douyin.trends.list --max-price 0.003
 ```
 
 ---
@@ -99,7 +99,7 @@ npx feedmcp find "抖音 热榜"
 import { FeedMCPClient } from "feedmcp";
 
 const client = new FeedMCPClient();
-const res = await client.call("tiktok.videos.comments.list", { id: "7700200904678559006" }, { maxPrice: "0.002" });
+const res = await client.call("tiktok.videos.comments.list", { id: "7700200904678559006" }, { maxPrice: "0.003" });
 console.log(res.data.items, res.meta.billing);
 ```
 
@@ -122,9 +122,9 @@ FeedMCP 原生支持完整的 AI Agent 自动发现协议与纯文本协商：
 
 ## 仓库内完整中文文档镜像（`docs/zh/`）
 
-本仓库已同步镜像官网全部 700+ 篇中英文文档（21 个平台 MCP 指南、193 个接口参数与定价文档、12 个 AI 客户端接入指南、56 篇常见报错与实操问答、竞品对比及 OpenAPI / 实时价格表）：
+本仓库已同步镜像官网全部 700+ 篇中英文文档（21 个平台 MCP 指南、194 个接口参数与定价文档、12 个 AI 客户端接入指南、56 篇常见报错与实操问答、竞品对比及 OpenAPI / 实时价格表）：
 
-- **[全部 193 个接口单页速查表（`docs/reference.md`）](./docs/reference.md)** · **[Apifox 中文在线调试文档（`feedmcp.apifox.cn`）](https://feedmcp.apifox.cn)**
+- **[全部 194 个接口单页速查表（`docs/reference.md`）](./docs/reference.md)** · **[Apifox 中文在线调试文档（`feedmcp.apifox.cn`）](https://feedmcp.apifox.cn)**
 - **[中文完整文档总索引（`docs/zh/README.md`）](./docs/zh/README.md)** · **[English Docs Index（`docs/README.md`）](./docs/README.md)**
 - Python 实战教程：[抖音搜索与评论 CSV](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github) · [小红书免 Cookie 评论](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github) · [B站视频搜索与三连/投币](https://feedmcp.com/zh/guides/bilibili-api-python/?utm_source=github) · [微博实时搜索与热搜](https://feedmcp.com/zh/guides/weibo-api-python/?utm_source=github) · [知乎回答全文与评论](https://feedmcp.com/zh/guides/zhihu-api-python/?utm_source=github) · [微信视频号搜索与回放](https://feedmcp.com/zh/guides/wechat-channels-api-python/?utm_source=github) · [电商选品热度](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github) · [星图与蒲公英达人筛选](https://feedmcp.com/zh/guides/xingtu-pgy-creator-screening-api/?utm_source=github) · [品牌声量与微信指数](https://feedmcp.com/zh/guides/brand-share-of-voice-wechat-index-api/?utm_source=github)
 - 热门中文平台 MCP 文档：[小红书 + 蒲公英 MCP](./docs/zh/mcp/xiaohongshu.md) · [抖音 + 星图 + 巨量算数 MCP](./docs/zh/mcp/douyin.md) · [微信公众号 MCP](./docs/zh/mcp/wechat_mp.md) · [微信视频号 MCP](./docs/zh/mcp/wechat_channels.md) · [微博 MCP](./docs/zh/mcp/weibo.md) · [知乎 MCP](./docs/zh/mcp/zhihu.md) · [B 站 MCP](./docs/zh/mcp/bilibili.md) · [TikTok MCP](./docs/zh/mcp/tiktok.md)
@@ -141,8 +141,8 @@ FeedMCP 原生支持完整的 AI Agent 自动发现协议与纯文本协商：
 - **[FeedMCP/feedmcp-mcp](https://github.com/FeedMCP/feedmcp-mcp)** — 本地 stdio MCP 桥接服务（`npx -y @feedmcp/mcp`，适配 Claude Desktop / Cursor / Cherry Studio / Cline / Gemini CLI）
 - **[FeedMCP/codex-feedmcp](https://github.com/FeedMCP/codex-feedmcp)** — OpenAI Codex 官方规范插件（含市场清单、MCP 配置与数据技能）
 - **[FeedMCP/langchain-feedmcp](https://github.com/FeedMCP/langchain-feedmcp)** — Python LangChain & LangGraph 工具包（`FeedMCPToolkit`）
-- **[FeedMCP/n8n-nodes-feedmcp](https://github.com/FeedMCP/n8n-nodes-feedmcp)** — n8n 社区节点（覆盖小红书/抖音/微信/海外社媒与全部 193 个接口）
-- **[FeedMCP/dify-plugin-feedmcp](https://github.com/FeedMCP/dify-plugin-feedmcp)** — Dify 1.0 插件（内置 17 个高频工具 + 全部 193 接口通用调用）
+- **[FeedMCP/n8n-nodes-feedmcp](https://github.com/FeedMCP/n8n-nodes-feedmcp)** — n8n 社区节点（覆盖小红书/抖音/微信/海外社媒与全部 194 个接口）
+- **[FeedMCP/dify-plugin-feedmcp](https://github.com/FeedMCP/dify-plugin-feedmcp)** — Dify 1.0 插件（内置 17 个高频工具 + 全部 194 接口通用调用）
 
 ### 高频开源工具与 Agent Skills
 - **[FeedMCP/wechat-article-export](https://github.com/FeedMCP/wechat-article-export)** — 微信公众号历史文章批量导出 Markdown / CSV（含阅读/点赞/在看，适配 Obsidian / Notion）

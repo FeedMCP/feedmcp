@@ -29,7 +29,7 @@ const RAW_MACHINE_FILES = [
   'prices.json',
 ];
 // GitHub 镜像仅保留英文（根路径）与简体中文（/zh/），保持 AI 索引器（Context7/DeepWiki）高信噪比；
-// 其余语种通过文档索引与主 README 顶部的 14 语种官网导航引流至 feedmcp.com 正本。
+// 官网现在只有英文、简体中文和繁体中文三种语言，繁体通过导航链接到 feedmcp.com。
 const DEFAULT_SKIP_LOCALES = new Set([
   'zh-hant', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'ru', 'id', 'vi', 'tr', 'it',
 ]);
@@ -37,17 +37,6 @@ const SITE_LOCALE_LINKS = [
   ['English', '/'],
   ['简体中文', '/zh/'],
   ['繁體中文', '/zh-hant/'],
-  ['日本語', '/ja/'],
-  ['한국어', '/ko/'],
-  ['Español', '/es/'],
-  ['Português', '/pt/'],
-  ['Français', '/fr/'],
-  ['Deutsch', '/de/'],
-  ['Русский', '/ru/'],
-  ['Bahasa Indonesia', '/id/'],
-  ['Tiếng Việt', '/vi/'],
-  ['Türkçe', '/tr/'],
-  ['Italiano', '/it/'],
 ];
 
 function isMachinePath(pathname) {
@@ -312,7 +301,7 @@ function generateIndexes(mirroredMds, titles) {
 
 > 本目录由 [FeedMCP 官网](${addUtm('/zh/', 'zh-index')}) 每日自动镜像同步（GitHub 仓库保留中英双语核心文档，其余 12 种语言请直接访问官网对应语种版本）。
 >
-> **官网 14 语种文档直达**：${localeBar('zh-index')}
+> **官网**：${localeBar('zh-index')}
 >
 > **远程 MCP 地址**：\`https://api.feedmcp.com/mcp\`（Streamable HTTP，\`find\` / \`describe\` 免费免 Key）
 > **免费试用**：前往 [FeedMCP 控制台](${addUtm('/zh/console/keys/', 'zh-index')}) 用邮箱注册即送 **$0.10**（免绑卡） · [完整定价表](./pricing.md) · [English Docs](../README.md)
@@ -382,9 +371,9 @@ ${zhEpDetails}
 
   const enReadme = `# FeedMCP Full Documentation Mirror (21 Platforms · ${enEndpoints.length} Endpoints)
 
-> Mirrored daily from [feedmcp.com](${addUtm('/', 'en-index')}) (English & Simplified Chinese are mirrored in this repo; all 14 localized versions are live on feedmcp.com). Looking for Chinese docs? See **[中文完整文档索引 (\`docs/zh/README.md\`)](./zh/README.md)**.
+> Mirrored daily from [feedmcp.com](${addUtm('/', 'en-index')}) (English & Simplified Chinese are mirrored in this repo; Traditional Chinese is on feedmcp.com). Looking for Chinese docs? See **[中文完整文档索引 (\`docs/zh/README.md\`)](./zh/README.md)**.
 >
-> **Official site in 14 languages**: ${localeBar('en-index')}
+> **Official site**: ${localeBar('en-index')}
 >
 > **Remote MCP endpoint**: \`https://api.feedmcp.com/mcp\` (Streamable HTTP — \`find\` and \`describe\` are free with no key)
 > **Free trial**: Sign up at [FeedMCP Console](${addUtm('/console/keys/', 'en-index')}) for **$0.10 free credit** (no card) · [Pricing](./pricing.md) · [MCP Setup](./mcp-setup.md) · [Spend Guardrails](./guardrails.md)

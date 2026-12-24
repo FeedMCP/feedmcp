@@ -17,7 +17,7 @@ from feedmcp import FeedMCPClient
 
 def export_douyin(keyword: str, max_pages: int = 3, out_path: str = "douyin_comments.csv", client: FeedMCPClient | None = None) -> int:
     cli = client or FeedMCPClient()
-    search = cli.call("douyin.videos.search", {"keyword": keyword, "sort": "likes"}, max_price="0.02")
+    search = cli.call("douyin.videos.search", {"keyword": keyword, "sort": "likes"}, max_price="0.03")
     videos = (search.get("data") or {}).get("items") or []
     if not videos:
         print("未搜到相关抖音视频。")
@@ -30,7 +30,7 @@ def export_douyin(keyword: str, max_pages: int = 3, out_path: str = "douyin_comm
         "douyin.videos.comments.list",
         {"id": video["id"], "limit": 20},
         max_pages=max_pages,
-        max_price="0.002",
+        max_price="0.003",
     ):
         rows.append({
             "video_id": video["id"],
@@ -61,7 +61,7 @@ def export_douyin(keyword: str, max_pages: int = 3, out_path: str = "douyin_comm
 def main() -> None:
     parser = argparse.ArgumentParser(description="抖音关键词搜索视频并导出评论 CSV")
     parser.add_argument("--keyword", default="露营帐篷", help="搜索关键词")
-    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.002）")
+    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.003）")
     parser.add_argument("--out", default="douyin_comments.csv", help="输出 CSV 文件路径")
     args = parser.parse_args()
     export_douyin(args.keyword, args.pages, args.out)

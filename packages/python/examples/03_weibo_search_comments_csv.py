@@ -36,7 +36,7 @@ def export_weibo(
             "weibo.posts.comments.list",
             {"id": post["id"], "limit": 20},
             max_pages=max_pages,
-            max_price="0.002",
+            max_price="0.003",
         ):
             rows.append({
                 "post_id": post["id"],
@@ -66,7 +66,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="微博关键词搜索并导出评论 CSV")
     parser.add_argument("--keyword", default="新能源汽车", help="搜索关键词")
     parser.add_argument("--posts", type=int, default=3, help="最多拉取评论的博文数")
-    parser.add_argument("--pages", type=int, default=2, help="每条博文最多拉取评论页数（每页 $0.002）")
+    parser.add_argument("--pages", type=int, default=2, help="每条博文最多拉取评论页数（每页 $0.003）")
     parser.add_argument("--out", default="weibo_comments.csv", help="输出 CSV 文件路径")
     args = parser.parse_args()
     export_weibo(args.keyword, args.posts, args.pages, args.out)

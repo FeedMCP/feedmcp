@@ -22,7 +22,7 @@ def export_zhihu(
     client: FeedMCPClient | None = None,
 ) -> int:
     cli = client or FeedMCPClient()
-    search = cli.call("zhihu.posts.search", {"keyword": keyword}, max_price="0.002")
+    search = cli.call("zhihu.posts.search", {"keyword": keyword}, max_price="0.003")
     hits = (search.get("data") or {}).get("items") or []
     answers = [x for x in hits if x.get("type") == "answer"] or hits
     if not answers:
@@ -30,7 +30,7 @@ def export_zhihu(
         return 0
 
     answer_id = answers[0]["id"]
-    detail = (cli.call("zhihu.answers.get", {"id": answer_id}, max_price="0.002").get("data") or {}).get("item") or answers[0]
+    detail = (cli.call("zhihu.answers.get", {"id": answer_id}, max_price="0.003").get("data") or {}).get("item") or answers[0]
     m = detail.get("metrics") or {}
 
     rows = []
@@ -38,7 +38,7 @@ def export_zhihu(
         "zhihu.answers.comments.list",
         {"id": answer_id, "limit": 20},
         max_pages=max_pages,
-        max_price="0.002",
+        max_price="0.003",
     ):
         rows.append({
             "answer_id": answer_id,
@@ -68,7 +68,7 @@ def export_zhihu(
 def main() -> None:
     parser = argparse.ArgumentParser(description="知乎搜索回答并导出评论 CSV")
     parser.add_argument("--keyword", default="降噪耳机值不值得买", help="搜索关键词")
-    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.002）")
+    parser.add_argument("--pages", type=int, default=3, help="最多拉取评论页数（每页 $0.003）")
     parser.add_argument("--out", default="zhihu_comments.csv", help="输出 CSV 文件路径")
     args = parser.parse_args()
     export_zhihu(args.keyword, args.pages, args.out)

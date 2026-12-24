@@ -23,14 +23,14 @@ def export_wechat_channels(
 ) -> int:
     cli = client or FeedMCPClient()
     # 先用微信搜一搜找到视频号账号（拿到 v2_...@finder ID）
-    acc_res = cli.call("wechat.accounts.search", {"keyword": keyword, "type": "channels"}, max_price="0.02")
+    acc_res = cli.call("wechat.accounts.search", {"keyword": keyword, "type": "channels"}, max_price="0.03")
     accounts = (acc_res.get("data") or {}).get("items") or []
     if not accounts:
         print("未搜到相关视频号账号。")
         return 0
 
     account = accounts[0]
-    vid_res = cli.call("wechat_channels.users.videos.list", {"id": account["id"]}, max_price="0.02")
+    vid_res = cli.call("wechat_channels.users.videos.list", {"id": account["id"]}, max_price="0.03")
     videos = (vid_res.get("data") or {}).get("items") or []
     if not videos:
         print("该视频号暂无可读取作品。")
@@ -43,7 +43,7 @@ def export_wechat_channels(
         "wechat_channels.videos.comments.list",
         {"id": video["id"]},
         max_pages=max_pages,
-        max_price="0.02",
+        max_price="0.03",
     ):
         rows.append({
             "account_name": account.get("name") or "",
@@ -73,7 +73,7 @@ def export_wechat_channels(
 def main() -> None:
     parser = argparse.ArgumentParser(description="微信视频号账号作品与评论导出 CSV")
     parser.add_argument("--keyword", default="咖啡", help="视频号名称关键词")
-    parser.add_argument("--pages", type=int, default=2, help="最多拉取评论页数（每页 $0.02）")
+    parser.add_argument("--pages", type=int, default=2, help="最多拉取评论页数（每页 $0.03）")
     parser.add_argument("--out", default="wechat_channels_comments.csv", help="输出 CSV 文件路径")
     args = parser.parse_args()
     export_wechat_channels(args.keyword, args.pages, args.out)

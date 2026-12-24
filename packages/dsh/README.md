@@ -2,9 +2,9 @@
 
 中文 | [English](README.en.md)
 
-在 **DeepSeek Harness (DSH)** 里一键读取 **21 个国内外社交媒体、达人营销、广告库与电商平台（193 个接口）** 的实时公开数据：小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号、视频号、微信搜一搜/指数、微博、知乎、B 站、快手，以及 TikTok（含广告库与 TikTok Shop）、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta/Google 广告库与 7 平台视频字幕。
+在 **DeepSeek Harness (DSH)** 里一键读取 **21 个国内外社交媒体、达人营销、广告库与电商平台（194 个接口）** 的实时公开数据：小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号、视频号、微信搜一搜/指数、微博、知乎、B 站、快手，以及 TikTok（含广告库与 TikTok Shop）、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta/Google 广告库与 7 平台视频字幕。
 
-**免部署、免账号/Cookie、无封号风险、纯按次付费（$0.0003 起，失败/超时/404 全部免费）。**
+**免部署、免账号/Cookie、无封号风险、纯按次付费（$0.003 起，失败/超时/404 全部免费）。**
 
 > **说明**：FeedMCP（[`feedmcp.com`](https://feedmcp.com/zh/?utm_source=dsh_plugin)）是托管式**社媒数据 MCP 与统一 HTTP API**，与用于解析 RSS 订阅源的开源 `feed-mcp` 无关。
 
