@@ -17,7 +17,9 @@ There are two ways to authenticate; both bill the same balance per call:
 
 ## OAuth
 
-Without credentials the MCP URL answers 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`. The client finds the authorization server (`https://api.feedmcp.com/.well-known/oauth-authorization-server`), registers itself (`POST /oauth/register`), opens the consent page and exchanges the code with PKCE (S256) for an access token. Access tokens start with `fmo_`, last an hour and are renewed with a refresh token; on MCP and the `/v1` endpoints they are billed exactly like an API key. Each authorization shows up on the [API keys page](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs) as "OAuth" and can be revoked at once. Full details for agents: [auth.md](https://feedmcp.com/auth.md).
+Without credentials a client can connect to the MCP URL and use the free `find` and `describe` tools; `call` and `account` answer 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`. The client finds the authorization server (`https://api.feedmcp.com/.well-known/oauth-authorization-server`), registers itself (`POST /oauth/register`), opens the consent page and exchanges the code with PKCE (S256) for an access token. Access tokens start with `fmo_`, last an hour and are renewed with a refresh token; on MCP and the `/v1` endpoints they are billed exactly like an API key. Each authorization shows up on the [API keys page](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs) as "OAuth" and can be revoked at once. Full details for agents: [auth.md](https://feedmcp.com/auth.md).
+
+**Connected, but never asked to sign in?** Some clients show a sign-in button only when the connection is refused. Use `https://api.feedmcp.com/mcp/login` instead: it asks for sign-in as soon as the client connects. Everything else is the same, and API keys work too.
 
 ## API Key
 

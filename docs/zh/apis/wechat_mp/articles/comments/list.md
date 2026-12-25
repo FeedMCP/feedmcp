@@ -133,7 +133,7 @@ console.log(await res.json());
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -153,7 +153,7 @@ console.log(await res.json());
 - [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
 - [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.06）
 - [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
-- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.05 / $0.11）
+- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03（自动选择备用线路时 $0.11）
 - [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.22
 
 ## 常见问题

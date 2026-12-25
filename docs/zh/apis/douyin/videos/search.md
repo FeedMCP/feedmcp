@@ -20,6 +20,17 @@ canonical: "https://feedmcp.com/zh/apis/douyin/videos/search/"
 
 > 抖音不公开播放量，`metrics.views` 为 null。
 
+## 在豆包等 AI 里怎么问
+
+不写代码也能用：到[快速上手](https://feedmcp.com/zh/console/quickstart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)复制一段话，发给[豆包工作](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)或[其他 AI](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)就能接好。接好后直接这样说：
+
+| 可以直接复制的问题 | 预计花费 |
+| --- | --- |
+| 用 FeedMCP 搜抖音近一周点赞最多的「露营装备」视频，列出作者、点赞和评论数 | 1 次调用，$0.03 |
+| 用 FeedMCP 搜「防晒霜」最新的抖音视频，挑 3 条评论最多的读评论，归纳大家在意什么 | 4 次调用，$0.039 |
+
+相关：[抖音作品评论接口](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、[抖音、小红书关键词热度教程](https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+
 ## 参数
 
 | 参数 | 类型 | 必填 | 说明 |
@@ -190,7 +201,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.03",

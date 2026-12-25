@@ -72,7 +72,7 @@ Want to see a real response first? Sign in and run it in the console [Playground
 ### cURL
 
 ```bash
-curl "https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c" \
+curl "https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
@@ -83,7 +83,7 @@ import os, requests
 
 r = requests.get(
     "https://api.feedmcp.com/v1/douyin/users/videos/list",
-    params={"id": "MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c"},
+    params={"id": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
     timeout=30,
 )
@@ -93,7 +93,7 @@ print(r.json())
 ### JavaScript
 
 ```js
-const res = await fetch("https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c", {
+const res = await fetch("https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4", {
   headers: { Authorization: `Bearer ${process.env.FEEDMCP_API_KEY}` },
 });
 console.log(await res.json());
@@ -107,7 +107,7 @@ From an AI with FeedMCP installed, the `call` tool:
 {
   "endpoint": "douyin.users.videos.list",
   "params": {
-    "id": "MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c"
+    "id": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"
   },
   "max_price": "0.003"
 }
@@ -189,7 +189,7 @@ The data below is made up; the shape is the real one.
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

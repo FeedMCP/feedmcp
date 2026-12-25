@@ -23,7 +23,7 @@ Comments under a Weibo post: text, time, commenter and likes, page by page.
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
 | `id` | string | yes | Post ID |
-| `limit` | integer | no | Items per page, default 20, at most 50 |
+| `limit` | integer | no | Items per page, default 20. A page holds at most 20; larger values also return 20 |
 | `cursor` | string | no | Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own |
 
 ## Returned fields
@@ -146,7 +146,7 @@ The data below is made up; the shape is the real one.
     "platform": "weibo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

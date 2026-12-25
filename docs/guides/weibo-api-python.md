@@ -102,7 +102,7 @@ At base rates, one sample run costs about **$0.015**. Pagination and automatic b
 | --- | --- | --- | --- |
 | Hourly Weibo Hot Search snapshots (24/day) | `weibo.trends.list` ($0.003/call) | 24/day | **$0.072 / day** |
 | 10 brand keywords searched + comments on 20 active posts | `posts.search` ($0.003) + `comments.list` ($0.003) | 30 calls | **$0.09** |
-| Fetch ~200 comments on one viral post | `weibo.posts.comments.list` (limit=50) | 4 pages | **$0.012** |
+| Fetch ~200 comments on one viral post | `weibo.posts.comments.list` (20 per page) | 10 pages | **$0.03** |
 
 Browse free daily archives at [Weibo Hot Search](https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides) or read [Replacing expired Weibo cookies](https://feedmcp.com/answers/weibo-cookie-expired-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides).
 
@@ -118,7 +118,7 @@ No. FeedMCP reads public Weibo posts, comments and hot search without any Weibo 
 
 ### Can I configure page size and pull nested comment replies?
 
-Yes. `weibo.posts.comments.list` accepts `limit` up to 50, and `weibo.comments.replies.list` ($0.003/page) fetches nested replies.
+Yes. `weibo.posts.comments.list` returns 20 comments per page with `page.next_cursor` for the next one, and `weibo.comments.replies.list` ($0.003/page) fetches nested replies.
 
 ### Can I combine Weibo with Xiaohongshu, Douyin and WeChat in one script?
 
@@ -134,6 +134,7 @@ Yes. Connect the [FeedMCP hosted MCP server](https://feedmcp.com/mcp/?utm_source
 - [LinkedIn Public Data & Ad Library API in Python (2026): No Login, No Cookies, Commercial-Safe](https://feedmcp.com/guides/linkedin-public-data-ad-library-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Reddit Data API in Python (2026): Self-Serve Keyword Search, Subreddit Rising Feeds & Comments](https://feedmcp.com/guides/reddit-api-python-monitoring-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Instagram Reels & TikTok Shop API in Python (2026): AI Transcripts, Hashtags & Verified Buyer Reviews](https://feedmcp.com/guides/instagram-tiktok-shop-reels-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
+- [How to Monitor Competitor Social Accounts Daily: TikTok, YouTube, Instagram, X and LinkedIn](https://feedmcp.com/guides/competitor-account-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Extract video transcripts from YouTube, TikTok, Instagram, X & Meta Ads for LLMs](https://feedmcp.com/guides/tiktok-youtube-transcripts-ai/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](https://feedmcp.com/guides/competitor-ad-library-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)
 - [Mine product pain points across TikTok, Reddit, Xiaohongshu & Douyin with MCP](https://feedmcp.com/guides/social-comment-pain-point-mining/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-guides)

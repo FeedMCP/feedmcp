@@ -27,6 +27,10 @@ FeedMCP's Xiaohongshu creator Agent Skill: use it when the user wants a Xiaohong
 2. Fetch the profile, then the notes list.
 3. Rank notes by likes and saves to find the best ones.
 
+## Try it without code
+
+[Free online tool →](https://feedmcp.com/tools/xiaohongshu-creator-notes-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills)
+
 ## Install
 
 - SKILL.md: [/.well-known/agent-skills/xiaohongshu-creator/SKILL.md](https://feedmcp.com/.well-known/agent-skills/xiaohongshu-creator/SKILL.md)

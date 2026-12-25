@@ -12,7 +12,7 @@ Paste a Bilibili video URL, b23.tv link or BV ID to export the top 20 comments f
 - **Export the top 20 comments without login or cookies**: supports `bilibili.com/video/BV...`, `b23.tv` share links and BV IDs; 3 free runs/day per network, 24h cache hits do not count
 - **Sort audience feedback**: sort by most liked, most replies or latest to spot top questions and complaints
 - **Export formats & AI analysis**: download CSV, Excel, Markdown, or copy straight into an AI prompt
-- **Full export & nested replies**: page through every comment via the API ($0.003/page, failures free) or run the open-source CLI [bilibili-comments-export](https://github.com/FeedMCP/bilibili-comments-export)
+- **Export all comments and replies**: sign in and choose a number or All in the console ($0.003/page, failures free); for many videos, run the open-source CLI [bilibili-comments-export](https://github.com/FeedMCP/bilibili-comments-export)
 
 ## Powered by FeedMCP API
 
@@ -40,7 +40,7 @@ Includes timestamp, commenter name, comment text, likes, reply count and comment
 
 ### What is the free daily quota? Do repeat lookups count?
 
-Each network gets 3 free exports per day without signing in. Videos already fetched within 24 hours are served from cache and do not consume your quota. For bulk BV exports or full nested replies, grab a free trial API key and run the CLI script.
+Each network gets 3 free exports per day without signing in. Videos already fetched within 24 hours are served from cache and do not consume your quota. To export every comment and reply of one video, sign in and run it in the console. For a list of BV IDs, use the open-source CLI script.
 
 ---
 

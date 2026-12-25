@@ -90,7 +90,7 @@ if __name__ == "__main__":
         export_comments(target["id"], max_pages=3)
 ```
 
-> **更省代码的方式**：也可以直接安装官方零依赖 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）调用 `client.call()`、`client.paginate()` 与跨平台 `client.search_posts()`，或在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) / [GitHub 193 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) 中直接查阅和试调参数。
+> **更省代码的方式**：也可以直接安装官方零依赖 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）调用 `client.call()`、`client.paginate()` 与跨平台 `client.search_posts()`，或在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) / [GitHub 194 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) 中直接查阅和试调参数。
 
 ## 费用估算
 
@@ -102,7 +102,7 @@ if __name__ == "__main__":
 | --- | --- | --- | --- |
 | 每小时拉 1 次微博热搜主榜（全天 24 次） | `weibo.trends.list`（$0.003/次） | 24 次/天 | **$0.072 / 天** |
 | 10 个品牌关键词各搜 1 次 + 20 篇高互动帖评论 | `posts.search` ($0.003) + `comments.list` ($0.003) | 30 次 | **$0.09** |
-| 拉取某热点微博下 200 条一级评论 | `weibo.posts.comments.list`（limit=50） | 4 页 | **$0.012** |
+| 拉取某热点微博下 200 条一级评论 | `weibo.posts.comments.list`（每页 20 条） | 10 页 | **$0.03** |
 
 需要免费在线看微博热搜历史快照？访问 [今日全网热搜榜](https://feedmcp.com/zh/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)，或查看 [微博 Cookie 失效替代方案](https://feedmcp.com/zh/answers/weibo-cookie-expired-alternative/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
@@ -118,7 +118,7 @@ if __name__ == "__main__":
 
 ### 微博评论列表接口支持设置每页条数和拉楼中楼吗？
 
-支持。`weibo.posts.comments.list` 支持 `limit`（默认 20，最大 50），二级回复可调用 `weibo.comments.replies.list`（$0.003/页）。
+支持。`weibo.posts.comments.list` 每页 20 条，用 `page.next_cursor` 往后翻，二级回复可调用 `weibo.comments.replies.list`（$0.003/页）。
 
 ### 怎么同时监控微博、小红书、抖音和公众号的舆情？
 
@@ -148,6 +148,7 @@ FeedMCP 用同一把 Key 和统一 `Post`/`Comment` 结构覆盖 16 个平台搜
 - [LinkedIn 公开数据与广告库 API Python 教程（2026）：免登录、免 Cookie 合规采集](https://feedmcp.com/zh/guides/linkedin-public-data-ad-library-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [Reddit API Python 教程（2026）：按次自助关键词搜索、版块热帖与评论监控](https://feedmcp.com/zh/guides/reddit-api-python-monitoring-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 - [Instagram Reels 与 TikTok Shop API Python 教程（2026）：爆款转写、评论与买家评价](https://feedmcp.com/zh/guides/instagram-tiktok-shop-reels-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
+- [每天自动监控竞品账号：抖音、小红书、公众号、视频号有更新就推送到群](https://feedmcp.com/zh/guides/competitor-account-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)
 
 ---
 

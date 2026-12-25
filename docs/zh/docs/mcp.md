@@ -13,8 +13,9 @@ canonical: "https://feedmcp.com/zh/docs/mcp/"
 | 项目 | 值 |
 | --- | --- |
 | 地址 | `https://api.feedmcp.com/mcp` |
+| 必须先登录的地址 | `https://api.feedmcp.com/mcp/login`（客户端连上后没有提示登录时用） |
 | 传输 | Streamable HTTP（无状态，直接返回 JSON） |
-| 认证 | OAuth 2.1（授权码 + PKCE S256，动态注册 `POST /oauth/register`），或 `Authorization: Bearer fmk_live_…`；未带凭证时返回 401 + `WWW-Authenticate` |
+| 认证 | OAuth 2.1（授权码 + PKCE S256，动态注册 `POST /oauth/register`），或 `Authorization: Bearer fmk_live_…`；未带凭证时可以连接和使用 `find`、`describe`，调用 `call`、`account` 返回 401 + `WWW-Authenticate` |
 | 受保护资源元数据 (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` |
 | 授权服务器元数据 (RFC 8414) | `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 

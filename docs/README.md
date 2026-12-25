@@ -1,8 +1,8 @@
 # FeedMCP Full Documentation Mirror (21 Platforms · 194 Endpoints)
 
-> Mirrored daily from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) (English & Simplified Chinese are mirrored in this repo; all 14 localized versions are live on feedmcp.com). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
+> Mirrored daily from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) (English & Simplified Chinese are mirrored in this repo; Traditional Chinese is on feedmcp.com). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
 >
-> **Official site in 14 languages**: [English](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [简体中文](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [日本語](https://feedmcp.com/ja/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [한국어](https://feedmcp.com/ko/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Español](https://feedmcp.com/es/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Português](https://feedmcp.com/pt/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Français](https://feedmcp.com/fr/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Deutsch](https://feedmcp.com/de/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Русский](https://feedmcp.com/ru/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Bahasa Indonesia](https://feedmcp.com/id/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Tiếng Việt](https://feedmcp.com/vi/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Türkçe](https://feedmcp.com/tr/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [Italiano](https://feedmcp.com/it/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index)
+> **Official site**: [English](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [简体中文](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) · [繁體中文](https://feedmcp.com/zh-hant/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index)
 >
 > **Remote MCP endpoint**: `https://api.feedmcp.com/mcp` (Streamable HTTP — `find` and `describe` are free with no key)
 > **Free trial**: Sign up at [FeedMCP Console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) for **$0.10 free credit** (no card) · [Pricing](./pricing.md) · [MCP Setup](./mcp-setup.md) · [Spend Guardrails](./guardrails.md)
@@ -82,6 +82,7 @@
 - [Social Media Data API & MCP Cost Control for AI Agents: Per-Key Spend Caps, Failed Calls Free](./guides/ai-agent-cost-control.md)
 - [Does Bilibili Have an API? Python Guide for Video Search, Coins, Favorites & Comments (2026)](./guides/bilibili-api-python.md)
 - [Automated Consumer Brand Weekly Report API: Xiaohongshu, Weibo, WeChat Articles & WeChat Index (2026)](./guides/brand-share-of-voice-wechat-index-api.md)
+- [How to Monitor Competitor Social Accounts Daily: TikTok, YouTube, Instagram, X and LinkedIn](./guides/competitor-account-monitor.md)
 - [Monitor competitor ads across Meta, Google, LinkedIn & TikTok in one script](./guides/competitor-ad-library-monitor.md)
 - [Does Douyin Have an API? Python Guide to Search Videos, Views & Comments (2026)](./guides/douyin-api-python.md)
 - [Daily E-Commerce Trend Tracking: Douyin & Xiaohongshu Keyword Heat API Guide (2026)](./guides/douyin-xiaohongshu-keyword-heat-ecommerce.md)
@@ -121,16 +122,26 @@
 - [Douyin (Chinese TikTok) Comment Exporter (Free): CSV, Excel & Replies](./tools/douyin-comment-export.md)
 - [Douyin Creator Videos Exporter (Free): Export a Creator’s Videos to CSV](./tools/douyin-creator-videos-export.md)
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-24 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-24 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-24 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-24 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-24 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-24 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2026-12-25 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2026-12-25 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2026-12-25 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2026-12-25 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2026-12-25 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2026-12-25 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [Export Instagram Comments to Excel / CSV (Free, No Login)](./tools/instagram-comment-export.md)
+- [Kuaishou Comment Exporter (Free): Export Video Comments to Excel / CSV](./tools/kuaishou-comment-export.md)
+- [Export Reddit Comments to Excel / CSV (Free, No API Key)](./tools/reddit-comment-export.md)
+- [Export TikTok Comments to Excel / CSV (Free, No Login)](./tools/tiktok-comment-export.md)
 - [WeChat Official Account Article Exporter (Markdown) & Read Count Lookup](./tools/wechat-article-export.md)
 - [WeChat Article Read Count Checker: Reads, Likes, Wows & Shares by URL](./tools/wechat-article-reads.md)
+- [WeChat Channels Comment Exporter (Free): Export Video Comments to Excel](./tools/wechat-channels-comment-export.md)
+- [WeChat Channels Video Exporter (Free): Export an Account’s Videos and Stats](./tools/wechat-channels-videos-export.md)
 - [WeChat Index Online Lookup: 30-Day Daily Trend & CSV / Excel Export](./tools/wechat-index.md)
+- [Weibo Comment Exporter (Free): Export Post Comments to Excel / CSV](./tools/weibo-comment-export.md)
 - [Xiaohongshu (RedNote) Comment Exporter (Free): Export CSV, Excel & Replies](./tools/xiaohongshu-comment-export.md)
+- [Xiaohongshu (RedNote) Creator Notes Exporter (Free): Export to Excel](./tools/xiaohongshu-creator-notes-export.md)
+- [Export YouTube Comments to Excel / CSV (Free, No API Key)](./tools/youtube-comment-export.md)
+- [Zhihu Answer Exporter (Free): Export Full Answers to Excel / Markdown](./tools/zhihu-answer-export.md)
 
 ## 7. Answers & Troubleshooting
 

@@ -74,7 +74,7 @@ Settings → MCP servers → Add: type "Streamable HTTP", URL `https://api.feedm
 
 ### Any other MCP client
 
-URL `https://api.feedmcp.com/mcp`, Streamable HTTP transport. Clients with OAuth support sign in directly; otherwise send the header `Authorization: Bearer fmk_live_…`.
+URL `https://api.feedmcp.com/mcp`, Streamable HTTP transport. Clients with OAuth support sign in directly; if yours connects but never offers a sign-in, use `https://api.feedmcp.com/mcp/login`. Otherwise send the header `Authorization: Bearer fmk_live_…`.
 
 ## Step 3: just ask
 

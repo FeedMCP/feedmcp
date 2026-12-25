@@ -9,6 +9,10 @@ canonical: "https://feedmcp.com/changelog/"
 
 Rates start at $0.003 per call or $0.0005 per item. Some endpoints may automatically use a higher backup tier. [See all current rates and backup tiers](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
+## 2026-12-24 · An MCP address that requires sign-in first
+
+Some clients connect to `https://api.feedmcp.com/mcp` without ever offering a sign-in. They can now use `https://api.feedmcp.com/mcp/login`, which asks the user to sign in to FeedMCP in the browser as soon as it connects. Tools and prices are the same, and API keys work too. The original address keeps working.
+
 ## 2026-12-15 · Automatic routing and spending limits
 
 Some endpoints switch routes automatically. Trial accounts may use a priority route first. Set a spending limit with `X-Max-Price` over HTTP or `max_price` over MCP. Cross-platform search bills only platforms that respond successfully.

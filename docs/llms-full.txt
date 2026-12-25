@@ -2,7 +2,7 @@
 
 > FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (74% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 703c8be9809d98ce, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
@@ -28,7 +28,7 @@ Catalog revision 703c8be9809d98ce, price book 11. 中文：https://feedmcp.com/z
 
 - URL `https://api.feedmcp.com/mcp` (Streamable HTTP). Tools: `find`, `describe`, `call`, `account`. find and describe are free.
 - Auth, either: **OAuth 2.1** (ChatGPT and Claude web/desktop connectors: enter the URL only, sign in to FeedMCP in the browser and click Allow, no key; authorization code + PKCE S256 with dynamic client registration), or an **API key** header `Authorization: Bearer fmk_live_…` (Claude Code, Cursor, Codex, scripts).
-- Without credentials /mcp answers 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`. Authorization server metadata: `https://api.feedmcp.com/.well-known/oauth-authorization-server`. Details: https://feedmcp.com/auth.md
+- Without credentials a client can connect to /mcp and use find and describe; call and account answer 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`. If a client connects but never offers a sign-in, use the address that requires sign-in first `https://api.feedmcp.com/mcp/login`. Authorization server metadata: `https://api.feedmcp.com/.well-known/oauth-authorization-server`. Details: https://feedmcp.com/auth.md
 - Install: https://feedmcp.com/mcp/
 
 ## Look things up (no key, free)
@@ -244,7 +244,7 @@ Catalog revision 703c8be9809d98ce, price book 11. 中文：https://feedmcp.com/z
 - [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/): `wechat_mp.accounts.get`, $0.03. An Official Account: name, description, avatar and verified owner
 - [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/): `wechat_mp.accounts.articles.list`, $0.03 ($0.06 on automatic fallback). An Official Account's articles: title, link, cover, digest and time, newest first, page by page
 - [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/): `wechat_mp.articles.comments.replies.list`, $0.03. Replies under one comment on a WeChat article, including the author’s: text, time and author
-- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03 ($0.05 / $0.11 on automatic fallback). Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page
+- [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03 ($0.11 on automatic fallback). Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page
 - [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/): `wechat_mp.accounts.owner.get`, $0.22. Who a WeChat Official Account is registered to: company, owner type, country, verification status and date, registration date and authorised third-party services
 
 ### WeChat Channels
@@ -385,9 +385,9 @@ Catalog revision 703c8be9809d98ce, price book 11. 中文：https://feedmcp.com/z
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
 - [Live Status (21 platforms, 194 endpoints)](https://feedmcp.com/status/)
 - [No API Key: Connect ChatGPT & Claude to Xiaohongshu & Douyin via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
-- [Apifox Interactive Chinese Docs (193 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
+- [Apifox Interactive Chinese Docs (194 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
 - [Official Python SDK: pip install feedmcp-sdk (PyPI)](https://pypi.org/project/feedmcp-sdk/)
-- [Official GitHub Repo & 193-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
+- [Official GitHub Repo & 194-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
 - [Billing](https://feedmcp.com/docs/billing/)
 - [Errors](https://feedmcp.com/docs/errors/)
 - [Objects](https://feedmcp.com/docs/objects/)
@@ -598,7 +598,7 @@ Weibo post comments (微博评论). Comments under a Weibo post: text, time, com
 - `GET https://api.feedmcp.com/v1/weibo/posts/comments/list`
 - Price: $0.003 per call, also when empty
 - Returns: a page of comment objects
-- Parameters: `id` (required): Post ID; `limit`: Items per page, default 20, at most 50; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Parameters: `id` (required): Post ID; `limit`: Items per page, default 20. A page holds at most 20; larger values also return 20; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/weibo/posts/comments/list/
 
 ## weibo.users.get
@@ -1398,7 +1398,7 @@ WeChat Channels account videos (视频号账号的作品). An account's videos, 
 - `GET https://api.feedmcp.com/v1/wechat_channels/users/videos/list`
 - Price: $0.03 per call; nothing when nothing is found
 - Returns: a page of post objects
-- Parameters: `id` (required): Channels ID; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Parameters: `id` (required): Channels ID (v2_…@finder), or the share link of any video from the account (https://weixin.qq.com/sph/…); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/wechat_channels/users/videos/list/
 
 ## wechat_channels.videos.get
@@ -1408,7 +1408,7 @@ WeChat Channels video (视频号作品详情). One video: caption, cover, durati
 - `GET https://api.feedmcp.com/v1/wechat_channels/videos/get`
 - Price: $0.03 per call; nothing when nothing is found
 - Returns: one post object
-- Parameters: `id` (required): Video object ID (numeric), or the export/… id from video search
+- Parameters: `id` (required): Video object ID (numeric), the export/… id from video search, or a share link copied in WeChat (https://weixin.qq.com/sph/…)
 - Docs: https://feedmcp.com/apis/wechat_channels/videos/get/
 
 ## wechat_channels.videos.comments.list
@@ -1418,7 +1418,7 @@ WeChat Channels video comments (视频号作品评论). Comments under a video: 
 - `GET https://api.feedmcp.com/v1/wechat_channels/videos/comments/list`
 - Price: $0.03 per call; nothing when nothing is found
 - Returns: a page of comment objects
-- Parameters: `id` (required): Video object ID (numeric), or the export/… id from video search; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Parameters: `id` (required): Video object ID (numeric), the export/… id from video search, or a share link copied in WeChat (https://weixin.qq.com/sph/…); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/wechat_channels/videos/comments/list/
 
 ## zhihu.posts.search
@@ -1458,7 +1458,7 @@ Zhihu question answers (知乎问题下的回答). Answers to a question: full t
 - `GET https://api.feedmcp.com/v1/zhihu/questions/answers/list`
 - Price: $0.003 per call; nothing when nothing is found
 - Returns: a page of post objects
-- Parameters: `id` (one of the group): Question ID; `url` (one of the group): Question link; `sort` [default|latest]: Order: default or latest; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Parameters: `id` (one of the group): Question ID; `url` (one of the group): Question link; `sort` [default|latest]: Order: default or latest; `limit`: Answers per page, default 5, at most 20. Each comes with its full text; 20 answers still cost one page; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/zhihu/questions/answers/list/
 
 ## zhihu.answers.get
@@ -2056,7 +2056,7 @@ Douyin account daily figures (抖音账号每日数据). A Douyin account’s ne
 WeChat article search (公众号文章搜索). Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page
 
 - `GET https://api.feedmcp.com/v1/wechat_mp/articles/search`
-- Price: $0.03 ($0.05 / $0.11 on automatic fallback) per call, also when empty
+- Price: $0.03 ($0.11 on automatic fallback) per call, also when empty
 - Returns: a page of post objects
 - Parameters: `keyword` (required): Search keyword; `sort` [relevance|latest|hot]: relevance, latest or hot; `time` [any|day|week|half_year]: Published within: any, day, week or half_year; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/wechat_mp/articles/search/

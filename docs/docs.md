@@ -20,7 +20,7 @@ One HTTP interface for public data from 21 platforms, with one set of parameter 
 ## Interactive API docs & official SDKs
 
 - **Apifox Interactive Docs (Chinese, 194 endpoints)**: [feedmcp.apifox.cn](https://feedmcp.apifox.cn)
-- **Official Python SDK (zero dependencies)**: `pip install feedmcp-sdk` ([PyPI](https://pypi.org/project/feedmcp-sdk/) · [GitHub](https://github.com/FeedMCP/feedmcp) · [193-endpoint reference](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md))
+- **Official Python SDK (zero dependencies)**: `pip install feedmcp-sdk` ([PyPI](https://pypi.org/project/feedmcp-sdk/) · [GitHub](https://github.com/FeedMCP/feedmcp) · [194-endpoint reference](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md))
 - **Official JS / TS SDK (zero dependencies)**: `npm install feedmcp` ([npm](https://www.npmjs.com/package/feedmcp))
 
 For AI agents: [llms.txt](https://feedmcp.com/llms.txt), [llms-full.txt](https://feedmcp.com/llms-full.txt), [agents.md](https://feedmcp.com/agents.md), [openapi.json](https://feedmcp.com/openapi.json).

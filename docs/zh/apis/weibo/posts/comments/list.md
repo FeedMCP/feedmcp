@@ -23,7 +23,7 @@ canonical: "https://feedmcp.com/zh/apis/weibo/posts/comments/list/"
 | 参数 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | `id` | string | 是 | 微博 ID |
-| `limit` | integer | 否 | 每页条数，默认 20，最多 50 |
+| `limit` | integer | 否 | 每页条数，默认 20；一页最多返回 20 条，填更大也按 20 条返回 |
 | `cursor` | string | 否 | 翻页游标。第一页不传；下一页传上一页返回的 page.next_cursor。每一页单独计费 |
 
 ## 返回字段
@@ -146,7 +146,7 @@ console.log(await res.json());
     "platform": "weibo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

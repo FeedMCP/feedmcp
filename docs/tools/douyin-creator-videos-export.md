@@ -12,7 +12,7 @@ Paste a Douyin creator profile link, share link or sec_uid to export their lates
 - **Export the latest 20 videos without login**: profile links, `v.douyin.com` profile share links or `sec_uid`; 3 free runs a day per network, repeat lookups of the same creator within 24 hours are free
 - **Competitor and creator research**: sort by likes, comments, shares or saves to see what took off and how often they post
 - **Formats**: CSV, Excel, Markdown, or copy for an AI prompt
-- **Full export**: page through every video with the API at $0.003 per page (about 20 videos), failures free
+- **Export all**: sign in and choose a number or All in the console at $0.003 per page (about 20 videos), failures free
 
 ## Powered by FeedMCP API
 
@@ -26,7 +26,7 @@ Paste a Douyin creator profile link, share link or sec_uid to export their lates
 
 ### Can I export a Douyin creator’s videos without logging in?
 
-Yes. No Douyin login, cookies or extension. Paste the profile link (douyin.com/user/...), a v.douyin.com profile share link or the sec_uid to export the latest 20 videos free. Sign up to page through every video via the API.
+Yes. No Douyin login, cookies or extension. Paste the profile link (douyin.com/user/...), a v.douyin.com profile share link or the sec_uid to export the latest 20 videos free. To export every video, sign in and choose a number or All under Data export in the console; no code needed.
 
 ### How much does exporting all videos cost?
 

@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/apis/zhihu/questions/answers/list/"
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> 每页 5 个回答（带全文），按页计费。
+> 默认每页 5 个回答（带全文），`limit` 最多 20，按页计费：一次取 20 条也是一页的钱。
 
 ## 参数
 
@@ -27,6 +27,7 @@ canonical: "https://feedmcp.com/zh/apis/zhihu/questions/answers/list/"
 | `id` | string | <span class="nw">二选一</span> | 问题 ID |
 | `url` | string | <span class="nw">二选一</span> | 问题链接 |
 | `sort` | `default` / `latest` | 否 | 排序：default 默认、latest 按时间，默认 `default` |
+| `limit` | integer | 否 | 每页条数，默认 5，最多 20。每条都带全文，一次取 20 条也只算一页的钱 |
 | `cursor` | string | 否 | 翻页游标。第一页不传；下一页传上一页返回的 page.next_cursor。每一页单独计费 |
 
 ## 返回字段
@@ -176,7 +177,7 @@ console.log(await res.json());
     "platform": "zhihu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",
@@ -217,7 +218,7 @@ console.log(await res.json());
 
 ### 怎么取更多条？
 
-返回里有 `page.next_cursor` 时，把它作为 `cursor` 参数传回来取下一页。每一页单独计费。
+返回里有 `page.next_cursor` 时，把它作为 `cursor` 参数传回来取下一页，每页最多 20 条。每一页单独计费。
 
 ### 怎么在 AI 里用？
 

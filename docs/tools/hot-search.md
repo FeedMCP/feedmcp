@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-24)
+## Douyin Hot Search (2026-12-25)
 
-0. 用心用情为老干部办实事办好事
-1. 山西新绛一化工厂爆炸5人失联 (11.5M)
-2. 利雅得胜利夺得沙超杯冠军 (10.9M)
-3. 以旧换新持续发挥多重效能 (10.9M)
-4. 俄乌节日停火正式启动 (10.9M)
-5. 杜兰特率火箭大胜76人 (10.3M)
-6. 武切维奇被捕如何影响局势 (10.3M)
-7. 重庆原市长胡衡华被双开 (9.1M)
-8. 冬天的牛羊肉火锅馋很久了 (9.0M)
-9. 我的年度美味结算画面 (8.8M)
+0. 习近平2026外交足迹
+1. 人民日报：“经济寒冬论”是流感病毒 (12.0M)
+2. 浙BA苍南81:77再胜宁波晋级 (11.5M)
+3. 全国城市更新项目近4.8万个 (11.1M)
+4. 北民大四学生回应高速救火 (11.1M)
+5. 让AI给你写一封信 (10.5M)
+6. 小奶酪甜品节爽吃测评 (10.5M)
+7. 喜欢的从来不是穿搭而是感觉 (9.4M)
+8. 我再也不愿见你在27年疲惫 (9.3M)
+9. 我的年度大小事 (9.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-24)
+## Weibo Hot Search (2026-12-25)
 
-0. 以更高标准更实举措做好老干部工作
-1. 副省长主动投案降为副处再次被查 (1.1M)
-2. 上海交通委回应打车变慢 (830.0K)
-3. 我国最长海底隧道探路通道贯通瞬间 (643.1K)
-4. 美国网红香港插队被经理硬怼 (632.3K)
-5. 女子吐槽婆婆不听劝用洗衣机烘酸菜 (585.0K)
-6. 后会友期
-7. 持械入唐 (422.4K)
-8. 刘强东父母现身京东食堂煮饺子 (413.1K)
-9. 王晓白感谢白小纯宝贝疙瘩的破圈 (306.3K)
+0. 中国经济无惧风浪挺立潮头
+1. A股 (1.2M)
+2. 1.5cm肺结节2年后确诊肺癌 (1.1M)
+3. 城市更新让老百姓住得更舒心 (1.1M)
+4. 王楚然把金晨拉到大家中间
+5. 京东2026年终奖公告 (1.1M)
+6. 文吉儿疑似对厉娜说你好意思吗
+7. 七旬老人贷款买880万保险无力续保 (611.7K)
+8. 王者荣耀 梦江南无双皮肤 (544.8K)
+9. 美国孕妇吸毒后身体歪曲似丧尸 (534.4K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-24)
+## Bilibili Hot Search (2026-12-25)
 
-1. 歼-35AE为何受外贸市场关注 (988.9K)
-2. 篮球少女雪原直播 (514.7K)
-3. C罗夺得沙特超级杯冠军 (512.7K)
-4. 持刀闯驻日使馆凶犯获刑18个月 (512.6K)
-5. 三国志王道天下公测视频 (512.5K)
-6. 漫画版复联5观后感 (510.8K)
-7. 林子祥叶倩文即兴唱敢爱敢做 (507.3K)
-8. AI时代我们如何读书 (497.6K)
-9. 巴黎签下哈兰德可能性多大 (418.9K)
-10. 温瑞博首夺全锦赛男单冠军 (415.4K)
+1. 喜羊羊与灰太狼全员出镜送祝福 (1.8M)
+2. 影月月晒B站原神数据报告 (1.3M)
+3. 国模如何突破算力封锁 (630.4K)
+4. 如何评价BLG与Diable签约 (630.3K)
+5. 镇魂街项羽压制死神 (629.2K)
+6. 假如春晚小品全是网络热梗 (628.7K)
+7. 国产大模型年终报告 (611.0K)
+8. 宇宙毁灭怎么不找找自己问题 (603.3K)
+9. 鞠婧祎B站跨年晚会彩排 (568.7K)
+10. 韩剧信号续作会烂尾吗 (561.2K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-24)
+## Zhihu Hot List (2026-12-25)
 
-1. 上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？ (13.2M)
-2. 为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？ (8.8M)
-3. 如何看待知友爆料安徽大学校长孙长银团队论文图表数据可由一行 numpy 随机生成？ (5.7M)
-4. 为什么古人名字可以叫夫差、勾践、庆忌、要离，和现在名字完全不一样？ (4.0M)
-5. 刘国梁16岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？ (3.1M)
-6. 华裔杂技演员「顶碗大妈」牛蓉入选奈史密斯篮球名人堂候选，她有什么故事，为何她能得到提名？ (2.3M)
-7. 河南景区、加油站等纷纷尝试「胖东来化」，这股风潮为何集中出现在河南？是行业竞争倒逼出的经营转型吗？ (2.3M)
-8. 河南矿山老板回应辞退嫌母丑员工，称「从内心鄙视他」，如何看待此事？员工的私德该不该成为企业辞退的理由？ (2.2M)
-9. 前几年对琼瑶剧批评很多，为什么反琼瑶剧还不如琼瑶剧？ (2.2M)
-10. 如何看待复旦大学「高悦」和「李福明」被指出分别利用随机数生成和公式造假《Nature》系列论文？ (2.2M)
+1. 杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性如何？会有安全隐患吗？ (5.0M)
+2. 如何看待Deepseek拿着最少的卡却被抱着最大的期望？ (3.9M)
+3. 特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？ (3.5M)
+4. 机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？ (2.4M)
+5. 90 岁华尔街大鳄伊坎身家从 261 亿美元缩至不足 10 亿，其激进做空投资逻辑存在哪些问题？ (2.3M)
+6. 如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？ (2.2M)
+7. 男子收1300万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？ (2.2M)
+8. 港中深经管学院一校招生去世，疑似在实习中遭遇职场霸凌后跳楼身亡，具体是怎么回事？ (2.2M)
+9. 为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？ (2.2M)
+10. 你有没有那种把自己「吹过的牛」实现了的经历? (2.2M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-24)
+## Kuaishou Trending (2026-12-25)
 
-0. 用心用情为老干部办实事办好事
-1. 山西新绛化工厂爆炸5人失联 (12.7M)
-2. 长津湖战役胜利76周年 (12.7M)
-3. 消费品以旧换新惠及超3亿人次 (12.7M)
-4. 能带来平安的是我们的人民子弟兵 (12.7M)
-5. 春晚羊年吉祥物竟是星星人 (12.1M)
-6. 每个骑手都可能是仙尊 (0)
-7. 41岁C罗首夺沙超杯冠军 (11.9M)
-8. 2026这些喝彩见证向上的中国 (11.8M)
-9. 韩国3岁男童尿湿尿布被父虐死 (11.7M)
+0. 总书记为特色产业找出路谋发展
+1. 两办印发2027年双节工作通知 (13.5M)
+2. 高速救火大学生捐出奖金 (12.6M)
+3. 中国经济为世界注入稳定力量 (12.2M)
+4. 石谋军任黑龙江省政府党组书记 (12.0M)
+5. 公交车为何不按距离收费 (11.8M)
+6. 有事Buddy真上 (0)
+7. 俄罗斯宣布对日反制 (11.6M)
+8. 2026吃出幸福感 (11.5M)
+9. 我再也不愿见你在27年疲惫 (11.4M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-24)
+## X (Twitter) Trends (2026-12-25)
 
-1. #AEWDynamite (17.3K)
-2. Knicks (17.0K)
-3. Mustafa Ali
-4. Tatum (24.3K)
-5. Christmas Eve (201.3K)
-6. Jrue
-7. Nick Wayne
-8. #RHOSLC
-9. Darby
-10. Keyshawn Hall
+1. Christmas (10.9M)
+2. Texans (20.9K)
+3. Tanner McKee
+4. Santa (1.0M)
+5. Jake Paul (127.7K)
+6. CJ Stroud
+7. Feliz Navidad (686.3K)
+8. Ertz
+9. #HOUvsPHI
+10. UNLV
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

@@ -74,7 +74,7 @@ http_headers = { Authorization = "Bearer fmk_live_你的Key" }
 
 ### 其他支持 MCP 的客户端
 
-地址 `https://api.feedmcp.com/mcp`，传输方式 Streamable HTTP。支持 OAuth 的客户端直接登录授权；否则加请求头 `Authorization: Bearer fmk_live_…`。
+地址 `https://api.feedmcp.com/mcp`，传输方式 Streamable HTTP。支持 OAuth 的客户端直接登录授权，连上后没有提示登录就把地址换成 `https://api.feedmcp.com/mcp/login`；否则加请求头 `Authorization: Bearer fmk_live_…`。
 
 ## 第三步：直接说你要什么
 

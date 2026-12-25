@@ -24,7 +24,7 @@ An account's videos, newest first, with likes, saves, forwards and comments, pag
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| `id` | string | yes | Channels ID |
+| `id` | string | yes | Channels ID (v2_…@finder), or the share link of any video from the account (https://weixin.qq.com/sph/…) |
 | `cursor` | string | no | Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own |
 
 ## Returned fields
@@ -184,7 +184,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.03",

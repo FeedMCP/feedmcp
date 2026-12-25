@@ -1,6 +1,6 @@
 ---
 title: "公众号文章搜索 API：每次 $0.03 起 | FeedMCP"
-description: "通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页。 $0.03（自动选择备用线路时 $0.05 / $0.11）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。搜索成功但结果为空也收费。"
+description: "通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页。 $0.03（自动选择备用线路时 $0.11）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。搜索成功但结果为空也收费。"
 canonical: "https://feedmcp.com/zh/apis/wechat_mp/articles/search/"
 ---
 [数据接口](../../../apis.md) / [微信公众号](../../wechat_mp.md)
@@ -14,7 +14,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/articles/search/"
 | --- | --- |
 | 地址 | `GET https://api.feedmcp.com/v1/wechat_mp/articles/search` |
 | ID | `wechat_mp.articles.search` |
-| 价格 | **$0.03（自动选择备用线路时 $0.05 / $0.11）** |
+| 价格 | **$0.03（自动选择备用线路时 $0.11）** |
 | 返回 | 一页 内容（帖子）对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -62,7 +62,7 @@ canonical: "https://feedmcp.com/zh/apis/wechat_mp/articles/search/"
 
 ## 什么时候扣费
 
-$0.03（自动选择备用线路时 $0.05 / $0.11）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。搜索成功但结果为空也收费。
+$0.03（自动选择备用线路时 $0.11）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。搜索成功但结果为空也收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -166,7 +166,7 @@ console.log(await res.json());
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -193,7 +193,7 @@ console.log(await res.json());
 
 ### 公众号文章搜索接口多少钱？
 
-$0.03（自动选择备用线路时 $0.05 / $0.11）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。搜索成功但结果为空也收费。
+$0.03（自动选择备用线路时 $0.11）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.03。失败免费。搜索成功但结果为空也收费。
 
 ### 需要平台账号吗？
 

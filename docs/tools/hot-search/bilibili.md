@@ -1,35 +1,35 @@
 ---
-title: "2026-12-24 Bilibili Hot Search | FeedMCP"
-description: "2026-12-24 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-25 Bilibili Hot Search | FeedMCP"
+description: "2026-12-25 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-24 Bilibili Hot Search | FeedMCP
+# 2026-12-25 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-24T04:00:27.433Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-25T04:00:27.477Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 歼-35AE为何受外贸市场关注 | 988.9K |
-| 2 | 篮球少女雪原直播 | 514.7K |
-| 3 | C罗夺得沙特超级杯冠军 | 512.7K |
-| 4 | 持刀闯驻日使馆凶犯获刑18个月 | 512.6K |
-| 5 | 三国志王道天下公测视频 | 512.5K |
-| 6 | 漫画版复联5观后感 | 510.8K |
-| 7 | 林子祥叶倩文即兴唱敢爱敢做 | 507.3K |
-| 8 | AI时代我们如何读书 | 497.6K |
-| 9 | 巴黎签下哈兰德可能性多大 | 418.9K |
-| 10 | 温瑞博首夺全锦赛男单冠军 | 415.4K |
-| 11 | dem0n获CS年度TOP20选手 | 410.7K |
-| 12 | 2026哪些笔记本电脑争议大 | 406.0K |
-| 13 | UP主深入时尚行业打工纪实 | 405.3K |
-| 14 | 贾冰冷面本面教程来了 | 404.3K |
-| 15 | UP主自制动画望父成龙 | 404.3K |
-| 16 | 根本没有这样的复联 | 403.5K |
-| 17 | 刚加入复联就发现3个问题了 | 402.4K |
-| 18 | 羊村第六季先导片来了 | 394.4K |
-| 19 | 三体短篇集火鸡反杀人类 | 378.1K |
-| 20 | 毁灭大专是什么梗 | 364.5K |
+| 1 | 喜羊羊与灰太狼全员出镜送祝福 | 1.8M |
+| 2 | 影月月晒B站原神数据报告 | 1.3M |
+| 3 | 国模如何突破算力封锁 | 630.4K |
+| 4 | 如何评价BLG与Diable签约 | 630.3K |
+| 5 | 镇魂街项羽压制死神 | 629.2K |
+| 6 | 假如春晚小品全是网络热梗 | 628.7K |
+| 7 | 国产大模型年终报告 | 611.0K |
+| 8 | 宇宙毁灭怎么不找找自己问题 | 603.3K |
+| 9 | 鞠婧祎B站跨年晚会彩排 | 568.7K |
+| 10 | 韩剧信号续作会烂尾吗 | 561.2K |
+| 11 | 王者王昭君梦江南皮肤PV | 541.7K |
+| 12 | YEKINDAR获CS年度TOP19选手 | 502.9K |
+| 13 | 虚环二测玩法解析 | 494.0K |
+| 14 | 特朗普拟收购美红十字会总部 | 470.1K |
+| 15 | 自制动画替法老疼的人 | 469.4K |
+| 16 | 林俊杰为王昭君重唱江南 | 468.4K |
+| 17 | 甲亢哥亮相BTS演唱会 | 466.4K |
+| 18 | 用AI制作咒术回战真结局 | 465.2K |
+| 19 | BLG官宣Bin续约两年 | 461.3K |
+| 20 | 2026年抽象影视作品大赏 | 461.3K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

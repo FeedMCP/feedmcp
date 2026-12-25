@@ -26,6 +26,10 @@ FeedMCP 的「B站评论」Agent Skill：用户给出 B 站视频（BV 号或链
 2. 点赞最多的评论再拉楼中楼。
 3. 把观点分组，引用热评原话。
 
+## 不写代码先试试
+
+[免费在线工具 →](https://feedmcp.com/zh/tools/bilibili-comment-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills)
+
 ## 安装
 
 - SKILL.md：[/.well-known/agent-skills/bilibili-comments/SKILL.md](https://feedmcp.com/.well-known/agent-skills/bilibili-comments/SKILL.md)

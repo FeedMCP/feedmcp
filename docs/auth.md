@@ -20,26 +20,28 @@ Agents can discover endpoints, parameters, live prices and platform health witho
 - `GET https://api.feedmcp.com/v1/catalog/prices` — live price book
 - `GET https://api.feedmcp.com/v1/catalog/status` — platform health status
 
-The MCP endpoint `https://api.feedmcp.com/mcp` needs OAuth or a key for every request; its `find` and `describe` tools are free (never charged).
+On the MCP endpoint `https://api.feedmcp.com/mcp`, connecting, listing tools, `find` and `describe` also work without signing in; `call` and `account` need OAuth or a key. `https://api.feedmcp.com/mcp/login` has the same tools but needs OAuth or a key for every request.
 
 ## 2. OAuth 2.1 (MCP authorization)
 
-FeedMCP follows the MCP authorization spec. A client that sends no credentials to `https://api.feedmcp.com/mcp` gets:
+FeedMCP follows the MCP authorization spec. A `call` or `account` request without credentials to `https://api.feedmcp.com/mcp` gets:
 
 ```http
 HTTP/1.1 401 Unauthorized
 WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"
 ```
 
+Some clients offer a sign-in only when the connection itself is refused. For those, use `https://api.feedmcp.com/mcp/login`: every request without credentials gets the 401 above, with its own metadata at `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp/login`. Tokens and API keys work the same on both addresses.
+
 - Protected resource metadata (RFC 9728): `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` — resource `https://api.feedmcp.com/mcp`, authorization server `https://api.feedmcp.com`, scope `api`, bearer tokens in the `Authorization` header.
 - Authorization server metadata (RFC 8414): `https://api.feedmcp.com/.well-known/oauth-authorization-server`
 - Dynamic client registration (RFC 7591): `POST https://api.feedmcp.com/oauth/register` — public clients (`token_endpoint_auth_method: none`) and confidential clients (`client_secret_basic`, `client_secret_post`). Redirect URIs must be https, `http://localhost` / `http://127.0.0.1` (any port), or an app scheme.
-- Authorization: `GET https://api.feedmcp.com/oauth/authorize` — `response_type=code`, PKCE `code_challenge_method=S256` required, optional `resource=https://api.feedmcp.com/mcp` (RFC 8707). The user signs in with the same email code as the console and sees a consent page.
+- Authorization: `GET https://api.feedmcp.com/oauth/authorize` — `response_type=code`, PKCE `code_challenge_method=S256` required, optional `resource=https://api.feedmcp.com/mcp` or `https://api.feedmcp.com/mcp/login` (RFC 8707). The user signs in with the same email code as the console and sees a consent page.
 - Token: `POST https://api.feedmcp.com/oauth/token` — `authorization_code` (with `code_verifier`) and `refresh_token` grants. Refresh tokens are rotated on every use.
 - Revocation (RFC 7009): `POST https://api.feedmcp.com/oauth/revoke`
 - Each authorization appears on https://feedmcp.com/console/keys/?utm_source=auth_md as an "OAuth" entry; revoking it stops its tokens immediately.
 
-Access tokens work on both `https://api.feedmcp.com/mcp` and the `https://api.feedmcp.com/v1/…` data endpoints, exactly like an API key.
+Access tokens work on `https://api.feedmcp.com/mcp`, `https://api.feedmcp.com/mcp/login` and the `https://api.feedmcp.com/v1/…` data endpoints, exactly like an API key.
 
 ## 3. API key (Bearer)
 

@@ -19,7 +19,7 @@ canonical: "https://feedmcp.com/zh/integrations/"
 | ChatGPT（连接器 / Custom GPT Actions） | 远程 MCP 连接器（OAuth 登录），或 OpenAPI Actions 导入（`/openapi.json`） | [查看步骤 →](https://feedmcp.com/zh/integrations/chatgpt/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | DeepSeek | MCP 客户端（Cherry Studio / Cline）或 Function Calling | [查看步骤 →](https://feedmcp.com/zh/integrations/deepseek/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | WorkBuddy | 远程 MCP（Streamable HTTP）或 `agents.md` 自动配置 | [查看步骤 →](https://feedmcp.com/zh/integrations/workbuddy/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
-| 豆包工作 | 桌面端自定义连接器（HTTP / OAuth） | [查看步骤 →](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| 豆包工作 | 复制一段话发给豆包工作，或添加自定义连接器（HTTP / OAuth） | [查看步骤 →](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | 扣子（Coze，现 TRAE 轻量版） | MCP 插件（资源库），或环境变量 + REST API（TRAE 编程轻量版） | [查看步骤 →](https://feedmcp.com/zh/integrations/coze/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | 通义千问（Qwen / 百炼 / 千问办公） | 远程 MCP（Streamable HTTP）或百炼自定义 HTTP 工具 | [查看步骤 →](https://feedmcp.com/zh/integrations/qwen/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 | Dify 与 n8n 自动化工作流 | Dify 插件（Marketplace 安装）/ OpenAPI 导入 / HTTP Request 节点 / MCP 节点 | [查看步骤 →](https://feedmcp.com/zh/integrations/dify-n8n/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |

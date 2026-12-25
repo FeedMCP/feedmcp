@@ -20,6 +20,17 @@ canonical: "https://feedmcp.com/zh/apis/douyin/videos/get/"
 
 > 抖音不公开播放量，`metrics.views` 为 null。
 
+## 在豆包等 AI 里怎么问
+
+不写代码也能用：到[快速上手](https://feedmcp.com/zh/console/quickstart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)复制一段话，发给[豆包工作](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)或[其他 AI](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)就能接好。接好后直接这样说：
+
+| 可以直接复制的问题 | 预计花费 |
+| --- | --- |
+| 用 FeedMCP 看看这条抖音视频的点赞、评论、分享和收藏数（贴上视频链接） | 1 次调用，$0.003 |
+| 用 FeedMCP 对比这 5 条抖音视频的互动数据，做成表格 | 5 次调用，$0.015 |
+
+相关：[查播放量和完播率：星图视频数据报告](https://feedmcp.com/zh/apis/douyin/xingtu/videos/report/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、[抖音作品评论接口](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+
 ## 参数
 
 | 参数 | 类型 | 必填 | 说明 |
@@ -157,7 +168,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

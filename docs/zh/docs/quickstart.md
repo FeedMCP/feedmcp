@@ -35,7 +35,7 @@ res = client.call("douyin.trends.list", max_price="0.003")
 print(res["data"]["items"][:5])
 ```
 
-返回里 `data.items` 是热榜条目，`meta.billing` 写着这次扣了多少、还剩多少。也可以在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) 中直接可视化试调全部 193 个端点。
+返回里 `data.items` 是热榜条目，`meta.billing` 写着这次扣了多少、还剩多少。也可以在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) 中直接可视化试调全部 194 个端点。
 
 ## 3. 接进 AI
 

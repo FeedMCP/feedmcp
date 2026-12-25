@@ -27,6 +27,10 @@ FeedMCP 的「小红书博主」Agent Skill：用户想看小红书博主资料�
 2. 拉资料，再拉笔记列表。
 3. 按点赞和收藏排序找出最好的几条。
 
+## 不写代码先试试
+
+[免费在线工具 →](https://feedmcp.com/zh/tools/xiaohongshu-creator-notes-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills)
+
 ## 安装
 
 - SKILL.md：[/.well-known/agent-skills/xiaohongshu-creator/SKILL.md](https://feedmcp.com/.well-known/agent-skills/xiaohongshu-creator/SKILL.md)

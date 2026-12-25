@@ -18,7 +18,7 @@ A Douyin account’s new likes, videos, comments or shares for each recent day.
 | Returns | A page of Stats objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> From Douyin’s hot-spot tool: about the last 90 days, one per day.
+> From Douyin’s hot-spot tool: one per day, up to about 90 days. Some accounts have only some of those days, or none; an empty answer is free.
 
 ## Parameters
 
@@ -130,7 +130,7 @@ The data below is made up; the shape is the real one.
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "703c8be9809d98ce",
+    "version": "78a30834bab340f8",
     "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
@@ -716,7 +716,7 @@
             "schema": {
               "type": "string"
             },
-            "example": "MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c"
+            "example": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"
           },
           {
             "name": "view",
@@ -791,7 +791,7 @@
             "schema": {
               "type": "string"
             },
-            "example": "MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c"
+            "example": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"
           },
           {
             "name": "limit",
@@ -1628,7 +1628,7 @@
             "name": "limit",
             "in": "query",
             "required": false,
-            "description": "Items per page, default 20, at most 50",
+            "description": "Items per page, default 20. A page holds at most 20; larger values also return 20",
             "schema": {
               "type": "integer",
               "default": 20,
@@ -8778,7 +8778,7 @@
             "name": "id",
             "in": "query",
             "required": true,
-            "description": "Channels ID",
+            "description": "Channels ID (v2_…@finder), or the share link of any video from the account (https://weixin.qq.com/sph/…)",
             "schema": {
               "type": "string"
             },
@@ -8862,7 +8862,7 @@
             "name": "id",
             "in": "query",
             "required": true,
-            "description": "Video object ID (numeric), or the export/… id from video search",
+            "description": "Video object ID (numeric), the export/… id from video search, or a share link copied in WeChat (https://weixin.qq.com/sph/…)",
             "schema": {
               "type": "string"
             },
@@ -8937,7 +8937,7 @@
             "name": "id",
             "in": "query",
             "required": true,
-            "description": "Video object ID (numeric), or the export/… id from video search",
+            "description": "Video object ID (numeric), the export/… id from video search, or a share link copied in WeChat (https://weixin.qq.com/sph/…)",
             "schema": {
               "type": "string"
             },
@@ -9281,6 +9281,18 @@
                 "latest"
               ],
               "default": "default"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Answers per page, default 5, at most 20. Each comes with its full text; 20 answers still cost one page",
+            "schema": {
+              "type": "integer",
+              "default": 5,
+              "minimum": 1,
+              "maximum": 20
             }
           },
           {
@@ -14337,7 +14349,7 @@
       "get": {
         "operationId": "wechat_mp.articles.search",
         "summary": "WeChat article search",
-        "description": "Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page\n\n通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页\n\nPrice: $0.03 ($0.05 / $0.11 on automatic fallback) per call. Docs: https://feedmcp.com/apis/wechat_mp/articles/search/",
+        "description": "Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page\n\n通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页\n\nPrice: $0.03 ($0.11 on automatic fallback) per call. Docs: https://feedmcp.com/apis/wechat_mp/articles/search/",
         "tags": [
           "wechat_mp"
         ],

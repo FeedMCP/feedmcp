@@ -18,6 +18,17 @@ canonical: "https://feedmcp.com/zh/apis/douyin/videos/comments/list/"
 | 返回 | 一页 评论对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
+## 在豆包等 AI 里怎么问
+
+不写代码也能用：到[快速上手](https://feedmcp.com/zh/console/quickstart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)复制一段话，发给[豆包工作](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)或[其他 AI](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)就能接好。接好后直接这样说：
+
+| 可以直接复制的问题 | 预计花费 |
+| --- | --- |
+| 用 FeedMCP 读这条抖音视频的前 100 条评论，归纳大家在夸什么、抱怨什么（贴上视频链接） | 2–5 次调用，$0.006–$0.015 |
+| 用 FeedMCP 找出这条抖音视频的评论里问得最多的 5 个问题，附上原话和点赞数 | 2–5 次调用，$0.006–$0.015 |
+
+相关：[抖音评论导出（免登录）](https://feedmcp.com/zh/tools/douyin-comment-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、[抖音评论的回复接口](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+
 ## 参数
 
 | 参数 | 类型 | 必填 | 说明 |
@@ -146,7 +157,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

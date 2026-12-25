@@ -18,7 +18,7 @@ Answers to a question: full text, author, upvotes, comments and saves, default o
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> Five answers per page, with full text, billed per page.
+> Five answers per page by default, with full text; `limit` goes up to 20. Billed per page, so 20 answers cost the same as 5.
 
 ## Parameters
 
@@ -27,6 +27,7 @@ Answers to a question: full text, author, upvotes, comments and saves, default o
 | `id` | string | <span class="nw">one of</span> | Question ID |
 | `url` | string | <span class="nw">one of</span> | Question link |
 | `sort` | `default` / `latest` | no | Order: default or latest; default `default` |
+| `limit` | integer | no | Answers per page, default 5, at most 20. Each comes with its full text; 20 answers still cost one page |
 | `cursor` | string | no | Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own |
 
 ## Returned fields
@@ -176,7 +177,7 @@ The data below is made up; the shape is the real one.
     "platform": "zhihu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",
@@ -217,7 +218,7 @@ A question ID is the number after /question/, an answer ID the number after /ans
 
 ### How do I get more items?
 
-When the answer has `page.next_cursor`, pass it back as `cursor` for the next page. Each page is billed on its own.
+When the answer has `page.next_cursor`, pass it back as `cursor` for the next page, up to 20 a page. Each page is billed on its own.
 
 ### How do I use it from an AI?
 

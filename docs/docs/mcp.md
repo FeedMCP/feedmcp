@@ -13,8 +13,9 @@ canonical: "https://feedmcp.com/docs/mcp/"
 | Item | Value |
 | --- | --- |
 | URL | `https://api.feedmcp.com/mcp` |
+| URL that requires sign-in first | `https://api.feedmcp.com/mcp/login` (for clients that connect but never offer a sign-in) |
 | Transport | Streamable HTTP (stateless, JSON responses) |
-| Auth | OAuth 2.1 (authorization code + PKCE S256, dynamic registration at `POST /oauth/register`), or `Authorization: Bearer fmk_live_…`; unauthenticated requests return 401 + `WWW-Authenticate` |
+| Auth | OAuth 2.1 (authorization code + PKCE S256, dynamic registration at `POST /oauth/register`), or `Authorization: Bearer fmk_live_…`; without credentials you can connect and use `find` and `describe`, while `call` and `account` return 401 + `WWW-Authenticate` |
 | Protected Resource Metadata (RFC 9728) | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` |
 | Authorization Server Metadata (RFC 8414) | `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 

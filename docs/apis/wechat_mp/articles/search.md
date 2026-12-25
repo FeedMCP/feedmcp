@@ -1,6 +1,6 @@
 ---
 title: "WeChat article search API: from $0.03 a call | FeedMCP"
-description: "Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page. $0.03 ($0.05 / $0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed."
+description: "Search WeChat Official Account articles through WeChat Search: title, summary, account, time, cover and link, by latest or hottest and time posted, page by page. $0.03 ($0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed."
 canonical: "https://feedmcp.com/apis/wechat_mp/articles/search/"
 ---
 [Data APIs](../../../apis.md) / [WeChat Official Accounts](../../wechat_mp.md)
@@ -14,7 +14,7 @@ Search WeChat Official Account articles through WeChat Search: title, summary, a
 | --- | --- |
 | Endpoint | `GET https://api.feedmcp.com/v1/wechat_mp/articles/search` |
 | ID | `wechat_mp.articles.search` |
-| Price | **$0.03 ($0.05 / $0.11 on automatic fallback)** |
+| Price | **$0.03 ($0.11 on automatic fallback)** |
 | Returns | A page of Post objects |
 | Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
@@ -62,7 +62,7 @@ Search WeChat Official Account articles through WeChat Search: title, summary, a
 
 ## When you are charged
 
-$0.03 ($0.05 / $0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
+$0.03 ($0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -166,7 +166,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_mp",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -193,7 +193,7 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ### How much does the WeChat article search endpoint cost?
 
-$0.03 ($0.05 / $0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
+$0.03 ($0.11 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.03 for base rates only. Failures are free. Successful empty searches are billed.
 
 ### Do I need a platform account?
 

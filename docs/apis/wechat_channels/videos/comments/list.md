@@ -22,7 +22,7 @@ Comments under a video: text, time, commenter, region and likes, page by page.
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| `id` | string | yes | Video object ID (numeric), or the export/… id from video search |
+| `id` | string | yes | Video object ID (numeric), the export/… id from video search, or a share link copied in WeChat (https://weixin.qq.com/sph/…) |
 | `cursor` | string | no | Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own |
 
 ## Returned fields
@@ -145,7 +145,7 @@ The data below is made up; the shape is the real one.
     "platform": "wechat_channels",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.03",

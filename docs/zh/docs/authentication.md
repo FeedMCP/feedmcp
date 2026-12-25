@@ -17,7 +17,9 @@ canonical: "https://feedmcp.com/zh/docs/authentication/"
 
 ## OAuth
 
-MCP 地址没带凭证时返回 401 和 `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`，客户端据此找到授权服务器（`https://api.feedmcp.com/.well-known/oauth-authorization-server`），自动注册（`POST /oauth/register`）、打开授权页、用授权码加 PKCE（S256）换访问令牌。访问令牌以 `fmo_` 开头，1 小时有效，到期用刷新令牌自动续；它在 MCP 和 `/v1` 接口上和 API Key 一样计费。每次授权在[控制台的 API Key 页](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)显示为一条「OAuth 授权」，吊销后立即失效。给 AI 看的完整说明：[auth.md](https://feedmcp.com/auth.md)。
+不带凭证也能连上 MCP 地址，并使用免费的 `find` 和 `describe`；调用 `call` 或 `account` 时返回 401 和 `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`，客户端据此找到授权服务器（`https://api.feedmcp.com/.well-known/oauth-authorization-server`），自动注册（`POST /oauth/register`）、打开授权页、用授权码加 PKCE（S256）换访问令牌。访问令牌以 `fmo_` 开头，1 小时有效，到期用刷新令牌自动续；它在 MCP 和 `/v1` 接口上和 API Key 一样计费。每次授权在[控制台的 API Key 页](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)显示为一条「OAuth 授权」，吊销后立即失效。给 AI 看的完整说明：[auth.md](https://feedmcp.com/auth.md)。
+
+**连上了却没有提示登录？** 有些客户端只在连接被拒绝时才显示登录按钮。把地址换成 `https://api.feedmcp.com/mcp/login`，它一连接就要求登录，其他用法完全一样，API Key 也能用。
 
 ## API Key
 

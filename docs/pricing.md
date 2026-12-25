@@ -301,7 +301,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | [WeChat Official Account profile](https://feedmcp.com/apis/wechat_mp/accounts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.get` | $0.03 |
 | [WeChat Official Account articles](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.articles.list` | $0.03 ($0.06 on automatic fallback) |
 | [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.comments.replies.list` | $0.03 |
-| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.search` | $0.03 ($0.05 / $0.11 on automatic fallback) |
+| [WeChat article search](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.articles.search` | $0.03 ($0.11 on automatic fallback) |
 | [WeChat account owner](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `wechat_mp.accounts.owner.get` | $0.22 |
 
 ### WeChat Channels

@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/wechat/"
 
 **WeChat's official Official Account (MP) API charges $0 per call (businesses pay ¥300/year for WeChat Verification to unlock advanced endpoints), but it is strictly limited to managing your own account**: it **cannot** search external Official Accounts, fetch other accounts' article histories, read their view/like/share counts or comments, or query WeChat Index, and daily calls are capped (returning error `45009` when exceeded). With **FeedMCP**, you can read public WeChat MP article full text, read/like/share stats, comments, account profiles, article history and WeChat article search at **$0.03/call** (verified business owner and WeChat Index at **$0.22/call**) with no WeChat login or QR scan—$0.10 free trial credit and failed calls free.
 
-Verified 2026-12-24 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-25 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official WeChat Official Accounts API cost? Quotas & access rules
 
@@ -44,7 +44,7 @@ FeedMCP provides 8 WeChat Official Account endpoints + 3 WeChat Search & Index e
 | Fetch article reads, likes, shares & comment counts | [`wechat_mp.articles.stats`](https://feedmcp.com/apis/wechat_mp/articles/stats/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.05 on automatic fallback)** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
 | List a WeChat Official Account's historical articles | [`wechat_mp.accounts.articles.list`](https://feedmcp.com/apis/wechat_mp/accounts/articles/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.06 on automatic fallback)** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
 | Fetch featured reader comments on an article | [`wechat_mp.articles.comments.list`](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
-| Search public WeChat articles by keyword | [`wechat_mp.articles.search`](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.05 / $0.11 on automatic fallback)** | 1,000 base calls $30.00 | Failures free; empty search billed |
+| Search public WeChat articles by keyword | [`wechat_mp.articles.search`](https://feedmcp.com/apis/wechat_mp/articles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.11 on automatic fallback)** | 1,000 base calls $30.00 | Failures free; empty search billed |
 | Look up verified corporate owner of an account | [`wechat_mp.accounts.owner.get`](https://feedmcp.com/apis/wechat_mp/accounts/owner/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.22** | 1,000 base calls $220.00 | Failures, timeouts & 404 free |
 | Query historical WeChat Index trend for a keyword | [`wechat.index.history`](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.22** | 1,000 base calls $220.00 | Failures free; empty search billed |
 
@@ -91,7 +91,7 @@ Never. Deleted articles, bad URLs and timeouts return `charged: false`.
 
 ## Official sources
 
-Official WeChat Official Accounts pricing and quota details verified on 2026-12-24 from:
+Official WeChat Official Accounts pricing and quota details verified on 2026-12-25 from:
 
 - [WeChat Official Account Developer Docs](https://developers.weixin.qq.com/doc/offiaccount/Getting_Started/Overview.html)
 - [WeChat MP API call frequency limits (45009)](https://developers.weixin.qq.com/doc/offiaccount/Message_Management/API_Call_Limits.html)

@@ -30,6 +30,10 @@ FeedMCP 的「视频号视频」Agent Skill：用户想看视频号的视频、�
 2. 拉视频详情和博主最近作品。
 3. 需要看观众反应时拉评论。
 
+## 不写代码先试试
+
+[免费在线工具 →](https://feedmcp.com/zh/tools/wechat-channels-videos-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills)
+
 ## 安装
 
 - SKILL.md：[/.well-known/agent-skills/wechat-channels-videos/SKILL.md](https://feedmcp.com/.well-known/agent-skills/wechat-channels-videos/SKILL.md)

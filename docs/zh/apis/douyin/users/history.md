@@ -18,7 +18,18 @@ canonical: "https://feedmcp.com/zh/apis/douyin/users/history/"
 | 返回 | 一页 数据指标对象列表 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> 数据来自抖音热点宝，大约最近 90 天，每天一条。
+> 数据来自抖音热点宝，每天一条，最多约 90 天。有些账号只有其中一部分日期，或者没有数据；没有数据时不收费。
+
+## 在豆包等 AI 里怎么问
+
+不写代码也能用：到[快速上手](https://feedmcp.com/zh/console/quickstart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)复制一段话，发给[豆包工作](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)或[其他 AI](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)就能接好。接好后直接这样说：
+
+| 可以直接复制的问题 | 预计花费 |
+| --- | --- |
+| 用 FeedMCP 看看这个抖音账号最近每天新增多少点赞，哪几天涨得最多（贴上 douyin.com/user/ 开头的主页链接） | 1 次调用，$0.003 |
+| 用 FeedMCP 对比这 3 个抖音账号每天新增的作品数和点赞数 | 6 次调用，$0.018 |
+
+相关：[每天自动监控竞品账号](https://feedmcp.com/zh/guides/competitor-account-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、[抖音账号的作品接口](https://feedmcp.com/zh/apis/douyin/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、[抖音账号资料接口](https://feedmcp.com/zh/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
 
 ## 参数
 
@@ -130,7 +141,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

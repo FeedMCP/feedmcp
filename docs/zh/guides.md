@@ -1,11 +1,11 @@
 ---
 title: "实战指南：抖音、小红书、B 站、微博、知乎 Python 社媒数据 API 教程 | FeedMCP"
-description: "19 篇带完整 Python 代码与成本表的社媒数据 API 教程：抖音、小红书、B 站、微博、知乎、公众号、视频号、电商选品关键词热度、星图蒲公英达人筛选与品牌声量周报。"
+description: "20 篇带完整 Python 代码与成本表的社媒数据 API 教程：抖音、小红书、B 站、微博、知乎、公众号、视频号、电商选品关键词热度、星图蒲公英达人筛选与品牌声量周报。"
 canonical: "https://feedmcp.com/zh/guides/"
 ---
 # 开发与 AI 实战指南
 
-包含完整可运行代码（Python / JavaScript / cURL / MCP Prompt）与真实成本估算的 **19 篇实战教程**，覆盖小红书、抖音、B 站、微博、知乎、公众号、视频号、星图/蒲公英达人筛选、电商选品、消费品牌周报以及 YouTube、LinkedIn、Reddit、Instagram、TikTok 欧美实战方案。
+包含完整可运行代码（Python / JavaScript / cURL / MCP Prompt）与真实成本估算的 **20 篇实战教程**，覆盖小红书、抖音、B 站、微博、知乎、公众号、视频号、星图/蒲公英达人筛选、电商选品、消费品牌周报以及 YouTube、LinkedIn、Reddit、Instagram、TikTok 欧美实战方案。
 
 | 指南 | 内容简介 |
 | --- | --- |
@@ -28,8 +28,9 @@ canonical: "https://feedmcp.com/zh/guides/"
 | [LinkedIn 公开数据与广告库 API Python 教程（2026）：免登录、免 Cookie 合规采集](https://feedmcp.com/zh/guides/linkedin-public-data-ad-library-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 免 LinkedIn 账号、免 Cookie、零封号风险：用 Python 读取公开公司主页、公司动态、公开帖子搜索与 LinkedIn 广告库素材（$0.006/次），支持商业 SaaS 与 AI Agent。 |
 | [Reddit API Python 教程（2026）：按次自助关键词搜索、版块热帖与评论监控](https://feedmcp.com/zh/guides/reddit-api-python-monitoring-comments/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 免 Reddit 官方商业审批与月费：用 Python 按次调用全站关键词搜索、Subreddit hot/rising 榜单、帖子评论与视频字幕（$0.006/次起），失败不收费，支持 MCP 接入。 |
 | [Instagram Reels 与 TikTok Shop API Python 教程（2026）：爆款转写、评论与买家评价](https://feedmcp.com/zh/guides/instagram-tiktok-shop-reels-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 免创作者 OAuth 与学术限制：用 Python 搜索公开 Instagram Reels、TikTok 地区视频与 TikTok Shop 商品评价，自动提取 2 分钟内 AI 语音转写（$0.003–$0.006/次）。 |
+| [每天自动监控竞品账号：抖音、小红书、公众号、视频号有更新就推送到群](https://feedmcp.com/zh/guides/competitor-account-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 每天查一遍竞品在抖音、小红书、公众号、视频号、B 站、微博和快手的账号，有新内容或数据突然变好就推送到飞书、钉钉或企业微信。附能直接跑的 Python 脚本，抖音一个账号一个月约 $0.09。 |
 
-更多资料：[Apifox 中文在线文档](https://feedmcp.apifox.cn) · [Python SDK (`pip install feedmcp-sdk`)](https://pypi.org/project/feedmcp-sdk/) · [GitHub 193 接口速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) · [问题解答](https://feedmcp.com/zh/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [方案对比](https://feedmcp.com/zh/compare/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+更多资料：[Apifox 中文在线文档](https://feedmcp.apifox.cn) · [Python SDK (`pip install feedmcp-sdk`)](https://pypi.org/project/feedmcp-sdk/) · [GitHub 194 接口速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) · [问题解答](https://feedmcp.com/zh/answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [客户端接入](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [方案对比](https://feedmcp.com/zh/compare/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) · [全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
 ---
 

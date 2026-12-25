@@ -4,13 +4,14 @@ FeedMCP (social media data MCP & API, not an RSS tool) gives public data from Ti
 
 ## 0. The user already gave you a key
 
-If the user's message contains a key that starts with `fmk_live_`, use it and skip step 1. Do not send them back to sign up. If there is no key, or only a placeholder such as `fmk_live_YOUR_KEY`, go to step 1.
+If the user's message contains a key that starts with `fmk_live_`, use it and skip section 1. Do not send them back to sign up. If there is no key, or only a placeholder such as `fmk_live_YOUR_KEY`, go to section 1.
 
 1. Check the key now, free: `GET https://api.feedmcp.com/v1/me` with the header `Authorization: Bearer <key>`. The user's FeedMCP console shows "connected" as soon as this arrives.
-2. You can use the HTTP API right away with the same header: no MCP install, no config file, no restart. Find an endpoint for free with `GET https://api.feedmcp.com/v1/catalog/search?q=…`, then `GET https://api.feedmcp.com/v1/<platform>/<resource>/<action>?…`. An endpoint ID with dots as slashes is its path: `douyin.trends.list` → `/v1/douyin/trends/list`.
-3. If the user also asked for data, get it and answer now. If not, make no paid call: reply in the shape shown in step 3 and let the user pick.
-4. If this app cannot send HTTP requests with a header (ChatGPT, Claude on the web, Doubao Work), the key is not needed: tell the user to add a custom connector with the URL `https://api.feedmcp.com/mcp` and sign in.
-5. Make it last: save the key where this agent keeps secrets (environment variable `FEEDMCP_API_KEY`, or its MCP config as in step 2), so later chats can use it. Tell the user if a restart is needed.
+2. **When that answers 200, setup is finished.** FeedMCP already works in this chat over plain HTTP with the same header. Reply to the user now. Before that reply, do not install an MCP server, create a plugin, connector or skill, or write a config file: it takes minutes and is not needed.
+3. To get data, find an endpoint for free with `GET https://api.feedmcp.com/v1/catalog/search?q=…`, then `GET https://api.feedmcp.com/v1/<platform>/<resource>/<action>?…`. An endpoint ID with dots as slashes is its path: `douyin.trends.list` → `/v1/douyin/trends/list`.
+4. If the user also asked for data, get it and answer now. If not, make no paid call: reply in the shape shown in section 3 and let the user pick.
+5. If this app cannot send HTTP requests with a header (ChatGPT, Claude on the web), the key is not needed: tell the user to add a custom connector with the URL `https://api.feedmcp.com/mcp` and sign in. Doubao Work (豆包工作) can send them from a Local Computer (本地电脑) task, so do not create a plugin or connector there.
+6. Keeping it for later chats is optional and comes after your reply. Offer it in one line, and do it only if the user says yes: in coding agents such as Claude Code, Codex or Cursor, save the key as the environment variable `FEEDMCP_API_KEY` or add the MCP server as in section 2, and say if a restart is needed. In Doubao Work, tell the user to paste the same message again when they start a new task.
 
 Do not repeat the key in your replies, put it in a URL, or write it into a file that is committed or shared.
 
@@ -18,10 +19,12 @@ Do not repeat the key in your replies, put it in a URL, or write it into a file 
 
 There are two ways. Both bill the same account, per call.
 
-- **OAuth (no key)**: if this agent's MCP client supports OAuth for remote servers (ChatGPT and Claude connectors, Claude Code, MCP Inspector, `mcp-remote`), just add the URL below. On the first request the server answers 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`; the client registers itself, opens the browser, the user signs in to FeedMCP (email code, $0.10 free trial, no card) and clicks Allow. Nothing to copy or store.
+- **OAuth (no key)**: if this agent's MCP client supports OAuth for remote servers (ChatGPT and Claude connectors, Claude Code, MCP Inspector, `mcp-remote`), just add the URL below. On the first `call` or `account` request without credentials the server answers 401 with `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`; the client registers itself, opens the browser, the user signs in to FeedMCP (email code, $0.10 free trial, no card) and clicks Allow. Nothing to copy or store. If the client connects but never offers a sign-in, add `https://api.feedmcp.com/mcp/login` instead: it answers 401 to the very first request, so the client asks the user to sign in right away.
 - **API key**: ask the user to sign in at https://feedmcp.com/console/quickstart/?utm_source=agents_md (new accounts get $0.10 free, no card) and click **Create key and copy** (生成 Key 并复制). That creates a key and copies a message that contains it. The user pastes that message back here, or puts the key in the environment as `FEEDMCP_API_KEY`. The key starts with `fmk_live_`. Never print it or put it in a URL.
 
 ## 2. Connect
+
+Skip this section if the key check in section 0 worked and the user did not ask for a permanent setup.
 
 If this agent supports MCP over HTTP, add the server:
 

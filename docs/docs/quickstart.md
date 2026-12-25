@@ -35,7 +35,7 @@ res = client.call("douyin.trends.list", max_price="0.003")
 print(res["data"]["items"][:5])
 ```
 
-`data.items` holds the list; `meta.billing` says what the call cost and what is left. You can also browse and test all 193 endpoints interactively in the [Apifox Chinese docs](https://feedmcp.apifox.cn).
+`data.items` holds the list; `meta.billing` says what the call cost and what is left. You can also browse and test all 194 endpoints interactively in the [Apifox Chinese docs](https://feedmcp.apifox.cn).
 
 ## 3. Connect your AI
 

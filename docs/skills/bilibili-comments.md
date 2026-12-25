@@ -26,6 +26,10 @@ FeedMCP's Bilibili comments Agent Skill: use it when the user gives a Bilibili v
 2. Fetch replies under the most liked comments.
 3. Group opinions and quote the top comments.
 
+## Try it without code
+
+[Free online tool →](https://feedmcp.com/tools/bilibili-comment-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills)
+
 ## Install
 
 - SKILL.md: [/.well-known/agent-skills/bilibili-comments/SKILL.md](https://feedmcp.com/.well-known/agent-skills/bilibili-comments/SKILL.md)

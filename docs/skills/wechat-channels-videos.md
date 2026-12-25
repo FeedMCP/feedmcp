@@ -30,6 +30,10 @@ FeedMCP's WeChat Channels videos Agent Skill: use it when the user wants WeChat 
 2. Fetch video detail and the creator's recent videos.
 3. Pull comments where audience reaction matters.
 
+## Try it without code
+
+[Free online tool →](https://feedmcp.com/tools/wechat-channels-videos-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills)
+
 ## Install
 
 - SKILL.md: [/.well-known/agent-skills/wechat-channels-videos/SKILL.md](https://feedmcp.com/.well-known/agent-skills/wechat-channels-videos/SKILL.md)

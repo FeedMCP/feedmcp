@@ -1,6 +1,6 @@
 ---
 title: "Connect FeedMCP to Doubao Work (Social Media Data MCP & API) | FeedMCP"
-description: "Add FeedMCP as a custom connector in the Doubao Work desktop app, then sign in through your browser to query public social media data in a work task."
+description: "Copy one message from the quickstart into the Doubao Work desktop app to query public social media data in a work task, or add FeedMCP as a custom…"
 canonical: "https://feedmcp.com/integrations/doubao/"
 ---
 [Integrations](../integrations.md) / Doubao Work
@@ -8,26 +8,68 @@ canonical: "https://feedmcp.com/integrations/doubao/"
 
 # Connect FeedMCP to Doubao Work (Social Media Data MCP & API)
 
-Add FeedMCP as a custom connector in the Doubao Work desktop app, then sign in through your browser to query public social media data in a work task.
+Copy one message from the quickstart into the Doubao Work desktop app to query public social media data in a work task, or add FeedMCP as a custom connector and sign in.
 
 | Item | Value |
 | --- | --- |
-| Method | Desktop custom connector (HTTP / OAuth) |
+| Method | Paste one message into Doubao Work, or add a custom connector (HTTP / OAuth) |
 | MCP URL | `https://api.feedmcp.com/mcp` |
+| OpenAPI | https://feedmcp.com/openapi.json |
 | Coverage | 21 platforms · 194 endpoints |
 | Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
 
-### 1. Configure FeedMCP in Doubao Work
+### 1. Copy the setup message
+
+Open the [quickstart](https://feedmcp.com/console/quickstart/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations), sign in with your email ($0.10 free trial credit, no card) and choose **Create key and copy**. The copied message already contains your key.
+
+### 2. Send it to Doubao Work
+
+In the Doubao Work desktop app, start a Local Computer task, paste the message and send it. It checks the key for free; once the reply shows your balance, you are set up. Paste the same message again when you start a new task.
+
+### 3. Ask for data
+
+For example, send "Use FeedMCP to get today's top 10 Douyin trends" ($0.003).
+
+## Alternative: add a custom connector
+
+Use this if Doubao Work says it cannot send the request, or if you would rather not use a key. You sign in through your browser.
 
 1. Open Doubao Work on desktop. In Plugins or Connectors, choose **Add → New custom connector**.
 2. Name it `FeedMCP`, choose `HTTP`, and enter `https://api.feedmcp.com/mcp` as the server URL. Leave custom headers blank and save.
 3. Choose **Authorize**, sign in to FeedMCP and approve access in your browser, then enable the connector in Doubao Work.
 
-### 2. Verify the connection
-
 Start a work task in Local Computer mode, enable FeedMCP and use free tool discovery to look up Douyin trends. Check that it returns the endpoint and price.
+
+## First prompts to try
+
+| Prompt | Estimated cost |
+| --- | --- |
+| Use FeedMCP to get today’s Douyin trends and suggest three content topics | 1 call, $0.003 |
+| Use FeedMCP to read this WeChat article and summarize the main points (paste its URL) | 1 call, $0.03 |
+
+## Tips & guardrails
+
+Both ways run in a Local Computer task in the Doubao Work desktop app, not in the regular Doubao chat. The copied message contains your key, so do not forward it; you can cap its spend in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations). See the [Doubao Work help center](https://www.doubao.com/work/docs/zh-cn/articles/705018132598-plugins) for connector management.
+
+## Questions
+
+### How much does FeedMCP cost in Doubao Work?
+
+Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
+
+### How do I prevent Doubao Work from overspending?
+
+Set a total spend cap on the API key in the console, and use `X-Max-Price` / `max_price` to cap individual calls.
+
+### Which platforms can Doubao Work read through FeedMCP?
+
+All 21 platforms and 194 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
+
+### How should users in mainland China connect Doubao Work to FeedMCP?
+
+FeedMCP (`https://api.feedmcp.com/mcp`) runs on Cloudflare's global edge over standard HTTPS (port 443). All platform fetching runs server-side—no local browser scraper, platform cookies or residential proxy pool is needed. Test connectivity first with the free `GET https://api.feedmcp.com/v1/catalog/status` endpoint; if a local carrier or corporate network drops Cloudflare connections, route the client through an HTTPS/system proxy with a 30s timeout and reuse `Idempotency-Key` on retries. Top-ups start at $10 with Alipay supported.
 
 ## Mainland China network & connectivity notes
 
@@ -40,35 +82,6 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 
 - **Troubleshooting timeouts or TLS resets from mainland China networks**: If your local ISP or corporate firewall throttles Cloudflare edge routes, enable your system/HTTPS proxy inside desktop clients (Cherry Studio, WorkBuddy, Doubao Work) or set `HTTPS_PROXY` in server/workflow runners (DeepSeek API, Dify, n8n, Qwen-Agent), use a **30-second** request timeout, and send the same `Idempotency-Key` on retries.
 - **Alipay & zero-risk trial**: Sign up with email for **$0.10 free trial credit** (no card, up to 33 calls), self-serve top-ups start at **$10 with Alipay supported**, balances never expire, and timeouts or failures cost **$0.00**.
-
-## First prompts to try
-
-| Prompt | Estimated cost |
-| --- | --- |
-| Use FeedMCP to get today’s Douyin trends and suggest three content topics | 1 call, $0.003 |
-| Use FeedMCP to read this WeChat article and summarize the main points (paste its URL) | 1 call, $0.03 |
-
-## Tips & guardrails
-
-Use the custom connector in Local Computer mode in the desktop app. See the [Doubao Work help center](https://www.doubao.com/work/docs/zh-cn/articles/705018132598-plugins) for connector management.
-
-## Questions
-
-### How much does FeedMCP cost in Doubao Work?
-
-Pay per call with no subscription, starting at $0.0005 (most platforms $0.003/call; Xiaohongshu and WeChat $0.03/call). Failed calls are free; $0.10 free trial credit on sign-up.
-
-### How do I prevent Doubao Work from overspending?
-
-Ask the assistant to check the price with free tool discovery before approving a paid call. Use `max_price` to set a per-call limit.
-
-### Which platforms can Doubao Work read through FeedMCP?
-
-All 21 platforms and 194 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
-
-### How should users in mainland China connect Doubao Work to FeedMCP?
-
-FeedMCP (`https://api.feedmcp.com/mcp`) runs on Cloudflare's global edge over standard HTTPS (port 443). All platform fetching runs server-side—no local browser scraper, platform cookies or residential proxy pool is needed. Test connectivity first with the free `GET https://api.feedmcp.com/v1/catalog/status` endpoint; if a local carrier or corporate network drops Cloudflare connections, route the client through an HTTPS/system proxy with a 30s timeout and reuse `Idempotency-Key` on retries. Top-ups start at $10 with Alipay supported.
 
 ## Other AI client guides
 
@@ -91,7 +104,3 @@ FeedMCP (`https://api.feedmcp.com/mcp`) runs on Cloudflare's global edge over st
 ---
 
 HTML version: https://feedmcp.com/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations
-
----
-
-> Live page: [https://feedmcp.com/integrations/doubao/](https://feedmcp.com/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations)

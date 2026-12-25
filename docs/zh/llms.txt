@@ -2,7 +2,7 @@
 
 > FeedMCP 通过 MCP 和 REST API 统一接入 21 个社媒平台和广告库。纯按次付费、无月费，低至 $0.0005/条、$0.003/次起（74% 接口 ≤ $0.006/次：微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论/热榜均 $0.003/次；小红书/抖音主搜索/公众号按上游风控成本透明计价 $0.03–$0.04/次）。失败不收费，新用户注册即送 $0.10 免费试用额度，无需绑卡。194 个公开数据接口共用一套参数名、返回格式和错误格式。覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。（FeedMCP 提供社媒数据接口，与同名 RSS 订阅工具无关。）
 
-目录版本 703c8be9809d98ce, price book 11. English: https://feedmcp.com/llms.txt
+目录版本 78a30834bab340f8, price book 11. English: https://feedmcp.com/llms.txt
 
 ## 怎么调用
 
@@ -28,7 +28,7 @@
 
 - 地址 `https://api.feedmcp.com/mcp` (Streamable HTTP). 工具: `find`, `describe`, `call`, `account`. find 和 describe 不扣费。
 - 认证二选一: **OAuth 2.1**（ChatGPT、Claude 网页版和桌面版的连接器：只填地址，浏览器里登录 FeedMCP 点「允许」，不用 Key；授权码 + PKCE S256，支持动态注册客户端）, 或者 **API Key**：请求头 `Authorization: Bearer fmk_live_…` （Claude Code、Cursor、Codex、脚本）.
-- 没带凭证时 /mcp 返回 401 和 `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`. 授权服务器元数据: `https://api.feedmcp.com/.well-known/oauth-authorization-server`. 详见: https://feedmcp.com/auth.md
+- 不带凭证也能连上 /mcp 并使用 find、describe；调用 call 或 account 时返回 401 和 `WWW-Authenticate: Bearer resource_metadata="https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp"`. 客户端连上后没有提示登录时，改用必须先登录的地址 `https://api.feedmcp.com/mcp/login`. 授权服务器元数据: `https://api.feedmcp.com/.well-known/oauth-authorization-server`. 详见: https://feedmcp.com/auth.md
 - 安装: https://feedmcp.com/zh/mcp/
 
 ## 免费查询（不要 Key）
@@ -244,7 +244,7 @@
 - [公众号资料](https://feedmcp.com/zh/apis/wechat_mp/accounts/get/): `wechat_mp.accounts.get`, $0.03. 公众号的名称、简介、头像和认证主体
 - [公众号历史文章](https://feedmcp.com/zh/apis/wechat_mp/accounts/articles/list/): `wechat_mp.accounts.articles.list`, $0.03（自动选择备用线路时 $0.06）. 一个公众号发过的文章：标题、链接、封面、摘要、发布时间，从新到旧，可翻页
 - [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/): `wechat_mp.articles.comments.replies.list`, $0.03. 公众号文章里一条留言下面的回复（包括作者回复）：内容、时间和回复者
-- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03（自动选择备用线路时 $0.05 / $0.11）. 通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页
+- [公众号文章搜索](https://feedmcp.com/zh/apis/wechat_mp/articles/search/): `wechat_mp.articles.search`, $0.03（自动选择备用线路时 $0.11）. 通过微信搜一搜按关键词搜公众号文章：标题、摘要、公众号、发布时间、封面和链接，可按最新、最热排序和限定发布时间，可往后翻页
 - [公众号主体信息](https://feedmcp.com/zh/apis/wechat_mp/accounts/owner/get/): `wechat_mp.accounts.owner.get`, $0.22. 一个公众号的注册主体：公司名、主体类型、注册国家、认证状态和日期、注册时间，以及授权的第三方服务
 
 ### 视频号
@@ -373,9 +373,9 @@
 - [各平台官方 API 价格、配额与限制（8 个平台）](https://feedmcp.com/zh/official-api-pricing/)
 - [实时运行状态（21 个平台、194 个接口）](https://feedmcp.com/zh/status/)
 - [不用填 API Key：用 OAuth 让 ChatGPT、Claude 读小红书和抖音](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
-- [Apifox 中文在线调试文档（193 端点，支持 LLMs.txt 与在线试调）](https://feedmcp.apifox.cn)
+- [Apifox 中文在线调试文档（194 端点，支持 LLMs.txt 与在线试调）](https://feedmcp.apifox.cn)
 - [官方 Python SDK：pip install feedmcp-sdk（PyPI）](https://pypi.org/project/feedmcp-sdk/)
-- [GitHub 官方仓库与 193 接口单页速查表（docs/reference.md）](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
+- [GitHub 官方仓库与 194 接口单页速查表（docs/reference.md）](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
 - [计费](https://feedmcp.com/zh/docs/billing/)
 - [错误码](https://feedmcp.com/zh/docs/errors/)
 - [统一对象](https://feedmcp.com/zh/docs/objects/)

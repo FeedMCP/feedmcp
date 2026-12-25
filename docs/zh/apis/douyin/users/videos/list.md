@@ -20,6 +20,17 @@ canonical: "https://feedmcp.com/zh/apis/douyin/users/videos/list/"
 
 > 抖音不公开播放量，`metrics.views` 为 null。
 
+## 在豆包等 AI 里怎么问
+
+不写代码也能用：到[快速上手](https://feedmcp.com/zh/console/quickstart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)复制一段话，发给[豆包工作](https://feedmcp.com/zh/integrations/doubao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)或[其他 AI](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)就能接好。接好后直接这样说：
+
+| 可以直接复制的问题 | 预计花费 |
+| --- | --- |
+| 用 FeedMCP 查这 10 个抖音账号最近发的作品，按点赞从高到低列成表（贴上 douyin.com/user/ 开头的主页链接） | 10 次调用，$0.03 |
+| 用 FeedMCP 分析这个抖音账号最近 20 条作品，看哪类内容点赞高 | 1 次调用，$0.003 |
+
+相关：[每天自动监控竞品账号](https://feedmcp.com/zh/guides/competitor-account-monitor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、[抖音博主作品导出（免登录）](https://feedmcp.com/zh/tools/douyin-creator-videos-export/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)、[抖音账号资料接口](https://feedmcp.com/zh/apis/douyin/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)
+
 ## 参数
 
 | 参数 | 类型 | 必填 | 说明 |
@@ -72,7 +83,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/users/videos/list/"
 ### cURL
 
 ```bash
-curl "https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c" \
+curl "https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY"
 ```
 
@@ -83,7 +94,7 @@ import os, requests
 
 r = requests.get(
     "https://api.feedmcp.com/v1/douyin/users/videos/list",
-    params={"id": "MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c"},
+    params={"id": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
     timeout=30,
 )
@@ -93,7 +104,7 @@ print(r.json())
 ### JavaScript
 
 ```js
-const res = await fetch("https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c", {
+const res = await fetch("https://api.feedmcp.com/v1/douyin/users/videos/list?id=MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4", {
   headers: { Authorization: `Bearer ${process.env.FEEDMCP_API_KEY}` },
 });
 console.log(await res.json());
@@ -107,7 +118,7 @@ console.log(await res.json());
 {
   "endpoint": "douyin.users.videos.list",
   "params": {
-    "id": "MS4wLjABAAAA-kxe2fmEJ0ZYn5ZXQkzGkbtxRS8i3pt3cE6DRvJyv1c"
+    "id": "MS4wLjABAAAA8U_l6rBzmy7bcy6xOJel4v0RzoR_wfAubGPeJimN__4"
   },
   "max_price": "0.003"
 }
@@ -189,7 +200,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "703c8be9809d98ce",
+    "catalog_revision": "78a30834bab340f8",
     "billing": {
       "charged": true,
       "amount": "0.003",

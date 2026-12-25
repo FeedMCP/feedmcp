@@ -9,6 +9,10 @@ canonical: "https://feedmcp.com/zh/changelog/"
 
 按次接口每次 $0.003 起，按条接口每条 $0.0005 起。部分接口可能自动使用更高的备用档位。[查看完整价目表与备用价格](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
+## 2026-12-24 · 新增必须先登录的 MCP 地址
+
+有些客户端连上 `https://api.feedmcp.com/mcp` 后不会提示登录。现在可以改用 `https://api.feedmcp.com/mcp/login`：一连接就要求在浏览器里登录 FeedMCP，工具和价格不变，API Key 也能用。原来的地址照常可用。
+
 ## 2026-12-15 · 自动备用线路与调用限价
 
 部分接口支持自动切换备用线路，试用账户可能优先使用稳定线路。通过 HTTP 的 `X-Max-Price` 或 MCP 的 `max_price` 可设置单次最高费用。跨平台搜索只对成功返回的平台计费。

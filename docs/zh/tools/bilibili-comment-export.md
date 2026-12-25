@@ -12,7 +12,7 @@ canonical: "https://feedmcp.com/zh/tools/bilibili-comment-export/"
 - **免登录免 Cookie 导出前 20 条一级评论**：支持 `bilibili.com/video/BV...`、`b23.tv` 短链（含 App 整段分享文案）与 BV 号，每网络每天免费 3 次，24 小时内同视频命中缓存不计次
 - **按热度筛选观众口碑**：按最多点赞、最多回复或最新发布排序，快速定位高赞吐槽与真实需求
 - **多格式下载与 AI 复盘**：一键导出 CSV（Excel 不乱码）、Excel、Markdown，或复制给 AI 总结观众反馈
-- **全量导出与楼中楼**：注册拿 API Key 后按页翻完（$0.003/页，失败不收费），或直接使用开源脚本 [bilibili-comments-export](https://github.com/FeedMCP/bilibili-comments-export) 批导多个视频
+- **导出全部评论和楼中楼**：登录后在控制台选条数或「全部」（$0.003/页，失败不收费）；要批导多个视频，用开源脚本 [bilibili-comments-export](https://github.com/FeedMCP/bilibili-comments-export)
 
 ## 同源接口与工具
 
@@ -40,7 +40,7 @@ canonical: "https://feedmcp.com/zh/tools/bilibili-comment-export/"
 
 ### 免费额度是多少？同一条视频重复导出会扣次数吗？
 
-每个网络每天免登录免费导出 3 次；24 小时内已被导过的视频会直接命中缓存，不消耗当日次数。需要批量导多个 BV 号或抓全量楼中楼时，可注册拿 API Key 用开源命令行脚本跑。
+每个网络每天免登录免费导出 3 次；24 小时内已被导过的视频会直接命中缓存，不消耗当日次数。要导一个视频的全部评论和楼中楼，登录后在控制台直接导；要批量导多个 BV 号，可以用开源命令行脚本。
 
 ---
 
