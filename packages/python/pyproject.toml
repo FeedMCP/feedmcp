@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "feedmcp-sdk"
-version = "0.2.5"
-description = "Official zero-dependency Python SDK for FeedMCP — live public social media, transcripts & 4 ad libraries across 21 platforms (194 endpoints)."
+version = "0.2.6"
+description = "小红书、抖音、微信公众号、视频号、微博、B站、知乎、快手数据 API 的官方 Python SDK：关键词搜索、作品详情、互动数据、评论、达人和热榜；也支持 TikTok、YouTube、Instagram、X、Reddit 等，共 21 个平台、194 个接口；一把 Key，按次付费，每次 $0.003 起，失败不收费。 Official Python SDK for FeedMCP — social media, transcripts & ad library data API."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
@@ -47,6 +47,10 @@ keywords = [
   "星图",
   "蒲公英",
   "舆情",
+  "快手",
+  "小红书API",
+  "抖音API",
+  "公众号API",
 ]
 classifiers = [
   "Development Status :: 4 - Beta",

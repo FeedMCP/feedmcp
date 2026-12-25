@@ -1,7 +1,7 @@
 {
   "name": "feedmcp",
-  "version": "0.1.4",
-  "description": "Official JS/TS SDK & CLI for FeedMCP — live social media, creator & ad library data across 21 global and Chinese platforms (194 endpoints).",
+  "version": "0.1.5",
+  "description": "小红书、抖音、微信公众号、视频号、微博、B站、知乎、快手数据 API 的官方 JS/TS SDK 和命令行：关键词搜索、作品详情、互动数据、评论、达人和热榜；也支持 TikTok、YouTube、Instagram、X、Reddit 等，共 21 个平台、194 个接口；一把 Key，按次付费，每次 $0.003 起，失败不收费。 Official JS/TS SDK & CLI for FeedMCP — social media, creator & ad library data API.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://feedmcp.com/?utm_source=npm&utm_medium=sdk_docs&utm_campaign=feedmcp-js",
@@ -51,7 +51,22 @@
     "douyin",
     "wechat",
     "ai-agent",
-    "ai-agents"
+    "ai-agents",
+    "weibo",
+    "bilibili",
+    "zhihu",
+    "kuaishou",
+    "小红书",
+    "抖音",
+    "微信公众号",
+    "视频号",
+    "微博",
+    "B站",
+    "知乎",
+    "快手",
+    "小红书API",
+    "抖音API",
+    "公众号API"
   ],
   "scripts": {
     "test": "node --test test/client.test.js"

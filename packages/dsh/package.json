@@ -1,7 +1,7 @@
 {
   "name": "@feedmcp/dsh",
-  "version": "0.1.2",
-  "description": "DeepSeek Harness plugin for FeedMCP — 4-tool OAuth MCP & skill for live social media, creator & ad library data across 21 platforms.",
+  "version": "0.1.3",
+  "description": "DeepSeek Harness（DSH）插件：让 AI 直接查小红书、抖音、微信公众号、视频号、微博、B站、知乎、快手的公开数据，包括关键词搜索、作品详情、互动数据、评论、达人和热榜；也支持 TikTok、YouTube、Instagram、X、Reddit 等，共 21 个平台、194 个接口；一把 Key，按次付费，每次 $0.003 起，失败不收费。 FeedMCP plugin for DeepSeek Harness — social media data MCP & skill.",
   "main": "index.js",
   "license": "MIT",
   "author": "FeedMCP <support@feedmcp.com>",
@@ -27,7 +27,21 @@
     "wechat",
     "weibo",
     "tiktok",
-    "social-media-data"
+    "social-media-data",
+    "bilibili",
+    "zhihu",
+    "kuaishou",
+    "小红书",
+    "抖音",
+    "微信公众号",
+    "视频号",
+    "微博",
+    "B站",
+    "知乎",
+    "快手",
+    "小红书API",
+    "抖音API",
+    "公众号API"
   ],
   "files": [
     "index.js",
