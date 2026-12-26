@@ -1,25 +1,25 @@
 ---
-title: "2026-12-25 X (Twitter) 热门趋势 | FeedMCP"
-description: "2026-12-25 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
+title: "2026-12-26 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-26 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
 
-# 2026-12-25 X (Twitter) 热门趋势 | FeedMCP
+# 2026-12-26 X (Twitter) 热门趋势 | FeedMCP
 
-抓取时间: 2026-12-25T04:00:39.415Z · API: `x.trends.list` ($0.002/call)
+抓取时间: 2026-12-26T04:00:35.059Z · API: `x.trends.list` ($0.002/call)
 
 | # | 热搜词 | 热度 |
 | --- | --- | --- |
-| 1 | Christmas | 1091.1 万 |
-| 2 | Texans | 2.1 万 |
-| 3 | Tanner McKee | — |
-| 4 | Santa | 102.0 万 |
-| 5 | Jake Paul | 12.8 万 |
-| 6 | CJ Stroud | — |
-| 7 | Feliz Navidad | 68.6 万 |
-| 8 | Ertz | — |
-| 9 | #HOUvsPHI | — |
-| 10 | UNLV | — |
+| 1 | Stafford | — |
+| 2 | Rams | 2.6 万 |
+| 3 | McVay | — |
+| 4 | Josh Allen | 3.9 万 |
+| 5 | Seahawks | 3.1 万 |
+| 6 | Bills | 10.6 万 |
+| 7 | Broncos | 5.5 万 |
+| 8 | DJ Moore | 1.8 万 |
+| 9 | McDuffie | — |
+| 10 | #SmackDown | — |
 
 HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 

@@ -1,35 +1,35 @@
 ---
-title: "2026-12-25 Bilibili Hot Search | FeedMCP"
-description: "2026-12-25 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-26 Bilibili Hot Search | FeedMCP"
+description: "2026-12-26 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-25 Bilibili Hot Search | FeedMCP
+# 2026-12-26 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-25T04:00:27.477Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-26T04:00:28.460Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 喜羊羊与灰太狼全员出镜送祝福 | 1.8M |
-| 2 | 影月月晒B站原神数据报告 | 1.3M |
-| 3 | 国模如何突破算力封锁 | 630.4K |
-| 4 | 如何评价BLG与Diable签约 | 630.3K |
-| 5 | 镇魂街项羽压制死神 | 629.2K |
-| 6 | 假如春晚小品全是网络热梗 | 628.7K |
-| 7 | 国产大模型年终报告 | 611.0K |
-| 8 | 宇宙毁灭怎么不找找自己问题 | 603.3K |
-| 9 | 鞠婧祎B站跨年晚会彩排 | 568.7K |
-| 10 | 韩剧信号续作会烂尾吗 | 561.2K |
-| 11 | 王者王昭君梦江南皮肤PV | 541.7K |
-| 12 | YEKINDAR获CS年度TOP19选手 | 502.9K |
-| 13 | 虚环二测玩法解析 | 494.0K |
-| 14 | 特朗普拟收购美红十字会总部 | 470.1K |
-| 15 | 自制动画替法老疼的人 | 469.4K |
-| 16 | 林俊杰为王昭君重唱江南 | 468.4K |
-| 17 | 甲亢哥亮相BTS演唱会 | 466.4K |
-| 18 | 用AI制作咒术回战真结局 | 465.2K |
-| 19 | BLG官宣Bin续约两年 | 461.3K |
-| 20 | 2026年抽象影视作品大赏 | 461.3K |
+| 1 | 凡人边界之战全面爆发 | 52.4M |
+| 2 | 剧版哈利波特后续最新预告 | 2.4M |
+| 3 | 德爷自制椰子油焗螃蟹 | 1.6M |
+| 4 | 是谁还没生成B站年度报告 | 1.5M |
+| 5 | 文班遭唐斯垫脚仍赢球 | 1.4M |
+| 6 | 特效小哥大战全明星版铠甲勇士 | 1.1M |
+| 7 | 美国芯片法案有何影响 | 1.1M |
+| 8 | 一位70年前的顶流 | 971.2K |
+| 9 | NBA历史首次父子对决 | 845.2K |
+| 10 | 剧版哈利波特烂番茄新鲜度85% | 729.2K |
+| 11 | 王者王昭君梦江南皮肤爆料 | 729.2K |
+| 12 | 晓艳魔咒学开课 | 729.2K |
+| 13 | 沈腾斯内普与魁地奇比赛 | 729.2K |
+| 14 | 三角洲百人合唱预祝新年 | 729.2K |
+| 15 | 剧版哈利波特首播好看吗 | 729.2K |
+| 16 | 用AI制作咒术回战真结局 | 729.1K |
+| 17 | UP主自制钢铁侠4 | 729.0K |
+| 18 | 宇宙毁灭怎么不找找自己问题 | 728.1K |
+| 19 | 自制动画替法老疼的人 | 724.1K |
+| 20 | 锐评2026华语最烂歌曲 | 714.0K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

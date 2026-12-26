@@ -6,12 +6,12 @@ FeedMCP (social media data MCP & API, not an RSS tool) gives public data from Ti
 
 If the user's message contains a key that starts with `fmk_live_`, use it and skip section 1. Do not send them back to sign up. If there is no key, or only a placeholder such as `fmk_live_YOUR_KEY`, go to section 1.
 
-1. Check the key now, free: `GET https://api.feedmcp.com/v1/me` with the header `Authorization: Bearer <key>`. The user's FeedMCP console shows "connected" as soon as this arrives.
-2. **When that answers 200, setup is finished.** FeedMCP already works in this chat over plain HTTP with the same header. Reply to the user now. Before that reply, do not install an MCP server, create a plugin, connector or skill, or write a config file: it takes minutes and is not needed.
+1. Check the key, free: `GET https://api.feedmcp.com/v1/me` with the header `Authorization: Bearer <key>`. The user's FeedMCP console shows "connected" as soon as this arrives.
+2. **When that answers 200, you are connected: stop and reply** in the shape shown in section 3. This one request is the whole setup. Make no other calls or checks, read no other pages, and do not install an MCP server, create a plugin, connector or skill, or write a config file. Go on only if the user also asked for data.
 3. To get data, find an endpoint for free with `GET https://api.feedmcp.com/v1/catalog/search?q=…`, then `GET https://api.feedmcp.com/v1/<platform>/<resource>/<action>?…`. An endpoint ID with dots as slashes is its path: `douyin.trends.list` → `/v1/douyin/trends/list`.
-4. If the user also asked for data, get it and answer now. If not, make no paid call: reply in the shape shown in section 3 and let the user pick.
-5. If this app cannot send HTTP requests with a header (ChatGPT, Claude on the web), the key is not needed: tell the user to add a custom connector with the URL `https://api.feedmcp.com/mcp` and sign in. Doubao Work (豆包工作) can send them from a Local Computer (本地电脑) task, so do not create a plugin or connector there.
-6. Keeping it for later chats is optional and comes after your reply. Offer it in one line, and do it only if the user says yes: in coding agents such as Claude Code, Codex or Cursor, save the key as the environment variable `FEEDMCP_API_KEY` or add the MCP server as in section 2, and say if a restart is needed. In Doubao Work, tell the user to paste the same message again when they start a new task.
+4. If this app cannot send HTTP requests with a header (ChatGPT, Claude on the web), the key is not needed: tell the user to add a custom connector with the URL `https://api.feedmcp.com/mcp` and sign in. Doubao Work (豆包工作) can send them from a Local Computer (本地电脑) task.
+5. **If it can neither send them nor add a connector** (such as the regular Doubao chat, 豆包), do not say setup is finished and do not give config or commands for other apps. Only tell the user, in one or two sentences, to paste the same message into a Local Computer (本地电脑) task in the Doubao Work (豆包工作) desktop app, or into another agent that can run commands.
+6. Only if the user asks to keep it for later chats: in coding agents such as Claude Code, Codex or Cursor, save the key as the environment variable `FEEDMCP_API_KEY` or add the MCP server as in section 2. In Doubao Work, they paste the same message again in a new task.
 
 Do not repeat the key in your replies, put it in a URL, or write it into a file that is committed or shared.
 
