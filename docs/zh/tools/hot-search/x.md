@@ -1,25 +1,25 @@
 ---
-title: "2026-12-26 X (Twitter) 热门趋势 | FeedMCP"
-description: "2026-12-26 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
+title: "2026-12-27 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-27 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
 
-# 2026-12-26 X (Twitter) 热门趋势 | FeedMCP
+# 2026-12-27 X (Twitter) 热门趋势 | FeedMCP
 
-抓取时间: 2026-12-26T04:00:35.059Z · API: `x.trends.list` ($0.002/call)
+抓取时间: 2026-12-27T04:00:46.059Z · API: `x.trends.list` ($0.002/call)
 
 | # | 热搜词 | 热度 |
 | --- | --- | --- |
-| 1 | Stafford | — |
-| 2 | Rams | 2.6 万 |
-| 3 | McVay | — |
-| 4 | Josh Allen | 3.9 万 |
-| 5 | Seahawks | 3.1 万 |
-| 6 | Bills | 10.6 万 |
-| 7 | Broncos | 5.5 万 |
-| 8 | DJ Moore | 1.8 万 |
-| 9 | McDuffie | — |
-| 10 | #SmackDown | — |
+| 1 | Vikings | 3.0 万 |
+| 2 | Cuba | 109.6 万 |
+| 3 | Kirk Cousins | — |
+| 4 | Cooper Flagg | — |
+| 5 | #Skol | — |
+| 6 | Sonny Styles | — |
+| 7 | #RaiseHail | — |
+| 8 | Dan Quinn | — |
+| 9 | Antonio Williams | — |
+| 10 | Kevin O’Connell | — |
 
 HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 
