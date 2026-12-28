@@ -1,25 +1,25 @@
 ---
-title: "2026-12-27 X (Twitter) Trends | FeedMCP"
-description: "2026-12-27 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
+title: "2026-12-28 X (Twitter) Trends | FeedMCP"
+description: "2026-12-28 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/x/"
 ---
 
-# 2026-12-27 X (Twitter) Trends | FeedMCP
+# 2026-12-28 X (Twitter) Trends | FeedMCP
 
-Fetched at: 2026-12-27T04:00:46.059Z · API: `x.trends.list` ($0.002/call)
+Fetched at: 2026-12-28T04:00:29.499Z · API: `x.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | Vikings | 29.8K |
-| 2 | Cuba | 1.1M |
-| 3 | Kirk Cousins | — |
-| 4 | Cooper Flagg | — |
-| 5 | #Skol | — |
-| 6 | Sonny Styles | — |
-| 7 | #RaiseHail | — |
-| 8 | Dan Quinn | — |
-| 9 | Antonio Williams | — |
-| 10 | Kevin O’Connell | — |
+| 1 | Cowboys | 35.6K |
+| 2 | Jags | — |
+| 3 | George Pickens | — |
+| 4 | Chiefs | 103.9K |
+| 5 | 49ers | 59.4K |
+| 6 | Caleb Downs | — |
+| 7 | Trevor Lawrence | — |
+| 8 | Parker Washington | — |
+| 9 | Jaguars | 13.5K |
+| 10 | Purdy | 41.2K |
 
 HTML: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

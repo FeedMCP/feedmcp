@@ -23,78 +23,78 @@ Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-27)
+## Weibo Hot Search (2026-12-28)
 
-0. 习主席2026外交足迹
-1. 小狗挣脱绳被碾死狗主人瘫倒在地 (1.2M)
-2. 我国近一半人感染幽门螺杆菌 (851.0K)
-3. 我国日均token调用量突破1200万亿 (671.9K)
-4. 鲜牛肉43元一斤卤好只卖39块9 (385.1K)
-5. 刘德华蹲下的时候两次看向工作台
-6. 50多家支付机构遭AI黑客入侵 (237.2K)
-7. 古巴称不会投降也不会措手不及 (233.4K)
-8. 幽门螺杆菌致癌量排名第一 (233.4K)
-9. 开拓者队记为杨瀚森鸣不平 (233.4K)
+0. 与中国同行就是与未来同行
+1. 男子为讨吉利在新房放烟花女儿气炸 (1.6M)
+2. 王者喜羊羊联动原班人马 (1.4M)
+3. 冬季户外运动释放文旅消费新活力 (904.4K)
+4. 陕西34岁高中教师坠亡 (829.7K)
+5. 海南省省长要求查清谁在通风报信 (571.8K)
+6. 千万别穿珊瑚绒睡衣做饭了 (538.6K)
+7. 羊了个羊成被执行人 (481.9K)
+8. 特朗普拒签芯片管制法案 (466.7K)
+9. 金枝欲孽掌心雪
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-27)
+## Bilibili Hot Search (2026-12-28)
 
-1. UP主自制网页奥特曼格斗游戏 (2.3M)
-2.  大尊搜魂秦牧遭反噬 (1.3M)
-3. Latto获HLTV年度TOP17 (1.2M)
-4. 再看亿遍你的2026年度报告 (1.1M)
-5. 熊出没为何能火到现在 (985.3K)
-6. 回看俄乌冲突第五年 (977.9K)
-7. 守护大三巴开播 (960.2K)
-8. 金晨吐槽午餐肉为何引争议 (726.6K)
-9. 终极L猜想或已被人类证伪 (686.2K)
-10. 星舰2027年会飞几次 (669.3K)
+1. 总台发布2026国内国际十大新闻 (1.8M)
+2. aspas转会FUT拿下首冠 (879.8K)
+3. 智能机器人应用技能年度盛典 (726.2K)
+4. 古巴国家主席称不惜代价捍卫主权 (710.1K)
+5. 特朗普拒签芯片管制法案 (678.1K)
+6. 2026中国新能源车红黑榜 (586.5K)
+7. AI能自创理论改进数学了吗 (549.1K)
+8. 罗振宇谈2027年值得关注的趋势 (530.8K)
+9. 曼联逃离降级区 (509.0K)
+10. 小蜘蛛卢卡斯欢乐开播 (497.5K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-27)
+## Zhihu Hot List (2026-12-28)
 
-1. 13岁少年遭6名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？ (8.2M)
-2. 美军军舰被拍到出现在古巴近海，距离海滩约12公里，释放了什么信号？美古发生军事冲突的可能性有多大？ (6.0M)
-3. 怎么看马斯克公开 Grok 训练细节，22 万张 GB300 只需 20 天就能训练 3.6T模型？ (2.7M)
-4. 黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？ (2.0M)
-5. 黑客借助AI攻击多家银企直联支付账户，有企业被盗百万元，将造成哪些影响？企业安全防护体系还能应对吗？ (1.9M)
-6. 如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？ (1.9M)
-7. 马斯克明年计划采购2500亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？ (1.7M)
-8. 爱奇艺自制综艺《一年一度笑声大会》，叫板腾讯《喜人奇妙夜3》，你觉得谁会赢？ (1.4M)
-9. 如何看待张雪悬赏 1000 万约孙继海与董路踢一场？口头承诺「喝麻了但算数」具备法律效力吗？ (1.3M)
-10. 斯坦福大学博士生称 Claude 擅自删除科研蛋白质数据，这类行为该如何防范？ (1.3M)
+1. 怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？ (12.5M)
+2. 高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？ (3.2M)
+3. 深圳100越野赛陈霖因没带充电线被取消冠军，她称赛事强制装备清单并未明确要求携带充电线，判罚合理吗？ (2.9M)
+4. 何刚称余承东当年临时宣布只做鸿蒙未提前和团队商量，这类决策有哪些利弊？ (2.5M)
+5. 试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？ (2.1M)
+6. 特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？ (1.9M)
+7. 比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？ (1.9M)
+8. 蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？ (1.8M)
+9. 大空头「迈克尔·伯里」做多AI仅隔7日就再次做空，并警告AI泡沫已破裂，2027将真相大白，你怎么看？ (1.7M)
+10. 有冬瓜、南瓜和西瓜，那么“北瓜”这个名字为什么没有流传开来？ (1.6M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-27)
+## Kuaishou Trending (2026-12-28)
 
-0. 用心用情守护灾区群众温暖过冬
-1. 2027年元旦放假安排来了 (13.2M)
-2. 2026年倒计时5天 (13.2M)
-3. 我国海洋装备创新能力持续增强 (13.2M)
-4. 准女婿骗老丈人一家33万获刑 (13.2M)
-5. 日本北海道火灾5人失联 (12.6M)
-6. 我的年度色彩关键词 (12.3M)
-7. 王楚钦说与梁靖崑配合缺沟通 (11.9M)
-8. 娃哈哈巢湖工厂关停赔0.6N (11.7M)
-9. 爸爸带14岁儿子练出肌肉马甲线 (11.5M)
+0. 习近平主席的2026年外交足迹
+1. 喀麦隆发生踩踏事件致21死31伤 (12.6M)
+2. 2026年倒计时4天 (12.5M)
+3. 我国冬季旅游市场南北两旺 (12.5M)
+4. 哈尔滨冰雪大世界实拍 (12.5M)
+5. 金饰价格暴跌约35% (11.8M)
+6. 大连男子勒死母亲二审维持无期 (11.6M)
+7. 娃哈哈复工首日员工聚门口要说法 (11.4M)
+8. 扬州一头待宰牛挣脱绳索撞伤数人 (11.2M)
+9. 爸爸新房放烟花炸黑墙面天花板 (11.0M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-27)
+## X (Twitter) Trends (2026-12-28)
 
-1. Vikings (29.8K)
-2. Cuba (1.1M)
-3. Kirk Cousins
-4. Cooper Flagg
-5. #Skol
-6. Sonny Styles
-7. #RaiseHail
-8. Dan Quinn
-9. Antonio Williams
-10. Kevin O’Connell
+1. Cowboys (35.6K)
+2. Jags
+3. George Pickens
+4. Chiefs (103.9K)
+5. 49ers (59.4K)
+6. Caleb Downs
+7. Trevor Lawrence
+8. Parker Washington
+9. Jaguars (13.5K)
+10. Purdy (41.2K)
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 
