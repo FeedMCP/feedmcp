@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-27)
+## Douyin Hot Search (2026-12-29)
 
-0. 习近平主席的2026外交足迹
-1. 曼城2:1纽卡斯尔联 (11.1M)
-2. 伊朗警告美国勿发动攻击 (11.1M)
-3. 2026年世界记住哪些中国词 (11.1M)
-4. 奶呼呼零食大赏 (11.0M)
-5. 俄乌停火结束恢复互袭 (10.4M)
-6. 2026惠州马拉松正式开跑 (10.4M)
-7. 北京地铁22号线发车 (9.3M)
-8. 王楚钦梁靖崑2:1胜温瑞博向鹏 (9.3M)
-9. 北京首钢128:104胜广东东阳光 (9.3M)
+0. 总书记的2026
+1. 跨年夜跟着烟花环游世界 (12.1M)
+2. 晒晒我的年度妆容盘点 (11.2M)
+3. 120秒听见中国向上的力量 (11.2M)
+4. 美军为何要打古巴哈瓦那 (11.1M)
+5. 47岁大叔把砍柴拍成武侠片 (10.5M)
+6. 联合国秘书长谴责美国打击古巴 (10.5M)
+7. 董宇辉的跨年仪式感是回到西安 (9.3M)
+8. 铁头敲诈勒索案二审维持原判 (9.3M)
+9. 跨年专属美味请趁热签收 (9.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-28)
+## Weibo Hot Search (2026-12-29)
 
-0. 与中国同行就是与未来同行
-1. 男子为讨吉利在新房放烟花女儿气炸 (1.6M)
-2. 王者喜羊羊联动原班人马 (1.4M)
-3. 冬季户外运动释放文旅消费新活力 (904.4K)
-4. 陕西34岁高中教师坠亡 (829.7K)
-5. 海南省省长要求查清谁在通风报信 (571.8K)
-6. 千万别穿珊瑚绒睡衣做饭了 (538.6K)
-7. 羊了个羊成被执行人 (481.9K)
-8. 特朗普拒签芯片管制法案 (466.7K)
-9. 金枝欲孽掌心雪
+0. 大国领袖深厚的人民情怀
+1. 王牌对王牌10官宣海报
+2. 多地宣布结婚发钱了 (1.2M)
+3. 120秒听见中国向上的力量 (1.1M)
+4. 张雪峰女儿开文具公司 (1.0M)
+5. 婆婆指责产后抑郁儿媳抢孙子 (711.6K)
+6. 官方通报网传疑似学生欺负教师 (683.5K)
+7. 飞马事变
+8. 现发节目组疑似内涵金晨
+9. 普京确认俄导弹飞入芬兰 (456.5K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-28)
+## Bilibili Hot Search (2026-12-29)
 
-1. 总台发布2026国内国际十大新闻 (1.8M)
-2. aspas转会FUT拿下首冠 (879.8K)
-3. 智能机器人应用技能年度盛典 (726.2K)
-4. 古巴国家主席称不惜代价捍卫主权 (710.1K)
-5. 特朗普拒签芯片管制法案 (678.1K)
-6. 2026中国新能源车红黑榜 (586.5K)
-7. AI能自创理论改进数学了吗 (549.1K)
-8. 罗振宇谈2027年值得关注的趋势 (530.8K)
-9. 曼联逃离降级区 (509.0K)
-10. 小蜘蛛卢卡斯欢乐开播 (497.5K)
+1. 英国民众抗议美国对古巴军事行动 (2.5M)
+2. C罗呼吁各国领袖停止战争 (1.7M)
+3. OpenAI Codex额度重置 (1.1M)
+4. 年度TOP15NiKo全年高光合集 (1.1M)
+5. 2026BLG冬令营VLOG (1.0M)
+6. NiKo连续11次入选TOP20 (945.0K)
+7. Kimi首个Flash模型正式上线 (883.0K)
+8. AI重构宝可梦小智的平行人生 (548.3K)
+9. C罗获环球足球最伟大特别奖 (518.0K)
+10. 明年CES不会有RTX60系显卡 (496.3K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-28)
+## Zhihu Hot List (2026-12-29)
 
-1. 怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？ (12.5M)
-2. 高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？ (3.2M)
-3. 深圳100越野赛陈霖因没带充电线被取消冠军，她称赛事强制装备清单并未明确要求携带充电线，判罚合理吗？ (2.9M)
-4. 何刚称余承东当年临时宣布只做鸿蒙未提前和团队商量，这类决策有哪些利弊？ (2.5M)
-5. 试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？ (2.1M)
-6. 特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？ (1.9M)
-7. 比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？ (1.9M)
-8. 蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？ (1.8M)
-9. 大空头「迈克尔·伯里」做多AI仅隔7日就再次做空，并警告AI泡沫已破裂，2027将真相大白，你怎么看？ (1.7M)
-10. 有冬瓜、南瓜和西瓜，那么“北瓜”这个名字为什么没有流传开来？ (1.6M)
+1. 如何看待海口马拉松鸣枪开跑后，智界 RX 计时车突发故障停在赛道中央，导致选手绕行？ (27.7M)
+2. 央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？ (8.4M)
+3. 华山旅游集团为何负债 80 多亿？为什么华山索道净利率高达 43.4%，景区经营方却深陷债务压力？ (6.0M)
+4. 22 岁女生将自己患糖尿病、痛风等归咎于「碎片化信息」，她的复盘中有哪些医学误区？ (2.8M)
+5. 既然宇宙在膨胀，那么是不是所有东西（包括人的高度）都在膨胀？只是我们的“尺子”也随着宇宙膨胀而变大？ (2.3M)
+6. 美国国防部将长鑫存储移出「中国军方企业」名单，美国为何调整认定？对长鑫存储有何影响？ (1.8M)
+7. 如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？ (1.7M)
+8. 7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？ (1.4M)
+9. 老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？ (1.3M)
+10. 如何评价德国数字化和国家现代化部长称，AI冲击下年轻人可从事手工业？ (1.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-28)
+## Kuaishou Trending (2026-12-29)
 
-0. 习近平主席的2026年外交足迹
-1. 喀麦隆发生踩踏事件致21死31伤 (12.6M)
-2. 2026年倒计时4天 (12.5M)
-3. 我国冬季旅游市场南北两旺 (12.5M)
-4. 哈尔滨冰雪大世界实拍 (12.5M)
-5. 金饰价格暴跌约35% (11.8M)
-6. 大连男子勒死母亲二审维持无期 (11.6M)
-7. 娃哈哈复工首日员工聚门口要说法 (11.4M)
-8. 扬州一头待宰牛挣脱绳索撞伤数人 (11.2M)
-9. 爸爸新房放烟花炸黑墙面天花板 (11.0M)
+0. 总书记的2026
+1. 联合国秘书长谴责美国打击古巴 (11.5M)
+2. C罗呼吁停止战争 (11.5M)
+3. 中国航天刷新纪录 (11.5M)
+4. 多地宣布结婚发钱了 (11.5M)
+5. 存档我的2026 (11.5M)
+6. 跨年倒计时3天 (11.5M)
+7. 夫妻生活就是这样将心比心 (11.5M)
+8. 北面3398元羽绒服露肚脐 (11.5M)
+9. 赵露思爆款耳机被指品控差 (11.3M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-28)
+## X (Twitter) Trends (2026-12-29)
 
-1. Cowboys (35.6K)
-2. Jags
-3. George Pickens
-4. Chiefs (103.9K)
-5. 49ers (59.4K)
-6. Caleb Downs
-7. Trevor Lawrence
-8. Parker Washington
-9. Jaguars (13.5K)
-10. Purdy (41.2K)
+1. Giants (50.9K)
+2. JJ McCarthy
+3. Gibbs (35.5K)
+4. Nabers (11.2K)
+5. Brian Branch
+6. Lions (55.4K)
+7. Abdul Carter
+8. #WWERaw (20.5K)
+9. Harbaugh
+10. #NYGvsDET
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 

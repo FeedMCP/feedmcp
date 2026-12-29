@@ -13,6 +13,7 @@ Effective: 2026-11-24. Updated 2026-12-22.
 | --- | --- | --- |
 | Email | Sign-in, codes, notices | While the account exists |
 | How you heard of us | Improving the product | While the account exists |
+| Provider user ID and verified email for Google or GitHub sign-in | Sign in | While the account exists |
 | A hash of your IP for sign-up rate limiting | Preventing mass sign-ups | While the account exists |
 | Site visit records: a random browser visitor ID, visit sessions, referring domains and UTM tags, entry pages, country, navigation sequence, section views, visible-time milestones, scroll depth, and key interactions. Copy events record only the type. | Understanding how people find and use the site, including the sources that lead to signup and checkout | Web activity and sessions are retained for 90 days. First-touch and signup or checkout attribution are retained with the associated account or checkout record. |
 | Session device information, including browser name and major version, operating system, and device type | Understanding how the site is used on different devices | 90 days with the web session |
