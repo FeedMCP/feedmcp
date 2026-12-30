@@ -1,25 +1,25 @@
 ---
-title: "2026-12-29 X (Twitter) Trends | FeedMCP"
-description: "2026-12-29 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
+title: "2026-12-30 X (Twitter) Trends | FeedMCP"
+description: "2026-12-30 X (Twitter) Trends live rankings and daily archive (API: x.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/x/"
 ---
 
-# 2026-12-29 X (Twitter) Trends | FeedMCP
+# 2026-12-30 X (Twitter) Trends | FeedMCP
 
-Fetched at: 2026-12-29T04:00:31.090Z · API: `x.trends.list` ($0.002/call)
+Fetched at: 2026-12-30T04:00:31.306Z · API: `x.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | Giants | 50.9K |
-| 2 | JJ McCarthy | — |
-| 3 | Gibbs | 35.5K |
-| 4 | Nabers | 11.2K |
-| 5 | Brian Branch | — |
-| 6 | Lions | 55.4K |
-| 7 | Abdul Carter | — |
-| 8 | #WWERaw | 20.5K |
-| 9 | Harbaugh | — |
-| 10 | #NYGvsDET | — |
+| 1 | Cooper Flagg | 16.3K |
+| 2 | Giannis | 12.8K |
+| 3 | Clemson | 15.6K |
+| 4 | #PopTartsBowl | — |
+| 5 | Mavs | — |
+| 6 | Schumer | 75.4K |
+| 7 | Dabo | — |
+| 8 | baekhyun | 67.4K |
+| 9 | Fetterman | 45.3K |
+| 10 | #WWENXT | — |
 
 HTML: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 
