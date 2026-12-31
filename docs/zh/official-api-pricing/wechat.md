@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/wechat/"
 
 **微信公众号官方服务端 API 本身不按调用次数收费（$0），企业/个体工商户主体通常需缴纳 ¥300/年的微信认证审核费以开通高级接口，但官方 API 严格只允许操作你自己的公众号**——**完全无法**搜索外部公众号、拉取别人的历史文章列表、获取他人文章的阅读数/点赞/在看/精选留言或查微信指数，且自有接口受每日调用次数限制（超限报 `45009`）。使用 **FeedMCP** 无需微信扫码、无需公众号主体认证：任意公开公众号文章全文、阅读点赞在看数据、精选评论、账号资料、历史文章列表与搜一搜全部 **$0.03/次**（主体核验与微信指数 **$0.22/次**）；注册送 $0.10 试用额度（可调 3 次），失败不收费。
 
-核对日期：2026-12-30 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-31 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## 微信公众号官方 API 怎么收费？配额与门槛一览
 
@@ -68,7 +68,7 @@ curl "https://api.feedmcp.com/v1/wechat_mp/articles/search?keyword=%E9%9C%B2%E8%
 
 - **失败、超时、404 全部不收费**：不像部分第三方 API 在平台失败或超时后照常扣费，FeedMCP 每次返回都标明 `charged` 字段。
 - **无月费、余额永不过期**：按次付费，无需 $200/月固定订阅或企业年框合同，注册即送 $0.10 试用。
-- **21 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
+- **33 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
 - **三层防刷爆护栏**：单 Key 花费上限 + `X-Max-Price` 单次封顶 + 24 小时 `Idempotency-Key` 幂等重放免费。
 
 ## 常见问题
@@ -91,7 +91,7 @@ wewe-rss 依赖个人微信读书/登录态，容易遇到 `200013` 频控掉线
 
 ## 官方参考来源
 
-本页关于微信公众号官方规则的说明核对于 2026-12-30，原始文档见：
+本页关于微信公众号官方规则的说明核对于 2026-12-31，原始文档见：
 
 - [微信公众平台：开发者文档总览](https://developers.weixin.qq.com/doc/offiaccount/Getting_Started/Overview.html)
 - [微信公众平台：接口调用频次限制与 45009 说明](https://developers.weixin.qq.com/doc/offiaccount/Message_Management/API_Call_Limits.html)

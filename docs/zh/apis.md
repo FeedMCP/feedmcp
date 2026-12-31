@@ -1,11 +1,11 @@
 ---
 title: "数据接口：TikTok、YouTube、Instagram、X、小红书、抖音 | FeedMCP"
-description: "194 个社媒数据接口，覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站，按次付费，失败不收费。"
+description: "237 个社媒、电商、广告和 AI 回答接口，覆盖 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、1688、拼多多、闲鱼、亚马逊、eBay、Etsy、Temu、速卖通、沃尔玛、阿里国际站、AI 回答，按次付费，失败不收费。"
 canonical: "https://feedmcp.com/zh/apis/"
 ---
 # 全部数据接口
 
-21 个平台、194 个接口，每个都标了价格。所有接口用同一种返回格式和报错格式，按次计费，失败不收费。
+33 个平台、237 个接口，每个都标了价格。所有接口用同一种返回格式和报错格式，按次计费，失败不收费。
 
 不知道用哪个？在 AI 里装好 [MCP](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)，直接说你要什么，它会自己找接口；也可以[按数据类型浏览跨平台接口（评论、字幕、热榜、广告库、达人报价）](https://feedmcp.com/zh/roles/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
@@ -133,6 +133,8 @@ canonical: "https://feedmcp.com/zh/apis/"
 | [Facebook 帖子详情](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一条公开帖子的正文、图片、作者、时间，以及表情回应、评论、分享和播放数 | $0.006 |
 | [Facebook 帖子的评论](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一条公开帖子下的评论：内容、时间、评论者、表情回应和回复数，每页 10 条 | $0.006 |
 | [Facebook 视频字幕](https://feedmcp.com/zh/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | Facebook 视频帖或 Reel 说了什么，全文；先用平台字幕，没有就 AI 转写（2 分钟以内的视频） | $0.006 |
+| [Facebook Marketplace 搜索](https://feedmcp.com/zh/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词和城市搜 Facebook Marketplace 的二手商品：标题、价格、所在城市、发布时间和主图，每页 20 个，可往后翻页 | $0.006 |
+| [Facebook Marketplace 商品详情](https://feedmcp.com/zh/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个 Facebook Marketplace 商品的标题、描述、价格、成色、所在城市、发布时间、是否已卖出、交付方式、参数、图片和卖家评分 | $0.003 |
 
 ## [Pinterest](https://feedmcp.com/zh/apis/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
@@ -186,6 +188,8 @@ canonical: "https://feedmcp.com/zh/apis/"
 | [蒲公英关键词概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个关键词在小红书近 30 天的搜索指数、笔记数、创作者数、曝光、阅读、互动，以及和上个周期比的变化 | $0.06 |
 | [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动 | $0.06 |
 | [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费 | $0.06 |
+| [小红书商品搜索](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜小红书商城的商品：标题、售价、原价、销量、是否有货、店铺和主图，每页约 20 个，可往后翻页 | $0.025 |
+| [小红书商品详情](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个小红书商品的标题、售价、原价、销量、各规格的价格和有没有货、商品参数、主图和详情图、优惠，以及店铺评分和总销量 | $0.025 |
 
 ## [抖音](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
@@ -220,6 +224,7 @@ canonical: "https://feedmcp.com/zh/apis/"
 | [巨量算数达人粉丝画像](https://feedmcp.com/zh/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个达人粉丝的性别、年龄、省份、城市、城市等级、设备品牌、设备价格和兴趣，每项带占比和 TGI | $0.003 |
 | [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个达人在一段时间（最多 30 天）里的热门视频，可按点赞、评论、分享、涨粉、指数或发布时间排，每类 12 条 | $0.003 |
 | [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个抖音账号最近一段时间每天新增的点赞、作品、评论或分享数 | $0.003 |
+| [抖音商品详情](https://feedmcp.com/zh/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个抖音商城商品的标题、售价、原价、销量、规格选项、商品参数、主图和详情图、运费、服务保障和店铺 | $0.025 |
 
 ## [快手](https://feedmcp.com/zh/apis/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
@@ -307,6 +312,104 @@ canonical: "https://feedmcp.com/zh/apis/"
 | [B 站热搜](https://feedmcp.com/zh/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | B 站此刻的热门搜索词 | $0.003 |
 | [B 站评论的回复](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一条B 站评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.003 |
 | [B 站账号搜索](https://feedmcp.com/zh/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词找B 站账号：UID、昵称、头像和粉丝数，每页 20 个 | $0.003 |
+
+## [京东](https://feedmcp.com/zh/apis/jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [京东商品搜索](https://feedmcp.com/zh/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜京东商品：标题、价格、评价数、好评率、店铺、是否自营、促销和主图，每页 20 个，可往后翻页 | $0.03 |
+| [京东商品评价](https://feedmcp.com/zh/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个京东商品的买家评价：内容、星级、时间、买的规格、图片、视频和追评，可只看好评、差评、有图或有追评的，每页约 10 条，可往后翻页 | $0.025 |
+| [京东商品详情图](https://feedmcp.com/zh/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个京东商品详情页里的全部长图，按页面顺序给出图片链接，一次给全 | $0.025 |
+
+## [1688](https://feedmcp.com/zh/apis/alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [1688 商品搜索](https://feedmcp.com/zh/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜 1688 的批发货源：标题、起批价、起订量、销量、复购率、供应商和主图，可按价格区间和城市筛选，每页 20 个，可往后翻页 | $0.01 |
+| [1688 商品详情](https://feedmcp.com/zh/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个 1688 商品的标题、价格区间、起订量、库存、销量、各规格的价格和库存、商品参数、图片、发货地、运费和供应商 | $0.01 |
+| [1688 以图搜货](https://feedmcp.com/zh/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 传一张商品图片的链接，在 1688 找最像的 5 个货源：标题、价格、起订量、成交数、供应商和主图 | $0.025 |
+| [1688 店铺资料](https://feedmcp.com/zh/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一家 1688 店铺的名称、服务评分、粉丝数、开店年数、实力商家和超级工厂标识、买家印象标签和基本信息，传店里任意一个商品的链接也能查 | $0.006 |
+| [1688 店铺的商品](https://feedmcp.com/zh/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一家 1688 店铺在卖的商品：标题、价格、原价、起订量、销量、上架时间和主图，可按销量、价格或上新排序，每页 40 个，最多 10 页 | $0.025 |
+| [1688 工厂档案](https://feedmcp.com/zh/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一家 1688 工厂的地址、成立时间、员工人数、厂房面积、产线和设备、年交易额、加工方式、起订量、认证和验厂、回头率、响应率、履约率、榜单名次和工商登记 | $0.006 |
+
+## [拼多多](https://feedmcp.com/zh/apis/pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [拼多多商品搜索](https://feedmcp.com/zh/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜拼多多商品：标题、拼团价、券后到手价、销量、库存、店铺、标签和主图，可按销量或价格排序，每页 20 个，最多 10 页 | $0.025 |
+| [拼多多店铺的商品](https://feedmcp.com/zh/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一家拼多多店铺在卖的商品：标题、拼团价、原价和主图，每页最多 20 个，可往后翻页 | $0.025 |
+
+## [闲鱼](https://feedmcp.com/zh/apis/xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [闲鱼商品搜索](https://feedmcp.com/zh/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜闲鱼的二手商品：标题、价格、所在地、想要人数、标签、发布时间、卖家昵称和主图，可按最新或价格排序、按价格区间筛选，每页 20 个，可往后翻页 | $0.025 |
+| [闲鱼商品详情](https://feedmcp.com/zh/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个闲鱼商品的标题、描述、价格、成色、是否已卖出、想要、浏览和收藏人数、所在地、运费、发布时间、图片、参数，以及卖家在售和已卖出的件数 | $0.025 |
+
+## [亚马逊](https://feedmcp.com/zh/apis/amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [亚马逊商品搜索](https://feedmcp.com/zh/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜亚马逊商品：标题、价格、原价、评分、评价数和主图，支持 11 个国家站，每页 10 个，可往后翻页 | $0.01 |
+| [亚马逊商品详情](https://feedmcp.com/zh/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个亚马逊商品的标题、品牌、价格、原价、评分、评价数、是否有货、类目、畅销榜排名、卖点、图片和卖家 | $0.006 |
+| [亚马逊商品评价](https://feedmcp.com/zh/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个亚马逊商品页上展示的买家评价：标题、内容、星级、时间、有用数，以及是否已验证购买，通常十条左右 | $0.006 |
+| [亚马逊畅销榜](https://feedmcp.com/zh/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个类目的亚马逊畅销榜：名次、商品、价格、评分、评价数和主图，每页 20 个，可往后翻页 | $0.006 |
+| [亚马逊类目商品](https://feedmcp.com/zh/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个亚马逊美国站类目下的商品：标题、价格、评分、评价数、近一个月销量、是不是广告位、类目排名和主图，每页 24 个，可往后翻页 | $0.03 |
+
+## [eBay](https://feedmcp.com/zh/apis/ebay/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [eBay 商品搜索](https://feedmcp.com/zh/apis/ebay/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜 eBay 在售商品：标题、价格、成色、运费、卖家和主图，支持 13 个国家站，可按成色和价格区间筛选，每页 20 个，可往后翻页 | $0.006 |
+| [eBay 已成交商品](https://feedmcp.com/zh/apis/ebay/products/sold/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词查 eBay 最近卖出的商品：成交价、运费、成交日期、成色、卖家和主图，支持 13 个国家站，可设往前查多少天，每页 20 个，可往后翻页 | $0.006 |
+| [eBay 商品详情](https://feedmcp.com/zh/apis/ebay/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个 eBay 商品的标题、价格、成色、一口价还是拍卖、库存、已售数、品牌、类目、参数、图片、所在地、运费，以及卖家评价数和好评率 | $0.003 |
+
+## [Etsy](https://feedmcp.com/zh/apis/etsy/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [Etsy 商品搜索](https://feedmcp.com/zh/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜 Etsy 商品：标题、价格、原价、店铺 ID、店铺评分和评价数、主图，可按价格或最新排序，可换币种，每页 20 个，可往后翻页 | $0.006 |
+| [Etsy 商品详情](https://feedmcp.com/zh/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个 Etsy 商品的标题、描述、价格、原价、库存、评分、评价数、规格选项、标签、图片、类目、发货国家和店铺 | $0.006 |
+
+## [Temu](https://feedmcp.com/zh/apis/temu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [Temu 商品搜索](https://feedmcp.com/zh/apis/temu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜 Temu 美国站商品：标题、价格、原价、评分、评价数、销量、店铺 ID 和主图，可按销量、最新或价格排序，一次约 20 个，没有下一页 | $0.006 |
+| [Temu 商品详情](https://feedmcp.com/zh/apis/temu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个 Temu 商品的标题、价格、原价、评分、评价数、销量、类目、各规格的价格和库存、参数、图片、视频，以及店铺评分、粉丝数和总销量 | $0.01 |
+
+## [速卖通](https://feedmcp.com/zh/apis/aliexpress/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [速卖通商品搜索](https://feedmcp.com/zh/apis/aliexpress/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜速卖通商品：标题、价格、原价、评分、销量和图片，可按销量或价格排序，一次约 20 个，没有下一页 | $0.006 |
+| [速卖通商品详情](https://feedmcp.com/zh/apis/aliexpress/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个速卖通商品的标题、描述、价格、原价、评分、评价数、销量、各规格的价格和库存、运费和发货地、参数、图片、视频和店铺，可选送到哪个国家、用哪种币 | $0.006 |
+| [速卖通商品评价](https://feedmcp.com/zh/apis/aliexpress/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个速卖通商品的买家评价：英文译文和原文、星级、日期、买的规格、买家国家、图片、有用数和追评，每页 20 条，可往后翻页 | $0.006 |
+
+## [沃尔玛](https://feedmcp.com/zh/apis/walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [沃尔玛商品搜索](https://feedmcp.com/zh/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按关键词搜沃尔玛美国站商品：标题、价格、原价、评分、评价数、是否有货、卖家、类目和主图，每页 20–40 个 | $0.006 |
+| [沃尔玛商品评价](https://feedmcp.com/zh/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个沃尔玛商品的买家评价：标题、内容、星级、日期、有用数，以及是否已验证购买，一次最多 40 条，没有下一页 | $0.006 |
+
+## [阿里国际站](https://feedmcp.com/zh/apis/alibaba/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [阿里国际站商品搜索](https://feedmcp.com/zh/apis/alibaba/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 按英文关键词搜阿里国际站的批发商品：标题、价格区间、阶梯价、起订量、销量、认证，以及供应商的国家、年限和评分，可按销量排序、按价格和供应商国家筛选，每页 48 个，最多 10 页 | $0.006 |
+| [阿里国际站商品详情](https://feedmcp.com/zh/apis/alibaba/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 一个阿里国际站商品的标题、描述、价格区间、阶梯价、起订量、销量、规格、参数、认证、图片、视频和发货国家，以及供应商的年限、评分、评价数和准时交货率 | $0.003 |
+
+## [AI 回答（GEO）](https://feedmcp.com/zh/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [ChatGPT 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/chatgpt/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 问 ChatGPT 一个问题，拿到完整回答，以及引用的网页和回答里的链接。用来看你的品牌有没有被提到、AI 参考了哪些网站 | $0.006 |
+| [Google AI 概览的回答和来源](https://feedmcp.com/zh/apis/ai_answers/google_ai_overview/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 问 Google AI 概览一个问题，拿到完整回答，以及引用的网站；这个词没有出现 AI 概览时会直接告诉你，不收费。用来看你的品牌有没有被提到、AI 参考了哪些网站 | $0.006 |
+| [Google AI 模式的回答和来源](https://feedmcp.com/zh/apis/ai_answers/google_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 问 Google AI 模式一个问题，拿到完整回答，以及引用的网站和回答里的链接。用来看你的品牌有没有被提到、AI 参考了哪些网站 | $0.006 |
+| [Gemini 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/gemini/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 问 Gemini 一个问题，拿到完整回答，以及引用的网页。用来看你的品牌有没有被提到、AI 参考了哪些网站 | $0.006 |
+| [Perplexity 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/perplexity/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 问 Perplexity 一个问题，拿到完整回答，以及引用的网页。用来看你的品牌有没有被提到、AI 参考了哪些网站 | $0.006 |
+| [Copilot 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 问 Copilot 一个问题，拿到完整回答，以及引用的网页。用来看你的品牌有没有被提到、AI 参考了哪些网站 | $0.006 |
 
 ---
 

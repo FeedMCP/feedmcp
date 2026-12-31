@@ -1,6 +1,6 @@
 ---
-title: "Facebook API：5 个接口，按次付费 | FeedMCP"
-description: "Facebook 数据接口：内容、评论和账号，每次 $0.006 起，失败不收费，不需要 Facebook 账号。"
+title: "Facebook API：7 个接口，按次付费 | FeedMCP"
+description: "Facebook 数据接口：内容、评论、账号、Marketplace 商品和搜索，每次 $0.003 起，失败不收费，不需要 Facebook 账号。"
 canonical: "https://feedmcp.com/zh/apis/facebook/"
 ---
 [数据接口](../apis.md) / Facebook
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 
 # Facebook 数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 5 个 Facebook 公开数据接口，覆盖内容、评论和账号，每次 **$0.006 起**，纯按次付费（无月费）、**失败不收费**。不需要 Facebook 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 7 个 Facebook 公开数据接口，覆盖内容、评论、账号、Marketplace 商品和搜索，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要 Facebook 账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
-## 5 个接口
+## 7 个接口
 
 ### 内容（2）
 
@@ -37,6 +37,13 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 | --- | --- | --- |
 | [Facebook 视频字幕](https://feedmcp.com/zh/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | Facebook 视频帖或 Reel 说了什么，全文；先用平台字幕，没有就 AI 转写（2 分钟以内的视频） | $0.006 |
 
+### Marketplace 二手商品（2）
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [Facebook Marketplace 搜索](https://feedmcp.com/zh/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词和城市搜 Facebook Marketplace 的二手商品：标题、价格、所在城市、发布时间和主图，每页 20 个，可往后翻页 | $0.006 |
+| [Facebook Marketplace 商品详情](https://feedmcp.com/zh/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个 Facebook Marketplace 商品的标题、描述、价格、成色、所在城市、发布时间、是否已卖出、交付方式、参数、图片和卖家评分 | $0.003 |
+
 ## 一个典型用法和它的花费
 
 取一条 Facebook 内容下面的一页评论（条数由平台决定，一般 10–40 条）：每页 $0.006，翻几页付几次。
@@ -47,13 +54,13 @@ canonical: "https://feedmcp.com/zh/apis/facebook/"
 
 - 「看看这条 Facebook 内容下面大家在吐槽什么，按点赞排前 20 条」
 - 「这个 Facebook 账号最近 10 条内容的数据怎么样」
-- 「这个 Facebook 账号最近一周发了什么，挑浏览最多的 3 条」
+- 「在 Facebook 上搜一下露营装备，挑互动最高的 10 条」
 
 ## 常见问题
 
 ### Facebook 接口多少钱？
 
-每次 $0.006 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.003 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要 Facebook 账号或者登录吗？
 

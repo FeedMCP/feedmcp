@@ -74,7 +74,7 @@ if __name__ == "__main__":
         export_comments(notes[0]["id"], max_pages=3)
 ```
 
-> **更省代码的方式**：也可以直接安装官方零依赖 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）调用 `client.call()`、`client.paginate()` 与跨平台 `client.search_posts()`，或在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) / [GitHub 194 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) 中直接查阅和试调参数。
+> **更省代码的方式**：也可以直接安装官方零依赖 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）调用 `client.call()`、`client.paginate()` 与跨平台 `client.search_posts()`，或在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) / [GitHub 237 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) 中直接查阅和试调参数。
 
 ## 费用估算
 
@@ -107,7 +107,7 @@ FeedMCP 在服务端处理了签名、风控与令牌校验，你的 Python 脚�
 
 ### 除了笔记和评论，这套 Python 写法能查小红书蒲公英（PGY）数据吗？
 
-可以。用同一把 API Key 即可调用全部 15 个蒲公英接口（达人报价/粉丝画像/笔记表现/关键词热度，均 $0.04/次），完整路径见 [小红书 22 个接口列表](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+可以。用同一把 API Key 即可调用全部 15 个蒲公英接口（达人报价/粉丝画像/笔记表现/关键词热度，均 $0.04/次），完整路径见 [小红书 24 个接口列表](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ### 没有代码基础，能在 AI 里直接完成同样的事吗？
 

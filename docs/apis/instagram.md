@@ -71,7 +71,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
-### Do I need a Instagram account?
+### Do I need an Instagram account?
 
 No. Only public data is read; no platform account, cookie or authorisation is needed.
 

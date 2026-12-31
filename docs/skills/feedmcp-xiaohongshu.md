@@ -1,11 +1,11 @@
 ---
 title: "Xiaohongshu (RedNote) data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's Xiaohongshu (RedNote) data Agent Skill: use it when the user needs public Xiaohongshu (RedNote) data. Claude, Codex, Cursor and other agents call 22 endpoints step by step. Failed calls are free."
+description: "FeedMCP's Xiaohongshu (RedNote) data Agent Skill: use it when the user needs public Xiaohongshu (RedNote) data. Claude, Codex, Cursor and other agents call 24 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-xiaohongshu/"
 ---
 # Xiaohongshu (RedNote) data (Agent Skill)
 
-FeedMCP's Xiaohongshu (RedNote) data Agent Skill: use it when the user needs public Xiaohongshu (RedNote) data. Claude, Codex, Cursor and other agents call 22 endpoints step by step. Failed calls are free.
+FeedMCP's Xiaohongshu (RedNote) data Agent Skill: use it when the user needs public Xiaohongshu (RedNote) data. Claude, Codex, Cursor and other agents call 24 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
@@ -39,6 +39,8 @@ FeedMCP's Xiaohongshu (RedNote) data Agent Skill: use it when the user needs pub
 | [`xiaohongshu.pgy.keywords.metrics`](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | PGY keyword overview | $0.06 |
 | [`xiaohongshu.pgy.keywords.history`](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | PGY keyword daily index | $0.06 |
 | [`xiaohongshu.pgy.keywords.related`](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | PGY related keywords | $0.06 |
+| [`xiaohongshu.shop.products.search`](https://feedmcp.com/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Xiaohongshu shop product search | $0.025 |
+| [`xiaohongshu.shop.products.get`](https://feedmcp.com/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Xiaohongshu shop product | $0.025 |
 
 ## Steps
 

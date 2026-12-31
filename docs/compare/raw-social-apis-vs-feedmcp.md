@@ -8,21 +8,21 @@ canonical: "https://feedmcp.com/compare/raw-social-apis-vs-feedmcp/"
 
 # Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls
 
-Raw social media APIs often offer several Web and App variants per platform, with different response shapes and deeply nested JSON. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 21 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
+Raw social media APIs often offer several Web and App variants per platform, with different response shapes and deeply nested JSON. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 33 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
 
 ## Side-by-side comparison
 
 | Criteria | FeedMCP (Unified AI Data Layer + MCP) | Raw social media APIs |
 | --- | --- | --- |
 | Upstream coverage | Combines **multiple global & Chinese sources**: China social + WeChat Index + global social + 4 Ad Libraries + TikTok Shop + transcripts | Usually platform-specific, with ad library and specialized feature coverage varying by service |
-| Response JSON shape | **Unified schema across all 21 platforms** (compact, predictable fields; saves >85% LLM tokens) | Raw internal App/Web payloads (hundreds of deeply nested fields that bloat LLM context) |
-| Endpoint curation | **1 canonical, live-verified endpoint per action** (194 total) | Multiple Web and App variants may require continued evaluation and adaptation |
+| Response JSON shape | **Unified schema across all 33 platforms** (compact, predictable fields; saves >85% LLM tokens) | Raw internal App/Web payloads (hundreds of deeply nested fields that bloat LLM context) |
+| Endpoint curation | **1 canonical, live-verified endpoint per action** (237 total) | Multiple Web and App variants may require continued evaluation and adaptation |
 | MCP & Agent UX | Hosted `https://api.feedmcp.com/mcp` with 4 compact tools (`find`, `describe`, `call`, `account`) | Agent integrations often require a wrapper and a curated tool list |
 | Spend safety | `X-Max-Price` ceiling + 24h `Idempotency-Key` replay + per-key budget caps | Per-call caps and idempotency depend on the service |
 
 ## When FeedMCP is the right fit
 
-- You want Claude, Cursor or your backend to query 21 platforms with one parser instead of maintaining 21 platform-specific JSON normalizers
+- You want Claude, Cursor or your backend to query 33 platforms with one parser instead of maintaining 33 platform-specific JSON normalizers
 - You need WeChat Index, Meta/Google/LinkedIn Ad Libraries, AI video transcripts or $0.0005/item X threads under the same API key
 
 ## When another option makes more sense
@@ -39,7 +39,7 @@ Raw social media APIs often offer several Web and App variants per platform, wit
 
 ### Raw social media APIs vs FeedMCP: unified schema, hosted MCP and spend controls
 
-Raw social media APIs often offer several Web and App variants per platform, with different response shapes and deeply nested JSON. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 21 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
+Raw social media APIs often offer several Web and App variants per platform, with different response shapes and deeply nested JSON. **FeedMCP combines multiple global and Chinese data sources into one normalized JSON schema across 33 platforms, with hosted MCP, `X-Max-Price` guardrails and failed-call protection.**
 
 ### Can I test FeedMCP data quality before paying?
 

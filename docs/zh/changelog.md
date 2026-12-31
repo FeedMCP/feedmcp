@@ -9,6 +9,14 @@ canonical: "https://feedmcp.com/zh/changelog/"
 
 按次接口每次 $0.003 起，按条接口每条 $0.0005 起。部分接口可能自动使用更高的备用档位。[查看完整价目表与备用价格](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)
 
+## 2026-12-31 · 新增 GEO：ChatGPT、Gemini、Perplexity 等 6 个 AI 的回答和引用来源
+
+新增 6 个接口：把一个问题发给 ChatGPT、Google AI 概览、Google AI 模式、Gemini、Perplexity 或 Copilot，拿到完整回答和引用的来源。返回是新的 `answer` 对象。AI 答得慢时会先返回 `processing` 和 `task_id`，过一会儿凭它来取；拿到回答才收费，同一个回答只收一次。现在一共 33 个平台、237 个接口。
+
+## 2026-12-31 · 新增电商数据：京东、1688、拼多多、闲鱼、亚马逊、eBay、速卖通、沃尔玛等
+
+新增 37 个接口：京东商品搜索、评价和详情图，1688 商品搜索、详情、以图搜货、店铺、店铺商品和工厂档案，拼多多搜索和店铺商品，闲鱼搜索和详情，亚马逊商品搜索、详情、评价、畅销榜和类目商品，速卖通搜索、详情和评价，沃尔玛搜索和评价，阿里国际站搜索和详情，eBay 搜索、已成交和详情，Etsy、Temu 搜索和详情，Facebook Marketplace 搜索和详情，小红书商品搜索和详情，抖音商品详情。商品和评价沿用已有的统一格式，店铺和工厂是新的 `shop` 对象。搜不到、商品已下架或没有评价都不收费。
+
 ## 2026-12-24 · 新增必须先登录的 MCP 地址
 
 有些客户端连上 `https://api.feedmcp.com/mcp` 后不会提示登录。现在可以改用 `https://api.feedmcp.com/mcp/login`：一连接就要求在浏览器里登录 FeedMCP，工具和价格不变，API Key 也能用。原来的地址照常可用。

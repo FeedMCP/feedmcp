@@ -1,35 +1,35 @@
 ---
-title: "2026-12-30 Bilibili Hot Search | FeedMCP"
-description: "2026-12-30 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
+title: "2026-12-31 Bilibili Hot Search | FeedMCP"
+description: "2026-12-31 Bilibili Hot Search live rankings and daily archive (API: bilibili.trends.list, $0.002/call)."
 canonical: "https://feedmcp.com/tools/hot-search/bilibili/"
 ---
 
-# 2026-12-30 Bilibili Hot Search | FeedMCP
+# 2026-12-31 Bilibili Hot Search | FeedMCP
 
-Fetched at: 2026-12-30T04:00:28.300Z · API: `bilibili.trends.list` ($0.002/call)
+Fetched at: 2026-12-31T04:00:26.791Z · API: `bilibili.trends.list` ($0.002/call)
 
 | # | Topic | Heat |
 | --- | --- | --- |
-| 1 | 勇士具备争冠实力了吗 | 8.7M |
-| 2 | 周杰伦新年单曲MV上线 | 5.7M |
-| 3 | C罗称1000球比欧冠冠军重要 | 1.5M |
-| 4 | 美国打击古巴细节曝光 | 890.0K |
-| 5 | 勇士奇才交易谁赚谁亏 | 774.2K |
-| 6 | 埃及UP主怎么看替法老疼的人 | 742.9K |
-| 7 | 2026年度性情艺人大赏 | 667.7K |
-| 8 | 用AI模拟重走一遍2026 | 515.7K |
-| 9 | 名记称浓眉哥被交易至勇士 | 490.0K |
-| 10 | 拆解AI打假论文背后利益链 | 483.2K |
-| 11 | GG vs MRC IVL秋季赛 | 483.2K |
-| 12 | 中国好声音但唐诗宋词 | 483.2K |
-| 13 | UP主原创志怪动画成仙 | 483.2K |
-| 14 | 2026年度时刻高燃混剪 | 483.2K |
-| 15 | 原神冰之女皇动画MV | 483.0K |
-| 16 | 追梦结束14年勇士生涯 | 475.4K |
-| 17 | 欧洲AD说BLG简直是灭霸 | 468.8K |
-| 18 | 假如孔乙己成为当代程序员 | 452.4K |
-| 19 | 贾冰版烧烤牛肉来了 | 446.3K |
-| 20 | 终末地2.0版本PV | 441.7K |
+| 1 | 王骁给2026的关键词是独立 | 6.4M |
+| 2 | 鸣潮哀莫西什实机演示 | 5.9M |
+| 3 | 中国AI应该停止开源吗 | 1.9M |
+| 4 | 东北天然脆皮捏捏沉浸式体验 | 855.4K |
+| 5 | 假如全国大学校徽赛跑谁最快 | 738.5K |
+| 6 | 任小粟开启壁垒内新生活 | 489.5K |
+| 7 | 反对Anthropic到底在反对什么 | 415.2K |
+| 8 | AI快速迭代我们怎么过好生活 | 404.3K |
+| 9 | 俄美商定1月举行乌克兰问题谈判 | 396.6K |
+| 10 | Grok 4.8灰测建模能力 | 395.0K |
+| 11 | 绝区零世界观pv | 395.0K |
+| 12 | 为流萤做了60棒创作接龙 | 395.0K |
+| 13 | 北极熊体验洛克S6赛季 | 395.0K |
+| 14 | 蛋仔羊村系列更新了 | 395.0K |
+| 15 | 2026年度热歌热梗串烧 | 395.0K |
+| 16 | 中国好声音但唐诗宋词 | 395.0K |
+| 17 | 2027俄乌战争将走向何方 | 395.0K |
+| 18 | 李蠕蠕的2026年终总结 | 395.0K |
+| 19 | 复盘2026年AI数学能力进展 | 395.0K |
+| 20 | 埃及UP主怎么看替法老疼的人 | 395.0K |
 
 HTML: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools
 

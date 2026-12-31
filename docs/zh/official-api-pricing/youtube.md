@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/youtube/"
 
 **YouTube Data API v3 不收调用费（$0）**。每个项目默认每天有 100 次 `search.list`、100 次 `videos.insert`，其他接口合计共享 10,000 配额单位，按太平洋时间午夜重置。字幕下载耗 200 单位并要求对视频有编辑权限，扩容需经 Google 合规审核。使用 **FeedMCP** 无需 Google Cloud 项目或配额申请：YouTube 搜索、视频详情、频道列表和评论均为 **$0.003/次**，公开视频字幕/逐字稿为 **$0.006/次**；注册送 $0.10 试用额度（可调 33 次搜索），失败、超时和对象不存在全部不收费。
 
-核对日期：2026-12-30 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-31 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## YouTube官方 API 怎么收费？配额与门槛一览
 
@@ -69,7 +69,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=Hz033eUq6Qw" \
 
 - **失败、超时、404 全部不收费**：不像部分第三方 API 在平台失败或超时后照常扣费，FeedMCP 每次返回都标明 `charged` 字段。
 - **无月费、余额永不过期**：按次付费，无需 $200/月固定订阅或企业年框合同，注册即送 $0.10 试用。
-- **21 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
+- **33 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
 - **三层防刷爆护栏**：单 Key 花费上限 + `X-Max-Price` 单次封顶 + 24 小时 `Idempotency-Key` 幂等重放免费。
 
 ## 常见问题
@@ -92,7 +92,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=Hz033eUq6Qw" \
 
 ## 官方参考来源
 
-本页关于YouTube官方规则的说明核对于 2026-12-30，原始文档见：
+本页关于YouTube官方规则的说明核对于 2026-12-31，原始文档见：
 
 - [YouTube Data API：快速入门与配额说明](https://developers.google.com/youtube/v3/getting-started)
 - [YouTube Data API：各接口配额消耗计算表](https://developers.google.com/youtube/v3/determine_quota_cost)

@@ -1,11 +1,11 @@
 ---
 title: "抖音数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「抖音数据」Agent Skill：用户需要抖音的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 29 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「抖音数据」Agent Skill：用户需要抖音的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 30 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-douyin/"
 ---
 # 抖音数据（Agent Skill）
 
-FeedMCP 的「抖音数据」Agent Skill：用户需要抖音的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 29 个接口拿到真实数据。失败不收费。
+FeedMCP 的「抖音数据」Agent Skill：用户需要抖音的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 30 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
@@ -46,6 +46,7 @@ FeedMCP 的「抖音数据」Agent Skill：用户需要抖音的公开数据时�
 | [`douyin.index.creators.audience.get`](https://feedmcp.com/zh/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 巨量算数达人粉丝画像 | $0.003 |
 | [`douyin.index.creators.videos.list`](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 巨量算数达人热门视频 | $0.003 |
 | [`douyin.users.history`](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 抖音账号每日数据 | $0.003 |
+| [`douyin.shop.products.get`](https://feedmcp.com/zh/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 抖音商品详情 | $0.025 |
 
 ## 做法
 

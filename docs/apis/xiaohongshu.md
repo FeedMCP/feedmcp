@@ -1,6 +1,6 @@
 ---
 title: "Xiaohongshu (RedNote) Data API (2026): Search Notes, Comments, Likes & PGY | FeedMCP"
-description: "No-cookie Xiaohongshu (RedNote) API with 22 endpoints: keyword note search ($0.04), details, likes/collects, paginated comments & replies ($0.03) and 15 PGY creator endpoints. $0.00 on failure; $0.10 free trial."
+description: "No-cookie Xiaohongshu (RedNote) API with 24 endpoints: keyword note search ($0.04), details, likes/collects, paginated comments & replies ($0.03) and 15 PGY creator endpoints. $0.00 on failure; $0.10 free trial."
 canonical: "https://feedmcp.com/apis/xiaohongshu/"
 ---
 [Data APIs](../apis.md) / Xiaohongshu (RedNote)
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/apis/xiaohongshu/"
 
 # Xiaohongshu (RedNote) data API
 
-Call 22 public Xiaohongshu (RedNote) endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.03/call**, pay per call with no subscription and **$0.00 charged on failures**. No Xiaohongshu (RedNote) account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 24 public Xiaohongshu (RedNote) endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, shop products, search and trending from **$0.025/call**, pay per call with no subscription and **$0.00 charged on failures**. No Xiaohongshu (RedNote) account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
-## The 22 endpoints
+## The 24 endpoints
 
 ### Posts (3)
 
@@ -54,6 +54,13 @@ Call 22 public Xiaohongshu (RedNote) endpoints over one unified REST API and hos
 | [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A keyword’s search index, notes, creators, impressions, reads and engagements for each day of about the last three months | $0.06 |
 | [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged | $0.06 |
 
+### Shop (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page | $0.025 |
+| [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales | $0.025 |
+
 ## A typical use and its bill
 
 One page of comments under a Xiaohongshu (RedNote) post (the platform decides how many, usually 10–40): $0.03 ($0.07 / $0.10 on automatic fallback) a page, billed per page.
@@ -70,7 +77,7 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 ### How much does the Xiaohongshu (RedNote) API cost?
 
-From $0.03 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.025 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Xiaohongshu (RedNote) account?
 

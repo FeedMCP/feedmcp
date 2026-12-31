@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/youtube/"
 
 **The YouTube Data API v3 is free ($0)**. Each project defaults to 100 `search.list` calls, 100 `videos.insert` calls and 10,000 shared units for other methods daily, resetting at midnight Pacific Time. Caption downloads cost 200 units and require edit access. Extra quota requires a compliance audit. With **FeedMCP**, YouTube search, video details, channel lists and comments cost **$0.003/call**, and public video transcripts cost **$0.006/call** with no daily quota and no Google Cloud setup—new accounts get $0.10 free trial credit (up to 33 calls) and failed calls are free.
 
-Verified 2026-12-30 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-31 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official YouTube API cost? Quotas & access rules
 
@@ -69,7 +69,7 @@ curl "https://api.feedmcp.com/v1/youtube/videos/transcript/get?id=Hz033eUq6Qw" \
 
 - **Zero charge on failures, timeouts or 404s**: unlike providers that still bill when an upstream platform fails or times out, FeedMCP marks every response with `charged` and bills only on success.
 - **No monthly floor & non-expiring credit**: pay per call with $0.10 free trial credit (no card, no enterprise contract).
-- **One normalized JSON schema across 21 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
+- **One normalized JSON schema across 33 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
 - **Built-in spend guardrails**: per-key spend caps, `X-Max-Price` per-call ceilings and 24-hour `Idempotency-Key` replay.
 
 ## Frequently asked questions
@@ -92,7 +92,7 @@ Never. Errors, timeouts, deleted videos and videos without captions return `char
 
 ## Official sources
 
-Official YouTube pricing and quota details verified on 2026-12-30 from:
+Official YouTube pricing and quota details verified on 2026-12-31 from:
 
 - [YouTube Data API: Getting started & quota usage](https://developers.google.com/youtube/v3/getting-started)
 - [YouTube Data API: Quota cost calculator](https://developers.google.com/youtube/v3/determine_quota_cost)

@@ -43,7 +43,7 @@ Returned by: [`xiaohongshu.notes.get`](https://feedmcp.com/apis/xiaohongshu/note
 
 ## Comment <code>comment</code>
 
-Returned by: [`xiaohongshu.notes.comments.list`](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`douyin.videos.comments.list`](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_mp.articles.comments.list`](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`weibo.posts.comments.list`](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`bilibili.videos.comments.list`](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.videos.comments.list`](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.shop.products.reviews.list`](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`youtube.videos.comments.list`](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`instagram.posts.comments.list`](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`x.posts.replies.list`](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`threads.posts.replies.list`](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`reddit.posts.comments.list`](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`facebook.posts.comments.list`](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`kuaishou.videos.comments.list`](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_channels.videos.comments.list`](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`zhihu.answers.comments.list`](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.videos.comments.replies.list`](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`douyin.videos.comments.replies.list`](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`xiaohongshu.notes.comments.replies.list`](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`kuaishou.videos.comments.replies.list`](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`zhihu.comments.replies.list`](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`weibo.comments.replies.list`](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`instagram.posts.comments.replies.list`](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`bilibili.videos.comments.replies.list`](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_mp.articles.comments.replies.list`](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`youtube.videos.comments.replies.list`](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_channels.videos.comments.replies.list`](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)
+Returned by: [`xiaohongshu.notes.comments.list`](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`douyin.videos.comments.list`](https://feedmcp.com/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_mp.articles.comments.list`](https://feedmcp.com/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`weibo.posts.comments.list`](https://feedmcp.com/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`bilibili.videos.comments.list`](https://feedmcp.com/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.videos.comments.list`](https://feedmcp.com/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.shop.products.reviews.list`](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`youtube.videos.comments.list`](https://feedmcp.com/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`instagram.posts.comments.list`](https://feedmcp.com/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`x.posts.replies.list`](https://feedmcp.com/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`threads.posts.replies.list`](https://feedmcp.com/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`reddit.posts.comments.list`](https://feedmcp.com/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`facebook.posts.comments.list`](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`kuaishou.videos.comments.list`](https://feedmcp.com/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_channels.videos.comments.list`](https://feedmcp.com/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`zhihu.answers.comments.list`](https://feedmcp.com/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.videos.comments.replies.list`](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`douyin.videos.comments.replies.list`](https://feedmcp.com/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`xiaohongshu.notes.comments.replies.list`](https://feedmcp.com/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`kuaishou.videos.comments.replies.list`](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`zhihu.comments.replies.list`](https://feedmcp.com/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`weibo.comments.replies.list`](https://feedmcp.com/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`instagram.posts.comments.replies.list`](https://feedmcp.com/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`bilibili.videos.comments.replies.list`](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_mp.articles.comments.replies.list`](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`youtube.videos.comments.replies.list`](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`wechat_channels.videos.comments.replies.list`](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`jd.products.reviews.list`](https://feedmcp.com/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`amazon.products.reviews.list`](https://feedmcp.com/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`aliexpress.products.reviews.list`](https://feedmcp.com/apis/aliexpress/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`walmart.products.reviews.list`](https://feedmcp.com/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)
 
 | Field | Type | Description |
 | --- | --- | --- |
@@ -56,10 +56,15 @@ Returned by: [`xiaohongshu.notes.comments.list`](https://feedmcp.com/apis/xiaoho
 | `likes` | number \| null | Likes (score on Reddit, reactions on Facebook) |
 | `reply_count` | number \| null | Replies |
 | `replies_token` | string \| null | Token for this comment’s replies (YouTube only; pass it to the replies endpoint) |
-| `rating` | number \| null | Stars, 1–5 (TikTok Shop reviews only) |
-| `variant` | string \| null | Variant bought (TikTok Shop reviews only) |
-| `images` | string[] | Buyer photos (TikTok Shop reviews only) |
-| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop reviews only) |
+| `rating` | number \| null | Stars, 1–5 (product reviews only) |
+| `variant` | string \| null | Variant bought (product reviews only) |
+| `images` | string[] | Buyer photos (product reviews only) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon and Walmart reviews) |
+| `title` | string | Review title (Amazon and Walmart) |
+| `original_text` | string | The review as written; AliExpress only, when text is an English translation |
+| `videos` | string[] | Buyer videos (JD.com reviews only, when there are any) |
+| `location` | string | Reviewer's province or country (JD.com, Amazon and AliExpress) |
+| `follow_up` | {text, created_at} | Follow-up review (JD.com and AliExpress, when the buyer wrote one) |
 
 ## Account <code>account</code>
 
@@ -134,25 +139,47 @@ Returned by: [`tiktok.ads.search`](https://feedmcp.com/apis/tiktok/ads/search/?u
 | `impressions` | {min, max} \| null | Impression range (when the library publishes it; reach range on TikTok) |
 | `paid_by` | string \| null | Who paid (LinkedIn, and political ads on Meta) |
 
+## AI answer <code>answer</code>
+
+Returned by: [`ai_answers.chatgpt.get`](https://feedmcp.com/apis/ai_answers/chatgpt/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ai_answers.google_ai_overview.get`](https://feedmcp.com/apis/ai_answers/google_ai_overview/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ai_answers.google_ai_mode.get`](https://feedmcp.com/apis/ai_answers/google_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ai_answers.gemini.get`](https://feedmcp.com/apis/ai_answers/gemini/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ai_answers.perplexity.get`](https://feedmcp.com/apis/ai_answers/perplexity/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ai_answers.copilot.get`](https://feedmcp.com/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `platform` | string | Always ai_answers |
+| `type` | string | Always answer |
+| `engine` | string | Which AI, as in the endpoint name, such as chatgpt or gemini |
+| `status` | string | completed, or processing: still answering and not charged yet; call again later with only task_id |
+| `task_id` | string | Collects this answer, valid for 24 hours. Collecting an answer you already paid for is free |
+| `retry_after_seconds` | number | Suggested seconds to wait before calling again (only while processing) |
+| `prompt` | string \| null | The question asked |
+| `text` | string | The answer as plain text |
+| `markdown` | string \| null | The answer with headings, lists and tables |
+| `country` | string \| null | Country it was asked from (null for Perplexity and Copilot, which have no country option) |
+| `citations` | object[] | Sources the answer cites: position, url, title and site. The two Google ones give the site, not the exact page |
+| `links` | object[] | Links inside the answer text: url, text and site |
+| `answered_at` | string \| null | When it was answered, ISO 8601, UTC |
+
 ## Product <code>product</code>
 
-Returned by: [`tiktok.shop.products.search`](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.shop.products.get`](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.shop.sellers.products.list`](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)
+Returned by: [`tiktok.shop.products.search`](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.shop.products.get`](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`tiktok.shop.sellers.products.list`](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`xiaohongshu.shop.products.search`](https://feedmcp.com/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`xiaohongshu.shop.products.get`](https://feedmcp.com/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`douyin.shop.products.get`](https://feedmcp.com/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`jd.products.search`](https://feedmcp.com/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`alibaba1688.products.search`](https://feedmcp.com/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`alibaba1688.products.get`](https://feedmcp.com/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`alibaba1688.products.image.search`](https://feedmcp.com/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`amazon.products.search`](https://feedmcp.com/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`amazon.products.get`](https://feedmcp.com/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`amazon.bestsellers.list`](https://feedmcp.com/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`amazon.categories.products.list`](https://feedmcp.com/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`jd.products.images.get`](https://feedmcp.com/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`alibaba1688.shops.products.list`](https://feedmcp.com/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`pinduoduo.products.search`](https://feedmcp.com/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`pinduoduo.shops.products.list`](https://feedmcp.com/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`xianyu.products.search`](https://feedmcp.com/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`xianyu.products.get`](https://feedmcp.com/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ebay.products.search`](https://feedmcp.com/apis/ebay/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ebay.products.sold.search`](https://feedmcp.com/apis/ebay/products/sold/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`ebay.products.get`](https://feedmcp.com/apis/ebay/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`etsy.products.search`](https://feedmcp.com/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`etsy.products.get`](https://feedmcp.com/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`temu.products.search`](https://feedmcp.com/apis/temu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`temu.products.get`](https://feedmcp.com/apis/temu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`facebook.marketplace.products.search`](https://feedmcp.com/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`facebook.marketplace.products.get`](https://feedmcp.com/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`aliexpress.products.search`](https://feedmcp.com/apis/aliexpress/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`aliexpress.products.get`](https://feedmcp.com/apis/aliexpress/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`walmart.products.search`](https://feedmcp.com/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`alibaba.products.search`](https://feedmcp.com/apis/alibaba/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`alibaba.products.get`](https://feedmcp.com/apis/alibaba/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)
 
 | Field | Type | Description |
 | --- | --- | --- |
 | `id` | string | Product ID; pass it to the product and review endpoints |
-| `platform` | string | Platform: tiktok |
+| `platform` | string | Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook |
 | `url` | string \| null | Product page link |
 | `title` | string \| null | Product title |
 | `images` | string[] | Product images (the main image only in lists) |
 | `price.amount` | number \| null | Price |
 | `price.original` | number \| null | List price (only when discounted) |
+| `price.max` | number | Top of the price range (1688, Xianyu and AliExpress product endpoints, and Alibaba.com, when variants or quantities differ in price; amount is the lowest) |
+| `price.after_discount` | number | Lower price than amount: after subsidies and coupons on Pinduoduo search, or the running promotion on Alibaba.com |
 | `price.currency` | string \| null | Currency, such as USD |
 | `rating` | number \| null | Rating out of 5 |
 | `review_count` | number \| null | Reviews |
 | `sold_count` | number \| null | Units sold |
 | `category` | string \| null | The most specific category |
-| `shop.id` | string \| null | Shop ID; pass it to the shop's product list |
+| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list |
 | `shop.name` | string \| null | Shop name |
 | `shop.rating` | number \| null | Shop rating (product endpoint only) |
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
@@ -162,6 +189,74 @@ Returned by: [`tiktok.shop.products.search`](https://feedmcp.com/apis/tiktok/sho
 | `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
 | `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
 | `variants[].stock` | number \| null | Units in stock for this variant |
+| `variants[].image` | string \| null | Picture of this variant |
+| `brand` | string | Brand (Amazon, eBay and Temu product endpoints) |
+| `in_stock` | boolean | In stock or not |
+| `stock` | number | Total units in stock |
+| `good_rate` | number | Positive-review rate, 0–1 (JD.com search only) |
+| `repurchase_rate` | number | Repurchase rate, 0–1 (1688 search only) |
+| `min_order / unit` | number / string | Minimum order and its unit (1688 and Alibaba.com) |
+| `price_tiers` | {min, max, price}[] | Price by quantity; a null max means and above (Alibaba.com only) |
+| `shop.url` | string | Link of the shop or seller |
+| `shop.self_operated` | boolean | Sold by the platform itself (JD.com only) |
+| `shop.years` | number | Years the supplier has been on the platform (1688 search and Alibaba.com) |
+| `shop.review_count` | number | Reviews or feedback the shop or seller has |
+| `shop.good_rate` | number | Positive feedback rate of the shop or seller, 0–1 (eBay, and AliExpress product endpoint) |
+| `shop.country` | string | Country of the shop or supplier |
+| `shop.on_time_rate` | number | Supplier's on-time delivery rate, 0–1 (Alibaba.com product endpoint only) |
+| `shop.products` | number | Items the shop or seller lists |
+| `condition` | string \| null | Condition, as the platform words it |
+| `listing_type` | string | Buy It Now or Auction |
+| `sold_at` | string \| null | Date it sold |
+| `sold` | boolean \| null | Already sold or not |
+| `location` | string \| null | Where the item is |
+| `posted_at` | string \| null | When it was listed |
+| `want_count` | number \| null | How many people want it (Xianyu only) |
+| `view_count / collect_count` | number \| null | Views and favorites (Xianyu listing endpoint only) |
+| `sponsored` | boolean | Sponsored placement or not (Amazon category products, AliExpress and Alibaba.com search) |
+| `rank` | number | Position on the list, counted on across pages |
+| `bestseller_ranks` | {rank, category}[] | Best seller rank by category (Amazon only) |
+| `tags` | string[] | Promotion, service or product labels |
+| `options` | {name, values}[] | Variant options (Douyin, Etsy and Alibaba.com, without a price for each) |
+| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"} |
+| `detail_images` | string[] | Pictures in the product description |
+| `videos` | string[] | Product videos (Temu, AliExpress and Alibaba.com product endpoints) |
+| `shipping` | {fee, from, text} | Shipping fee, origin and note; a fee of 0 is free shipping |
+
+## Shop <code>shop</code>
+
+Returned by: [`alibaba1688.shops.get`](https://feedmcp.com/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)、[`alibaba1688.factories.get`](https://feedmcp.com/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs)
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | string | Seller member ID; pass it to the shop's product list and the factory profile |
+| `platform` | string | Platform: alibaba1688 |
+| `url` | string \| null | Shop link |
+| `name` | string \| null | Shop name |
+| `rating` | number \| null | Service rating out of 5 |
+| `followers` | number \| null | Followers (shop endpoint only) |
+| `years` | number \| null | Years on the platform |
+| `badges` | string[] | Platform badges, in Chinese: 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship) |
+| `impressions` | {name, count}[] | Buyers' impression tags and how often each came up |
+| `attributes` | {name, value}[] | Basic facts, such as founding year and floor area |
+| `description` | string \| null | About the factory |
+| `location / address` | string \| null | City and full address |
+| `established_at` | string \| null | Founding date |
+| `main_products` | string[] | Main products |
+| `employees` | string \| null | Staff, such as 101~200人 |
+| `factory_area_m2` | number \| null | Floor area in square metres |
+| `production_lines` | number \| null | Production lines |
+| `equipment` | {name, model, brand, count}[] | Equipment |
+| `processing_modes` | string[] | Processing modes, such as to drawing or to sample |
+| `min_order` | string \| null | Minimum order |
+| `annual_sales / monthly_output` | string \| null | Yearly sales and monthly output |
+| `own_brands / patent_count` | string[] / number | Own brands and patents |
+| `certifications / audits` | string[] | Certificates and third-party audits |
+| `vat_invoice` | boolean \| null | Issues VAT invoices or not |
+| `repurchase_rate / response_rate / fulfillment_rate` | number \| null | Repurchase, response and fulfilment rates, 0–1 |
+| `rankings` | {name, rank}[] | Rankings it is on, with position |
+| `company` | object \| null | Business registration: name, credit_code, registered_capital, type, established_at, address and business_scope |
+| `images / videos` | string[] | Factory photos and videos |
 
 ## Creator <code>creator</code>
 

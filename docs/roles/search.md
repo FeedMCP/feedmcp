@@ -1,5 +1,5 @@
 ---
-title: "Multi-Platform Social Media Search & Brand Mention API（36 endpoints，$0.0006 and up） | FeedMCP"
+title: "Multi-Platform Social Media Search & Brand Mention API（35 endpoints，$0.0006 and up） | FeedMCP"
 description: "Search posts, videos, notes, accounts and products by keyword across 18+ global and Chinese social platforms behind one API key."
 canonical: "https://feedmcp.com/roles/search/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/roles/search/"
 
 Track how users discuss your brand, competitors or category across global and Chinese social networks. Every `*.search` endpoint returns normalized `post` or `account` objects with consistent engagement and author fields.
 
-## All 36 endpoints and prices
+## All 35 endpoints and prices
 
 | Platform | Endpoint | ID | Price |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@ Track how users discuss your brand, competitors or category across global and Ch
 | [Bilibili](https://feedmcp.com/apis/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Bilibili video search](https://feedmcp.com/apis/bilibili/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `bilibili.videos.search` | $0.003 |
 | [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok video search](https://feedmcp.com/apis/tiktok/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.videos.search` | $0.003 |
 | [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok ad search](https://feedmcp.com/apis/tiktok/ads/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.ads.search` | $0.006 |
-| [TikTok](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `tiktok.shop.products.search` | $0.006 |
 | [YouTube](https://feedmcp.com/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [YouTube video search](https://feedmcp.com/apis/youtube/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `youtube.videos.search` | $0.003 |
 | [Instagram](https://feedmcp.com/apis/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Instagram reels search](https://feedmcp.com/apis/instagram/reels/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `instagram.reels.search` | $0.006 |
 | [X (Twitter)](https://feedmcp.com/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [X post search](https://feedmcp.com/apis/x/posts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `x.posts.search` | $0.01 |
@@ -61,7 +60,7 @@ With the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&ut
 
 ### Which platforms are covered by the Multi-Platform Social Media Search & Brand Mention API, and how much does it cost?
 
-Covers **36 normalized endpoints** starting at **$0.0006 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
+Covers **35 normalized endpoints** starting at **$0.0006 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
 
 ### Do all platforms return the same JSON field structure?
 
@@ -74,7 +73,7 @@ Yes. FeedMCP normalizes every platform into shared [standard objects](https://fe
 - [Real-Time Trending Topics & Search Index API](https://feedmcp.com/roles/trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Cross-Platform Ad Library API (Meta, Google, TikTok & LinkedIn)](https://feedmcp.com/roles/ads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Creator Marketing & Influencer Rate Card API (Douyin Xingtu & Xiaohongshu PGY)](https://feedmcp.com/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
-- [Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
+- [E-commerce Product & Buyer Review API (Amazon, Walmart, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 
 ---
 

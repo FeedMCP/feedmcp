@@ -1,25 +1,25 @@
 ---
-title: "2026-12-30 X (Twitter) 热门趋势 | FeedMCP"
-description: "2026-12-30 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
+title: "2026-12-31 X (Twitter) 热门趋势 | FeedMCP"
+description: "2026-12-31 X (Twitter) 热门趋势实时热度排名与历史存档（API: x.trends.list，$0.002/次）。"
 canonical: "https://feedmcp.com/zh/tools/hot-search/x/"
 ---
 
-# 2026-12-30 X (Twitter) 热门趋势 | FeedMCP
+# 2026-12-31 X (Twitter) 热门趋势 | FeedMCP
 
-抓取时间: 2026-12-30T04:00:31.306Z · API: `x.trends.list` ($0.002/call)
+抓取时间: 2026-12-31T04:00:29.938Z · API: `x.trends.list` ($0.002/call)
 
 | # | 热搜词 | 热度 |
 | --- | --- | --- |
-| 1 | Cooper Flagg | 1.6 万 |
-| 2 | Giannis | 1.3 万 |
-| 3 | Clemson | 1.6 万 |
-| 4 | #PopTartsBowl | — |
-| 5 | Mavs | — |
-| 6 | Schumer | 7.5 万 |
-| 7 | Dabo | — |
-| 8 | baekhyun | 6.7 万 |
-| 9 | Fetterman | 4.5 万 |
-| 10 | #WWENXT | — |
+| 1 | Mensah | 1.3 万 |
+| 2 | Utah | 4.7 万 |
+| 3 | Pro Bowl | 2.0 万 |
+| 4 | Miami | 16.7 万 |
+| 5 | Wayshawn Parker | — |
+| 6 | Dampier | — |
+| 7 | Utes | — |
+| 8 | Dawson | — |
+| 9 | Toney | — |
+| 10 | Grok 5 | — |
 
 HTML: https://feedmcp.com/zh/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-tools
 

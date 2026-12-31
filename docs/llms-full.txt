@@ -1,12 +1,12 @@
 # FeedMCP
 
-> FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (74% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
+> FeedMCP connects 33 social and e-commerce platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (72% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 237 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
-- Pricing tiers at a glance: each call returns a normalized page of 20–50 items, with 74% of endpoints ≤ $0.006/call (TikTok, YouTube, Weibo, Zhihu, Bilibili search & Douyin comments/trends $0.003/call ≈ $0.0001/item; Reddit/LinkedIn/Facebook/Ad Libraries $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), and $0.00 on failures, timeouts or 404s.
+- Pricing tiers at a glance: each call returns a normalized page of 20–50 items, with 72% of endpoints ≤ $0.006/call (TikTok, YouTube, Weibo, Zhihu, Bilibili search & Douyin comments/trends $0.003/call ≈ $0.0001/item; Reddit/LinkedIn/Facebook/Ad Libraries $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), and $0.00 on failures, timeouts or 404s.
 - Base URL `https://api.feedmcp.com`. The key goes in `Authorization: Bearer $FEEDMCP_API_KEY`, never in the URL. An OAuth access token (fmo_…) works in the same header and is billed the same way.
 - Get a free $0.10 trial API key (no card): https://feedmcp.com/console/keys/?utm_source=llms_txt
 - An endpoint ID with dots as slashes is its path: `douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`. Parameters in the query string, or POST JSON.
@@ -147,6 +147,8 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Facebook post](https://feedmcp.com/apis/facebook/posts/get/): `facebook.posts.get`, $0.006. One public post: text, image, author, time, reactions, comments, shares and views
 - [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/): `facebook.posts.comments.list`, $0.006. Comments under a public post: text, time, author, reactions and reply count, 10 a page
 - [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/): `facebook.posts.transcript.get`, $0.006. What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise
+- [Facebook Marketplace search](https://feedmcp.com/apis/facebook/marketplace/products/search/): `facebook.marketplace.products.search`, $0.006. Search Facebook Marketplace listings by keyword and city: title, price, city, posting time and image, 20 a page, page by page
+- [Facebook Marketplace listing](https://feedmcp.com/apis/facebook/marketplace/products/get/): `facebook.marketplace.products.get`, $0.003. One Facebook Marketplace listing: title, description, price, condition, city, posting time, sold or not, delivery options, attributes, images and the seller's rating
 
 ### Pinterest
 
@@ -192,6 +194,8 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/): `xiaohongshu.pgy.keywords.metrics`, $0.06. A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period
 - [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/): `xiaohongshu.pgy.keywords.history`, $0.06. A keyword’s search index, notes, creators, impressions, reads and engagements for each day of about the last three months
 - [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/): `xiaohongshu.pgy.keywords.related`, $0.06. What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged
+- [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/): `xiaohongshu.shop.products.search`, $0.025. Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page
+- [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/): `xiaohongshu.shop.products.get`, $0.025. One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales
 
 ### Douyin
 
@@ -224,6 +228,7 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Douyin creator audience (Ocean Engine)](https://feedmcp.com/apis/douyin/index/creators/audience/get/): `douyin.index.creators.audience.get`, $0.003. A creator’s followers by gender, age, province, city, city tier, device brand, device price and interest, with share and TGI
 - [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/): `douyin.index.creators.videos.list`, $0.003. A creator’s top videos over up to 30 days, by likes, comments, shares, new followers, index or newest, 12 per ranking
 - [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/): `douyin.users.history`, $0.003. A Douyin account’s new likes, videos, comments or shares for each recent day
+- [Douyin shop product](https://feedmcp.com/apis/douyin/shop/products/get/): `douyin.shop.products.get`, $0.025. One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop
 
 ### Kuaishou
 
@@ -298,12 +303,87 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/): `bilibili.videos.comments.replies.list`, $0.003. Replies under one Bilibili comment: text, time, author and likes, page by page
 - [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/): `bilibili.users.search`, $0.003. Find Bilibili accounts by keyword: UID, name, avatar and followers, 20 a page
 
+### JD.com
+
+- [JD.com product search](https://feedmcp.com/apis/jd/products/search/): `jd.products.search`, $0.03. Search JD.com products by keyword: title, price, review count, positive-review rate, shop, JD-operated or not, promotion and image, 20 a page, page by page
+- [JD.com product reviews](https://feedmcp.com/apis/jd/products/reviews/list/): `jd.products.reviews.list`, $0.025. A JD.com product's buyer reviews: text, stars, time, variant bought, images, videos and follow-up review, filterable by positive, negative, with photos or with follow-up, about 10 a page, page by page
+- [JD.com product description images](https://feedmcp.com/apis/jd/products/images/get/): `jd.products.images.get`, $0.025. Every picture in the description of a JD.com product, as image links in page order, all in one call
+
+### 1688
+
+- [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/): `alibaba1688.products.search`, $0.01. Search wholesale products on 1688: title, starting price, minimum order, units sold, repurchase rate, supplier and image, filterable by price and city, 20 a page, page by page
+- [1688 product](https://feedmcp.com/apis/alibaba1688/products/get/): `alibaba1688.products.get`, $0.01. One 1688 product: title, price range, minimum order, stock, units sold, price and stock of each variant, attributes, images, ship-from city, shipping fee and supplier
+- [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/): `alibaba1688.products.image.search`, $0.025. Pass the link of a product photo and get the 5 closest products on 1688: title, price, minimum order, orders, supplier and image
+- [1688 shop](https://feedmcp.com/apis/alibaba1688/shops/get/): `alibaba1688.shops.get`, $0.006. One 1688 shop: name, service rating, followers, years on the platform, supplier badges, buyers' impression tags and basic facts; the link of any product it sells works too
+- [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/): `alibaba1688.shops.products.list`, $0.025. What a 1688 shop sells: title, price, list price, minimum order, units sold, listing date and image, by sales, price or newest, 40 a page, up to 10 pages
+- [1688 factory profile](https://feedmcp.com/apis/alibaba1688/factories/get/): `alibaba1688.factories.get`, $0.006. One 1688 factory: address, founding date, staff, floor area, production lines and equipment, yearly sales, processing modes, minimum order, certificates and audits, repurchase, response and fulfilment rates, rankings and business registration
+
+### Pinduoduo
+
+- [Pinduoduo product search](https://feedmcp.com/apis/pinduoduo/products/search/): `pinduoduo.products.search`, $0.025. Search Pinduoduo products by keyword: title, group-buy price, price after coupons, units sold, stock, shop, labels and image, by sales or price, 20 a page, up to 10 pages
+- [Pinduoduo shop products](https://feedmcp.com/apis/pinduoduo/shops/products/list/): `pinduoduo.shops.products.list`, $0.025. What a Pinduoduo shop sells: title, group-buy price, list price and image, up to 20 a page, page by page
+
+### Xianyu (Goofish)
+
+- [Xianyu listing search](https://feedmcp.com/apis/xianyu/products/search/): `xianyu.products.search`, $0.025. Search second-hand listings on Xianyu (Goofish): title, price, location, how many want it, labels, posting time, seller name and image, by newest or price, with a price range, 20 a page, page by page
+- [Xianyu listing](https://feedmcp.com/apis/xianyu/products/get/): `xianyu.products.get`, $0.025. One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold
+
+### Amazon
+
+- [Amazon search](https://feedmcp.com/apis/amazon/products/search/): `amazon.products.search`, $0.01. Search Amazon products by keyword in 11 country stores: title, price, list price, rating, review count and image, 10 a page, page by page
+- [Amazon product](https://feedmcp.com/apis/amazon/products/get/): `amazon.products.get`, $0.006. One Amazon product by ASIN or link: title, brand, price, list price, rating, review count, stock, category, best-seller ranks, bullet points, images and seller
+- [Amazon product reviews](https://feedmcp.com/apis/amazon/products/reviews/list/): `amazon.products.reviews.list`, $0.006. The buyer reviews shown on an Amazon product page: title, text, stars, date, helpful votes and verified purchase, usually about ten
+- [Amazon best sellers](https://feedmcp.com/apis/amazon/bestsellers/list/): `amazon.bestsellers.list`, $0.006. The Amazon Best Sellers list of a category: rank, product, price, rating, review count and image, 20 a page, page by page
+- [Amazon category products](https://feedmcp.com/apis/amazon/categories/products/list/): `amazon.categories.products.list`, $0.03. Products in an Amazon US category: title, price, rating, review count, units bought in the past month, sponsored or not, best-seller rank and image, 24 a page, page by page
+
+### eBay
+
+- [eBay search](https://feedmcp.com/apis/ebay/products/search/): `ebay.products.search`, $0.006. Search live eBay listings on 13 country sites: title, price, condition, shipping, seller and image, filterable by condition and price, 20 a page, page by page
+- [eBay sold listings](https://feedmcp.com/apis/ebay/products/sold/search/): `ebay.products.sold.search`, $0.006. What recently sold on eBay for a keyword: sold price, shipping, sale date, condition, seller and image, on 13 country sites, looking back as many days as you set, 20 a page, page by page
+- [eBay item](https://feedmcp.com/apis/ebay/products/get/): `ebay.products.get`, $0.003. One eBay item: title, price, condition, Buy It Now or auction, stock, units sold, brand, category, item specifics, images, location, shipping, and the seller's feedback score and positive rate
+
+### Etsy
+
+- [Etsy search](https://feedmcp.com/apis/etsy/products/search/): `etsy.products.search`, $0.006. Search Etsy listings: title, price, list price, shop ID, shop rating and review count, and image, by price or newest, in the currency you choose, 20 a page, page by page
+- [Etsy listing](https://feedmcp.com/apis/etsy/products/get/): `etsy.products.get`, $0.006. One Etsy listing: title, description, price, list price, stock, rating, review count, variant options, tags, images, category, ships-from country and shop
+
+### Temu
+
+- [Temu search](https://feedmcp.com/apis/temu/products/search/): `temu.products.search`, $0.006. Search Temu products (US store): title, price, list price, rating, review count, units sold, shop ID and image, by sales, newest or price, about 20 in one call, with no further pages
+- [Temu product](https://feedmcp.com/apis/temu/products/get/): `temu.products.get`, $0.01. One Temu product: title, price, list price, rating, review count, units sold, category, price and stock of each variant, specs, images, video, and the shop's rating, followers and total sales
+
+### AliExpress
+
+- [AliExpress search](https://feedmcp.com/apis/aliexpress/products/search/): `aliexpress.products.search`, $0.006. Search AliExpress products by keyword: title, price, list price, rating, units sold and images, by sales or price, about 20 in one call, with no further pages
+- [AliExpress product](https://feedmcp.com/apis/aliexpress/products/get/): `aliexpress.products.get`, $0.006. One AliExpress product: title, description, price, list price, rating, review count, units sold, price and stock of each variant, shipping fee and origin, specs, images, video and store, for the destination country and currency you choose
+- [AliExpress product reviews](https://feedmcp.com/apis/aliexpress/products/reviews/list/): `aliexpress.products.reviews.list`, $0.006. An AliExpress product's buyer reviews: English translation and original text, stars, date, variant bought, buyer country, photos, helpful votes and follow-up review, 20 a page, page by page
+
+### Walmart
+
+- [Walmart search](https://feedmcp.com/apis/walmart/products/search/): `walmart.products.search`, $0.006. Search Walmart.com products by keyword: title, price, was price, rating, review count, in stock or not, seller, category and image, 20–40 a page
+- [Walmart product reviews](https://feedmcp.com/apis/walmart/products/reviews/list/): `walmart.products.reviews.list`, $0.006. A Walmart product's buyer reviews: title, text, stars, date, helpful votes and verified purchase, up to 40 in one call, with no further pages
+
+### Alibaba.com
+
+- [Alibaba.com search](https://feedmcp.com/apis/alibaba/products/search/): `alibaba.products.search`, $0.006. Search wholesale products on Alibaba.com: title, price range, quantity tiers, minimum order, units sold, certificates, and the supplier with country, years and rating, by sales, price range or supplier country, 48 a page, up to 10 pages
+- [Alibaba.com product](https://feedmcp.com/apis/alibaba/products/get/): `alibaba.products.get`, $0.003. One Alibaba.com product: title, description, price range, quantity tiers, minimum order, units sold, variants, specs, certificates, images, video and ships-from country, plus the supplier's years, rating, review count and on-time delivery rate
+
+### AI answers (GEO)
+
+- [ChatGPT answer and sources](https://feedmcp.com/apis/ai_answers/chatgpt/get/): `ai_answers.chatgpt.get`, $0.006. Ask ChatGPT a question and get the full answer plus the pages it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+- [Google AI Overview answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_overview/get/): `ai_answers.google_ai_overview.get`, $0.006. Ask Google AI Overview a question and get the full answer plus the sites it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on
+- [Google AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_mode/get/): `ai_answers.google_ai_mode.get`, $0.006. Ask Google AI Mode a question and get the full answer plus the sites it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+- [Gemini answer and sources](https://feedmcp.com/apis/ai_answers/gemini/get/): `ai_answers.gemini.get`, $0.006. Ask Gemini a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+- [Perplexity answer and sources](https://feedmcp.com/apis/ai_answers/perplexity/get/): `ai_answers.perplexity.get`, $0.006. Ask Perplexity a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+- [Copilot answer and sources](https://feedmcp.com/apis/ai_answers/copilot/get/): `ai_answers.copilot.get`, $0.006. Ask Copilot a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+
 ## Agent Skills
 
-- 60 Agent Skills that teach agents common jobs step by step (comment analysis, competitor monitoring, influencer search, transcripts, per-platform data). Overview: https://feedmcp.com/skills/
+- 72 Agent Skills that teach agents common jobs step by step (comment analysis, competitor monitoring, influencer search, transcripts, per-platform data). Overview: https://feedmcp.com/skills/
 - Index (Agent Skills discovery): https://feedmcp.com/.well-known/agent-skills/index.json
 - [Comment analysis](https://feedmcp.com/skills/comment-analysis/): `comment-analysis` · https://feedmcp.com/.well-known/agent-skills/comment-analysis/SKILL.md
 - [Competitor content monitoring](https://feedmcp.com/skills/competitor-monitoring/): `competitor-monitoring` · https://feedmcp.com/.well-known/agent-skills/competitor-monitoring/SKILL.md
+- [Brand visibility in AI answers (GEO)](https://feedmcp.com/skills/geo-brand-visibility/): `geo-brand-visibility` · https://feedmcp.com/.well-known/agent-skills/geo-brand-visibility/SKILL.md
 - [Brand mentions](https://feedmcp.com/skills/brand-mentions/): `brand-mentions` · https://feedmcp.com/.well-known/agent-skills/brand-mentions/SKILL.md
 - [Trending topics](https://feedmcp.com/skills/trending-topics/): `trending-topics` · https://feedmcp.com/.well-known/agent-skills/trending-topics/SKILL.md
 - [Account audit](https://feedmcp.com/skills/account-audit/): `account-audit` · https://feedmcp.com/.well-known/agent-skills/account-audit/SKILL.md
@@ -361,6 +441,17 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Weibo data](https://feedmcp.com/skills/feedmcp-weibo/): `feedmcp-weibo` · https://feedmcp.com/.well-known/agent-skills/feedmcp-weibo/SKILL.md
 - [Zhihu data](https://feedmcp.com/skills/feedmcp-zhihu/): `feedmcp-zhihu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-zhihu/SKILL.md
 - [Bilibili data](https://feedmcp.com/skills/feedmcp-bilibili/): `feedmcp-bilibili` · https://feedmcp.com/.well-known/agent-skills/feedmcp-bilibili/SKILL.md
+- [JD.com data](https://feedmcp.com/skills/feedmcp-jd/): `feedmcp-jd` · https://feedmcp.com/.well-known/agent-skills/feedmcp-jd/SKILL.md
+- [1688 data](https://feedmcp.com/skills/feedmcp-alibaba1688/): `feedmcp-alibaba1688` · https://feedmcp.com/.well-known/agent-skills/feedmcp-alibaba1688/SKILL.md
+- [Pinduoduo data](https://feedmcp.com/skills/feedmcp-pinduoduo/): `feedmcp-pinduoduo` · https://feedmcp.com/.well-known/agent-skills/feedmcp-pinduoduo/SKILL.md
+- [Xianyu (Goofish) data](https://feedmcp.com/skills/feedmcp-xianyu/): `feedmcp-xianyu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-xianyu/SKILL.md
+- [eBay data](https://feedmcp.com/skills/feedmcp-ebay/): `feedmcp-ebay` · https://feedmcp.com/.well-known/agent-skills/feedmcp-ebay/SKILL.md
+- [Etsy data](https://feedmcp.com/skills/feedmcp-etsy/): `feedmcp-etsy` · https://feedmcp.com/.well-known/agent-skills/feedmcp-etsy/SKILL.md
+- [Temu data](https://feedmcp.com/skills/feedmcp-temu/): `feedmcp-temu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-temu/SKILL.md
+- [AliExpress data](https://feedmcp.com/skills/feedmcp-aliexpress/): `feedmcp-aliexpress` · https://feedmcp.com/.well-known/agent-skills/feedmcp-aliexpress/SKILL.md
+- [Walmart data](https://feedmcp.com/skills/feedmcp-walmart/): `feedmcp-walmart` · https://feedmcp.com/.well-known/agent-skills/feedmcp-walmart/SKILL.md
+- [Alibaba.com data](https://feedmcp.com/skills/feedmcp-alibaba/): `feedmcp-alibaba` · https://feedmcp.com/.well-known/agent-skills/feedmcp-alibaba/SKILL.md
+- [Amazon data](https://feedmcp.com/skills/feedmcp-amazon/): `feedmcp-amazon` · https://feedmcp.com/.well-known/agent-skills/feedmcp-amazon/SKILL.md
 
 ## Docs & Resources
 
@@ -383,11 +474,11 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [No API Key: Connect Claude & ChatGPT to Live Reddit, X, YouTube & LinkedIn via OAuth 2.1 MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/)
 - [Terms of Service (commercial SaaS & AI agent usage)](https://feedmcp.com/terms/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
-- [Live Status (21 platforms, 194 endpoints)](https://feedmcp.com/status/)
+- [Live Status (33 platforms, 237 endpoints)](https://feedmcp.com/status/)
 - [No API Key: Connect ChatGPT & Claude to Xiaohongshu & Douyin via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
-- [Apifox Interactive Chinese Docs (194 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
+- [Apifox Interactive Chinese Docs (237 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
 - [Official Python SDK: pip install feedmcp-sdk (PyPI)](https://pypi.org/project/feedmcp-sdk/)
-- [Official GitHub Repo & 194-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
+- [Official GitHub Repo & 237-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
 - [Billing](https://feedmcp.com/docs/billing/)
 - [Errors](https://feedmcp.com/docs/errors/)
 - [Objects](https://feedmcp.com/docs/objects/)
@@ -404,7 +495,7 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Reddit Official API Pricing](https://feedmcp.com/official-api-pricing/reddit/): Free (100 QPM) only for pre-approved non-commercial apps; commercial ($0.24/1k framework) requires custom contract (FeedMCP from $0.006)
 - [Telegram Official API Pricing](https://feedmcp.com/official-api-pricing/telegram/): Bot API & MTProto are $0; only Gateway verification ($0.01/code) and paid bot broadcasts (>30 msg/s, 0.1 Stars) cost money (FeedMCP from $0.003)
 - [WeChat Official Accounts Official API Pricing](https://feedmcp.com/official-api-pricing/wechat/): API calls are $0 (¥300/yr verification for businesses), strictly limited to your own account—cannot read external articles or read counts (FeedMCP from $0.03)
-- [Xiaohongshu (RedNote) Official API Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/): No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API (FeedMCP from $0.03)
+- [Xiaohongshu (RedNote) Official API Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/): No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API (FeedMCP from $0.025)
 
 Contact: support@feedmcp.com
 
@@ -456,7 +547,7 @@ Xiaohongshu creator notes (小红书博主的笔记). A creator's notes, newest 
 Xiaohongshu note search (小红书笔记搜索). Search notes by keyword, ordered by relevance, newest or most liked, within a time range
 
 - `GET https://api.feedmcp.com/v1/xiaohongshu/notes/search`
-- Price: $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) per call, also when empty
+- Price: $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback) per call; nothing when nothing is found
 - Returns: a page of post objects
 - Parameters: `keyword` (required): Search keyword; `sort` [general|latest|likes]: Order: general, latest or likes; `type` [any|video|image]: Note type: any, video or image; `time` [any|day|week|half_year]: Published within: any, day, week or half_year; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/xiaohongshu/notes/search/
@@ -2351,6 +2442,436 @@ Facebook video transcript (Facebook 视频字幕). What is said in a Facebook vi
 - Parameters: `url` (required): Link to the video post or reel (facebook.com/reel/… or …/videos/…)
 - Docs: https://feedmcp.com/apis/facebook/posts/transcript/get/
 
+## xiaohongshu.shop.products.search
+
+Xiaohongshu shop product search (小红书商品搜索). Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/xiaohongshu/shop/products/search`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/xiaohongshu/shop/products/search/
+
+## xiaohongshu.shop.products.get
+
+Xiaohongshu shop product (小红书商品详情). One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales
+
+- `GET https://api.feedmcp.com/v1/xiaohongshu/shop/products/get`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (id in product search results, 24 characters); `url` (one of the group): Product link (xiaohongshu.com/goods-detail/…)
+- Docs: https://feedmcp.com/apis/xiaohongshu/shop/products/get/
+
+## douyin.shop.products.get
+
+Douyin shop product (抖音商品详情). One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop
+
+- `GET https://api.feedmcp.com/v1/douyin/shop/products/get`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after id= in the product link); `url` (one of the group): Product link (haohuo.jinritemai.com/…?id=…)
+- Docs: https://feedmcp.com/apis/douyin/shop/products/get/
+
+## jd.products.search
+
+JD.com product search (京东商品搜索). Search JD.com products by keyword: title, price, review count, positive-review rate, shop, JD-operated or not, promotion and image, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/jd/products/search`
+- Price: $0.03 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/jd/products/search/
+
+## jd.products.reviews.list
+
+JD.com product reviews (京东商品评价). A JD.com product's buyer reviews: text, stars, time, variant bought, images, videos and follow-up review, filterable by positive, negative, with photos or with follow-up, about 10 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/jd/products/reviews/list`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (one of the group): Product ID (the number after item.jd.com/); `url` (one of the group): Product link; `filter` [all|positive|neutral|negative|with_photos|with_videos|with_followup]: Which reviews: all, positive, neutral, negative, with_photos, with_videos or with_followup; `sort` [default|latest]: Order: default or latest; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/jd/products/reviews/list/
+
+## alibaba1688.products.search
+
+1688 product search (1688 商品搜索). Search wholesale products on 1688: title, starting price, minimum order, units sold, repurchase rate, supplier and image, filterable by price and city, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/products/search`
+- Price: $0.01 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `sort` [default|sales|price_asc|price_desc]: Order: default, sales, price_asc or price_desc; `min_price`: Lowest price (CNY); `max_price`: Highest price (CNY); `city`: Supplier city, in Chinese; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/alibaba1688/products/search/
+
+## alibaba1688.products.get
+
+1688 product (1688 商品详情). One 1688 product: title, price range, minimum order, stock, units sold, price and stock of each variant, attributes, images, ship-from city, shipping fee and supplier
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/products/get`
+- Price: $0.01 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after /offer/); `url` (one of the group): Product link (detail.1688.com/offer/….html)
+- Docs: https://feedmcp.com/apis/alibaba1688/products/get/
+
+## alibaba1688.products.image.search
+
+1688 image search (1688 以图搜货). Pass the link of a product photo and get the 5 closest products on 1688: title, price, minimum order, orders, supplier and image
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/products/image/search`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `image_url` (required): Image link: https, and open to the public
+- Docs: https://feedmcp.com/apis/alibaba1688/products/image/search/
+
+## amazon.products.search
+
+Amazon search (亚马逊商品搜索). Search Amazon products by keyword in 11 country stores: title, price, list price, rating, review count and image, 10 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/amazon/products/search`
+- Price: $0.01 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|DE|FR|IT|ES|CA|AU|IN|JP|SG]: Amazon country store, default US; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/amazon/products/search/
+
+## amazon.products.get
+
+Amazon product (亚马逊商品详情). One Amazon product by ASIN or link: title, brand, price, list price, rating, review count, stock, category, best-seller ranks, bullet points, images and seller
+
+- `GET https://api.feedmcp.com/v1/amazon/products/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID: the ASIN (10 characters after /dp/); `url` (one of the group): Product link; `country` [US|GB|DE|FR|IT|ES|CA|AU|IN|JP|SG]: Amazon country store, default US; a product link takes precedence
+- Docs: https://feedmcp.com/apis/amazon/products/get/
+
+## amazon.products.reviews.list
+
+Amazon product reviews (亚马逊商品评价). The buyer reviews shown on an Amazon product page: title, text, stars, date, helpful votes and verified purchase, usually about ten
+
+- `GET https://api.feedmcp.com/v1/amazon/products/reviews/list`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (one of the group): Product ID: the ASIN (10 characters after /dp/); `url` (one of the group): Product link; `country` [US|GB|DE|FR|IT|ES|CA|AU|IN|JP|SG]: Amazon country store, default US; a product link takes precedence
+- Docs: https://feedmcp.com/apis/amazon/products/reviews/list/
+
+## amazon.bestsellers.list
+
+Amazon best sellers (亚马逊畅销榜). The Amazon Best Sellers list of a category: rank, product, price, rating, review count and image, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/amazon/bestsellers/list`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `category` (one of the group): Category slug: the part after /bestsellers/ in the US list link, such as electronics, kitchen or beauty; `url` (one of the group): List link (an Amazon Best Sellers page); use it for subcategories; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/amazon/bestsellers/list/
+
+## amazon.categories.products.list
+
+Amazon category products (亚马逊类目商品). Products in an Amazon US category: title, price, rating, review count, units bought in the past month, sponsored or not, best-seller rank and image, 24 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/amazon/categories/products/list`
+- Price: $0.03 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `category` (one of the group): Category slug such as electronics or toys-and-games; for a subcategory use slug/number, such as electronics/281407; `url` (one of the group): A US best sellers link (/zgbs/… or /gp/bestsellers/…); its category is used; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/amazon/categories/products/list/
+
+## jd.products.images.get
+
+JD.com product description images (京东商品详情图). Every picture in the description of a JD.com product, as image links in page order, all in one call
+
+- `GET https://api.feedmcp.com/v1/jd/products/images/get`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after item.jd.com/); `url` (one of the group): Product link
+- Docs: https://feedmcp.com/apis/jd/products/images/get/
+
+## alibaba1688.shops.get
+
+1688 shop (1688 店铺资料). One 1688 shop: name, service rating, followers, years on the platform, supplier badges, buyers' impression tags and basic facts; the link of any product it sells works too
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/shops/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one shop object
+- Parameters: `id` (one of the group): Seller member ID (usually starts with b2b-), or the ID of one of the shop's products; `url` (one of the group): Shop link that contains memberId=, or the link of one of the shop's products
+- Docs: https://feedmcp.com/apis/alibaba1688/shops/get/
+
+## alibaba1688.shops.products.list
+
+1688 shop products (1688 店铺的商品). What a 1688 shop sells: title, price, list price, minimum order, units sold, listing date and image, by sales, price or newest, 40 a page, up to 10 pages
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/shops/products/list`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Seller member ID (id from the 1688 shop endpoint, usually starts with b2b-), or the ID of one of the shop's products; `url` (one of the group): Shop link that contains memberId=, or the link of one of the shop's products; `sort` [default|sales|price_asc|price_desc|latest]: Order: default, sales, price_asc, price_desc or latest; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/alibaba1688/shops/products/list/
+
+## alibaba1688.factories.get
+
+1688 factory profile (1688 工厂档案). One 1688 factory: address, founding date, staff, floor area, production lines and equipment, yearly sales, processing modes, minimum order, certificates and audits, repurchase, response and fulfilment rates, rankings and business registration
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/factories/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one shop object
+- Parameters: `id` (one of the group): Seller member ID (id from the 1688 shop endpoint, usually starts with b2b-); `url` (one of the group): Shop link that contains memberId=
+- Docs: https://feedmcp.com/apis/alibaba1688/factories/get/
+
+## pinduoduo.products.search
+
+Pinduoduo product search (拼多多商品搜索). Search Pinduoduo products by keyword: title, group-buy price, price after coupons, units sold, stock, shop, labels and image, by sales or price, 20 a page, up to 10 pages
+
+- `GET https://api.feedmcp.com/v1/pinduoduo/products/search`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword, up to 80 characters; `sort` [default|sales|price_asc|price_desc]: Order: default, sales, price_asc or price_desc; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/pinduoduo/products/search/
+
+## pinduoduo.shops.products.list
+
+Pinduoduo shop products (拼多多店铺的商品). What a Pinduoduo shop sells: title, group-buy price, list price and image, up to 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/pinduoduo/shops/products/list`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Shop ID (shop.id in product search results); `url` (one of the group): Shop link that contains mall_id=; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/pinduoduo/shops/products/list/
+
+## xianyu.products.search
+
+Xianyu listing search (闲鱼商品搜索). Search second-hand listings on Xianyu (Goofish): title, price, location, how many want it, labels, posting time, seller name and image, by newest or price, with a price range, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/xianyu/products/search`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword, up to 100 characters; Chinese words match best; `sort` [default|latest|price_asc|price_desc]: Order: default, latest, price_asc or price_desc; `min_price`: Lowest price (CNY); `max_price`: Highest price (CNY); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/xianyu/products/search/
+
+## xianyu.products.get
+
+Xianyu listing (闲鱼商品详情). One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold
+
+- `GET https://api.feedmcp.com/v1/xianyu/products/get`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Listing ID (the number after goofish.com/item?id=); `url` (one of the group): Listing link (goofish.com/item?id=…)
+- Docs: https://feedmcp.com/apis/xianyu/products/get/
+
+## ebay.products.search
+
+eBay search (eBay 商品搜索). Search live eBay listings on 13 country sites: title, price, condition, shipping, seller and image, filterable by condition and price, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/ebay/products/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|DE|AU|CA|FR|IT|ES|NL|AT|CH|IE|PL]: eBay country site, default US; `condition` [any|new|used|refurbished|parts]: Condition: any, new, used, refurbished or parts (for parts or not working); `min_price`: Lowest price (the site's currency); `max_price`: Highest price (the site's currency); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/ebay/products/search/
+
+## ebay.products.sold.search
+
+eBay sold listings (eBay 已成交商品). What recently sold on eBay for a keyword: sold price, shipping, sale date, condition, seller and image, on 13 country sites, looking back as many days as you set, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/ebay/products/sold/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|DE|AU|CA|FR|IT|ES|NL|AT|CH|IE|PL]: eBay country site, default US; `days`: How many days back, default 30, at most 90; `min_price`: Lowest sold price (the site's currency); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/ebay/products/sold/search/
+
+## ebay.products.get
+
+eBay item (eBay 商品详情). One eBay item: title, price, condition, Buy It Now or auction, stock, units sold, brand, category, item specifics, images, location, shipping, and the seller's feedback score and positive rate
+
+- `GET https://api.feedmcp.com/v1/ebay/products/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Item ID (9–15 digits after /itm/); `url` (one of the group): Item link; `country` [US|GB|DE|AU|CA|FR|IT|ES|NL|AT|CH|IE|PL]: eBay country site, default US; an item link takes precedence
+- Docs: https://feedmcp.com/apis/ebay/products/get/
+
+## etsy.products.search
+
+Etsy search (Etsy 商品搜索). Search Etsy listings: title, price, list price, shop ID, shop rating and review count, and image, by price or newest, in the currency you choose, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/etsy/products/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `sort` [default|latest|price_asc|price_desc]: Order: default, latest, price_asc or price_desc; `currency` [USD|EUR|GBP|CAD|AUD|JPY|NZD|SGD|HKD|CHF|SEK|NOK|DKK|INR|MXN|BRL]: Currency of the prices, default USD; `min_price`: Lowest price (in currency); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/etsy/products/search/
+
+## etsy.products.get
+
+Etsy listing (Etsy 商品详情). One Etsy listing: title, description, price, list price, stock, rating, review count, variant options, tags, images, category, ships-from country and shop
+
+- `GET https://api.feedmcp.com/v1/etsy/products/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Listing ID (the number after /listing/); `url` (one of the group): Listing link
+- Docs: https://feedmcp.com/apis/etsy/products/get/
+
+## temu.products.search
+
+Temu search (Temu 商品搜索). Search Temu products (US store): title, price, list price, rating, review count, units sold, shop ID and image, by sales, newest or price, about 20 in one call, with no further pages
+
+- `GET https://api.feedmcp.com/v1/temu/products/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `sort` [default|sales|latest|price_asc|price_desc]: Order: default, sales, latest, price_asc or price_desc
+- Docs: https://feedmcp.com/apis/temu/products/search/
+
+## temu.products.get
+
+Temu product (Temu 商品详情). One Temu product: title, price, list price, rating, review count, units sold, category, price and stock of each variant, specs, images, video, and the shop's rating, followers and total sales
+
+- `GET https://api.feedmcp.com/v1/temu/products/get`
+- Price: $0.01 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after goods_id= or -g-); `url` (one of the group): Product link
+- Docs: https://feedmcp.com/apis/temu/products/get/
+
+## facebook.marketplace.products.search
+
+Facebook Marketplace search (Facebook Marketplace 搜索). Search Facebook Marketplace listings by keyword and city: title, price, city, posting time and image, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/facebook/marketplace/products/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `location`: City: the part after facebook.com/marketplace/ in a Marketplace link, such as nyc, la, chicago or london; default nyc; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/facebook/marketplace/products/search/
+
+## facebook.marketplace.products.get
+
+Facebook Marketplace listing (Facebook Marketplace 商品详情). One Facebook Marketplace listing: title, description, price, condition, city, posting time, sold or not, delivery options, attributes, images and the seller's rating
+
+- `GET https://api.feedmcp.com/v1/facebook/marketplace/products/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Listing ID (the number after /marketplace/item/); `url` (one of the group): Listing link (facebook.com/marketplace/item/…)
+- Docs: https://feedmcp.com/apis/facebook/marketplace/products/get/
+
+## aliexpress.products.search
+
+AliExpress search (速卖通商品搜索). Search AliExpress products by keyword: title, price, list price, rating, units sold and images, by sales or price, about 20 in one call, with no further pages
+
+- `GET https://api.feedmcp.com/v1/aliexpress/products/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `sort` [default|sales|price_asc|price_desc]: Order: default, sales, price_asc or price_desc; `min_price`: Lowest price (USD)
+- Docs: https://feedmcp.com/apis/aliexpress/products/search/
+
+## aliexpress.products.get
+
+AliExpress product (速卖通商品详情). One AliExpress product: title, description, price, list price, rating, review count, units sold, price and stock of each variant, shipping fee and origin, specs, images, video and store, for the destination country and currency you choose
+
+- `GET https://api.feedmcp.com/v1/aliexpress/products/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after /item/); `url` (one of the group): Product link; `country` [US|GB|DE|FR|ES|IT|NL|PL|BR|MX|CL|CA|AU|JP|KR|SA|AE|IL|TR]: Destination country, default US; price, stock and shipping depend on it; `currency` [USD|EUR|GBP|BRL|MXN|CAD|AUD|JPY|KRW|PLN]: Currency of the prices, default USD
+- Docs: https://feedmcp.com/apis/aliexpress/products/get/
+
+## aliexpress.products.reviews.list
+
+AliExpress product reviews (速卖通商品评价). An AliExpress product's buyer reviews: English translation and original text, stars, date, variant bought, buyer country, photos, helpful votes and follow-up review, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/aliexpress/products/reviews/list`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (one of the group): Product ID (the number after /item/); `url` (one of the group): Product link; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/aliexpress/products/reviews/list/
+
+## walmart.products.search
+
+Walmart search (沃尔玛商品搜索). Search Walmart.com products by keyword: title, price, was price, rating, review count, in stock or not, seller, category and image, 20–40 a page
+
+- `GET https://api.feedmcp.com/v1/walmart/products/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/walmart/products/search/
+
+## walmart.products.reviews.list
+
+Walmart product reviews (沃尔玛商品评价). A Walmart product's buyer reviews: title, text, stars, date, helpful votes and verified purchase, up to 40 in one call, with no further pages
+
+- `GET https://api.feedmcp.com/v1/walmart/products/reviews/list`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (one of the group): Product ID (the number after /ip/); `url` (one of the group): Product link
+- Docs: https://feedmcp.com/apis/walmart/products/reviews/list/
+
+## alibaba.products.search
+
+Alibaba.com search (阿里国际站商品搜索). Search wholesale products on Alibaba.com: title, price range, quantity tiers, minimum order, units sold, certificates, and the supplier with country, years and rating, by sales, price range or supplier country, 48 a page, up to 10 pages
+
+- `GET https://api.feedmcp.com/v1/alibaba/products/search`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword, in English; `sort` [default|sales]: Order: default, or sales over the last 180 days; `min_price`: Lowest price (USD); `max_price`: Highest price (USD); `country` [any|CN|HK|TW|VN|IN|PK|BD|TH|MY|ID|KR|JP|TR|US|DE|IT]: Supplier country or region; any means no filter; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/alibaba/products/search/
+
+## alibaba.products.get
+
+Alibaba.com product (阿里国际站商品详情). One Alibaba.com product: title, description, price range, quantity tiers, minimum order, units sold, variants, specs, certificates, images, video and ships-from country, plus the supplier's years, rating, review count and on-time delivery rate
+
+- `GET https://api.feedmcp.com/v1/alibaba/products/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number before .html in the link); `url` (one of the group): Product link (alibaba.com/product-detail/…)
+- Docs: https://feedmcp.com/apis/alibaba/products/get/
+
+## ai_answers.chatgpt.get
+
+ChatGPT answer and sources (ChatGPT 的回答和来源). Ask ChatGPT a question and get the full answer plus the pages it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+
+- `GET https://api.feedmcp.com/v1/ai_answers/chatgpt/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO]: Country to ask from, a two-letter code; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/chatgpt/get/
+
+## ai_answers.google_ai_overview.get
+
+Google AI Overview answer and sources (Google AI 概览的回答和来源). Ask Google AI Overview a question and get the full answer plus the sites it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on
+
+- `GET https://api.feedmcp.com/v1/ai_answers/google_ai_overview/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO]: Country to ask from, a two-letter code; `language` [en|zh-CN|zh-TW|ja|ko|es|fr|de|it|pt|pt-BR|nl|pl|ru|tr|ar|id|th|vi|hi]: Google interface language; match it to the language of your question; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/google_ai_overview/get/
+
+## ai_answers.google_ai_mode.get
+
+Google AI Mode answer and sources (Google AI 模式的回答和来源). Ask Google AI Mode a question and get the full answer plus the sites it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+
+- `GET https://api.feedmcp.com/v1/ai_answers/google_ai_mode/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO]: Country to ask from, a two-letter code; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/google_ai_mode/get/
+
+## ai_answers.gemini.get
+
+Gemini answer and sources (Gemini 的回答和来源). Ask Gemini a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+
+- `GET https://api.feedmcp.com/v1/ai_answers/gemini/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO]: Country to ask from, a two-letter code; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/gemini/get/
+
+## ai_answers.perplexity.get
+
+Perplexity answer and sources (Perplexity 的回答和来源). Ask Perplexity a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+
+- `GET https://api.feedmcp.com/v1/ai_answers/perplexity/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/perplexity/get/
+
+## ai_answers.copilot.get
+
+Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+
+- `GET https://api.feedmcp.com/v1/ai_answers/copilot/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/copilot/get/
+
 # Objects
 
 ## post
@@ -2391,10 +2912,15 @@ Facebook video transcript (Facebook 视频字幕). What is said in a Facebook vi
 - `likes` (number | null): Likes (score on Reddit, reactions on Facebook)
 - `reply_count` (number | null): Replies
 - `replies_token` (string | null): Token for this comment’s replies (YouTube only; pass it to the replies endpoint)
-- `rating` (number | null): Stars, 1–5 (TikTok Shop reviews only)
-- `variant` (string | null): Variant bought (TikTok Shop reviews only)
-- `images` (string[]): Buyer photos (TikTok Shop reviews only)
-- `verified_purchase` (boolean | null): Verified purchase (TikTok Shop reviews only)
+- `rating` (number | null): Stars, 1–5 (product reviews only)
+- `variant` (string | null): Variant bought (product reviews only)
+- `images` (string[]): Buyer photos (product reviews only)
+- `verified_purchase` (boolean | null): Verified purchase (TikTok Shop, Amazon and Walmart reviews)
+- `title` (string): Review title (Amazon and Walmart)
+- `original_text` (string): The review as written; AliExpress only, when text is an English translation
+- `videos` (string[]): Buyer videos (JD.com reviews only, when there are any)
+- `location` (string): Reviewer's province or country (JD.com, Amazon and AliExpress)
+- `follow_up` ({text, created_at}): Follow-up review (JD.com and AliExpress, when the buyer wrote one)
 
 ## account
 
@@ -2457,21 +2983,39 @@ Facebook video transcript (Facebook 视频字幕). What is said in a Facebook vi
 - `impressions` ({min, max} | null): Impression range (when the library publishes it; reach range on TikTok)
 - `paid_by` (string | null): Who paid (LinkedIn, and political ads on Meta)
 
+## answer
+
+- `platform` (string): Always ai_answers
+- `type` (string): Always answer
+- `engine` (string): Which AI, as in the endpoint name, such as chatgpt or gemini
+- `status` (string): completed, or processing: still answering and not charged yet; call again later with only task_id
+- `task_id` (string): Collects this answer, valid for 24 hours. Collecting an answer you already paid for is free
+- `retry_after_seconds` (number): Suggested seconds to wait before calling again (only while processing)
+- `prompt` (string | null): The question asked
+- `text` (string): The answer as plain text
+- `markdown` (string | null): The answer with headings, lists and tables
+- `country` (string | null): Country it was asked from (null for Perplexity and Copilot, which have no country option)
+- `citations` (object[]): Sources the answer cites: position, url, title and site. The two Google ones give the site, not the exact page
+- `links` (object[]): Links inside the answer text: url, text and site
+- `answered_at` (string | null): When it was answered, ISO 8601, UTC
+
 ## product
 
 - `id` (string): Product ID; pass it to the product and review endpoints
-- `platform` (string): Platform: tiktok
+- `platform` (string): Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook
 - `url` (string | null): Product page link
 - `title` (string | null): Product title
 - `images` (string[]): Product images (the main image only in lists)
 - `price.amount` (number | null): Price
 - `price.original` (number | null): List price (only when discounted)
+- `price.max` (number): Top of the price range (1688, Xianyu and AliExpress product endpoints, and Alibaba.com, when variants or quantities differ in price; amount is the lowest)
+- `price.after_discount` (number): Lower price than amount: after subsidies and coupons on Pinduoduo search, or the running promotion on Alibaba.com
 - `price.currency` (string | null): Currency, such as USD
 - `rating` (number | null): Rating out of 5
 - `review_count` (number | null): Reviews
 - `sold_count` (number | null): Units sold
 - `category` (string | null): The most specific category
-- `shop.id` (string | null): Shop ID; pass it to the shop's product list
+- `shop.id` (string | null): Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list
 - `shop.name` (string | null): Shop name
 - `shop.rating` (number | null): Shop rating (product endpoint only)
 - `shop.followers` (number | null): Shop followers (product endpoint only)
@@ -2481,6 +3025,70 @@ Facebook video transcript (Facebook 视频字幕). What is said in a Facebook vi
 - `variants[].options` (object): Variant options, such as {"Color": "Black"} (product endpoint only)
 - `variants[].price` (number | null): Price of this variant; list price in original, currency as in price.currency
 - `variants[].stock` (number | null): Units in stock for this variant
+- `variants[].image` (string | null): Picture of this variant
+- `brand` (string): Brand (Amazon, eBay and Temu product endpoints)
+- `in_stock` (boolean): In stock or not
+- `stock` (number): Total units in stock
+- `good_rate` (number): Positive-review rate, 0–1 (JD.com search only)
+- `repurchase_rate` (number): Repurchase rate, 0–1 (1688 search only)
+- `min_order / unit` (number / string): Minimum order and its unit (1688 and Alibaba.com)
+- `price_tiers` ({min, max, price}[]): Price by quantity; a null max means and above (Alibaba.com only)
+- `shop.url` (string): Link of the shop or seller
+- `shop.self_operated` (boolean): Sold by the platform itself (JD.com only)
+- `shop.years` (number): Years the supplier has been on the platform (1688 search and Alibaba.com)
+- `shop.review_count` (number): Reviews or feedback the shop or seller has
+- `shop.good_rate` (number): Positive feedback rate of the shop or seller, 0–1 (eBay, and AliExpress product endpoint)
+- `shop.country` (string): Country of the shop or supplier
+- `shop.on_time_rate` (number): Supplier's on-time delivery rate, 0–1 (Alibaba.com product endpoint only)
+- `shop.products` (number): Items the shop or seller lists
+- `condition` (string | null): Condition, as the platform words it
+- `listing_type` (string): Buy It Now or Auction
+- `sold_at` (string | null): Date it sold
+- `sold` (boolean | null): Already sold or not
+- `location` (string | null): Where the item is
+- `posted_at` (string | null): When it was listed
+- `want_count` (number | null): How many people want it (Xianyu only)
+- `view_count / collect_count` (number | null): Views and favorites (Xianyu listing endpoint only)
+- `sponsored` (boolean): Sponsored placement or not (Amazon category products, AliExpress and Alibaba.com search)
+- `rank` (number): Position on the list, counted on across pages
+- `bestseller_ranks` ({rank, category}[]): Best seller rank by category (Amazon only)
+- `tags` (string[]): Promotion, service or product labels
+- `options` ({name, values}[]): Variant options (Douyin, Etsy and Alibaba.com, without a price for each)
+- `attributes` ({name, value}[]): Product specs, such as {"name": "Material", "value": "Stainless steel"}
+- `detail_images` (string[]): Pictures in the product description
+- `videos` (string[]): Product videos (Temu, AliExpress and Alibaba.com product endpoints)
+- `shipping` ({fee, from, text}): Shipping fee, origin and note; a fee of 0 is free shipping
+
+## shop
+
+- `id` (string): Seller member ID; pass it to the shop's product list and the factory profile
+- `platform` (string): Platform: alibaba1688
+- `url` (string | null): Shop link
+- `name` (string | null): Shop name
+- `rating` (number | null): Service rating out of 5
+- `followers` (number | null): Followers (shop endpoint only)
+- `years` (number | null): Years on the platform
+- `badges` (string[]): Platform badges, in Chinese: 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship)
+- `impressions` ({name, count}[]): Buyers' impression tags and how often each came up
+- `attributes` ({name, value}[]): Basic facts, such as founding year and floor area
+- `description` (string | null): About the factory
+- `location / address` (string | null): City and full address
+- `established_at` (string | null): Founding date
+- `main_products` (string[]): Main products
+- `employees` (string | null): Staff, such as 101~200人
+- `factory_area_m2` (number | null): Floor area in square metres
+- `production_lines` (number | null): Production lines
+- `equipment` ({name, model, brand, count}[]): Equipment
+- `processing_modes` (string[]): Processing modes, such as to drawing or to sample
+- `min_order` (string | null): Minimum order
+- `annual_sales / monthly_output` (string | null): Yearly sales and monthly output
+- `own_brands / patent_count` (string[] / number): Own brands and patents
+- `certifications / audits` (string[]): Certificates and third-party audits
+- `vat_invoice` (boolean | null): Issues VAT invoices or not
+- `repurchase_rate / response_rate / fulfillment_rate` (number | null): Repurchase, response and fulfilment rates, 0–1
+- `rankings` ({name, rank}[]): Rankings it is on, with position
+- `company` (object | null): Business registration: name, credit_code, registered_capital, type, established_at, address and business_scope
+- `images / videos` (string[]): Factory photos and videos
 
 ## creator
 

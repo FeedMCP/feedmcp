@@ -15,7 +15,7 @@ Install the FeedMCP plugin from the Dify Marketplace and add your API key to que
 | Method | Dify plugin (Marketplace) / OpenAPI import / HTTP Request node / MCP node |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| Coverage | 21 platforms · 194 endpoints |
+| Coverage | 33 platforms · 237 endpoints |
 | Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
@@ -35,7 +35,7 @@ The plugin includes 17 tools:
 
 | Platform | Tools |
 | --- | --- |
-| All 21 platforms | Find endpoints and prices (free); call any endpoint, with an optional maximum price per call |
+| All 33 platforms | Find endpoints and prices (free); call any endpoint, with an optional maximum price per call |
 | YouTube | Video transcripts |
 | Xiaohongshu and PGY | Search notes, note details, note comments, creator search, keyword metrics |
 | Douyin, Xingtu and Ocean Engine Index | Search videos, video comments, live trends, creator rates, keyword trend history |
@@ -98,7 +98,7 @@ Set a total spend cap on the API key in the console, and use `X-Max-Price` / `ma
 
 ### Which platforms can Dify & n8n Workflows read through FeedMCP?
 
-All 21 platforms and 194 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
+All 33 platforms and 237 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
 
 ### How should users in mainland China connect Dify & n8n Workflows to FeedMCP?
 

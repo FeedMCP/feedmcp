@@ -1,6 +1,6 @@
 ---
 title: "Xiaohongshu note search API: from $0.04 a call | FeedMCP"
-description: "Search notes by keyword, ordered by relevance, newest or most liked, within a time range. $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.04 for base rates only. Failures are free. Successful empty searches are billed."
+description: "Search notes by keyword, ordered by relevance, newest or most liked, within a time range. $0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.04 for base rates only. Failures are free. No data is free."
 canonical: "https://feedmcp.com/apis/xiaohongshu/notes/search/"
 ---
 [Data APIs](../../../apis.md) / [Xiaohongshu (RedNote)](../../xiaohongshu.md)
@@ -61,7 +61,7 @@ Search notes by keyword, ordered by relevance, newest or most liked, within a ti
 
 ## When you are charged
 
-$0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.04 for base rates only. Failures are free. Successful empty searches are billed.
+$0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.04 for base rates only. Failures are free. No data is free.
 
 Each answer carries `meta.billing`: what this call cost and the balance left.
 
@@ -183,7 +183,7 @@ The data below is made up; the shape is the real one.
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "78a30834bab340f8",
+    "catalog_revision": "b9df6b08efe95614",
     "billing": {
       "charged": true,
       "amount": "0.04",
@@ -219,12 +219,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.06
 - [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.06
 - [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.06
+- [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 
 ## Questions
 
 ### How much does the Xiaohongshu note search endpoint cost?
 
-$0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.04 for base rates only. Failures are free. Successful empty searches are billed.
+$0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback). Automatic routing respects your balance and key cap. Trial accounts may use a higher tier first. Set X-Max-Price or max_price to 0.04 for base rates only. Failures are free. No data is free.
 
 ### Do I need a platform account?
 

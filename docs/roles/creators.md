@@ -65,7 +65,7 @@ Yes. FeedMCP normalizes every platform into shared [standard objects](https://fe
 - [Real-Time Trending Topics & Search Index API](https://feedmcp.com/roles/trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Cross-Platform Ad Library API (Meta, Google, TikTok & LinkedIn)](https://feedmcp.com/roles/ads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Multi-Platform Social Media Search & Brand Mention API](https://feedmcp.com/roles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
-- [Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
+- [E-commerce Product & Buyer Review API (Amazon, Walmart, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 
 ---
 

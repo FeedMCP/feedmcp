@@ -1,15 +1,15 @@
 ---
-title: "FeedMCP Agent Skills：60 个社媒数据技能 | FeedMCP"
-description: "给 Claude、Codex、Cursor 等 AI 装上 FeedMCP 的 Agent Skill：评论分析、竞品监测、找达人、视频转文字、抖音/小红书/公众号数据等 60 个技能，覆盖 21 个平台、194 个接口。"
+title: "FeedMCP Agent Skills：72 个社媒数据技能 | FeedMCP"
+description: "给 Claude、Codex、Cursor 等 AI 装上 FeedMCP 的 Agent Skill：评论分析、竞品监测、找达人、视频转文字、抖音/小红书/公众号数据等 72 个技能，覆盖 33 个平台、237 个接口。"
 canonical: "https://feedmcp.com/zh/skills/"
 ---
 # FeedMCP Agent Skills
 
-给 Claude、Codex、Cursor 等 AI 装上 FeedMCP 的 Agent Skill：评论分析、竞品监测、找达人、视频转文字、抖音/小红书/公众号数据等 60 个技能，覆盖 21 个平台、194 个接口。
+给 Claude、Codex、Cursor 等 AI 装上 FeedMCP 的 Agent Skill：评论分析、竞品监测、找达人、视频转文字、抖音/小红书/公众号数据等 72 个技能，覆盖 33 个平台、237 个接口。
 
 ## 总 Skill
 
-- [`feedmcp`](https://feedmcp.com/.well-known/agent-skills/feedmcp/SKILL.md)：接入 FeedMCP 全部 194 个接口
+- [`feedmcp`](https://feedmcp.com/.well-known/agent-skills/feedmcp/SKILL.md)：接入 FeedMCP 全部 237 个接口
 
 ## 跨平台场景
 
@@ -17,6 +17,7 @@ canonical: "https://feedmcp.com/zh/skills/"
 | --- | --- | --- |
 | [评论区分析](https://feedmcp.com/zh/skills/comment-analysis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `comment-analysis` | 这条视频下面大家在夸什么、骂什么？ |
 | [竞品内容监测](https://feedmcp.com/zh/skills/competitor-monitoring/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `competitor-monitoring` | 竞品这周在抖音和小红书发了什么？哪条爆了？ |
+| [品牌在 AI 回答里的可见度（GEO）](https://feedmcp.com/zh/skills/geo-brand-visibility/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `geo-brand-visibility` | ChatGPT 和 Gemini 会推荐我们的品牌吗？ |
 | [品牌全网提及](https://feedmcp.com/zh/skills/brand-mentions/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `brand-mentions` | 我们品牌最近在各平台被怎么说？ |
 | [热榜与趋势](https://feedmcp.com/zh/skills/trending-topics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `trending-topics` | 现在抖音、微博、B站都在热什么？ |
 | [账号体检](https://feedmcp.com/zh/skills/account-audit/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `account-audit` | 这个博主做得怎么样？粉丝、更新频率、互动率帮我看一下 |
@@ -84,6 +85,17 @@ canonical: "https://feedmcp.com/zh/skills/"
 | [微博数据](https://feedmcp.com/zh/skills/feedmcp-weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-weibo` | 微博上关于这件事怎么说？ |
 | [知乎数据](https://feedmcp.com/zh/skills/feedmcp-zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-zhihu` | 知乎上这个问题的高赞回答 |
 | [B 站数据](https://feedmcp.com/zh/skills/feedmcp-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-bilibili` | 在 B 站搜这个产品的测评 |
+| [京东数据](https://feedmcp.com/zh/skills/feedmcp-jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-jd` | 在京东搜保温杯，列出价格和好评率 |
+| [1688数据](https://feedmcp.com/zh/skills/feedmcp-alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-alibaba1688` | 在 1688 找这个产品的货源 |
+| [拼多多数据](https://feedmcp.com/zh/skills/feedmcp-pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-pinduoduo` | 在拼多多搜保温杯，按销量列出券后价 |
+| [闲鱼数据](https://feedmcp.com/zh/skills/feedmcp-xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-xianyu` | 闲鱼上二手 iPhone 15 Pro 现在什么价？ |
+| [eBay数据](https://feedmcp.com/zh/skills/feedmcp-ebay/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-ebay` | 这个型号最近在 eBay 成交多少钱？ |
+| [Etsy数据](https://feedmcp.com/zh/skills/feedmcp-etsy/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-etsy` | 在 Etsy 搜陶瓷杯，看价格和店铺评分 |
+| [Temu数据](https://feedmcp.com/zh/skills/feedmcp-temu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-temu` | 在 Temu 搜水杯，按销量排 |
+| [速卖通数据](https://feedmcp.com/zh/skills/feedmcp-aliexpress/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-aliexpress` | 在速卖通搜手机壳，按销量排 |
+| [沃尔玛数据](https://feedmcp.com/zh/skills/feedmcp-walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-walmart` | 在沃尔玛搜空气炸锅，列出价格和评分 |
+| [阿里国际站数据](https://feedmcp.com/zh/skills/feedmcp-alibaba/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-alibaba` | 在阿里国际站找瑜伽垫供应商，列出阶梯价和起订量 |
+| [亚马逊数据](https://feedmcp.com/zh/skills/feedmcp-amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `feedmcp-amazon` | 在亚马逊搜水杯，列出价格和评分 |
 
 ## 怎么用
 

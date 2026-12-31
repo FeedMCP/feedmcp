@@ -7,7 +7,7 @@ canonical: "https://feedmcp.com/official-api-pricing/"
 
 Most social platforms advertise "free" official APIs that still block public research behind daily search caps, academic-only rules, App Reviews or own-account-only walls—while X and Reddit require steep per-resource credits or custom commercial contracts. This hub breaks down **2026 official API pricing, free quotas and hard limits across 8 major platforms** alongside live FeedMCP pay-per-call rates.
 
-Verified 2026-12-30 · All FeedMCP rates are synced live with [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-31 · All FeedMCP rates are synced live with [prices.json](https://feedmcp.com/prices.json)
 
 ## 2026 Official API pricing & limits at a glance (8 platforms)
 
@@ -20,7 +20,7 @@ Verified 2026-12-30 · All FeedMCP rates are synced live with [prices.json](http
 | [Reddit](https://feedmcp.com/official-api-pricing/reddit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Free (100 QPM) only for pre-approved non-commercial apps; commercial ($0.24/1k framework) requires custom contract | No self-serve commercial checkout; public API access strictly gated | **$0.006** | 6 |
 | [Telegram](https://feedmcp.com/official-api-pricing/telegram/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Bot API & MTProto are $0; only Gateway verification ($0.01/code) and paid bot broadcasts (>30 msg/s, 0.1 Stars) cost money | Bots cannot read external channels; MTProto history reads require a phone-bound user session with ban risk | **$0.003** | 3 |
 | [WeChat Official Accounts](https://feedmcp.com/official-api-pricing/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | API calls are $0 (¥300/yr verification for businesses), strictly limited to your own account—cannot read external articles or read counts | Own account only; zero access to external accounts, read counts, comments or WeChat Search/Index | **$0.03** | 11 |
-| [Xiaohongshu (RedNote)](https://feedmcp.com/official-api-pricing/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API | Enterprise/merchant/ad account required; no public search, note or comment API | **$0.03** | 22 |
+| [Xiaohongshu (RedNote)](https://feedmcp.com/official-api-pricing/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API | Enterprise/merchant/ad account required; no public search, note or comment API | **$0.025** | 24 |
 
 ## Detailed platform guides
 

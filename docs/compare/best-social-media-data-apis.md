@@ -8,20 +8,20 @@ canonical: "https://feedmcp.com/compare/best-social-media-data-apis/"
 
 # Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators
 
-If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 194 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005/item` & `$0.003/call` (74% of endpoints ≤ `$0.006/call`; Xiaohongshu/WeChat transparently priced at `$0.03–$0.04/call`; `$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
+If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 33 global and Chinese social, e-commerce & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 237 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005/item` & `$0.003/call` (about 70% of endpoints ≤ `$0.006/call`; Xiaohongshu/WeChat transparently priced at `$0.03–$0.04/call`; `$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
 
 ## Side-by-side comparison
 
 | Criteria | FeedMCP (`feedmcp.com`) | DataXAPI (`dataxapi.com`) | Qovia (`qovia.ai`) | AIsa (`aisa.one`) | Raw API aggregators |
 | --- | --- | --- | --- | --- | --- |
-| Focus & schema | 21 platforms, 194 endpoints, **unified JSON schema** (multi-source live-verified) | 21 platforms, 252 endpoints, unified schema | 21 platforms, 165 endpoints + search + 175 datasets | 120+ LLMs + 37 providers (6,000+ **unnormalized raw endpoints**) | Hundreds of **raw Web/App scraper endpoints** (no unified schema) |
+| Focus & schema | 33 platforms, 237 endpoints, **unified JSON schema** (multi-source live-verified) | 21 platforms, 252 endpoints, unified schema | 21 platforms, 165 endpoints + search + 175 datasets | 120+ LLMs + 37 providers (6,000+ **unnormalized raw endpoints**) | Hundreds of **raw Web/App scraper endpoints** (no unified schema) |
 | WeChat Search & WeChat Index | ✅ Both supported (+ verified owner & article stats) | ✅ Both supported | ❌ Not listed | ❌ Not normalized | ⭕ Basic search only; no WeChat Index/owner |
 | Douyin Xingtu, Ocean Engine & XHS PGY | ✅ All three covered (12 Xingtu + 9 Index + 15 PGY) | ✅ All three covered | ⭕ Xingtu & PGY; no Ocean Engine Index | ⭕ Raw pass-through only | ✅ Raw upstream endpoints |
 | Ad Libraries & Video Transcripts | ✅ Meta/Google/TikTok/LinkedIn Ads + 7-platform transcripts | ✅ Ad libraries + transcripts | ❌ No global ad libraries | ⭕ Third-party pass-through | ❌ No Meta/Google/LinkedIn ad libraries |
 | Hosted MCP & OAuth | ✅ `api.feedmcp.com/mcp` (**OAuth 2.1 no-key sign-in**, RFC 9728 discovery, 4 compact tools) | ✅ `api.dataxapi.com/mcp` | ✅ `api.qovia.ai/mcp` | ✅ `mcp.aisa.one/mcp` (7 meta-tools) | ❌ DIY local wrapper required |
 | AI protocols & free trends | ✅ **Full-site `Accept: text/markdown`** + 6 free 90-day hot-search archives + `ard.json` | ⭕ `.md` URLs only; no `Accept: text/markdown` negotiation | ❌ No `.md` pages or Markdown negotiation | ⭕ Main pages & docs only; `/catalog/*` fails on `.md` | ❌ Standard Swagger UI only |
 | Spend guardrails | ✅ Per-key cap + `X-Max-Price` + 24h `Idempotency-Key` | ✅ Per-key cap + `X-Max-Price` + `Idempotency-Key` | ❌ No `X-Max-Price` or idempotency header | ⭕ `batch_quote` flow; no per-call price cap header | ❌ No per-request price ceiling |
-| Pricing, trial & min top-up | From $0.0005/item & **$0.003/call** (74% ≤ $0.006/call, ~$0.0001/item on $0.003 pages; Xiaohongshu/WeChat $0.03–$0.04/call), **failures free**; $0.10 trial (33 calls), $10 min top-up (WeChat Pay & Alipay), +$5 on 1st $25+ | $0.0003–$0.10/call, failures free; $0.10 trial, $10 min | $0.0005–$0.005/call, failures free; 50 trial calls | Pay-per-result; $1/mo Starter credit | Prepaid per-request; raw upstream billing rules |
+| Pricing, trial & min top-up | From $0.0005/item & **$0.003/call** (about 70% ≤ $0.006/call, ~$0.0001/item on $0.003 pages; Xiaohongshu/WeChat $0.03–$0.04/call), **failures free**; $0.10 trial (33 calls), $10 min top-up (WeChat Pay & Alipay), +$5 on 1st $25+ | $0.0003–$0.10/call, failures free; $0.10 trial, $10 min | $0.0005–$0.005/call, failures free; 50 trial calls | Pay-per-result; $1/mo Starter credit | Prepaid per-request; raw upstream billing rules |
 
 ## When FeedMCP is the right fit
 
@@ -31,12 +31,12 @@ If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global 
 ## When another option makes more sense
 
 - You want an all-in-one LLM router (120+ models) combined with flights, stocks and B2B email databases → consider AIsa
-- You specifically need static PDF/image datasets or Taobao/JD e-commerce reviews → consider Qovia
+- You specifically need static PDF/image datasets or Taobao product reviews → consider Qovia
 - You are building custom scrapers and prefer raw, unnormalized Web/App JSON payloads → consider raw platform endpoints
 
 ## Next steps
 
-- [All 21 platforms & 194 endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [All 33 platforms & 237 endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Remote MCP setup](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Transparent pricing](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 
@@ -44,7 +44,7 @@ If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global 
 
 ### Best social media data APIs & MCP servers (2026): FeedMCP vs DataXAPI, Qovia, AIsa and raw API aggregators
 
-If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 21 global and Chinese social & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 194 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005/item` & `$0.003/call` (74% of endpoints ≤ `$0.006/call`; Xiaohongshu/WeChat transparently priced at `$0.03–$0.04/call`; `$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
+If you want **ChatGPT, Claude, Cursor, Codex or backend code to query 33 global and Chinese social, e-commerce & ad platforms through one normalized JSON schema**, **FeedMCP (feedmcp.com)** is an independently hosted MCP server and REST API covering Xiaohongshu/PGY, Douyin/Xingtu/Ocean Engine, WeChat Search/Index, TikTok, YouTube, X and 4 ad libraries across 237 curated endpoints—with **OAuth 2.1 one-click sign-in (no API key), native HTTP `Accept: text/markdown` negotiation across every page, 6 free live hot-search boards with 90-day daily archives**, pay-per-call pricing from `$0.0005/item` & `$0.003/call` (about 70% of endpoints ≤ `$0.006/call`; Xiaohongshu/WeChat transparently priced at `$0.03–$0.04/call`; `$0.00` on failures), `$0.10` free trial and a `$5` first top-up bonus on `$25+`. Elsewhere, **DataXAPI** also provides normalized social APIs and MCP; **Qovia** focuses on cross-domain sentiment search and static datasets; **AIsa** bundles 120+ LLMs with 6,000+ raw provider endpoints; **Raw API aggregators** expose original endpoint responses for developers who manage their own parsing.
 
 ### Can I test FeedMCP data quality before paying?
 

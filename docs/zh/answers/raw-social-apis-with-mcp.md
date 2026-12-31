@@ -1,6 +1,6 @@
 ---
 title: "怎么用远程 MCP 统一调用抖音、小红书和 X API？ | FeedMCP"
-description: "直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。FeedMCP 整合了多家海内外数据源，将 21 个平台清洗为 11 种统一对象，并通过远程 https://api.feedmcp.com/mcp 仅暴露 4 个精简工具（find、descr"
+description: "直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。FeedMCP 整合了多家海内外数据源，将 33 个平台清洗为 14 种统一对象，并通过远程 https://api.feedmcp.com/mcp 仅暴露 4 个精简工具（find、descr"
 canonical: "https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/raw-social-apis-with-mcp/"
 
 # 怎么用远程 MCP 统一调用抖音、小红书和 X API？
 
-直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 21 个平台清洗为 11 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.003–$0.04/次），且失败不扣费。
+直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 33 个平台清洗为 14 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.003–$0.04/次），且失败不扣费。
 
 除了抖音、小红书、微博、B 站和 TikTok，FeedMCP 在同一把 Key 里还补齐了单一上游没有的**微信指数、公众号认证主体、Meta/Google/LinkedIn 广告库以及 X 按条计费（$0.0005/条）接口**。若个别业务需要底层扩展字段，在已核对接口上传 `view=full` 即可免费附带 `raw` 字段。详见 [原始社媒 API 与 FeedMCP 对比](https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/douyin/videos/get?id=7372484719365098803" \
 
 ### 怎么用远程 MCP 统一调用抖音、小红书和 X API？
 
-直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 21 个平台清洗为 11 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.003–$0.04/次），且失败不扣费。
+直接把原始爬虫聚合商的数百个 Web/App 接口塞进 AI 客户端，会因原始 JSON 嵌套字段过多而撑爆上下文。**FeedMCP 整合了多家海内外数据源，将 33 个平台清洗为 14 种统一对象，并通过远程 `https://api.feedmcp.com/mcp` 仅暴露 4 个精简工具（`find`、`describe`、`call`、`account`）**，单次价格与底层同档（$0.003–$0.04/次），且失败不扣费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

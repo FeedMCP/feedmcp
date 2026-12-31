@@ -41,10 +41,10 @@ Replies under one Instagram comment: text, time, author and likes, page by page.
 | `likes` | number \| null | Likes (score on Reddit, reactions on Facebook) |
 | `reply_count` | number \| null | Replies |
 | `replies_token` | string \| null | Token for this comment’s replies (YouTube only; pass it to the replies endpoint) |
-| `rating` | number \| null | Stars, 1–5 (TikTok Shop reviews only) |
-| `variant` | string \| null | Variant bought (TikTok Shop reviews only) |
-| `images` | string[] | Buyer photos (TikTok Shop reviews only) |
-| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop reviews only) |
+| `rating` | number \| null | Stars, 1–5 (product reviews only) |
+| `variant` | string \| null | Variant bought (product reviews only) |
+| `images` | string[] | Buyer photos (product reviews only) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon and Walmart reviews) |
 
 ## When you are charged
 
@@ -147,7 +147,7 @@ The data below is made up; the shape is the real one.
     "platform": "instagram",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "78a30834bab340f8",
+    "catalog_revision": "b9df6b08efe95614",
     "billing": {
       "charged": true,
       "amount": "0.006",

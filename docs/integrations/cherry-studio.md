@@ -8,14 +8,14 @@ canonical: "https://feedmcp.com/integrations/cherry-studio/"
 
 # Connect FeedMCP to Cherry Studio (Social Media Data MCP & API)
 
-Cherry Studio natively supports Streamable HTTP MCP, making it the easiest no-code desktop client to pair DeepSeek, Claude or GPT with FeedMCP across all 21 platforms.
+Cherry Studio natively supports Streamable HTTP MCP, making it the easiest no-code desktop client to pair DeepSeek, Claude or GPT with FeedMCP across all 33 platforms.
 
 | Item | Value |
 | --- | --- |
 | Method | GUI remote MCP (Streamable HTTP) |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| Coverage | 21 platforms · 194 endpoints |
+| Coverage | 33 platforms · 237 endpoints |
 | Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
@@ -78,7 +78,7 @@ Set a total spend cap on the API key in the console, and use `X-Max-Price` / `ma
 
 ### Which platforms can Cherry Studio read through FeedMCP?
 
-All 21 platforms and 194 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
+All 33 platforms and 237 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
 
 ### How should users in mainland China connect Cherry Studio to FeedMCP?
 

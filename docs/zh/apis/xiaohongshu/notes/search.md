@@ -1,6 +1,6 @@
 ---
 title: "小红书笔记搜索 API：每次 $0.04 起 | FeedMCP"
-description: "按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间。 $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.04。失败免费。搜索成功但结果为空也收费。"
+description: "按关键词搜笔记，可按综合、最新、最多点赞排序，可限定发布时间。 $0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.04。失败免费。没有数据不收费。"
 canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/search/"
 ---
 [数据接口](../../../apis.md) / [小红书](../../xiaohongshu.md)
@@ -61,7 +61,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/notes/search/"
 
 ## 什么时候扣费
 
-$0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.04。失败免费。搜索成功但结果为空也收费。
+$0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.04。失败免费。没有数据不收费。
 
 每次返回的 `meta.billing` 里写着这次扣了多少、还剩多少余额。
 
@@ -183,7 +183,7 @@ console.log(await res.json());
     "platform": "xiaohongshu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "78a30834bab340f8",
+    "catalog_revision": "b9df6b08efe95614",
     "billing": {
       "charged": true,
       "amount": "0.04",
@@ -219,12 +219,14 @@ console.log(await res.json());
 - [蒲公英关键词概览](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.06
 - [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.06
 - [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.06
+- [小红书商品搜索](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [小红书商品详情](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 
 ## 常见问题
 
 ### 小红书笔记搜索接口多少钱？
 
-$0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.04。失败免费。搜索成功但结果为空也收费。
+$0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）。未限价时会在余额和 Key 上限内自动选择线路，试用账户可能优先使用高价稳定线路。只接受基础价时将 X-Max-Price 或 max_price 设为 0.04。失败免费。没有数据不收费。
 
 ### 需要平台账号吗？
 

@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/reddit/"
 
 **Reddit's official Data API is free ($0, 100 queries per minute per OAuth client averaged over 10 minutes) only for pre-approved non-commercial projects**; commercial usage (historically benchmarked at **$0.24 per 1,000 API calls**) has **no self-serve checkout**, requires a custom business agreement with Reddit, and Reddit has heavily restricted new public API applications. With **FeedMCP**, you can query public Reddit posts, search, subreddit feeds, comment trees and subreddit profiles at **$0.006/call** (and video transcripts at **$0.006/call**) with no OAuth approval or enterprise contract—$0.10 free trial credit (up to 16 calls) and failed calls free.
 
-Verified 2026-12-30 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-31 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Reddit API cost? Quotas & access rules
 
@@ -66,7 +66,7 @@ curl "https://api.feedmcp.com/v1/reddit/subreddits/posts/list?id=camping&sort=to
 
 - **Zero charge on failures, timeouts or 404s**: unlike providers that still bill when an upstream platform fails or times out, FeedMCP marks every response with `charged` and bills only on success.
 - **No monthly floor & non-expiring credit**: pay per call with $0.10 free trial credit (no card, no enterprise contract).
-- **One normalized JSON schema across 21 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
+- **One normalized JSON schema across 33 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
 - **Built-in spend guardrails**: per-key spend caps, `X-Max-Price` per-call ceilings and 24-hour `Idempotency-Key` replay.
 
 ## Frequently asked questions
@@ -89,7 +89,7 @@ No. Deleted posts, timeouts and platform errors return `charged: false`.
 
 ## Official sources
 
-Official Reddit pricing and quota details verified on 2026-12-30 from:
+Official Reddit pricing and quota details verified on 2026-12-31 from:
 
 - [Reddit Help: Data API Wiki](https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki)
 - [Reddit Data API Terms](https://www.reddit.com/wiki/api-terms/)

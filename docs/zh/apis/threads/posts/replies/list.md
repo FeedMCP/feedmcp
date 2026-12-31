@@ -42,10 +42,10 @@ canonical: "https://feedmcp.com/zh/apis/threads/posts/replies/list/"
 | `likes` | number \| null | 点赞数（Reddit 是得分，Facebook 是表情回应数） |
 | `reply_count` | number \| null | 回复数 |
 | `replies_token` | string \| null | 取这条评论的回复要传的令牌（只有 YouTube，传给[评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)） |
-| `rating` | number \| null | 星级，1–5（只有 TikTok Shop 商品评价） |
-| `variant` | string \| null | 买的规格（只有 TikTok Shop 商品评价） |
-| `images` | string[] | 买家晒图（只有 TikTok Shop 商品评价） |
-| `verified_purchase` | boolean \| null | 是否已验证购买（只有 TikTok Shop 商品评价） |
+| `rating` | number \| null | 星级，1–5（只有商品评价） |
+| `variant` | string \| null | 买的规格（只有商品评价） |
+| `images` | string[] | 买家晒图（只有商品评价） |
+| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊和沃尔玛的商品评价） |
 
 ## 什么时候扣费
 
@@ -147,7 +147,7 @@ console.log(await res.json());
     "platform": "threads",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "78a30834bab340f8",
+    "catalog_revision": "b9df6b08efe95614",
     "billing": {
       "charged": true,
       "amount": "0.006",

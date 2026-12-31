@@ -1,6 +1,6 @@
 ---
-title: "Xiaohongshu (RedNote) MCP Server: 22 Endpoints for AI Agents | FeedMCP"
-description: "Xiaohongshu (RedNote) remote MCP server for Claude Code, Cursor & Codex: 22 endpoints from $0.03/call, set up with one command."
+title: "Xiaohongshu (RedNote) MCP Server: 24 Endpoints for AI Agents | FeedMCP"
+description: "Xiaohongshu (RedNote) remote MCP server for Claude Code, Cursor & Codex: 24 endpoints from $0.025/call, set up with one command."
 canonical: "https://feedmcp.com/mcp/xiaohongshu/"
 ---
 [MCP](../mcp.md) / [Xiaohongshu (RedNote)](../apis/xiaohongshu.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/xiaohongshu/"
 
 # Xiaohongshu (RedNote) MCP Server: Let Claude, Cursor & AI Agents Read Xiaohongshu (RedNote) Data
 
-Connect the **Xiaohongshu (RedNote) MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **22 Xiaohongshu (RedNote) public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.03/call**, failed calls free, no Xiaohongshu (RedNote) login or cookies needed.
+Connect the **Xiaohongshu (RedNote) MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **24 Xiaohongshu (RedNote) public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.025/call**, failed calls free, no Xiaohongshu (RedNote) login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 
@@ -36,7 +36,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [15 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
 
-## 2. All 22 Xiaohongshu (RedNote) endpoints available via MCP
+## 2. All 24 Xiaohongshu (RedNote) endpoints available via MCP
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
@@ -62,6 +62,8 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 | [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.keywords.metrics` | A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period | $0.06 |
 | [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.keywords.history` | A keyword’s search index, notes, creators, impressions, reads and engagements for each day of about the last three months | $0.06 |
 | [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.pgy.keywords.related` | What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged | $0.06 |
+| [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.shop.products.search` | Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page | $0.025 |
+| [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `xiaohongshu.shop.products.get` | One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales | $0.025 |
 
 ## 3. Example prompts to try
 
@@ -73,7 +75,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 ### How do I add the Xiaohongshu (RedNote) MCP server to Claude Code or Cursor?
 
-Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.03/call with failed calls free.
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.025/call with failed calls free.
 
 ### Does the Xiaohongshu (RedNote) MCP server require my own Xiaohongshu (RedNote) login or cookies?
 

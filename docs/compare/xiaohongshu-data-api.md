@@ -15,7 +15,7 @@ Xiaohongshu does not offer an open public note-search or comment API for general
 | Criteria | FeedMCP | Official Open Platform | Open-Source Scrapers | Analytics SaaS Dashboards |
 | --- | --- | --- | --- | --- |
 | Onboarding | Instant email sign-up ($0.10 free trial) | Enterprise / merchant approval required | Playwright + proxies + manual login | Paid monthly/annual SaaS plan |
-| Capabilities | 22 endpoints (notes, comments, search, users + 15 PGY) | Own authorized business data only | Basic notes/comments, no PGY analytics | Human web UI; API enterprise-only |
+| Capabilities | 24 endpoints (notes, comments, search, users + 15 PGY) | Own authorized business data only | Basic notes/comments, no PGY analytics | Human web UI; API enterprise-only |
 | Cost | $0.03/call (note search from $0.04, PGY $0.06), no subscription, failures free | Tied to commercial account | Proxy bills + engineering maintenance | Hundreds to thousands USD/year |
 | 461 / Ban risk | None (no personal account used) | None | High (461 captcha & account bans) | None |
 | AI / MCP ready | Native remote MCP + OpenAPI | No | DIY wrapper required | Rarely |

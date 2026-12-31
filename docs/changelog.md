@@ -9,6 +9,14 @@ canonical: "https://feedmcp.com/changelog/"
 
 Rates start at $0.003 per call or $0.0005 per item. Some endpoints may automatically use a higher backup tier. [See all current rates and backup tiers](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
+## 2026-12-31 · GEO: answers and sources from ChatGPT, Gemini, Perplexity and three more AIs
+
+6 new endpoints send one question to ChatGPT, Google AI Overview, Google AI Mode, Gemini, Perplexity or Copilot and return the full answer with the sources it cites, as a new `answer` object. Slow answers come back as `processing` with a `task_id` to collect them later; you pay only when the answer arrives, once per answer. 237 endpoints on 33 platforms in all.
+
+## 2026-12-31 · E-commerce data: Amazon, eBay, Etsy, Temu, AliExpress, Walmart, JD.com, 1688 and more
+
+37 new endpoints: Amazon product search, details, reviews, best sellers and category products; AliExpress search, details and reviews; Walmart search and reviews; Alibaba.com search and details; eBay search, sold listings and item details; Etsy and Temu search and details; Facebook Marketplace search and details; JD.com product search, reviews and description images; 1688 product search, details, image search, shops, shop products and factory profiles; Pinduoduo search and shop products; Xianyu search and details; Xiaohongshu shop search and details; and Douyin shop product details. They use the existing Product and Comment objects, plus a new `shop` object for shops and factories. No results, removed products and products without reviews are free.
+
 ## 2026-12-24 · An MCP address that requires sign-in first
 
 Some clients connect to `https://api.feedmcp.com/mcp` without ever offering a sign-in. They can now use `https://api.feedmcp.com/mcp/login`, which asks the user to sign in to FeedMCP in the browser as soon as it connects. Tools and prices are the same, and API keys work too. The original address keeps working.

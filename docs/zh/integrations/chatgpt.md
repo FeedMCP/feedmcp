@@ -15,7 +15,7 @@ canonical: "https://feedmcp.com/zh/integrations/chatgpt/"
 | 支持方式 | 远程 MCP 连接器（OAuth 登录），或 OpenAPI Actions 导入（`/openapi.json`） |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| 覆盖范围 | 21 个平台 · 194 个接口 |
+| 覆盖范围 | 33 个平台 · 237 个接口 |
 | 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充，支持微信支付和支付宝） |
 
 ## 接入步骤
@@ -67,7 +67,7 @@ MCP 连接器用 OAuth 登录，授权记录在[控制台的 API Key 页](https:
 
 ### 在 ChatGPT（连接器 / Custom GPT Actions） 里能读哪些平台的数据？
 
-全部 21 个平台、194 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+全部 33 个平台、237 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、1688、拼多多、闲鱼、亚马逊、eBay、Etsy、Temu、速卖通、沃尔玛、阿里国际站、AI 回答。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
 
 ## 其他 AI 客户端接入
 

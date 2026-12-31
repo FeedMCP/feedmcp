@@ -1,5 +1,5 @@
 ---
-title: "跨平台社媒评论与楼中楼回复提取 API（27 个接口，$0.003 起） | FeedMCP"
+title: "跨平台社媒评论与楼中楼回复提取 API（31 个接口，$0.003 起） | FeedMCP"
 description: "用一个统一接口格式抓取小红书、抖音、公众号、视频号、B 站、微博、知乎、快手、TikTok、YouTube、Instagram、X、Reddit 等平台的评论与二级回复。"
 canonical: "https://feedmcp.com/zh/roles/comments/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/roles/comments/"
 
 无论是挖掘小红书和 TikTok 评论区的买家痛点，还是监测抖音、公众号、YouTube 视频下方的受众反馈，FeedMCP 把所有平台的评论与楼中楼回复统一为相同的 `comment` 对象（含 `id, text, likes, reply_count, author, created_at`），按页计费，失败或无数据不扣费。
 
-## 全部 27 个接口与价格
+## 全部 31 个接口与价格
 
 | 平台 | 接口 | ID | 每次价格 |
 | --- | --- | --- | --- |
@@ -41,6 +41,10 @@ canonical: "https://feedmcp.com/zh/roles/comments/"
 | [微信公众号](https://feedmcp.com/zh/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [公众号留言的回复](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `wechat_mp.articles.comments.replies.list` | $0.03 |
 | [YouTube](https://feedmcp.com/zh/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [YouTube 评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `youtube.videos.comments.replies.list` | $0.003 |
 | [视频号](https://feedmcp.com/zh/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [视频号评论的回复](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `wechat_channels.videos.comments.replies.list` | $0.025 |
+| [京东](https://feedmcp.com/zh/apis/jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [京东商品评价](https://feedmcp.com/zh/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `jd.products.reviews.list` | $0.025 |
+| [亚马逊](https://feedmcp.com/zh/apis/amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [亚马逊商品评价](https://feedmcp.com/zh/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `amazon.products.reviews.list` | $0.006 |
+| [速卖通](https://feedmcp.com/zh/apis/aliexpress/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [速卖通商品评价](https://feedmcp.com/zh/apis/aliexpress/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `aliexpress.products.reviews.list` | $0.006 |
+| [沃尔玛](https://feedmcp.com/zh/apis/walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [沃尔玛商品评价](https://feedmcp.com/zh/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `walmart.products.reviews.list` | $0.006 |
 
 ## 在 AI（MCP）里直接这样说
 
@@ -52,7 +56,7 @@ canonical: "https://feedmcp.com/zh/roles/comments/"
 
 ### 跨平台社媒评论与楼中楼回复提取 API覆盖哪些平台？多少钱一次？
 
-共包含 **27 个跨平台统一接口**，单次调用 **$0.003 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
+共包含 **31 个跨平台统一接口**，单次调用 **$0.003 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
 
 ### 不同平台返回的字段格式一样吗？
 
@@ -65,7 +69,7 @@ canonical: "https://feedmcp.com/zh/roles/comments/"
 - [跨平台竞品广告库检索 API（Meta / Google / TikTok / LinkedIn）](https://feedmcp.com/zh/roles/ads/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles)
 - [达人营销与博主报价 API（抖音星图 & 小红书蒲公英）](https://feedmcp.com/zh/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles)
 - [多平台社媒关键词搜索与品牌提及监测 API](https://feedmcp.com/zh/roles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles)
-- [社交电商商品与买家评价 API（TikTok Shop & 小红书商城）](https://feedmcp.com/zh/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles)
+- [电商商品与买家评价 API（京东、1688、拼多多、闲鱼、亚马逊、eBay、TikTok Shop 等）](https://feedmcp.com/zh/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles)
 
 ---
 

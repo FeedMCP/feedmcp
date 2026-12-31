@@ -1,6 +1,6 @@
 ---
-title: "Douyin MCP Server: 29 Endpoints for AI Agents | FeedMCP"
-description: "Douyin remote MCP server for Claude Code, Cursor & Codex: 29 endpoints from $0.003/call, set up with one command."
+title: "Douyin MCP Server: 30 Endpoints for AI Agents | FeedMCP"
+description: "Douyin remote MCP server for Claude Code, Cursor & Codex: 30 endpoints from $0.003/call, set up with one command."
 canonical: "https://feedmcp.com/mcp/douyin/"
 ---
 [MCP](../mcp.md) / [Douyin](../apis/douyin.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/douyin/"
 
 # Douyin MCP Server: Let Claude, Cursor & AI Agents Read Douyin Data
 
-Connect the **Douyin MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **29 Douyin public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no Douyin login or cookies needed.
+Connect the **Douyin MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **30 Douyin public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no Douyin login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 
@@ -36,7 +36,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [15 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
 
-## 2. All 29 Douyin endpoints available via MCP
+## 2. All 30 Douyin endpoints available via MCP
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
@@ -69,6 +69,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 | [Douyin creator audience (Ocean Engine)](https://feedmcp.com/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `douyin.index.creators.audience.get` | A creator’s followers by gender, age, province, city, city tier, device brand, device price and interest, with share and TGI | $0.003 |
 | [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `douyin.index.creators.videos.list` | A creator’s top videos over up to 30 days, by likes, comments, shares, new followers, index or newest, 12 per ranking | $0.003 |
 | [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `douyin.users.history` | A Douyin account’s new likes, videos, comments or shares for each recent day | $0.003 |
+| [Douyin shop product](https://feedmcp.com/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `douyin.shop.products.get` | One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop | $0.025 |
 
 ## 3. Example prompts to try
 

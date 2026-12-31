@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/integrations/china-ai-clients/"
 
 # 国产 AI 客户端接入小红书、抖音、公众号 MCP 兼容清单
 
-豆包工作、千问办公、扣子、Trae、CodeBuddy、WorkBuddy、Cherry Studio、Dify、通义灵码都能接 FeedMCP 的远程 MCP（`https://api.feedmcp.com/mcp`），接好后用中文让 AI 读小红书、抖音、公众号、B 站、知乎、微博等 21 个平台的公开数据。下表的配置入口按各家官方文档核对（2026 年 12 月）。
+豆包工作、千问办公、扣子、Trae、CodeBuddy、WorkBuddy、Cherry Studio、Dify、通义灵码都能接 FeedMCP 的远程 MCP（`https://api.feedmcp.com/mcp`），接好后用中文让 AI 读小红书、抖音、公众号、B 站、知乎、微博等 33 个平台的公开数据。下表的配置入口按各家官方文档核对（2026 年 12 月）。
 
 | 客户端 | 怎么接 | 登录方式 | 配置入口 | 教程 |
 | --- | --- | --- | --- | --- |

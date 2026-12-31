@@ -57,6 +57,10 @@ canonical: "https://feedmcp.com/zh/docs/requests/"
 
 列表接口有 `page.next_cursor` 时，把它原样作为 `cursor` 参数传回来，其他参数保持不变。每一页单独计费。请使用同一接口和同一把 API Key。旧版游标失效时，从第一页重新获取。
 
+## 要等一会儿的回答
+
+[AI 回答接口](https://feedmcp.com/zh/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)要等 AI 答完，有时超过 45 秒。这时先返回 `data.item.status: "processing"` 和 `task_id`，不收费；过 20 秒只传 `task_id` 再调同一个接口。`task_id` 24 小时内有效，同一个回答只收一次钱。
+
 ## view=full
 
 加上 `view=full`，`raw` 只包含已核对的平台业务字段。单个对象返回对象，列表返回业务对象数组；没有已核对字段的接口或数据返回 `raw: null`。统一数据和计费规则照常，翻页使用 `page.next_cursor`。

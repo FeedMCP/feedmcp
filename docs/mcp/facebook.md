@@ -1,6 +1,6 @@
 ---
-title: "Facebook MCP Server: 5 Endpoints for AI Agents | FeedMCP"
-description: "Facebook remote MCP server for Claude Code, Cursor & Codex: 5 endpoints from $0.006/call, set up with one command."
+title: "Facebook MCP Server: 7 Endpoints for AI Agents | FeedMCP"
+description: "Facebook remote MCP server for Claude Code, Cursor & Codex: 7 endpoints from $0.003/call, set up with one command."
 canonical: "https://feedmcp.com/mcp/facebook/"
 ---
 [MCP](../mcp.md) / [Facebook](../apis/facebook.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/facebook/"
 
 # Facebook MCP Server: Let Claude, Cursor & AI Agents Read Facebook Data
 
-Connect the **Facebook MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **5 Facebook public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.006/call**, failed calls free, no Facebook login or cookies needed.
+Connect the **Facebook MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **7 Facebook public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no Facebook login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 
@@ -36,7 +36,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [15 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
 
-## 2. All 5 Facebook endpoints available via MCP
+## 2. All 7 Facebook endpoints available via MCP
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
@@ -45,6 +45,8 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 | [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.posts.get` | One public post: text, image, author, time, reactions, comments, shares and views | $0.006 |
 | [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.posts.comments.list` | Comments under a public post: text, time, author, reactions and reply count, 10 a page | $0.006 |
 | [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.posts.transcript.get` | What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
+| [Facebook Marketplace search](https://feedmcp.com/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.marketplace.products.search` | Search Facebook Marketplace listings by keyword and city: title, price, city, posting time and image, 20 a page, page by page | $0.006 |
+| [Facebook Marketplace listing](https://feedmcp.com/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `facebook.marketplace.products.get` | One Facebook Marketplace listing: title, description, price, condition, city, posting time, sold or not, delivery options, attributes, images and the seller's rating | $0.003 |
 
 ## 3. Example prompts to try
 
@@ -56,7 +58,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 
 ### How do I add the Facebook MCP server to Claude Code or Cursor?
 
-Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.006/call with failed calls free.
+Run `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"` in Claude Code, or add `https://api.feedmcp.com/mcp` to `~/.cursor/mcp.json`. ChatGPT and Claude connectors only need the URL and sign in with OAuth, no key. Endpoint discovery (`find`, `describe`) is free; data calls start at $0.003/call with failed calls free.
 
 ### Does the Facebook MCP server require my own Facebook login or cookies?
 

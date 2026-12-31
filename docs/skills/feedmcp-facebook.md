@@ -1,11 +1,11 @@
 ---
 title: "Facebook data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's Facebook data Agent Skill: use it when the user needs public Facebook data. Claude, Codex, Cursor and other agents call 5 endpoints step by step. Failed calls are free."
+description: "FeedMCP's Facebook data Agent Skill: use it when the user needs public Facebook data. Claude, Codex, Cursor and other agents call 7 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-facebook/"
 ---
 # Facebook data (Agent Skill)
 
-FeedMCP's Facebook data Agent Skill: use it when the user needs public Facebook data. Claude, Codex, Cursor and other agents call 5 endpoints step by step. Failed calls are free.
+FeedMCP's Facebook data Agent Skill: use it when the user needs public Facebook data. Claude, Codex, Cursor and other agents call 7 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
@@ -22,6 +22,8 @@ FeedMCP's Facebook data Agent Skill: use it when the user needs public Facebook 
 | [`facebook.posts.get`](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Facebook post | $0.006 |
 | [`facebook.posts.comments.list`](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Facebook post comments | $0.006 |
 | [`facebook.posts.transcript.get`](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Facebook video transcript | $0.006 |
+| [`facebook.marketplace.products.search`](https://feedmcp.com/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Facebook Marketplace search | $0.006 |
+| [`facebook.marketplace.products.get`](https://feedmcp.com/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Facebook Marketplace listing | $0.003 |
 
 ## Steps
 

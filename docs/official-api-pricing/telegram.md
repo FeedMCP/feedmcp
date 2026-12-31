@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/telegram/"
 
 **Yes, $0: Telegram's Bot API and MTProto API (`api_id`) are free to use**, and Telegram only charges for **Gateway verification codes ($0.01 per delivered code)** and **paid bot broadcasts beyond 30 messages/second (0.1 Stars per message)**. However, monitoring external public channels with official APIs has a catch: bots only receive messages in channels they are members of, while reading channel history via MTProto (`messages.getHistory`) requires a **phone-verified user account** and carries account-ban risk for automated scraping. With **FeedMCP**, you read public Telegram channel info, message history and individual posts at **$0.003/call** with no bot, no `api_id` and no phone number—$0.10 free trial credit (up to 33 calls) and failed calls free.
 
-Verified 2026-12-30 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-31 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Telegram API cost? Quotas & access rules
 
@@ -63,7 +63,7 @@ curl "https://api.feedmcp.com/v1/telegram/channels/posts/list?id=durov&limit=20"
 
 - **Zero charge on failures, timeouts or 404s**: unlike providers that still bill when an upstream platform fails or times out, FeedMCP marks every response with `charged` and bills only on success.
 - **No monthly floor & non-expiring credit**: pay per call with $0.10 free trial credit (no card, no enterprise contract).
-- **One normalized JSON schema across 21 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
+- **One normalized JSON schema across 33 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
 - **Built-in spend guardrails**: per-key spend caps, `X-Max-Price` per-call ceilings and 24-hour `Idempotency-Key` replay.
 
 ## Frequently asked questions
@@ -86,7 +86,7 @@ No. Missing or inaccessible channels return `not_found` with `charged: false`.
 
 ## Official sources
 
-Official Telegram pricing and quota details verified on 2026-12-30 from:
+Official Telegram pricing and quota details verified on 2026-12-31 from:
 
 - [Telegram: Bots FAQ (rate limits & paid broadcasts)](https://core.telegram.org/bots/faq)
 - [Telegram: Obtaining your api_id (free of charge)](https://core.telegram.org/api/obtaining_api_id)

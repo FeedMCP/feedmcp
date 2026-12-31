@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/xiaohongshu/"
 
 **Xiaohongshu (RedNote) does not charge per-call API fees ($0), but its official open platform offers zero public note-search, external post or comment APIs for general developers**: `open.xiaohongshu.com` is built strictly for verified merchants (shop/ERP orders), while Spotlight (Juguang) and Pugongying (PGY) commercial APIs require verified Chinese corporate accounts, active ad spend or agency approval and only expose your own authorized data. With **FeedMCP**, you skip enterprise onboarding, personal cookies and 461 captcha blocks: across 22 Xiaohongshu endpoints, note details, comments, replies, user profiles and user notes cost **$0.03/call** (note details cost $0.10 when the backup route serves them), while note search (with multi-upstream auto-fallback) and 15 PGY creator/keyword endpoints cost **$0.04/call**—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-30 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-31 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official Xiaohongshu (RedNote) API cost? Quotas & access rules
 
@@ -40,7 +40,7 @@ FeedMCP exposes 22 normalized Xiaohongshu & PGY endpoints with no login, no subs
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
-| Search public notes by keyword (multi-upstream fallback) | [`xiaohongshu.notes.search`](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback)** | 1,000 base calls $40.00 | Failures free; empty search billed |
+| Search public notes by keyword (multi-upstream fallback) | [`xiaohongshu.notes.search`](https://feedmcp.com/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.04 ($0.05 / $0.07 / $0.09 / $0.10 / $0.12 on automatic fallback)** | 1,000 base calls $40.00 | Failures, timeouts & 404 free |
 | Note text, images, tags & engagement metrics | [`xiaohongshu.notes.get`](https://feedmcp.com/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.07 / $0.10 on automatic fallback)** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
 | Paginated comments on a public note | [`xiaohongshu.notes.comments.list`](https://feedmcp.com/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03 ($0.07 / $0.10 on automatic fallback)** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
 | List a creator's public notes | [`xiaohongshu.users.notes.list`](https://feedmcp.com/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing) | **$0.03** | 1,000 base calls $30.00 | Failures, timeouts & 404 free |
@@ -67,7 +67,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list?id=69edd9380000
 
 - **Zero charge on failures, timeouts or 404s**: unlike providers that still bill when an upstream platform fails or times out, FeedMCP marks every response with `charged` and bills only on success.
 - **No monthly floor & non-expiring credit**: pay per call with $0.10 free trial credit (no card, no enterprise contract).
-- **One normalized JSON schema across 21 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
+- **One normalized JSON schema across 33 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
 - **Built-in spend guardrails**: per-key spend caps, `X-Max-Price` per-call ceilings and 24-hour `Idempotency-Key` replay.
 
 ## Frequently asked questions
@@ -90,7 +90,7 @@ No. Calls never touch your personal account, eliminating cookie expiration, 461 
 
 ## Official sources
 
-Official Xiaohongshu (RedNote) pricing and quota details verified on 2026-12-30 from:
+Official Xiaohongshu (RedNote) pricing and quota details verified on 2026-12-31 from:
 
 - [Xiaohongshu Open Platform (Merchants & ISVs)](https://open.xiaohongshu.com/)
 - [Xiaohongshu Spotlight Marketing Platform](https://ad-market.xiaohongshu.com/)

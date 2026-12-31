@@ -1,11 +1,11 @@
 ---
 title: "Facebook数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「Facebook数据」Agent Skill：用户需要Facebook的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 5 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「Facebook数据」Agent Skill：用户需要Facebook的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 7 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-facebook/"
 ---
 # Facebook数据（Agent Skill）
 
-FeedMCP 的「Facebook数据」Agent Skill：用户需要Facebook的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 5 个接口拿到真实数据。失败不收费。
+FeedMCP 的「Facebook数据」Agent Skill：用户需要Facebook的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 7 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
@@ -22,6 +22,8 @@ FeedMCP 的「Facebook数据」Agent Skill：用户需要Facebook的公开数据
 | [`facebook.posts.get`](https://feedmcp.com/zh/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Facebook 帖子详情 | $0.006 |
 | [`facebook.posts.comments.list`](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Facebook 帖子的评论 | $0.006 |
 | [`facebook.posts.transcript.get`](https://feedmcp.com/zh/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Facebook 视频字幕 | $0.006 |
+| [`facebook.marketplace.products.search`](https://feedmcp.com/zh/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Facebook Marketplace 搜索 | $0.006 |
+| [`facebook.marketplace.products.get`](https://feedmcp.com/zh/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Facebook Marketplace 商品详情 | $0.003 |
 
 ## 做法
 

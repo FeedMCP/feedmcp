@@ -9,7 +9,7 @@ canonical: "https://feedmcp.com/social-listening-api/"
 
 ## What each platform supports
 
-Generated from the live catalog (2026-12-30); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
+Generated from the live catalog (2026-12-31); prices are current, and each link opens the endpoint’s parameters and sample response. “Newest only” means the search endpoint sorts by newest or filters by time range.
 
 | Platform | Keyword search | Newest only | Comments | Replies to comments |
 | --- | --- | --- | --- | --- |
@@ -178,7 +178,7 @@ Pay per call, no subscription, from $0.003/call. Search on Weibo, Zhihu, Bilibil
 
 ### Am I charged for failures or empty results?
 
-Failed calls are free. A search that finds nothing is still charged, because the platform ran the search; a comments call on a post with no comments is free. Each endpoint page states its charging rule.
+Failed calls are free. A search that finds nothing is still charged, because the platform ran the search (except Xiaohongshu note search, which is free when it finds nothing); a comments call on a post with no comments is free. Each endpoint page states its charging rule.
 
 ### Does it push new posts in real time?
 

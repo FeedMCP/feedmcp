@@ -13,7 +13,7 @@ You pay only on success; `meta.billing` and the `X-Charged` header say whether a
 ## When you are charged
 
 - Data returned: the listed price
-- Empty search results: charged (still an answer)
+- Empty search results: charged (still an answer), except Xiaohongshu note search
 - Empty trending list: free, treated as a platform error; retry
 - No data from other endpoints, not found: free
 - Bad parameters, platform errors, timeouts: free

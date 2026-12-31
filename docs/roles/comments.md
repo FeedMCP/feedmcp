@@ -1,5 +1,5 @@
 ---
-title: "Cross-Platform Social Media Comments & Replies API（27 endpoints，$0.003 and up） | FeedMCP"
+title: "Cross-Platform Social Media Comments & Replies API（31 endpoints，$0.003 and up） | FeedMCP"
 description: "Fetch post comments and nested comment replies across TikTok, YouTube, Instagram, X, Reddit, Xiaohongshu, Douyin, WeChat, Weibo, Bilibili and Zhihu in one normalized JSON schema."
 canonical: "https://feedmcp.com/roles/comments/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/roles/comments/"
 
 Whether you are mining product pain points from Xiaohongshu and TikTok comments or analyzing audience sentiment on YouTube, Douyin and WeChat, FeedMCP normalizes every platform's comments and nested replies into one `comment` object (`id, text, likes, reply_count, author, created_at`).
 
-## All 27 endpoints and prices
+## All 31 endpoints and prices
 
 | Platform | Endpoint | ID | Price |
 | --- | --- | --- | --- |
@@ -41,6 +41,10 @@ Whether you are mining product pain points from Xiaohongshu and TikTok comments 
 | [WeChat Official Accounts](https://feedmcp.com/apis/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [WeChat article comment replies](https://feedmcp.com/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `wechat_mp.articles.comments.replies.list` | $0.03 |
 | [YouTube](https://feedmcp.com/apis/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [YouTube comment replies](https://feedmcp.com/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `youtube.videos.comments.replies.list` | $0.003 |
 | [WeChat Channels](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [WeChat Channels comment replies](https://feedmcp.com/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `wechat_channels.videos.comments.replies.list` | $0.025 |
+| [JD.com](https://feedmcp.com/apis/jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [JD.com product reviews](https://feedmcp.com/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `jd.products.reviews.list` | $0.025 |
+| [Amazon](https://feedmcp.com/apis/amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Amazon product reviews](https://feedmcp.com/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `amazon.products.reviews.list` | $0.006 |
+| [AliExpress](https://feedmcp.com/apis/aliexpress/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [AliExpress product reviews](https://feedmcp.com/apis/aliexpress/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `aliexpress.products.reviews.list` | $0.006 |
+| [Walmart](https://feedmcp.com/apis/walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Walmart product reviews](https://feedmcp.com/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `walmart.products.reviews.list` | $0.006 |
 
 ## Ask your AI via MCP
 
@@ -52,7 +56,7 @@ With the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&ut
 
 ### Which platforms are covered by the Cross-Platform Social Media Comments & Replies API, and how much does it cost?
 
-Covers **27 normalized endpoints** starting at **$0.003 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
+Covers **31 normalized endpoints** starting at **$0.003 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
 
 ### Do all platforms return the same JSON field structure?
 
@@ -65,7 +69,7 @@ Yes. FeedMCP normalizes every platform into shared [standard objects](https://fe
 - [Cross-Platform Ad Library API (Meta, Google, TikTok & LinkedIn)](https://feedmcp.com/roles/ads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Creator Marketing & Influencer Rate Card API (Douyin Xingtu & Xiaohongshu PGY)](https://feedmcp.com/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Multi-Platform Social Media Search & Brand Mention API](https://feedmcp.com/roles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
-- [Social Commerce Product & Buyer Review API (TikTok Shop & Xiaohongshu Shop)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
+- [E-commerce Product & Buyer Review API (Amazon, Walmart, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 
 ---
 

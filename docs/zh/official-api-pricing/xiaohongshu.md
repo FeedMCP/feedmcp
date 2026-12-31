@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/xiaohongshu/"
 
 **小红书官方开放平台本身不按调用次数收费（$0），但它根本没有面向普通开发者提供「全网公开笔记搜索、他人笔记详情或评论抓取」的接口**：官方开放平台（`open.xiaohongshu.com`）仅服务企业认证的小红书电商商家（商品、订单、ERP），商业开放平台（聚光 / 蒲公英 API）则要求认证企业专业号、具备可投状态的聚光广告账户或代理商主账号审批，且只开放自有授权数据。使用 **FeedMCP** 无需企业资质、个人扫码或维护易触发 461 滑块的 Cookie：22 个小红书接口中，笔记详情、评论、二级回复、博主资料与博主笔记列表均为 **$0.03/次**（笔记详情主线路失败、改走备用线路时 $0.10），笔记搜索与 15 个蒲公英达人/关键词商业接口为 **$0.04/次**；注册送 $0.10 试用额度，失败和 404 不收费。
 
-核对日期：2026-12-30 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-31 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## 小红书官方 API 怎么收费？配额与门槛一览
 
@@ -40,7 +40,7 @@ FeedMCP 提供 22 个小红书公开与蒲公英数据接口（无需登录、�
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
-| 按关键词搜公开笔记（综合/最新/最多点赞，多上游自动兜底） | [`xiaohongshu.notes.search`](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）** | 1,000 次基础调用 $40.00 | 失败/超时免费；空搜索计 1 次 |
+| 按关键词搜公开笔记（综合/最新/最多点赞，多上游自动兜底） | [`xiaohongshu.notes.search`](https://feedmcp.com/zh/apis/xiaohongshu/notes/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.04（自动选择备用线路时 $0.05 / $0.07 / $0.09 / $0.10 / $0.12）** | 1,000 次基础调用 $40.00 | 失败/超时/404 全部免费 |
 | 获取单篇笔记正文、图片、标签与互动数 | [`xiaohongshu.notes.get`](https://feedmcp.com/zh/apis/xiaohongshu/notes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03（自动选择备用线路时 $0.07 / $0.10）** | 1,000 次基础调用 $30.00 | 失败/超时/404 全部免费 |
 | 分页获取笔记评论（含点赞与回复数） | [`xiaohongshu.notes.comments.list`](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03（自动选择备用线路时 $0.07 / $0.10）** | 1,000 次基础调用 $30.00 | 失败/超时/404 全部免费 |
 | 获取博主公开笔记列表 | [`xiaohongshu.users.notes.list`](https://feedmcp.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing) | **$0.03** | 1,000 次基础调用 $30.00 | 失败/超时/404 全部免费 |
@@ -67,7 +67,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list?id=69edd9380000
 
 - **失败、超时、404 全部不收费**：不像部分第三方 API 在平台失败或超时后照常扣费，FeedMCP 每次返回都标明 `charged` 字段。
 - **无月费、余额永不过期**：按次付费，无需 $200/月固定订阅或企业年框合同，注册即送 $0.10 试用。
-- **21 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
+- **33 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
 - **三层防刷爆护栏**：单 Key 花费上限 + `X-Max-Price` 单次封顶 + 24 小时 `Idempotency-Key` 幂等重放免费。
 
 ## 常见问题
@@ -90,7 +90,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/comments/list?id=69edd9380000
 
 ## 官方参考来源
 
-本页关于小红书官方规则的说明核对于 2026-12-30，原始文档见：
+本页关于小红书官方规则的说明核对于 2026-12-31，原始文档见：
 
 - [小红书电商开放平台官网](https://open.xiaohongshu.com/)
 - [小红书聚光商业开放平台](https://ad-market.xiaohongshu.com/)

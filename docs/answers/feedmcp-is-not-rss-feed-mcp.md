@@ -1,6 +1,6 @@
 ---
 title: "Is FeedMCP the same as open-source RSS feed-mcp tools? | FeedMCP"
-description: "No. FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API covering 21 platforms including TikTok, YouTube, Instagram, X,…"
+description: "No. FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API covering 33 platforms including TikTok, YouTube, Instagram, X,…"
 canonical: "https://feedmcp.com/answers/feedmcp-is-not-rss-feed-mcp/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/feedmcp-is-not-rss-feed-mcp/"
 
 # Is FeedMCP the same as open-source RSS feed-mcp tools?
 
-No. **FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API** covering 21 platforms including TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin and WeChat. It is completely separate from open-source `feed-mcp` projects on GitHub that parse RSS or Atom feeds.
+No. **FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API** covering 33 platforms including TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin and WeChat. It is completely separate from open-source `feed-mcp` projects on GitHub that parse RSS or Atom feeds.
 
 If you want Claude, Cursor, Codex or your codebase to query live social posts, comments, profiles, trending topics, ad libraries or creator metrics, connect to `https://api.feedmcp.com/mcp` from `https://feedmcp.com`. Billing is pay-per-call from $0.0005 with failed calls free and $0.10 trial credit on sign-up.
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### Is FeedMCP the same as open-source RSS feed-mcp tools?
 
-No. **FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API** covering 21 platforms including TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin and WeChat. It is completely separate from open-source `feed-mcp` projects on GitHub that parse RSS or Atom feeds.
+No. **FeedMCP (feedmcp.com) is a hosted social media data MCP server and HTTP API** covering 33 platforms including TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin and WeChat. It is completely separate from open-source `feed-mcp` projects on GitHub that parse RSS or Atom feeds.
 
 ### How much do these endpoints cost? Are failed calls billed?
 
@@ -67,7 +67,7 @@ No. FeedMCP reads public data only; calls never go through your personal account
 
 ### Does FeedMCP parse RSS feeds?
 
-No. FeedMCP focuses strictly on structured public data from 21 social media and ad platforms.
+No. FeedMCP focuses strictly on structured public data from 33 social media, e-commerce, ad and AI platforms.
 
 ## Related answers
 

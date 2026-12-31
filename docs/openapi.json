@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FeedMCP API",
-    "version": "78a30834bab340f8",
-    "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Billed per call; failed calls are free.",
+    "version": "b9df6b08efe95614",
+    "description": "Social media data API: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). Billed per call; failed calls are free.",
     "contact": {
       "email": "support@feedmcp.com"
     }
@@ -16938,6 +16938,4531 @@
               "type": "string"
             },
             "example": "https://www.facebook.com/reel/1642896987033119"
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/xiaohongshu/shop/products/search": {
+      "get": {
+        "operationId": "xiaohongshu.shop.products.search",
+        "summary": "Xiaohongshu shop product search",
+        "description": "Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page\n\n按关键词搜小红书商城的商品：标题、售价、原价、销量、是否有货、店铺和主图，每页约 20 个，可往后翻页\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/xiaohongshu/shop/products/search/",
+        "tags": [
+          "xiaohongshu"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "保温杯"
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/xiaohongshu/shop/products/get": {
+      "get": {
+        "operationId": "xiaohongshu.shop.products.get",
+        "summary": "Xiaohongshu shop product",
+        "description": "One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales\n\n一个小红书商品的标题、售价、原价、销量、各规格的价格和有没有货、商品参数、主图和详情图、优惠，以及店铺评分和总销量\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/xiaohongshu/shop/products/get/",
+        "tags": [
+          "xiaohongshu"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (id in product search results, 24 characters)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6afbe57e138d8000018fe46c"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link (xiaohongshu.com/goods-detail/…)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/douyin/shop/products/get": {
+      "get": {
+        "operationId": "douyin.shop.products.get",
+        "summary": "Douyin shop product",
+        "description": "One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop\n\n一个抖音商城商品的标题、售价、原价、销量、规格选项、商品参数、主图和详情图、运费、服务保障和店铺\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/douyin/shop/products/get/",
+        "tags": [
+          "douyin"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after id= in the product link)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "3715059074514157863"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link (haohuo.jinritemai.com/…?id=…)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/jd/products/search": {
+      "get": {
+        "operationId": "jd.products.search",
+        "summary": "JD.com product search",
+        "description": "Search JD.com products by keyword: title, price, review count, positive-review rate, shop, JD-operated or not, promotion and image, 20 a page, page by page\n\n按关键词搜京东商品：标题、价格、评价数、好评率、店铺、是否自营、促销和主图，每页 20 个，可往后翻页\n\nPrice: $0.03 per call. Docs: https://feedmcp.com/apis/jd/products/search/",
+        "tags": [
+          "jd"
+        ],
+        "x-price-usd": "0.03",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "保温杯"
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/jd/products/reviews/list": {
+      "get": {
+        "operationId": "jd.products.reviews.list",
+        "summary": "JD.com product reviews",
+        "description": "A JD.com product's buyer reviews: text, stars, time, variant bought, images, videos and follow-up review, filterable by positive, negative, with photos or with follow-up, about 10 a page, page by page\n\n一个京东商品的买家评价：内容、星级、时间、买的规格、图片、视频和追评，可只看好评、差评、有图或有追评的，每页约 10 条，可往后翻页\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/jd/products/reviews/list/",
+        "tags": [
+          "jd"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after item.jd.com/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "100428822668"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "filter",
+            "in": "query",
+            "required": false,
+            "description": "Which reviews: all, positive, neutral, negative, with_photos, with_videos or with_followup",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "positive",
+                "neutral",
+                "negative",
+                "with_photos",
+                "with_videos",
+                "with_followup"
+              ],
+              "default": "all"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default or latest",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "latest"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba1688/products/search": {
+      "get": {
+        "operationId": "alibaba1688.products.search",
+        "summary": "1688 product search",
+        "description": "Search wholesale products on 1688: title, starting price, minimum order, units sold, repurchase rate, supplier and image, filterable by price and city, 20 a page, page by page\n\n按关键词搜 1688 的批发货源：标题、起批价、起订量、销量、复购率、供应商和主图，可按价格区间和城市筛选，每页 20 个，可往后翻页\n\nPrice: $0.01 per call. Docs: https://feedmcp.com/apis/alibaba1688/products/search/",
+        "tags": [
+          "alibaba1688"
+        ],
+        "x-price-usd": "0.01",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "保温杯"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, sales, price_asc or price_desc",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "sales",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "required": false,
+            "description": "Lowest price (CNY)",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "max_price",
+            "in": "query",
+            "required": false,
+            "description": "Highest price (CNY)",
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          {
+            "name": "city",
+            "in": "query",
+            "required": false,
+            "description": "Supplier city, in Chinese",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba1688/products/get": {
+      "get": {
+        "operationId": "alibaba1688.products.get",
+        "summary": "1688 product",
+        "description": "One 1688 product: title, price range, minimum order, stock, units sold, price and stock of each variant, attributes, images, ship-from city, shipping fee and supplier\n\n一个 1688 商品的标题、价格区间、起订量、库存、销量、各规格的价格和库存、商品参数、图片、发货地、运费和供应商\n\nPrice: $0.01 per call. Docs: https://feedmcp.com/apis/alibaba1688/products/get/",
+        "tags": [
+          "alibaba1688"
+        ],
+        "x-price-usd": "0.01",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after /offer/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "831539587643"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link (detail.1688.com/offer/….html)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba1688/products/image/search": {
+      "get": {
+        "operationId": "alibaba1688.products.image.search",
+        "summary": "1688 image search",
+        "description": "Pass the link of a product photo and get the 5 closest products on 1688: title, price, minimum order, orders, supplier and image\n\n传一张商品图片的链接，在 1688 找最像的 5 个货源：标题、价格、起订量、成交数、供应商和主图\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/alibaba1688/products/image/search/",
+        "tags": [
+          "alibaba1688"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "image_url",
+            "in": "query",
+            "required": true,
+            "description": "Image link: https, and open to the public",
+            "schema": {
+              "type": "string"
+            },
+            "example": "https://cbu01.alicdn.com/img/ibank/O1CN01qAwasY1qkcoeTVs8f_!!2218386935534-0-cib.jpg"
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/amazon/products/search": {
+      "get": {
+        "operationId": "amazon.products.search",
+        "summary": "Amazon search",
+        "description": "Search Amazon products by keyword in 11 country stores: title, price, list price, rating, review count and image, 10 a page, page by page\n\n按关键词搜亚马逊商品：标题、价格、原价、评分、评价数和主图，支持 11 个国家站，每页 10 个，可往后翻页\n\nPrice: $0.01 per call. Docs: https://feedmcp.com/apis/amazon/products/search/",
+        "tags": [
+          "amazon"
+        ],
+        "x-price-usd": "0.01",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "water bottle"
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Amazon country store, default US",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "DE",
+                "FR",
+                "IT",
+                "ES",
+                "CA",
+                "AU",
+                "IN",
+                "JP",
+                "SG"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/amazon/products/get": {
+      "get": {
+        "operationId": "amazon.products.get",
+        "summary": "Amazon product",
+        "description": "One Amazon product by ASIN or link: title, brand, price, list price, rating, review count, stock, category, best-seller ranks, bullet points, images and seller\n\n一个亚马逊商品的标题、品牌、价格、原价、评分、评价数、是否有货、类目、畅销榜排名、卖点、图片和卖家\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/amazon/products/get/",
+        "tags": [
+          "amazon"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID: the ASIN (10 characters after /dp/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "B07J2Z5DBM"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Amazon country store, default US; a product link takes precedence",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "DE",
+                "FR",
+                "IT",
+                "ES",
+                "CA",
+                "AU",
+                "IN",
+                "JP",
+                "SG"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/amazon/products/reviews/list": {
+      "get": {
+        "operationId": "amazon.products.reviews.list",
+        "summary": "Amazon product reviews",
+        "description": "The buyer reviews shown on an Amazon product page: title, text, stars, date, helpful votes and verified purchase, usually about ten\n\n一个亚马逊商品页上展示的买家评价：标题、内容、星级、时间、有用数，以及是否已验证购买，通常十条左右\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/amazon/products/reviews/list/",
+        "tags": [
+          "amazon"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID: the ASIN (10 characters after /dp/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "B07J2Z5DBM"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Amazon country store, default US; a product link takes precedence",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "DE",
+                "FR",
+                "IT",
+                "ES",
+                "CA",
+                "AU",
+                "IN",
+                "JP",
+                "SG"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/amazon/bestsellers/list": {
+      "get": {
+        "operationId": "amazon.bestsellers.list",
+        "summary": "Amazon best sellers",
+        "description": "The Amazon Best Sellers list of a category: rank, product, price, rating, review count and image, 20 a page, page by page\n\n一个类目的亚马逊畅销榜：名次、商品、价格、评分、评价数和主图，每页 20 个，可往后翻页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/amazon/bestsellers/list/",
+        "tags": [
+          "amazon"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "description": "Category slug: the part after /bestsellers/ in the US list link, such as electronics, kitchen or beauty",
+            "schema": {
+              "type": "string"
+            },
+            "example": "electronics"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "List link (an Amazon Best Sellers page); use it for subcategories",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/amazon/categories/products/list": {
+      "get": {
+        "operationId": "amazon.categories.products.list",
+        "summary": "Amazon category products",
+        "description": "Products in an Amazon US category: title, price, rating, review count, units bought in the past month, sponsored or not, best-seller rank and image, 24 a page, page by page\n\n一个亚马逊美国站类目下的商品：标题、价格、评分、评价数、近一个月销量、是不是广告位、类目排名和主图，每页 24 个，可往后翻页\n\nPrice: $0.03 per call. Docs: https://feedmcp.com/apis/amazon/categories/products/list/",
+        "tags": [
+          "amazon"
+        ],
+        "x-price-usd": "0.03",
+        "parameters": [
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "description": "Category slug such as electronics or toys-and-games; for a subcategory use slug/number, such as electronics/281407",
+            "schema": {
+              "type": "string"
+            },
+            "example": "electronics"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "A US best sellers link (/zgbs/… or /gp/bestsellers/…); its category is used",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/jd/products/images/get": {
+      "get": {
+        "operationId": "jd.products.images.get",
+        "summary": "JD.com product description images",
+        "description": "Every picture in the description of a JD.com product, as image links in page order, all in one call\n\n一个京东商品详情页里的全部长图，按页面顺序给出图片链接，一次给全\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/jd/products/images/get/",
+        "tags": [
+          "jd"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after item.jd.com/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "100310757628"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba1688/shops/get": {
+      "get": {
+        "operationId": "alibaba1688.shops.get",
+        "summary": "1688 shop",
+        "description": "One 1688 shop: name, service rating, followers, years on the platform, supplier badges, buyers' impression tags and basic facts; the link of any product it sells works too\n\n一家 1688 店铺的名称、服务评分、粉丝数、开店年数、实力商家和超级工厂标识、买家印象标签和基本信息，传店里任意一个商品的链接也能查\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/alibaba1688/shops/get/",
+        "tags": [
+          "alibaba1688"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Seller member ID (usually starts with b2b-), or the ID of one of the shop's products",
+            "schema": {
+              "type": "string"
+            },
+            "example": "b2b-221305055870519f50"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Shop link that contains memberId=, or the link of one of the shop's products",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba1688/shops/products/list": {
+      "get": {
+        "operationId": "alibaba1688.shops.products.list",
+        "summary": "1688 shop products",
+        "description": "What a 1688 shop sells: title, price, list price, minimum order, units sold, listing date and image, by sales, price or newest, 40 a page, up to 10 pages\n\n一家 1688 店铺在卖的商品：标题、价格、原价、起订量、销量、上架时间和主图，可按销量、价格或上新排序，每页 40 个，最多 10 页\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/alibaba1688/shops/products/list/",
+        "tags": [
+          "alibaba1688"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Seller member ID (id from the 1688 shop endpoint, usually starts with b2b-), or the ID of one of the shop's products",
+            "schema": {
+              "type": "string"
+            },
+            "example": "b2b-221305055870519f50"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Shop link that contains memberId=, or the link of one of the shop's products",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, sales, price_asc, price_desc or latest",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "sales",
+                "price_asc",
+                "price_desc",
+                "latest"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba1688/factories/get": {
+      "get": {
+        "operationId": "alibaba1688.factories.get",
+        "summary": "1688 factory profile",
+        "description": "One 1688 factory: address, founding date, staff, floor area, production lines and equipment, yearly sales, processing modes, minimum order, certificates and audits, repurchase, response and fulfilment rates, rankings and business registration\n\n一家 1688 工厂的地址、成立时间、员工人数、厂房面积、产线和设备、年交易额、加工方式、起订量、认证和验厂、回头率、响应率、履约率、榜单名次和工商登记\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/alibaba1688/factories/get/",
+        "tags": [
+          "alibaba1688"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Seller member ID (id from the 1688 shop endpoint, usually starts with b2b-)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "b2b-221305055870519f50"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Shop link that contains memberId=",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pinduoduo/products/search": {
+      "get": {
+        "operationId": "pinduoduo.products.search",
+        "summary": "Pinduoduo product search",
+        "description": "Search Pinduoduo products by keyword: title, group-buy price, price after coupons, units sold, stock, shop, labels and image, by sales or price, 20 a page, up to 10 pages\n\n按关键词搜拼多多商品：标题、拼团价、券后到手价、销量、库存、店铺、标签和主图，可按销量或价格排序，每页 20 个，最多 10 页\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/pinduoduo/products/search/",
+        "tags": [
+          "pinduoduo"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword, up to 80 characters",
+            "schema": {
+              "type": "string"
+            },
+            "example": "保温杯"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, sales, price_asc or price_desc",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "sales",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pinduoduo/shops/products/list": {
+      "get": {
+        "operationId": "pinduoduo.shops.products.list",
+        "summary": "Pinduoduo shop products",
+        "description": "What a Pinduoduo shop sells: title, group-buy price, list price and image, up to 20 a page, page by page\n\n一家拼多多店铺在卖的商品：标题、拼团价、原价和主图，每页最多 20 个，可往后翻页\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/pinduoduo/shops/products/list/",
+        "tags": [
+          "pinduoduo"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Shop ID (shop.id in product search results)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "336189980"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Shop link that contains mall_id=",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/xianyu/products/search": {
+      "get": {
+        "operationId": "xianyu.products.search",
+        "summary": "Xianyu listing search",
+        "description": "Search second-hand listings on Xianyu (Goofish): title, price, location, how many want it, labels, posting time, seller name and image, by newest or price, with a price range, 20 a page, page by page\n\n按关键词搜闲鱼的二手商品：标题、价格、所在地、想要人数、标签、发布时间、卖家昵称和主图，可按最新或价格排序、按价格区间筛选，每页 20 个，可往后翻页\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/xianyu/products/search/",
+        "tags": [
+          "xianyu"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword, up to 100 characters; Chinese words match best",
+            "schema": {
+              "type": "string"
+            },
+            "example": "iPhone 15 Pro"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, latest, price_asc or price_desc",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "latest",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "required": false,
+            "description": "Lowest price (CNY)",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "max_price",
+            "in": "query",
+            "required": false,
+            "description": "Highest price (CNY)",
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/xianyu/products/get": {
+      "get": {
+        "operationId": "xianyu.products.get",
+        "summary": "Xianyu listing",
+        "description": "One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold\n\n一个闲鱼商品的标题、描述、价格、成色、是否已卖出、想要、浏览和收藏人数、所在地、运费、发布时间、图片、参数，以及卖家在售和已卖出的件数\n\nPrice: $0.025 per call. Docs: https://feedmcp.com/apis/xianyu/products/get/",
+        "tags": [
+          "xianyu"
+        ],
+        "x-price-usd": "0.025",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Listing ID (the number after goofish.com/item?id=)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1109822467400"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Listing link (goofish.com/item?id=…)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ebay/products/search": {
+      "get": {
+        "operationId": "ebay.products.search",
+        "summary": "eBay search",
+        "description": "Search live eBay listings on 13 country sites: title, price, condition, shipping, seller and image, filterable by condition and price, 20 a page, page by page\n\n按关键词搜 eBay 在售商品：标题、价格、成色、运费、卖家和主图，支持 13 个国家站，可按成色和价格区间筛选，每页 20 个，可往后翻页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ebay/products/search/",
+        "tags": [
+          "ebay"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "vintage camera"
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "eBay country site, default US",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "DE",
+                "AU",
+                "CA",
+                "FR",
+                "IT",
+                "ES",
+                "NL",
+                "AT",
+                "CH",
+                "IE",
+                "PL"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "condition",
+            "in": "query",
+            "required": false,
+            "description": "Condition: any, new, used, refurbished or parts (for parts or not working)",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "any",
+                "new",
+                "used",
+                "refurbished",
+                "parts"
+              ],
+              "default": "any"
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "required": false,
+            "description": "Lowest price (the site's currency)",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "max_price",
+            "in": "query",
+            "required": false,
+            "description": "Highest price (the site's currency)",
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ebay/products/sold/search": {
+      "get": {
+        "operationId": "ebay.products.sold.search",
+        "summary": "eBay sold listings",
+        "description": "What recently sold on eBay for a keyword: sold price, shipping, sale date, condition, seller and image, on 13 country sites, looking back as many days as you set, 20 a page, page by page\n\n按关键词查 eBay 最近卖出的商品：成交价、运费、成交日期、成色、卖家和主图，支持 13 个国家站，可设往前查多少天，每页 20 个，可往后翻页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ebay/products/sold/search/",
+        "tags": [
+          "ebay"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "pokemon cards"
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "eBay country site, default US",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "DE",
+                "AU",
+                "CA",
+                "FR",
+                "IT",
+                "ES",
+                "NL",
+                "AT",
+                "CH",
+                "IE",
+                "PL"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "days",
+            "in": "query",
+            "required": false,
+            "description": "How many days back, default 30, at most 90",
+            "schema": {
+              "type": "integer",
+              "default": 30,
+              "minimum": 1,
+              "maximum": 90
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "required": false,
+            "description": "Lowest sold price (the site's currency)",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ebay/products/get": {
+      "get": {
+        "operationId": "ebay.products.get",
+        "summary": "eBay item",
+        "description": "One eBay item: title, price, condition, Buy It Now or auction, stock, units sold, brand, category, item specifics, images, location, shipping, and the seller's feedback score and positive rate\n\n一个 eBay 商品的标题、价格、成色、一口价还是拍卖、库存、已售数、品牌、类目、参数、图片、所在地、运费，以及卖家评价数和好评率\n\nPrice: $0.003 per call. Docs: https://feedmcp.com/apis/ebay/products/get/",
+        "tags": [
+          "ebay"
+        ],
+        "x-price-usd": "0.003",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Item ID (9–15 digits after /itm/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "295012859955"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Item link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "eBay country site, default US; an item link takes precedence",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "DE",
+                "AU",
+                "CA",
+                "FR",
+                "IT",
+                "ES",
+                "NL",
+                "AT",
+                "CH",
+                "IE",
+                "PL"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/etsy/products/search": {
+      "get": {
+        "operationId": "etsy.products.search",
+        "summary": "Etsy search",
+        "description": "Search Etsy listings: title, price, list price, shop ID, shop rating and review count, and image, by price or newest, in the currency you choose, 20 a page, page by page\n\n按关键词搜 Etsy 商品：标题、价格、原价、店铺 ID、店铺评分和评价数、主图，可按价格或最新排序，可换币种，每页 20 个，可往后翻页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/etsy/products/search/",
+        "tags": [
+          "etsy"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "ceramic mug"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, latest, price_asc or price_desc",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "latest",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "currency",
+            "in": "query",
+            "required": false,
+            "description": "Currency of the prices, default USD",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "USD",
+                "EUR",
+                "GBP",
+                "CAD",
+                "AUD",
+                "JPY",
+                "NZD",
+                "SGD",
+                "HKD",
+                "CHF",
+                "SEK",
+                "NOK",
+                "DKK",
+                "INR",
+                "MXN",
+                "BRL"
+              ],
+              "default": "USD"
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "required": false,
+            "description": "Lowest price (in currency)",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/etsy/products/get": {
+      "get": {
+        "operationId": "etsy.products.get",
+        "summary": "Etsy listing",
+        "description": "One Etsy listing: title, description, price, list price, stock, rating, review count, variant options, tags, images, category, ships-from country and shop\n\n一个 Etsy 商品的标题、描述、价格、原价、库存、评分、评价数、规格选项、标签、图片、类目、发货国家和店铺\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/etsy/products/get/",
+        "tags": [
+          "etsy"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Listing ID (the number after /listing/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1385996853"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Listing link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/temu/products/search": {
+      "get": {
+        "operationId": "temu.products.search",
+        "summary": "Temu search",
+        "description": "Search Temu products (US store): title, price, list price, rating, review count, units sold, shop ID and image, by sales, newest or price, about 20 in one call, with no further pages\n\n按关键词搜 Temu 美国站商品：标题、价格、原价、评分、评价数、销量、店铺 ID 和主图，可按销量、最新或价格排序，一次约 20 个，没有下一页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/temu/products/search/",
+        "tags": [
+          "temu"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "water bottle"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, sales, latest, price_asc or price_desc",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "sales",
+                "latest",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/temu/products/get": {
+      "get": {
+        "operationId": "temu.products.get",
+        "summary": "Temu product",
+        "description": "One Temu product: title, price, list price, rating, review count, units sold, category, price and stock of each variant, specs, images, video, and the shop's rating, followers and total sales\n\n一个 Temu 商品的标题、价格、原价、评分、评价数、销量、类目、各规格的价格和库存、参数、图片、视频，以及店铺评分、粉丝数和总销量\n\nPrice: $0.01 per call. Docs: https://feedmcp.com/apis/temu/products/get/",
+        "tags": [
+          "temu"
+        ],
+        "x-price-usd": "0.01",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after goods_id= or -g-)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "601099525507315"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/facebook/marketplace/products/search": {
+      "get": {
+        "operationId": "facebook.marketplace.products.search",
+        "summary": "Facebook Marketplace search",
+        "description": "Search Facebook Marketplace listings by keyword and city: title, price, city, posting time and image, 20 a page, page by page\n\n按关键词和城市搜 Facebook Marketplace 的二手商品：标题、价格、所在城市、发布时间和主图，每页 20 个，可往后翻页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/facebook/marketplace/products/search/",
+        "tags": [
+          "facebook"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "bicycle"
+          },
+          {
+            "name": "location",
+            "in": "query",
+            "required": false,
+            "description": "City: the part after facebook.com/marketplace/ in a Marketplace link, such as nyc, la, chicago or london; default nyc",
+            "schema": {
+              "type": "string",
+              "default": "nyc"
+            },
+            "example": "chicago"
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/facebook/marketplace/products/get": {
+      "get": {
+        "operationId": "facebook.marketplace.products.get",
+        "summary": "Facebook Marketplace listing",
+        "description": "One Facebook Marketplace listing: title, description, price, condition, city, posting time, sold or not, delivery options, attributes, images and the seller's rating\n\n一个 Facebook Marketplace 商品的标题、描述、价格、成色、所在城市、发布时间、是否已卖出、交付方式、参数、图片和卖家评分\n\nPrice: $0.003 per call. Docs: https://feedmcp.com/apis/facebook/marketplace/products/get/",
+        "tags": [
+          "facebook"
+        ],
+        "x-price-usd": "0.003",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Listing ID (the number after /marketplace/item/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1684155636540332"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Listing link (facebook.com/marketplace/item/…)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/aliexpress/products/search": {
+      "get": {
+        "operationId": "aliexpress.products.search",
+        "summary": "AliExpress search",
+        "description": "Search AliExpress products by keyword: title, price, list price, rating, units sold and images, by sales or price, about 20 in one call, with no further pages\n\n按关键词搜速卖通商品：标题、价格、原价、评分、销量和图片，可按销量或价格排序，一次约 20 个，没有下一页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/aliexpress/products/search/",
+        "tags": [
+          "aliexpress"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "wireless earbuds"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, sales, price_asc or price_desc",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "sales",
+                "price_asc",
+                "price_desc"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "required": false,
+            "description": "Lowest price (USD)",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/aliexpress/products/get": {
+      "get": {
+        "operationId": "aliexpress.products.get",
+        "summary": "AliExpress product",
+        "description": "One AliExpress product: title, description, price, list price, rating, review count, units sold, price and stock of each variant, shipping fee and origin, specs, images, video and store, for the destination country and currency you choose\n\n一个速卖通商品的标题、描述、价格、原价、评分、评价数、销量、各规格的价格和库存、运费和发货地、参数、图片、视频和店铺，可选送到哪个国家、用哪种币\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/aliexpress/products/get/",
+        "tags": [
+          "aliexpress"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after /item/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1005008148860952"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Destination country, default US; price, stock and shipping depend on it",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "DE",
+                "FR",
+                "ES",
+                "IT",
+                "NL",
+                "PL",
+                "BR",
+                "MX",
+                "CL",
+                "CA",
+                "AU",
+                "JP",
+                "KR",
+                "SA",
+                "AE",
+                "IL",
+                "TR"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "currency",
+            "in": "query",
+            "required": false,
+            "description": "Currency of the prices, default USD",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "USD",
+                "EUR",
+                "GBP",
+                "BRL",
+                "MXN",
+                "CAD",
+                "AUD",
+                "JPY",
+                "KRW",
+                "PLN"
+              ],
+              "default": "USD"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/aliexpress/products/reviews/list": {
+      "get": {
+        "operationId": "aliexpress.products.reviews.list",
+        "summary": "AliExpress product reviews",
+        "description": "An AliExpress product's buyer reviews: English translation and original text, stars, date, variant bought, buyer country, photos, helpful votes and follow-up review, 20 a page, page by page\n\n一个速卖通商品的买家评价：英文译文和原文、星级、日期、买的规格、买家国家、图片、有用数和追评，每页 20 条，可往后翻页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/aliexpress/products/reviews/list/",
+        "tags": [
+          "aliexpress"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after /item/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1005008148860952"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/walmart/products/search": {
+      "get": {
+        "operationId": "walmart.products.search",
+        "summary": "Walmart search",
+        "description": "Search Walmart.com products by keyword: title, price, was price, rating, review count, in stock or not, seller, category and image, 20–40 a page\n\n按关键词搜沃尔玛美国站商品：标题、价格、原价、评分、评价数、是否有货、卖家、类目和主图，每页 20–40 个\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/walmart/products/search/",
+        "tags": [
+          "walmart"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword",
+            "schema": {
+              "type": "string"
+            },
+            "example": "water bottle"
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/walmart/products/reviews/list": {
+      "get": {
+        "operationId": "walmart.products.reviews.list",
+        "summary": "Walmart product reviews",
+        "description": "A Walmart product's buyer reviews: title, text, stars, date, helpful votes and verified purchase, up to 40 in one call, with no further pages\n\n一个沃尔玛商品的买家评价：标题、内容、星级、日期、有用数，以及是否已验证购买，一次最多 40 条，没有下一页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/walmart/products/reviews/list/",
+        "tags": [
+          "walmart"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number after /ip/)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "785624932"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba/products/search": {
+      "get": {
+        "operationId": "alibaba.products.search",
+        "summary": "Alibaba.com search",
+        "description": "Search wholesale products on Alibaba.com: title, price range, quantity tiers, minimum order, units sold, certificates, and the supplier with country, years and rating, by sales, price range or supplier country, 48 a page, up to 10 pages\n\n按英文关键词搜阿里国际站的批发商品：标题、价格区间、阶梯价、起订量、销量、认证，以及供应商的国家、年限和评分，可按销量排序、按价格和供应商国家筛选，每页 48 个，最多 10 页\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/alibaba/products/search/",
+        "tags": [
+          "alibaba"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": true,
+            "description": "Search keyword, in English",
+            "schema": {
+              "type": "string"
+            },
+            "example": "yoga mat"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Order: default, or sales over the last 180 days",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "default",
+                "sales"
+              ],
+              "default": "default"
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "required": false,
+            "description": "Lowest price (USD)",
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "name": "max_price",
+            "in": "query",
+            "required": false,
+            "description": "Highest price (USD)",
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Supplier country or region; any means no filter",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "any",
+                "CN",
+                "HK",
+                "TW",
+                "VN",
+                "IN",
+                "PK",
+                "BD",
+                "TH",
+                "MY",
+                "ID",
+                "KR",
+                "JP",
+                "TR",
+                "US",
+                "DE",
+                "IT"
+              ],
+              "default": "any"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/alibaba/products/get": {
+      "get": {
+        "operationId": "alibaba.products.get",
+        "summary": "Alibaba.com product",
+        "description": "One Alibaba.com product: title, description, price range, quantity tiers, minimum order, units sold, variants, specs, certificates, images, video and ships-from country, plus the supplier's years, rating, review count and on-time delivery rate\n\n一个阿里国际站商品的标题、描述、价格区间、阶梯价、起订量、销量、规格、参数、认证、图片、视频和发货国家，以及供应商的年限、评分、评价数和准时交货率\n\nPrice: $0.003 per call. Docs: https://feedmcp.com/apis/alibaba/products/get/",
+        "tags": [
+          "alibaba"
+        ],
+        "x-price-usd": "0.003",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Product ID (the number before .html in the link)",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1601228554529"
+          },
+          {
+            "name": "url",
+            "in": "query",
+            "required": false,
+            "description": "Product link (alibaba.com/product-detail/…)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ai_answers/chatgpt/get": {
+      "get": {
+        "operationId": "ai_answers.chatgpt.get",
+        "summary": "ChatGPT answer and sources",
+        "description": "Ask ChatGPT a question and get the full answer plus the pages it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on\n\n问 ChatGPT 一个问题，拿到完整回答，以及引用的网页和回答里的链接。用来看你的品牌有没有被提到、AI 参考了哪些网站\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ai_answers/chatgpt/get/",
+        "tags": [
+          "ai_answers"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "prompt",
+            "in": "query",
+            "required": false,
+            "description": "The question to ask, up to 2,000 characters, in any language. Every call is a new conversation",
+            "schema": {
+              "type": "string"
+            },
+            "example": "What is the best robot vacuum for a small apartment?"
+          },
+          {
+            "name": "task_id",
+            "in": "query",
+            "required": false,
+            "description": "The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Country to ask from, a two-letter code",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "CA",
+                "AU",
+                "NZ",
+                "IE",
+                "IN",
+                "SG",
+                "JP",
+                "KR",
+                "TW",
+                "MY",
+                "TH",
+                "ID",
+                "PH",
+                "VN",
+                "DE",
+                "FR",
+                "ES",
+                "IT",
+                "NL",
+                "SE",
+                "PL",
+                "CH",
+                "AT",
+                "BE",
+                "PT",
+                "DK",
+                "NO",
+                "FI",
+                "TR",
+                "AE",
+                "SA",
+                "IL",
+                "ZA",
+                "BR",
+                "MX",
+                "AR",
+                "CL",
+                "CO"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "sample",
+            "in": "query",
+            "required": false,
+            "description": "To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 50
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ai_answers/google_ai_overview/get": {
+      "get": {
+        "operationId": "ai_answers.google_ai_overview.get",
+        "summary": "Google AI Overview answer and sources",
+        "description": "Ask Google AI Overview a question and get the full answer plus the sites it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on\n\n问 Google AI 概览一个问题，拿到完整回答，以及引用的网站；这个词没有出现 AI 概览时会直接告诉你，不收费。用来看你的品牌有没有被提到、AI 参考了哪些网站\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ai_answers/google_ai_overview/get/",
+        "tags": [
+          "ai_answers"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "prompt",
+            "in": "query",
+            "required": false,
+            "description": "The question to ask, up to 2,000 characters, in any language. Every call is a new conversation",
+            "schema": {
+              "type": "string"
+            },
+            "example": "What is the best robot vacuum for a small apartment?"
+          },
+          {
+            "name": "task_id",
+            "in": "query",
+            "required": false,
+            "description": "The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Country to ask from, a two-letter code",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "CA",
+                "AU",
+                "NZ",
+                "IE",
+                "IN",
+                "SG",
+                "JP",
+                "KR",
+                "TW",
+                "MY",
+                "TH",
+                "ID",
+                "PH",
+                "VN",
+                "DE",
+                "FR",
+                "ES",
+                "IT",
+                "NL",
+                "SE",
+                "PL",
+                "CH",
+                "AT",
+                "BE",
+                "PT",
+                "DK",
+                "NO",
+                "FI",
+                "TR",
+                "AE",
+                "SA",
+                "IL",
+                "ZA",
+                "BR",
+                "MX",
+                "AR",
+                "CL",
+                "CO"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "required": false,
+            "description": "Google interface language; match it to the language of your question",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "en",
+                "zh-CN",
+                "zh-TW",
+                "ja",
+                "ko",
+                "es",
+                "fr",
+                "de",
+                "it",
+                "pt",
+                "pt-BR",
+                "nl",
+                "pl",
+                "ru",
+                "tr",
+                "ar",
+                "id",
+                "th",
+                "vi",
+                "hi"
+              ],
+              "default": "en"
+            }
+          },
+          {
+            "name": "sample",
+            "in": "query",
+            "required": false,
+            "description": "To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 50
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ai_answers/google_ai_mode/get": {
+      "get": {
+        "operationId": "ai_answers.google_ai_mode.get",
+        "summary": "Google AI Mode answer and sources",
+        "description": "Ask Google AI Mode a question and get the full answer plus the sites it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on\n\n问 Google AI 模式一个问题，拿到完整回答，以及引用的网站和回答里的链接。用来看你的品牌有没有被提到、AI 参考了哪些网站\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ai_answers/google_ai_mode/get/",
+        "tags": [
+          "ai_answers"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "prompt",
+            "in": "query",
+            "required": false,
+            "description": "The question to ask, up to 2,000 characters, in any language. Every call is a new conversation",
+            "schema": {
+              "type": "string"
+            },
+            "example": "What is the best robot vacuum for a small apartment?"
+          },
+          {
+            "name": "task_id",
+            "in": "query",
+            "required": false,
+            "description": "The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Country to ask from, a two-letter code",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "CA",
+                "AU",
+                "NZ",
+                "IE",
+                "IN",
+                "SG",
+                "JP",
+                "KR",
+                "TW",
+                "MY",
+                "TH",
+                "ID",
+                "PH",
+                "VN",
+                "DE",
+                "FR",
+                "ES",
+                "IT",
+                "NL",
+                "SE",
+                "PL",
+                "CH",
+                "AT",
+                "BE",
+                "PT",
+                "DK",
+                "NO",
+                "FI",
+                "TR",
+                "AE",
+                "SA",
+                "IL",
+                "ZA",
+                "BR",
+                "MX",
+                "AR",
+                "CL",
+                "CO"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "sample",
+            "in": "query",
+            "required": false,
+            "description": "To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 50
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ai_answers/gemini/get": {
+      "get": {
+        "operationId": "ai_answers.gemini.get",
+        "summary": "Gemini answer and sources",
+        "description": "Ask Gemini a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on\n\n问 Gemini 一个问题，拿到完整回答，以及引用的网页。用来看你的品牌有没有被提到、AI 参考了哪些网站\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ai_answers/gemini/get/",
+        "tags": [
+          "ai_answers"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "prompt",
+            "in": "query",
+            "required": false,
+            "description": "The question to ask, up to 2,000 characters, in any language. Every call is a new conversation",
+            "schema": {
+              "type": "string"
+            },
+            "example": "What is the best robot vacuum for a small apartment?"
+          },
+          {
+            "name": "task_id",
+            "in": "query",
+            "required": false,
+            "description": "The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Country to ask from, a two-letter code",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "US",
+                "GB",
+                "CA",
+                "AU",
+                "NZ",
+                "IE",
+                "IN",
+                "SG",
+                "JP",
+                "KR",
+                "TW",
+                "MY",
+                "TH",
+                "ID",
+                "PH",
+                "VN",
+                "DE",
+                "FR",
+                "ES",
+                "IT",
+                "NL",
+                "SE",
+                "PL",
+                "CH",
+                "AT",
+                "BE",
+                "PT",
+                "DK",
+                "NO",
+                "FI",
+                "TR",
+                "AE",
+                "SA",
+                "IL",
+                "ZA",
+                "BR",
+                "MX",
+                "AR",
+                "CL",
+                "CO"
+              ],
+              "default": "US"
+            }
+          },
+          {
+            "name": "sample",
+            "in": "query",
+            "required": false,
+            "description": "To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 50
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ai_answers/perplexity/get": {
+      "get": {
+        "operationId": "ai_answers.perplexity.get",
+        "summary": "Perplexity answer and sources",
+        "description": "Ask Perplexity a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on\n\n问 Perplexity 一个问题，拿到完整回答，以及引用的网页。用来看你的品牌有没有被提到、AI 参考了哪些网站\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ai_answers/perplexity/get/",
+        "tags": [
+          "ai_answers"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "prompt",
+            "in": "query",
+            "required": false,
+            "description": "The question to ask, up to 2,000 characters, in any language. Every call is a new conversation",
+            "schema": {
+              "type": "string"
+            },
+            "example": "What is the best robot vacuum for a small apartment?"
+          },
+          {
+            "name": "task_id",
+            "in": "query",
+            "required": false,
+            "description": "The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sample",
+            "in": "query",
+            "required": false,
+            "description": "To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 50
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "full adds reviewed platform business fields where supported",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "standard",
+                "full"
+              ]
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Max-Price",
+            "in": "header",
+            "required": false,
+            "description": "Refuse the call if it costs more than this many USD",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error (never charged)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/ai_answers/copilot/get": {
+      "get": {
+        "operationId": "ai_answers.copilot.get",
+        "summary": "Copilot answer and sources",
+        "description": "Ask Copilot a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on\n\n问 Copilot 一个问题，拿到完整回答，以及引用的网页。用来看你的品牌有没有被提到、AI 参考了哪些网站\n\nPrice: $0.006 per call. Docs: https://feedmcp.com/apis/ai_answers/copilot/get/",
+        "tags": [
+          "ai_answers"
+        ],
+        "x-price-usd": "0.006",
+        "parameters": [
+          {
+            "name": "prompt",
+            "in": "query",
+            "required": false,
+            "description": "The question to ask, up to 2,000 characters, in any language. Every call is a new conversation",
+            "schema": {
+              "type": "string"
+            },
+            "example": "What is the best robot vacuum for a small apartment?"
+          },
+          {
+            "name": "task_id",
+            "in": "query",
+            "required": false,
+            "description": "The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sample",
+            "in": "query",
+            "required": false,
+            "description": "To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 50
+            }
           },
           {
             "name": "view",

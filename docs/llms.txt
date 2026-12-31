@@ -1,12 +1,12 @@
 # FeedMCP
 
-> FeedMCP connects 21 social platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (74% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 194 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
+> FeedMCP connects 33 social and e-commerce platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (72% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 237 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
-- Pricing tiers at a glance: each call returns a normalized page of 20–50 items, with 74% of endpoints ≤ $0.006/call (TikTok, YouTube, Weibo, Zhihu, Bilibili search & Douyin comments/trends $0.003/call ≈ $0.0001/item; Reddit/LinkedIn/Facebook/Ad Libraries $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), and $0.00 on failures, timeouts or 404s.
+- Pricing tiers at a glance: each call returns a normalized page of 20–50 items, with 72% of endpoints ≤ $0.006/call (TikTok, YouTube, Weibo, Zhihu, Bilibili search & Douyin comments/trends $0.003/call ≈ $0.0001/item; Reddit/LinkedIn/Facebook/Ad Libraries $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), and $0.00 on failures, timeouts or 404s.
 - Base URL `https://api.feedmcp.com`. The key goes in `Authorization: Bearer $FEEDMCP_API_KEY`, never in the URL. An OAuth access token (fmo_…) works in the same header and is billed the same way.
 - Get a free $0.10 trial API key (no card): https://feedmcp.com/console/keys/?utm_source=llms_txt
 - An endpoint ID with dots as slashes is its path: `douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`. Parameters in the query string, or POST JSON.
@@ -147,6 +147,8 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Facebook post](https://feedmcp.com/apis/facebook/posts/get/): `facebook.posts.get`, $0.006. One public post: text, image, author, time, reactions, comments, shares and views
 - [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/): `facebook.posts.comments.list`, $0.006. Comments under a public post: text, time, author, reactions and reply count, 10 a page
 - [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/): `facebook.posts.transcript.get`, $0.006. What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise
+- [Facebook Marketplace search](https://feedmcp.com/apis/facebook/marketplace/products/search/): `facebook.marketplace.products.search`, $0.006. Search Facebook Marketplace listings by keyword and city: title, price, city, posting time and image, 20 a page, page by page
+- [Facebook Marketplace listing](https://feedmcp.com/apis/facebook/marketplace/products/get/): `facebook.marketplace.products.get`, $0.003. One Facebook Marketplace listing: title, description, price, condition, city, posting time, sold or not, delivery options, attributes, images and the seller's rating
 
 ### Pinterest
 
@@ -192,6 +194,8 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/): `xiaohongshu.pgy.keywords.metrics`, $0.06. A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period
 - [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/): `xiaohongshu.pgy.keywords.history`, $0.06. A keyword’s search index, notes, creators, impressions, reads and engagements for each day of about the last three months
 - [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/): `xiaohongshu.pgy.keywords.related`, $0.06. What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged
+- [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/): `xiaohongshu.shop.products.search`, $0.025. Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page
+- [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/): `xiaohongshu.shop.products.get`, $0.025. One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales
 
 ### Douyin
 
@@ -224,6 +228,7 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Douyin creator audience (Ocean Engine)](https://feedmcp.com/apis/douyin/index/creators/audience/get/): `douyin.index.creators.audience.get`, $0.003. A creator’s followers by gender, age, province, city, city tier, device brand, device price and interest, with share and TGI
 - [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/): `douyin.index.creators.videos.list`, $0.003. A creator’s top videos over up to 30 days, by likes, comments, shares, new followers, index or newest, 12 per ranking
 - [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/): `douyin.users.history`, $0.003. A Douyin account’s new likes, videos, comments or shares for each recent day
+- [Douyin shop product](https://feedmcp.com/apis/douyin/shop/products/get/): `douyin.shop.products.get`, $0.025. One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop
 
 ### Kuaishou
 
@@ -298,12 +303,87 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/): `bilibili.videos.comments.replies.list`, $0.003. Replies under one Bilibili comment: text, time, author and likes, page by page
 - [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/): `bilibili.users.search`, $0.003. Find Bilibili accounts by keyword: UID, name, avatar and followers, 20 a page
 
+### JD.com
+
+- [JD.com product search](https://feedmcp.com/apis/jd/products/search/): `jd.products.search`, $0.03. Search JD.com products by keyword: title, price, review count, positive-review rate, shop, JD-operated or not, promotion and image, 20 a page, page by page
+- [JD.com product reviews](https://feedmcp.com/apis/jd/products/reviews/list/): `jd.products.reviews.list`, $0.025. A JD.com product's buyer reviews: text, stars, time, variant bought, images, videos and follow-up review, filterable by positive, negative, with photos or with follow-up, about 10 a page, page by page
+- [JD.com product description images](https://feedmcp.com/apis/jd/products/images/get/): `jd.products.images.get`, $0.025. Every picture in the description of a JD.com product, as image links in page order, all in one call
+
+### 1688
+
+- [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/): `alibaba1688.products.search`, $0.01. Search wholesale products on 1688: title, starting price, minimum order, units sold, repurchase rate, supplier and image, filterable by price and city, 20 a page, page by page
+- [1688 product](https://feedmcp.com/apis/alibaba1688/products/get/): `alibaba1688.products.get`, $0.01. One 1688 product: title, price range, minimum order, stock, units sold, price and stock of each variant, attributes, images, ship-from city, shipping fee and supplier
+- [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/): `alibaba1688.products.image.search`, $0.025. Pass the link of a product photo and get the 5 closest products on 1688: title, price, minimum order, orders, supplier and image
+- [1688 shop](https://feedmcp.com/apis/alibaba1688/shops/get/): `alibaba1688.shops.get`, $0.006. One 1688 shop: name, service rating, followers, years on the platform, supplier badges, buyers' impression tags and basic facts; the link of any product it sells works too
+- [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/): `alibaba1688.shops.products.list`, $0.025. What a 1688 shop sells: title, price, list price, minimum order, units sold, listing date and image, by sales, price or newest, 40 a page, up to 10 pages
+- [1688 factory profile](https://feedmcp.com/apis/alibaba1688/factories/get/): `alibaba1688.factories.get`, $0.006. One 1688 factory: address, founding date, staff, floor area, production lines and equipment, yearly sales, processing modes, minimum order, certificates and audits, repurchase, response and fulfilment rates, rankings and business registration
+
+### Pinduoduo
+
+- [Pinduoduo product search](https://feedmcp.com/apis/pinduoduo/products/search/): `pinduoduo.products.search`, $0.025. Search Pinduoduo products by keyword: title, group-buy price, price after coupons, units sold, stock, shop, labels and image, by sales or price, 20 a page, up to 10 pages
+- [Pinduoduo shop products](https://feedmcp.com/apis/pinduoduo/shops/products/list/): `pinduoduo.shops.products.list`, $0.025. What a Pinduoduo shop sells: title, group-buy price, list price and image, up to 20 a page, page by page
+
+### Xianyu (Goofish)
+
+- [Xianyu listing search](https://feedmcp.com/apis/xianyu/products/search/): `xianyu.products.search`, $0.025. Search second-hand listings on Xianyu (Goofish): title, price, location, how many want it, labels, posting time, seller name and image, by newest or price, with a price range, 20 a page, page by page
+- [Xianyu listing](https://feedmcp.com/apis/xianyu/products/get/): `xianyu.products.get`, $0.025. One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold
+
+### Amazon
+
+- [Amazon search](https://feedmcp.com/apis/amazon/products/search/): `amazon.products.search`, $0.01. Search Amazon products by keyword in 11 country stores: title, price, list price, rating, review count and image, 10 a page, page by page
+- [Amazon product](https://feedmcp.com/apis/amazon/products/get/): `amazon.products.get`, $0.006. One Amazon product by ASIN or link: title, brand, price, list price, rating, review count, stock, category, best-seller ranks, bullet points, images and seller
+- [Amazon product reviews](https://feedmcp.com/apis/amazon/products/reviews/list/): `amazon.products.reviews.list`, $0.006. The buyer reviews shown on an Amazon product page: title, text, stars, date, helpful votes and verified purchase, usually about ten
+- [Amazon best sellers](https://feedmcp.com/apis/amazon/bestsellers/list/): `amazon.bestsellers.list`, $0.006. The Amazon Best Sellers list of a category: rank, product, price, rating, review count and image, 20 a page, page by page
+- [Amazon category products](https://feedmcp.com/apis/amazon/categories/products/list/): `amazon.categories.products.list`, $0.03. Products in an Amazon US category: title, price, rating, review count, units bought in the past month, sponsored or not, best-seller rank and image, 24 a page, page by page
+
+### eBay
+
+- [eBay search](https://feedmcp.com/apis/ebay/products/search/): `ebay.products.search`, $0.006. Search live eBay listings on 13 country sites: title, price, condition, shipping, seller and image, filterable by condition and price, 20 a page, page by page
+- [eBay sold listings](https://feedmcp.com/apis/ebay/products/sold/search/): `ebay.products.sold.search`, $0.006. What recently sold on eBay for a keyword: sold price, shipping, sale date, condition, seller and image, on 13 country sites, looking back as many days as you set, 20 a page, page by page
+- [eBay item](https://feedmcp.com/apis/ebay/products/get/): `ebay.products.get`, $0.003. One eBay item: title, price, condition, Buy It Now or auction, stock, units sold, brand, category, item specifics, images, location, shipping, and the seller's feedback score and positive rate
+
+### Etsy
+
+- [Etsy search](https://feedmcp.com/apis/etsy/products/search/): `etsy.products.search`, $0.006. Search Etsy listings: title, price, list price, shop ID, shop rating and review count, and image, by price or newest, in the currency you choose, 20 a page, page by page
+- [Etsy listing](https://feedmcp.com/apis/etsy/products/get/): `etsy.products.get`, $0.006. One Etsy listing: title, description, price, list price, stock, rating, review count, variant options, tags, images, category, ships-from country and shop
+
+### Temu
+
+- [Temu search](https://feedmcp.com/apis/temu/products/search/): `temu.products.search`, $0.006. Search Temu products (US store): title, price, list price, rating, review count, units sold, shop ID and image, by sales, newest or price, about 20 in one call, with no further pages
+- [Temu product](https://feedmcp.com/apis/temu/products/get/): `temu.products.get`, $0.01. One Temu product: title, price, list price, rating, review count, units sold, category, price and stock of each variant, specs, images, video, and the shop's rating, followers and total sales
+
+### AliExpress
+
+- [AliExpress search](https://feedmcp.com/apis/aliexpress/products/search/): `aliexpress.products.search`, $0.006. Search AliExpress products by keyword: title, price, list price, rating, units sold and images, by sales or price, about 20 in one call, with no further pages
+- [AliExpress product](https://feedmcp.com/apis/aliexpress/products/get/): `aliexpress.products.get`, $0.006. One AliExpress product: title, description, price, list price, rating, review count, units sold, price and stock of each variant, shipping fee and origin, specs, images, video and store, for the destination country and currency you choose
+- [AliExpress product reviews](https://feedmcp.com/apis/aliexpress/products/reviews/list/): `aliexpress.products.reviews.list`, $0.006. An AliExpress product's buyer reviews: English translation and original text, stars, date, variant bought, buyer country, photos, helpful votes and follow-up review, 20 a page, page by page
+
+### Walmart
+
+- [Walmart search](https://feedmcp.com/apis/walmart/products/search/): `walmart.products.search`, $0.006. Search Walmart.com products by keyword: title, price, was price, rating, review count, in stock or not, seller, category and image, 20–40 a page
+- [Walmart product reviews](https://feedmcp.com/apis/walmart/products/reviews/list/): `walmart.products.reviews.list`, $0.006. A Walmart product's buyer reviews: title, text, stars, date, helpful votes and verified purchase, up to 40 in one call, with no further pages
+
+### Alibaba.com
+
+- [Alibaba.com search](https://feedmcp.com/apis/alibaba/products/search/): `alibaba.products.search`, $0.006. Search wholesale products on Alibaba.com: title, price range, quantity tiers, minimum order, units sold, certificates, and the supplier with country, years and rating, by sales, price range or supplier country, 48 a page, up to 10 pages
+- [Alibaba.com product](https://feedmcp.com/apis/alibaba/products/get/): `alibaba.products.get`, $0.003. One Alibaba.com product: title, description, price range, quantity tiers, minimum order, units sold, variants, specs, certificates, images, video and ships-from country, plus the supplier's years, rating, review count and on-time delivery rate
+
+### AI answers (GEO)
+
+- [ChatGPT answer and sources](https://feedmcp.com/apis/ai_answers/chatgpt/get/): `ai_answers.chatgpt.get`, $0.006. Ask ChatGPT a question and get the full answer plus the pages it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+- [Google AI Overview answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_overview/get/): `ai_answers.google_ai_overview.get`, $0.006. Ask Google AI Overview a question and get the full answer plus the sites it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on
+- [Google AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_mode/get/): `ai_answers.google_ai_mode.get`, $0.006. Ask Google AI Mode a question and get the full answer plus the sites it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+- [Gemini answer and sources](https://feedmcp.com/apis/ai_answers/gemini/get/): `ai_answers.gemini.get`, $0.006. Ask Gemini a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+- [Perplexity answer and sources](https://feedmcp.com/apis/ai_answers/perplexity/get/): `ai_answers.perplexity.get`, $0.006. Ask Perplexity a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+- [Copilot answer and sources](https://feedmcp.com/apis/ai_answers/copilot/get/): `ai_answers.copilot.get`, $0.006. Ask Copilot a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+
 ## Agent Skills
 
-- 60 Agent Skills that teach agents common jobs step by step (comment analysis, competitor monitoring, influencer search, transcripts, per-platform data). Overview: https://feedmcp.com/skills/
+- 72 Agent Skills that teach agents common jobs step by step (comment analysis, competitor monitoring, influencer search, transcripts, per-platform data). Overview: https://feedmcp.com/skills/
 - Index (Agent Skills discovery): https://feedmcp.com/.well-known/agent-skills/index.json
 - [Comment analysis](https://feedmcp.com/skills/comment-analysis/): `comment-analysis` · https://feedmcp.com/.well-known/agent-skills/comment-analysis/SKILL.md
 - [Competitor content monitoring](https://feedmcp.com/skills/competitor-monitoring/): `competitor-monitoring` · https://feedmcp.com/.well-known/agent-skills/competitor-monitoring/SKILL.md
+- [Brand visibility in AI answers (GEO)](https://feedmcp.com/skills/geo-brand-visibility/): `geo-brand-visibility` · https://feedmcp.com/.well-known/agent-skills/geo-brand-visibility/SKILL.md
 - [Brand mentions](https://feedmcp.com/skills/brand-mentions/): `brand-mentions` · https://feedmcp.com/.well-known/agent-skills/brand-mentions/SKILL.md
 - [Trending topics](https://feedmcp.com/skills/trending-topics/): `trending-topics` · https://feedmcp.com/.well-known/agent-skills/trending-topics/SKILL.md
 - [Account audit](https://feedmcp.com/skills/account-audit/): `account-audit` · https://feedmcp.com/.well-known/agent-skills/account-audit/SKILL.md
@@ -361,6 +441,17 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Weibo data](https://feedmcp.com/skills/feedmcp-weibo/): `feedmcp-weibo` · https://feedmcp.com/.well-known/agent-skills/feedmcp-weibo/SKILL.md
 - [Zhihu data](https://feedmcp.com/skills/feedmcp-zhihu/): `feedmcp-zhihu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-zhihu/SKILL.md
 - [Bilibili data](https://feedmcp.com/skills/feedmcp-bilibili/): `feedmcp-bilibili` · https://feedmcp.com/.well-known/agent-skills/feedmcp-bilibili/SKILL.md
+- [JD.com data](https://feedmcp.com/skills/feedmcp-jd/): `feedmcp-jd` · https://feedmcp.com/.well-known/agent-skills/feedmcp-jd/SKILL.md
+- [1688 data](https://feedmcp.com/skills/feedmcp-alibaba1688/): `feedmcp-alibaba1688` · https://feedmcp.com/.well-known/agent-skills/feedmcp-alibaba1688/SKILL.md
+- [Pinduoduo data](https://feedmcp.com/skills/feedmcp-pinduoduo/): `feedmcp-pinduoduo` · https://feedmcp.com/.well-known/agent-skills/feedmcp-pinduoduo/SKILL.md
+- [Xianyu (Goofish) data](https://feedmcp.com/skills/feedmcp-xianyu/): `feedmcp-xianyu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-xianyu/SKILL.md
+- [eBay data](https://feedmcp.com/skills/feedmcp-ebay/): `feedmcp-ebay` · https://feedmcp.com/.well-known/agent-skills/feedmcp-ebay/SKILL.md
+- [Etsy data](https://feedmcp.com/skills/feedmcp-etsy/): `feedmcp-etsy` · https://feedmcp.com/.well-known/agent-skills/feedmcp-etsy/SKILL.md
+- [Temu data](https://feedmcp.com/skills/feedmcp-temu/): `feedmcp-temu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-temu/SKILL.md
+- [AliExpress data](https://feedmcp.com/skills/feedmcp-aliexpress/): `feedmcp-aliexpress` · https://feedmcp.com/.well-known/agent-skills/feedmcp-aliexpress/SKILL.md
+- [Walmart data](https://feedmcp.com/skills/feedmcp-walmart/): `feedmcp-walmart` · https://feedmcp.com/.well-known/agent-skills/feedmcp-walmart/SKILL.md
+- [Alibaba.com data](https://feedmcp.com/skills/feedmcp-alibaba/): `feedmcp-alibaba` · https://feedmcp.com/.well-known/agent-skills/feedmcp-alibaba/SKILL.md
+- [Amazon data](https://feedmcp.com/skills/feedmcp-amazon/): `feedmcp-amazon` · https://feedmcp.com/.well-known/agent-skills/feedmcp-amazon/SKILL.md
 
 ## Docs & Resources
 
@@ -383,11 +474,11 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [No API Key: Connect Claude & ChatGPT to Live Reddit, X, YouTube & LinkedIn via OAuth 2.1 MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/)
 - [Terms of Service (commercial SaaS & AI agent usage)](https://feedmcp.com/terms/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
-- [Live Status (21 platforms, 194 endpoints)](https://feedmcp.com/status/)
+- [Live Status (33 platforms, 237 endpoints)](https://feedmcp.com/status/)
 - [No API Key: Connect ChatGPT & Claude to Xiaohongshu & Douyin via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
-- [Apifox Interactive Chinese Docs (194 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
+- [Apifox Interactive Chinese Docs (237 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
 - [Official Python SDK: pip install feedmcp-sdk (PyPI)](https://pypi.org/project/feedmcp-sdk/)
-- [Official GitHub Repo & 194-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
+- [Official GitHub Repo & 237-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
 - [Billing](https://feedmcp.com/docs/billing/)
 - [Errors](https://feedmcp.com/docs/errors/)
 - [Objects](https://feedmcp.com/docs/objects/)
@@ -404,6 +495,6 @@ Catalog revision 78a30834bab340f8, price book 11. 中文：https://feedmcp.com/z
 - [Reddit Official API Pricing](https://feedmcp.com/official-api-pricing/reddit/): Free (100 QPM) only for pre-approved non-commercial apps; commercial ($0.24/1k framework) requires custom contract (FeedMCP from $0.006)
 - [Telegram Official API Pricing](https://feedmcp.com/official-api-pricing/telegram/): Bot API & MTProto are $0; only Gateway verification ($0.01/code) and paid bot broadcasts (>30 msg/s, 0.1 Stars) cost money (FeedMCP from $0.003)
 - [WeChat Official Accounts Official API Pricing](https://feedmcp.com/official-api-pricing/wechat/): API calls are $0 (¥300/yr verification for businesses), strictly limited to your own account—cannot read external articles or read counts (FeedMCP from $0.03)
-- [Xiaohongshu (RedNote) Official API Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/): No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API (FeedMCP from $0.03)
+- [Xiaohongshu (RedNote) Official API Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/): No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API (FeedMCP from $0.025)
 
 Contact: support@feedmcp.com

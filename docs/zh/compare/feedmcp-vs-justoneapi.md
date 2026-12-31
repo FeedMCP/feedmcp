@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/compare/feedmcp-vs-justoneapi/"
 
 # FeedMCP 和 JustOneAPI 怎么选？社交媒体与电商数据 API 对比：平台、价格、跨平台搜索
 
-**JustOneAPI** 除社交媒体外还覆盖**国内电商和生活服务数据**：淘宝天猫、京东、得物、闲鱼、1688、抖音电商、小红书电商，以及百度指数、贝壳、豆瓣等。它的跨平台搜索覆盖新闻和国内 7 个内容平台；价格要登录后台才能看到。**FeedMCP** 专注社交媒体，国内和海外并重：它的跨平台搜索一次可以覆盖国内 8 个加海外 8 个平台（TikTok、YouTube、Instagram、X、Reddit 等）。FeedMCP 每个接口的价格都公开，调用失败不收费，还有 Meta / Google 广告库。做品牌舆情、社媒聆听，尤其要同时看国内和海外平台，选 FeedMCP。
+**JustOneAPI** 除社交媒体外还覆盖**国内电商和生活服务数据**：淘宝天猫、京东、得物、闲鱼、1688、抖音电商、小红书电商，以及百度指数、贝壳、豆瓣等。它的跨平台搜索覆盖新闻和国内 7 个内容平台；价格要登录后台才能看到。**FeedMCP** 以社交媒体为主，国内和海外并重，也能查京东、1688、亚马逊、抖音和小红书商城的商品：它的跨平台搜索一次可以覆盖国内 8 个加海外 8 个平台（TikTok、YouTube、Instagram、X、Reddit 等）。FeedMCP 每个接口的价格都公开，调用失败不收费，还有 Meta / Google 广告库。做品牌舆情、社媒聆听，尤其要同时看国内和海外平台，选 FeedMCP。
 
 ## 一次查国内和海外平台
 
@@ -26,8 +26,8 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 
 | 对比维度 | FeedMCP | JustOneAPI |
 | --- | --- | --- |
-| 定位 | 社交媒体数据：21 个国内外平台、194 个接口 | 社交媒体 + 电商 + 生活服务 + 房产数据 |
-| 电商 | TikTok Shop 商品搜索、详情、评价和店铺商品 | 淘宝天猫、京东、得物、闲鱼、1688、AliExpress、Shopee、亚马逊、抖音电商、小红书电商、TikTok Shop 等 |
+| 定位 | 社交媒体 + 电商商品 + 广告库：33 个国内外平台、237 个接口 | 社交媒体 + 电商 + 生活服务 + 房产数据 |
+| 电商 | TikTok Shop 商品搜索、详情、评价和店铺商品；京东商品搜索和评价；1688 商品搜索、详情、以图搜货、店铺和工厂档案；拼多多、闲鱼；亚马逊商品搜索、详情、评价、畅销榜和类目；速卖通、沃尔玛、阿里国际站；eBay（含已成交）、Etsy、Temu、Facebook Marketplace；抖音、小红书商城商品 | 淘宝天猫、京东、得物、闲鱼、1688、AliExpress、Shopee、亚马逊、抖音电商、小红书电商、TikTok Shop 等 |
 | 海外社媒 | TikTok、YouTube、Instagram、X、Threads、Reddit、LinkedIn、Facebook、Pinterest、Telegram | TikTok、YouTube、Instagram、X、Reddit、LinkedIn、Facebook |
 | 广告库 | Meta 广告库、Google 广告透明中心、TikTok 与 LinkedIn 广告 | 文档未列出海外广告库 |
 | 跨平台关键词搜索 | ✅ 一次最多 16 个平台：国内 8 个 + 海外 8 个，结果合并成一个列表 | ✅ 新闻、微博、微信、知乎、抖音、小红书、B 站、快手（国内） |

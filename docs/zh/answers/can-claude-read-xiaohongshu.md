@@ -1,6 +1,6 @@
 ---
 title: "怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？ | FeedMCP"
-description: "在 Claude 网页版/桌面版（免费版即可） 添加远程连接器 https://api.feedmcp.com/mcp 并通过 OAuth 2.1 登录点「允许」（不用填 API Key），或在 Claude Code / Cursor 中接入同一个地址，即可用自然语言读取小红书 22 个接口：笔记搜索（$0"
+description: "在 Claude 网页版/桌面版（免费版即可） 添加远程连接器 https://api.feedmcp.com/mcp 并通过 OAuth 2.1 登录点「允许」（不用填 API Key），或在 Claude Code / Cursor 中接入同一个地址，即可用自然语言读取小红书 24 个接口：笔记搜索（$0"
 canonical: "https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-claude-read-xiaohongshu/"
 
 # 怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？
 
-在 **Claude 网页版/桌面版（免费版即可）** 添加远程连接器 `https://api.feedmcp.com/mcp` 并通过 **OAuth 2.1 登录点「允许」（不用填 API Key）**，或在 Claude Code / Cursor 中接入同一个地址，即可用自然语言读取小红书 22 个接口：笔记搜索（**$0.04/次**）、详情与楼中楼评论（**$0.03/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
+在 **Claude 网页版/桌面版（免费版即可）** 添加远程连接器 `https://api.feedmcp.com/mcp` 并通过 **OAuth 2.1 登录点「允许」（不用填 API Key）**，或在 Claude Code / Cursor 中接入同一个地址，即可用自然语言读取小红书 24 个接口：笔记搜索（**$0.04/次**）、详情与楼中楼评论（**$0.03/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
 
 Claude 网页/桌面版零代码 OAuth 步骤见 [Claude 接入](https://feedmcp.com/zh/integrations/claude/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 与 [OAuth 双平台指南](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)；Claude Code 命令行也支持一行安装：`claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`。装好后先用免费工具 `find` 和 `describe` 查价格，再用 `call` 配合 `max_price` 取数。详见 [Claude Code 接入](https://feedmcp.com/zh/integrations/claude-code/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 和 [Cursor 接入](https://feedmcp.com/zh/integrations/cursor/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/xiaohongshu/notes/get?id=67890abcdef1234567890a
 
 ### 怎么让 Claude 或 Cursor 读取小红书笔记、评论和蒲公英数据（支持 OAuth 免 Key）？
 
-在 **Claude 网页版/桌面版（免费版即可）** 添加远程连接器 `https://api.feedmcp.com/mcp` 并通过 **OAuth 2.1 登录点「允许」（不用填 API Key）**，或在 Claude Code / Cursor 中接入同一个地址，即可用自然语言读取小红书 22 个接口：笔记搜索（**$0.04/次**）、详情与楼中楼评论（**$0.03/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
+在 **Claude 网页版/桌面版（免费版即可）** 添加远程连接器 `https://api.feedmcp.com/mcp` 并通过 **OAuth 2.1 登录点「允许」（不用填 API Key）**，或在 Claude Code / Cursor 中接入同一个地址，即可用自然语言读取小红书 24 个接口：笔记搜索（**$0.04/次**）、详情与楼中楼评论（**$0.03/次**）以及蒲公英达人数据（**$0.04/次**），失败不收费。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

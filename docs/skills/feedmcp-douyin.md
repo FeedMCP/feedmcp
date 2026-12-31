@@ -1,11 +1,11 @@
 ---
 title: "Douyin data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 29 endpoints step by step. Failed calls are free."
+description: "FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 30 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-douyin/"
 ---
 # Douyin data (Agent Skill)
 
-FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 29 endpoints step by step. Failed calls are free.
+FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 30 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
@@ -46,6 +46,7 @@ FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data
 | [`douyin.index.creators.audience.get`](https://feedmcp.com/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin creator audience (Ocean Engine) | $0.003 |
 | [`douyin.index.creators.videos.list`](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin creator top videos | $0.003 |
 | [`douyin.users.history`](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin account daily figures | $0.003 |
+| [`douyin.shop.products.get`](https://feedmcp.com/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin shop product | $0.025 |
 
 ## Steps
 

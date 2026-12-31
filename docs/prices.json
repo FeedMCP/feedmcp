@@ -124,16 +124,16 @@
           "pinterest"
         ]
       },
-      "charge_rule": "Each platform that answers is charged at price_by_platform or a listed automatic backup tier within the total limit, even with no results; platforms that fail or time out are free."
+      "charge_rule": "Each platform that answers is charged at price_by_platform or a listed automatic backup tier within the total limit, even with no results (Xiaohongshu with no results is free); platforms that fail or time out are free."
     }
   ],
-  "revision": "78a30834bab340f8",
+  "revision": "b9df6b08efe95614",
   "price_book": 11,
   "currency": "USD",
   "base_url": "https://api.feedmcp.com",
   "rules": {
     "failed_call": "not charged",
-    "empty_result": "not charged, except search (an empty search is still an answer); an empty trending list is a platform error and free",
+    "empty_result": "not charged, except search (an empty search is still an answer; Xiaohongshu note search is free when empty); an empty trending list is a platform error and free",
     "object_not_found": "not charged",
     "pagination": "each page is charged on its own",
     "backup_price": "automatic fallback may charge a listed backup_tiers price up to backup_price, subject to your max price, key spend cap and balance. Set the base price as your limit to disable higher charges"
@@ -194,7 +194,7 @@
         "0.10",
         "0.12"
       ],
-      "charge_when_empty": "0.04",
+      "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/xiaohongshu/notes/search/"
     },
     {
@@ -1750,6 +1750,350 @@
       "price": "0.006",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/facebook/posts/transcript/get/"
+    },
+    {
+      "id": "xiaohongshu.shop.products.search",
+      "path": "/v1/xiaohongshu/shop/products/search",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/shop/products/search/"
+    },
+    {
+      "id": "xiaohongshu.shop.products.get",
+      "path": "/v1/xiaohongshu/shop/products/get",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/shop/products/get/"
+    },
+    {
+      "id": "douyin.shop.products.get",
+      "path": "/v1/douyin/shop/products/get",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/shop/products/get/"
+    },
+    {
+      "id": "jd.products.search",
+      "path": "/v1/jd/products/search",
+      "unit": "call",
+      "price": "0.03",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/jd/products/search/"
+    },
+    {
+      "id": "jd.products.reviews.list",
+      "path": "/v1/jd/products/reviews/list",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/jd/products/reviews/list/"
+    },
+    {
+      "id": "alibaba1688.products.search",
+      "path": "/v1/alibaba1688/products/search",
+      "unit": "call",
+      "price": "0.01",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/products/search/"
+    },
+    {
+      "id": "alibaba1688.products.get",
+      "path": "/v1/alibaba1688/products/get",
+      "unit": "call",
+      "price": "0.01",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/products/get/"
+    },
+    {
+      "id": "alibaba1688.products.image.search",
+      "path": "/v1/alibaba1688/products/image/search",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/products/image/search/"
+    },
+    {
+      "id": "amazon.products.search",
+      "path": "/v1/amazon/products/search",
+      "unit": "call",
+      "price": "0.01",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/products/search/"
+    },
+    {
+      "id": "amazon.products.get",
+      "path": "/v1/amazon/products/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/products/get/"
+    },
+    {
+      "id": "amazon.products.reviews.list",
+      "path": "/v1/amazon/products/reviews/list",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/products/reviews/list/"
+    },
+    {
+      "id": "amazon.bestsellers.list",
+      "path": "/v1/amazon/bestsellers/list",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/bestsellers/list/"
+    },
+    {
+      "id": "amazon.categories.products.list",
+      "path": "/v1/amazon/categories/products/list",
+      "unit": "call",
+      "price": "0.03",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/categories/products/list/"
+    },
+    {
+      "id": "jd.products.images.get",
+      "path": "/v1/jd/products/images/get",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/jd/products/images/get/"
+    },
+    {
+      "id": "alibaba1688.shops.get",
+      "path": "/v1/alibaba1688/shops/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/shops/get/"
+    },
+    {
+      "id": "alibaba1688.shops.products.list",
+      "path": "/v1/alibaba1688/shops/products/list",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/shops/products/list/"
+    },
+    {
+      "id": "alibaba1688.factories.get",
+      "path": "/v1/alibaba1688/factories/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/factories/get/"
+    },
+    {
+      "id": "pinduoduo.products.search",
+      "path": "/v1/pinduoduo/products/search",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/pinduoduo/products/search/"
+    },
+    {
+      "id": "pinduoduo.shops.products.list",
+      "path": "/v1/pinduoduo/shops/products/list",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/pinduoduo/shops/products/list/"
+    },
+    {
+      "id": "xianyu.products.search",
+      "path": "/v1/xianyu/products/search",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xianyu/products/search/"
+    },
+    {
+      "id": "xianyu.products.get",
+      "path": "/v1/xianyu/products/get",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xianyu/products/get/"
+    },
+    {
+      "id": "ebay.products.search",
+      "path": "/v1/ebay/products/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ebay/products/search/"
+    },
+    {
+      "id": "ebay.products.sold.search",
+      "path": "/v1/ebay/products/sold/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ebay/products/sold/search/"
+    },
+    {
+      "id": "ebay.products.get",
+      "path": "/v1/ebay/products/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ebay/products/get/"
+    },
+    {
+      "id": "etsy.products.search",
+      "path": "/v1/etsy/products/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/etsy/products/search/"
+    },
+    {
+      "id": "etsy.products.get",
+      "path": "/v1/etsy/products/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/etsy/products/get/"
+    },
+    {
+      "id": "temu.products.search",
+      "path": "/v1/temu/products/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/temu/products/search/"
+    },
+    {
+      "id": "temu.products.get",
+      "path": "/v1/temu/products/get",
+      "unit": "call",
+      "price": "0.01",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/temu/products/get/"
+    },
+    {
+      "id": "facebook.marketplace.products.search",
+      "path": "/v1/facebook/marketplace/products/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/facebook/marketplace/products/search/"
+    },
+    {
+      "id": "facebook.marketplace.products.get",
+      "path": "/v1/facebook/marketplace/products/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/facebook/marketplace/products/get/"
+    },
+    {
+      "id": "aliexpress.products.search",
+      "path": "/v1/aliexpress/products/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/aliexpress/products/search/"
+    },
+    {
+      "id": "aliexpress.products.get",
+      "path": "/v1/aliexpress/products/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/aliexpress/products/get/"
+    },
+    {
+      "id": "aliexpress.products.reviews.list",
+      "path": "/v1/aliexpress/products/reviews/list",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/aliexpress/products/reviews/list/"
+    },
+    {
+      "id": "walmart.products.search",
+      "path": "/v1/walmart/products/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/walmart/products/search/"
+    },
+    {
+      "id": "walmart.products.reviews.list",
+      "path": "/v1/walmart/products/reviews/list",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/walmart/products/reviews/list/"
+    },
+    {
+      "id": "alibaba.products.search",
+      "path": "/v1/alibaba/products/search",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba/products/search/"
+    },
+    {
+      "id": "alibaba.products.get",
+      "path": "/v1/alibaba/products/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba/products/get/"
+    },
+    {
+      "id": "ai_answers.chatgpt.get",
+      "path": "/v1/ai_answers/chatgpt/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/chatgpt/get/"
+    },
+    {
+      "id": "ai_answers.google_ai_overview.get",
+      "path": "/v1/ai_answers/google_ai_overview/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/google_ai_overview/get/"
+    },
+    {
+      "id": "ai_answers.google_ai_mode.get",
+      "path": "/v1/ai_answers/google_ai_mode/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/google_ai_mode/get/"
+    },
+    {
+      "id": "ai_answers.gemini.get",
+      "path": "/v1/ai_answers/gemini/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/gemini/get/"
+    },
+    {
+      "id": "ai_answers.perplexity.get",
+      "path": "/v1/ai_answers/perplexity/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/perplexity/get/"
+    },
+    {
+      "id": "ai_answers.copilot.get",
+      "path": "/v1/ai_answers/copilot/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/copilot/get/"
     }
   ]
 }

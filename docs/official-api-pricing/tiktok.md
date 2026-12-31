@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/tiktok/"
 
 **Official TikTok APIs charge $0, but there is no official commercial API for searching public TikTok videos, comments, trends or TikTok Shop**: Display API only reads data for users who sign into your app via OAuth (600 req/min), Research API is restricted to vetted academic/non-profit researchers (1,000 req/day, strictly non-commercial), and Commercial Content API focuses on ad transparency data. With **FeedMCP**, 15 public TikTok endpoints require no app review or TikTok login: video search, details, comments, profiles and trends cost **$0.003/call**, Ad Library and TikTok Shop endpoints cost **$0.006/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit (up to 33 calls) and failed calls free.
 
-Verified 2026-12-30 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-31 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official TikTok API cost? Quotas & access rules
 
@@ -67,7 +67,7 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/search?keyword=camping&region=US"
 
 - **Zero charge on failures, timeouts or 404s**: unlike providers that still bill when an upstream platform fails or times out, FeedMCP marks every response with `charged` and bills only on success.
 - **No monthly floor & non-expiring credit**: pay per call with $0.10 free trial credit (no card, no enterprise contract).
-- **One normalized JSON schema across 21 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
+- **One normalized JSON schema across 33 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
 - **Built-in spend guardrails**: per-key spend caps, `X-Max-Price` per-call ceilings and 24-hour `Idempotency-Key` replay.
 
 ## Frequently asked questions
@@ -90,7 +90,7 @@ No. Timeouts, deleted videos, missing transcripts and upstream errors are always
 
 ## Official sources
 
-Official TikTok pricing and quota details verified on 2026-12-30 from:
+Official TikTok pricing and quota details verified on 2026-12-31 from:
 
 - [TikTok Display API overview](https://developers.tiktok.com/products/display-api/)
 - [TikTok Research API overview](https://developers.tiktok.com/products/research-api/)

@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/compare/feedmcp-vs-justoneapi/"
 
 # FeedMCP vs JustOneAPI: social media and e-commerce data APIs compared on platforms, pricing and cross-platform search
 
-**JustOneAPI** also covers **Chinese e-commerce and local-services data** beyond social media: Taobao/Tmall, JD, Dewu, Xianyu, 1688, Douyin and Xiaohongshu shops, plus Baidu Index, Beike and Douban. Its cross-platform search covers news and 7 Chinese content platforms, and its prices are shown only after you sign in. **FeedMCP** focuses on social media, China and global alike. Its cross-platform search covers 8 Chinese plus 8 global platforms (TikTok, YouTube, Instagram, X, Reddit and more) in one request. Every FeedMCP endpoint has a public price, failed calls are free, and it includes the Meta and Google ad libraries. Choose FeedMCP for brand monitoring and social listening, especially across Chinese and global platforms together.
+**JustOneAPI** also covers **Chinese e-commerce and local-services data** beyond social media: Taobao/Tmall, JD, Dewu, Xianyu, 1688, Douyin and Xiaohongshu shops, plus Baidu Index, Beike and Douban. Its cross-platform search covers news and 7 Chinese content platforms, and its prices are shown only after you sign in. **FeedMCP** centres on social media, China and global alike, and also covers products on Amazon, JD.com, 1688, Douyin and Xiaohongshu shops. Its cross-platform search covers 8 Chinese plus 8 global platforms (TikTok, YouTube, Instagram, X, Reddit and more) in one request. Every FeedMCP endpoint has a public price, failed calls are free, and it includes the Meta and Google ad libraries. Choose FeedMCP for brand monitoring and social listening, especially across Chinese and global platforms together.
 
 ## Chinese and global platforms in one request
 
@@ -26,8 +26,8 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 
 | Criteria | FeedMCP | JustOneAPI |
 | --- | --- | --- |
-| Focus | Social media data: 21 Chinese and global platforms, 194 endpoints | Social media + e-commerce + local services + real estate |
-| E-commerce | TikTok Shop product search, details, reviews and shop listings | Taobao/Tmall, JD, Dewu, Xianyu, 1688, AliExpress, Shopee, Amazon, Douyin and Xiaohongshu shops, TikTok Shop and more |
+| Focus | Social media + e-commerce products + ad libraries: 33 Chinese and global platforms, 237 endpoints | Social media + e-commerce + local services + real estate |
+| E-commerce | TikTok Shop product search, details, reviews and shop listings; Amazon search, details, reviews, best sellers and categories; AliExpress, Walmart and Alibaba.com; eBay (incl. sold listings), Etsy, Temu and Facebook Marketplace; JD.com search and reviews; 1688 search, details, image search, shops and factory profiles; Pinduoduo and Xianyu; Douyin and Xiaohongshu shop products | Taobao/Tmall, JD, Dewu, Xianyu, 1688, AliExpress, Shopee, Amazon, Douyin and Xiaohongshu shops, TikTok Shop and more |
 | Global social | TikTok, YouTube, Instagram, X, Threads, Reddit, LinkedIn, Facebook, Pinterest, Telegram | TikTok, YouTube, Instagram, X, Reddit, LinkedIn, Facebook |
 | Ad libraries | Meta Ad Library, Google Ads Transparency, TikTok and LinkedIn ads | No global ad libraries listed in its docs |
 | Cross-platform keyword search | ✅ Up to 16 platforms per request (8 Chinese + 8 global), merged into one list | ✅ News, Weibo, WeChat, Zhihu, Douyin, Xiaohongshu, Bilibili, Kuaishou (China only) |

@@ -1,11 +1,11 @@
 ---
 title: "小红书、抖音、公众号 MCP 配置教程：ChatGPT、Claude、Cursor、DeepSeek、WorkBuddy、Cherry Studio | FeedMCP"
-description: "把小红书、抖音、公众号等 21 平台社媒数据接进 15 个主流 AI 客户端、工作流和接口调试工具（ChatGPT/Claude OAuth 免 Key、Cursor、Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、千问、Dify、n8n、Postman、Apifox），含中国大陆网络连接说明。"
+description: "把小红书、抖音、公众号等 33 个平台的数据接进 15 个主流 AI 客户端、工作流和接口调试工具（ChatGPT/Claude OAuth 免 Key、Cursor、Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、千问、Dify、n8n、Postman、Apifox），含中国大陆网络连接说明。"
 canonical: "https://feedmcp.com/zh/integrations/"
 ---
 # AI 客户端接入小红书、抖音、公众号 MCP 配置教程
 
-把 FeedMCP 的远程 MCP（`https://api.feedmcp.com/mcp`，ChatGPT / Claude / 豆包工作支持 OAuth 免 Key 登录）或 OpenAPI（`https://feedmcp.com/openapi.json`）接入你正在用的 AI 客户端，就能用自然语言读取小红书、抖音、微信公众号、B站、知乎、微博、TikTok、YouTube 等 21 个社媒平台的 194 个公开数据接口。Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、通义千问、Dify/n8n 专页均附带**中国大陆网络访问与连接说明**。
+把 FeedMCP 的远程 MCP（`https://api.feedmcp.com/mcp`，ChatGPT / Claude / 豆包工作支持 OAuth 免 Key 登录）或 OpenAPI（`https://feedmcp.com/openapi.json`）接入你正在用的 AI 客户端，就能用自然语言读取小红书、抖音、微信公众号、B站、知乎、微博、TikTok、YouTube 等 33 个平台的 237 个公开数据接口。Cherry Studio、DeepSeek、WorkBuddy、豆包工作、扣子、通义千问、Dify/n8n 专页均附带**中国大陆网络访问与连接说明**。
 
 | 客户端 / 工具 | 接入方式 | 接入指南 |
 | --- | --- | --- |

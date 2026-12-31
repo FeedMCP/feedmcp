@@ -1,6 +1,6 @@
 ---
 title: "扣子（Coze）接入小红书、抖音、公众号 MCP 插件教程（现 TRAE 轻量版） | FeedMCP"
-description: "扣子（coze.cn）在 2026 年 12 月 11 日更名为 TRAE 轻量版。能使用资源库的账号，可以「基于 MCP 服务创建插件」，把 FeedMCP 接成插件，在智能体和工作流里读小红书、抖音、公众号、B 站、知乎、微博等 21 个平台的公开数据；在 TRAE 编程轻量版里，把 Key 存成环境变量"
+description: "扣子（coze.cn）在 2026 年 12 月 11 日更名为 TRAE 轻量版。能使用资源库的账号，可以「基于 MCP 服务创建插件」，把 FeedMCP 接成插件，在智能体和工作流里读小红书、抖音、公众号、B 站、知乎、微博等 33 个平台的公开数据；在 TRAE 编程轻量版里，把 Key 存成环境变量"
 canonical: "https://feedmcp.com/zh/integrations/coze/"
 ---
 [客户端接入](../integrations.md) / 扣子（Coze，现 TRAE 轻量版）
@@ -8,14 +8,14 @@ canonical: "https://feedmcp.com/zh/integrations/coze/"
 
 # 扣子（Coze）接入小红书、抖音、公众号 MCP 插件教程（现 TRAE 轻量版）
 
-扣子（coze.cn）在 2026 年 12 月 11 日更名为 TRAE 轻量版。能使用资源库的账号，可以「基于 MCP 服务创建插件」，把 FeedMCP 接成插件，在智能体和工作流里读小红书、抖音、公众号、B 站、知乎、微博等 21 个平台的公开数据；在 TRAE 编程轻量版里，把 Key 存成环境变量，让 AI 写代码调用 FeedMCP 接口。
+扣子（coze.cn）在 2026 年 12 月 11 日更名为 TRAE 轻量版。能使用资源库的账号，可以「基于 MCP 服务创建插件」，把 FeedMCP 接成插件，在智能体和工作流里读小红书、抖音、公众号、B 站、知乎、微博等 33 个平台的公开数据；在 TRAE 编程轻量版里，把 Key 存成环境变量，让 AI 写代码调用 FeedMCP 接口。
 
 | 项目 | 说明 |
 | --- | --- |
 | 支持方式 | MCP 插件（资源库），或环境变量 + REST API（TRAE 编程轻量版） |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| 覆盖范围 | 21 个平台 · 194 个接口 |
+| 覆盖范围 | 33 个平台 · 237 个接口 |
 | 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充，支持微信支付和支付宝） |
 
 ## 接入步骤
@@ -70,7 +70,7 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 ## 注意事项
 
 - 插件里保存的是你自己的 Key，**别把这个插件上架到插件商店**，否则别人调用会花你的余额。给这把 Key 设好花费上限。
-- 不建议把 `openapi.json` 整份导入成扣子插件：它有 194 个接口，而 MCP 插件只有 4 个工具，模型先用 `find` 找到接口再用 `call` 取数，更容易选对。
+- 不建议把 `openapi.json` 整份导入成扣子插件：它有 237 个接口，而 MCP 插件只有 4 个工具，模型先用 `find` 找到接口再用 `call` 取数，更容易选对。
 
 ## 常见问题
 
@@ -84,7 +84,7 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 
 ### 在 扣子（Coze，现 TRAE 轻量版） 里能读哪些平台的数据？
 
-全部 21 个平台、194 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+全部 33 个平台、237 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、1688、拼多多、闲鱼、亚马逊、eBay、Etsy、Temu、速卖通、沃尔玛、阿里国际站、AI 回答。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
 
 ### 在中国大陆网络环境下，扣子（Coze，现 TRAE 轻量版） 能正常连接 FeedMCP MCP 吗？
 

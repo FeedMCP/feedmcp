@@ -57,6 +57,10 @@ Every endpoint answers in the same envelope:
 
 When a list has `page.next_cursor`, pass it back unchanged as `cursor` with the same other parameters. Each page is billed. Use the same endpoint and API key. Restart from the first page if an older cursor is rejected.
 
+## Answers that take a while
+
+The [AI answer endpoints](https://feedmcp.com/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs) wait for the AI to finish, which can take more than 45 seconds. In that case you first get `data.item.status: "processing"` and a `task_id`, free of charge; call the same endpoint again 20 seconds later with only `task_id`. It is valid for 24 hours and one answer is charged once.
+
 ## view=full
 
 Use `view=full` to include reviewed platform business fields as `raw`. It is an object for a single result, an array for a list, or `null` when there are no reviewed fields for the endpoint or response. Standard data and pricing still apply. Use `page.next_cursor` for pagination.

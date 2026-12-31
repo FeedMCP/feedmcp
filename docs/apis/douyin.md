@@ -1,6 +1,6 @@
 ---
 title: "Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu | FeedMCP"
-description: "Third-party Douyin API (29 endpoints, no cookies or a_bogus signing): keyword video search ($0.03), video metrics, paginated comments & replies, profiles and hot search ($0.003), plus Xingtu rates & Ocean Engine Index. $0.10 free trial."
+description: "Third-party Douyin API (30 endpoints, no cookies or a_bogus signing): keyword video search ($0.03), video metrics, paginated comments & replies, profiles and hot search ($0.003), plus Xingtu rates & Ocean Engine Index. $0.10 free trial."
 canonical: "https://feedmcp.com/apis/douyin/"
 ---
 [Data APIs](../apis.md) / Douyin
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/apis/douyin/"
 
 # Douyin data API
 
-Call 29 public Douyin endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Douyin account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 30 public Douyin endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, shop products, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Douyin account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
-## The 29 endpoints
+## The 30 endpoints
 
 ### Posts (3)
 
@@ -64,6 +64,12 @@ Call 29 public Douyin endpoints over one unified REST API and hosted MCP server 
 | [Douyin creator audience (Ocean Engine)](https://feedmcp.com/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator’s followers by gender, age, province, city, city tier, device brand, device price and interest, with share and TGI | $0.003 |
 | [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A creator’s top videos over up to 30 days, by likes, comments, shares, new followers, index or newest, 12 per ranking | $0.003 |
 | [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A Douyin account’s new likes, videos, comments or shares for each recent day | $0.003 |
+
+### Shop (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Douyin shop product](https://feedmcp.com/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop | $0.025 |
 
 ### Trending (1)
 

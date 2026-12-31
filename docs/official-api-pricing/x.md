@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/official-api-pricing/x/"
 
 **In 2026, the official X (Twitter) API has no permanent free tier for reading public data**: X phased out its legacy Free, Basic ($200/mo) and Pro ($5,000/mo) subscriptions in favor of prepaid pay-per-use credits—charging **$0.005 per post read ($5.00 per 1,000 posts)**, **$0.010 per user/follower read ($10.00 per 1,000 users)**, and **$0.015 to create a post ($0.20 with a URL)**, with Enterprise contracts required above 3M reads/month. For read-only workloads and AI agents, **FeedMCP** charges **$0.01/page** for keyword search (~**$0.50 per 1,000 search posts** at 20 per page), **$0.003/call** for post details, replies and X Articles, and **$0.0005/item** (**$0.30 per 1,000**) for quotes, mentions and full threads—with $0.10 free trial credit and failed calls free.
 
-Verified 2026-12-30 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2026-12-31 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official X (Twitter) API cost? Quotas & access rules
 
@@ -69,7 +69,7 @@ curl "https://api.feedmcp.com/v1/x/posts/search?keyword=camping" \
 
 - **Zero charge on failures, timeouts or 404s**: unlike providers that still bill when an upstream platform fails or times out, FeedMCP marks every response with `charged` and bills only on success.
 - **No monthly floor & non-expiring credit**: pay per call with $0.10 free trial credit (no card, no enterprise contract).
-- **One normalized JSON schema across 21 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
+- **One normalized JSON schema across 33 platforms**: cut LLM token overhead and reuse one parser across global & Chinese platforms.
 - **Built-in spend guardrails**: per-key spend caps, `X-Max-Price` per-call ceilings and 24-hour `Idempotency-Key` replay.
 
 ## Frequently asked questions
@@ -92,7 +92,7 @@ No. FeedMCP is read-only for public data. Use the official X API whenever your a
 
 ## Official sources
 
-Official X (Twitter) pricing and quota details verified on 2026-12-30 from:
+Official X (Twitter) pricing and quota details verified on 2026-12-31 from:
 
 - [X API official pricing documentation](https://docs.x.com/x-api/getting-started/pricing)
 - [X API rate limits reference](https://docs.x.com/x-api/fundamentals/rate-limits)

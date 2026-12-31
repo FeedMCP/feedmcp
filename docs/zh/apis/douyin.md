@@ -1,6 +1,6 @@
 ---
 title: "抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人 | FeedMCP"
-description: "免 Cookie、免 a_bogus 签名的第三方抖音数据 API（29 个接口）：关键词搜视频（$0.03）、视频详情/播放点赞、分页评论与二级回复、热榜与账号资料（$0.003）、星图达人报价与巨量算数指数，失败不收费，注册送 $0.10。"
+description: "免 Cookie、免 a_bogus 签名的第三方抖音数据 API（30 个接口）：关键词搜视频（$0.03）、视频详情/播放点赞、分页评论与二级回复、热榜与账号资料（$0.003）、星图达人报价与巨量算数指数，失败不收费，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/douyin/"
 ---
 [数据接口](../apis.md) / 抖音
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 
 # 抖音数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 29 个抖音公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要抖音账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 30 个抖音公开数据接口，覆盖内容、评论、账号、商品、搜索和热榜，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要抖音账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 按关键词搜抖音视频，拿评论、点赞和播放量
 
@@ -21,7 +21,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 
 抖音不公开播放量，所以搜索和详情接口里的 `metrics.views` 是 `null`。需要播放量时，用作品 ID 再查一次星图视频数据报告，查不到不收费。
 
-## 29 个接口
+## 30 个接口
 
 ### 内容（3）
 
@@ -75,6 +75,12 @@ canonical: "https://feedmcp.com/zh/apis/douyin/"
 | [巨量算数达人粉丝画像](https://feedmcp.com/zh/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个达人粉丝的性别、年龄、省份、城市、城市等级、设备品牌、设备价格和兴趣，每项带占比和 TGI | $0.003 |
 | [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个达人在一段时间（最多 30 天）里的热门视频，可按点赞、评论、分享、涨粉、指数或发布时间排，每类 12 条 | $0.003 |
 | [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个抖音账号最近一段时间每天新增的点赞、作品、评论或分享数 | $0.003 |
+
+### 商品（1）
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [抖音商品详情](https://feedmcp.com/zh/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个抖音商城商品的标题、售价、原价、销量、规格选项、商品参数、主图和详情图、运费、服务保障和店铺 | $0.025 |
 
 ### 热榜（1）
 

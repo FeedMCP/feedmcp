@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/telegram/"
 
 **免费（$0）：Telegram 的 Bot API 和 MTProto API（需 `api_id`）均不收取调用费**，Telegram 仅对两项增值服务收费——**Gateway 验证码每成功送达一条 $0.01**，以及开启付费广播的机器人超出每秒 30 条后**每条 0.1 Stars**。但用官方接口监测你不拥有的公开频道并不省心：Bot 只能收到自己已加入频道的推送，而用 MTProto 调 `messages.getHistory` 读历史消息**只能用真实手机号登录的个人账号**（存在异地/高频封号风险）。使用 **FeedMCP** 无需 Telegram 手机号、`api_id` 或维护 Telethon 会话：查询公开频道资料、历史消息列表和单条消息全部 **$0.003/次**；注册送 $0.10 试用额度（可调 33 次），失败不收费。
 
-核对日期：2026-12-30 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2026-12-31 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## Telegram官方 API 怎么收费？配额与门槛一览
 
@@ -63,7 +63,7 @@ curl "https://api.feedmcp.com/v1/telegram/channels/posts/list?id=durov&limit=20"
 
 - **失败、超时、404 全部不收费**：不像部分第三方 API 在平台失败或超时后照常扣费，FeedMCP 每次返回都标明 `charged` 字段。
 - **无月费、余额永不过期**：按次付费，无需 $200/月固定订阅或企业年框合同，注册即送 $0.10 试用。
-- **21 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
+- **33 个平台同一套 JSON 结构**：一次接入同时覆盖海内外社媒、广告库与字幕，极省大模型上下文 Token。
 - **三层防刷爆护栏**：单 Key 花费上限 + `X-Max-Price` 单次封顶 + 24 小时 `Idempotency-Key` 幂等重放免费。
 
 ## 常见问题
@@ -86,7 +86,7 @@ curl "https://api.feedmcp.com/v1/telegram/channels/posts/list?id=durov&limit=20"
 
 ## 官方参考来源
 
-本页关于Telegram官方规则的说明核对于 2026-12-30，原始文档见：
+本页关于Telegram官方规则的说明核对于 2026-12-31，原始文档见：
 
 - [Telegram 官方：Bot API 常见问题与速率/付费广播说明](https://core.telegram.org/bots/faq)
 - [Telegram 官方：申请 MTProto api_id 说明](https://core.telegram.org/api/obtaining_api_id)

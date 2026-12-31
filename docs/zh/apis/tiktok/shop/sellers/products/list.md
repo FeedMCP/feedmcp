@@ -35,7 +35,7 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/"
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `id` | string | 商品 ID，可以直接传给商品详情和商品评价接口 |
-| `platform` | string | 平台：tiktok |
+| `platform` | string | 平台：tiktok、xiaohongshu、douyin、jd、alibaba1688、pinduoduo、xianyu、amazon、ebay、etsy、temu、aliexpress、walmart、alibaba、facebook |
 | `url` | string \| null | 商品页链接 |
 | `title` | string \| null | 商品标题 |
 | `images` | string[] | 商品图片（列表里只有主图） |
@@ -46,7 +46,7 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/"
 | `review_count` | number \| null | 评价数 |
 | `sold_count` | number \| null | 销量 |
 | `category` | string \| null | 最细一级的类目 |
-| `shop.id` | string \| null | 店铺 ID，可以直接传给店铺的商品接口 |
+| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688 和拼多多的可以直接传给店铺的商品接口 |
 | `shop.name` | string \| null | 店铺名 |
 | `shop.rating` | number \| null | 店铺评分（只有商品详情） |
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
@@ -179,7 +179,7 @@ console.log(await res.json());
     "platform": "tiktok",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "78a30834bab340f8",
+    "catalog_revision": "b9df6b08efe95614",
     "billing": {
       "charged": true,
       "amount": "0.006",

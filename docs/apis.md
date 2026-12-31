@@ -1,11 +1,11 @@
 ---
 title: "Data APIs: TikTok, YouTube, Instagram, X, Xiaohongshu, Douyin | FeedMCP"
-description: "194 social data endpoints for TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu and Bilibili. Pay per call; failures are free."
+description: "237 social, e-commerce, ad and AI answer endpoints for TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). Pay per call; failures are free."
 canonical: "https://feedmcp.com/apis/"
 ---
 # All data endpoints
 
-194 endpoints on 21 platforms, each with its price. One response shape and one error shape everywhere; billed per call, failures are free.
+237 endpoints on 33 platforms, each with its price. One response shape and one error shape everywhere; billed per call, failures are free.
 
 Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) and say what you need, or [browse endpoints by data type (comments, transcripts, trends, ad libraries, creator rates)](https://feedmcp.com/roles/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site).
 
@@ -133,6 +133,8 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [Facebook post](https://feedmcp.com/apis/facebook/posts/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One public post: text, image, author, time, reactions, comments, shares and views | $0.006 |
 | [Facebook post comments](https://feedmcp.com/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Comments under a public post: text, time, author, reactions and reply count, 10 a page | $0.006 |
 | [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
+| [Facebook Marketplace search](https://feedmcp.com/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search Facebook Marketplace listings by keyword and city: title, price, city, posting time and image, 20 a page, page by page | $0.006 |
+| [Facebook Marketplace listing](https://feedmcp.com/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Facebook Marketplace listing: title, description, price, condition, city, posting time, sold or not, delivery options, attributes, images and the seller's rating | $0.003 |
 
 ## [Pinterest](https://feedmcp.com/apis/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
@@ -186,6 +188,8 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [PGY keyword overview](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/metrics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A keyword on Xiaohongshu over 30 days: search index, notes, creators, impressions, reads and engagements, with change on the previous period | $0.06 |
 | [PGY keyword daily index](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A keyword’s search index, notes, creators, impressions, reads and engagements for each day of about the last three months | $0.06 |
 | [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged | $0.06 |
+| [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page | $0.025 |
+| [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales | $0.025 |
 
 ## [Douyin](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
@@ -220,6 +224,7 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [Douyin creator audience (Ocean Engine)](https://feedmcp.com/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A creator’s followers by gender, age, province, city, city tier, device brand, device price and interest, with share and TGI | $0.003 |
 | [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A creator’s top videos over up to 30 days, by likes, comments, shares, new followers, index or newest, 12 per ranking | $0.003 |
 | [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A Douyin account’s new likes, videos, comments or shares for each recent day | $0.003 |
+| [Douyin shop product](https://feedmcp.com/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop | $0.025 |
 
 ## [Kuaishou](https://feedmcp.com/apis/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
@@ -307,6 +312,104 @@ Not sure which one? Install the [MCP server](https://feedmcp.com/mcp/?utm_source
 | [Bilibili trending searches](https://feedmcp.com/apis/bilibili/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Bilibili trending search terms right now | $0.003 |
 | [Bilibili comment replies](https://feedmcp.com/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Replies under one Bilibili comment: text, time, author and likes, page by page | $0.003 |
 | [Bilibili account search](https://feedmcp.com/apis/bilibili/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Find Bilibili accounts by keyword: UID, name, avatar and followers, 20 a page | $0.003 |
+
+## [JD.com](https://feedmcp.com/apis/jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [JD.com product search](https://feedmcp.com/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search JD.com products by keyword: title, price, review count, positive-review rate, shop, JD-operated or not, promotion and image, 20 a page, page by page | $0.03 |
+| [JD.com product reviews](https://feedmcp.com/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A JD.com product's buyer reviews: text, stars, time, variant bought, images, videos and follow-up review, filterable by positive, negative, with photos or with follow-up, about 10 a page, page by page | $0.025 |
+| [JD.com product description images](https://feedmcp.com/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Every picture in the description of a JD.com product, as image links in page order, all in one call | $0.025 |
+
+## [1688](https://feedmcp.com/apis/alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search wholesale products on 1688: title, starting price, minimum order, units sold, repurchase rate, supplier and image, filterable by price and city, 20 a page, page by page | $0.01 |
+| [1688 product](https://feedmcp.com/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One 1688 product: title, price range, minimum order, stock, units sold, price and stock of each variant, attributes, images, ship-from city, shipping fee and supplier | $0.01 |
+| [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Pass the link of a product photo and get the 5 closest products on 1688: title, price, minimum order, orders, supplier and image | $0.025 |
+| [1688 shop](https://feedmcp.com/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One 1688 shop: name, service rating, followers, years on the platform, supplier badges, buyers' impression tags and basic facts; the link of any product it sells works too | $0.006 |
+| [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What a 1688 shop sells: title, price, list price, minimum order, units sold, listing date and image, by sales, price or newest, 40 a page, up to 10 pages | $0.025 |
+| [1688 factory profile](https://feedmcp.com/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One 1688 factory: address, founding date, staff, floor area, production lines and equipment, yearly sales, processing modes, minimum order, certificates and audits, repurchase, response and fulfilment rates, rankings and business registration | $0.006 |
+
+## [Pinduoduo](https://feedmcp.com/apis/pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Pinduoduo product search](https://feedmcp.com/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search Pinduoduo products by keyword: title, group-buy price, price after coupons, units sold, stock, shop, labels and image, by sales or price, 20 a page, up to 10 pages | $0.025 |
+| [Pinduoduo shop products](https://feedmcp.com/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What a Pinduoduo shop sells: title, group-buy price, list price and image, up to 20 a page, page by page | $0.025 |
+
+## [Xianyu (Goofish)](https://feedmcp.com/apis/xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Xianyu listing search](https://feedmcp.com/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search second-hand listings on Xianyu (Goofish): title, price, location, how many want it, labels, posting time, seller name and image, by newest or price, with a price range, 20 a page, page by page | $0.025 |
+| [Xianyu listing](https://feedmcp.com/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold | $0.025 |
+
+## [Amazon](https://feedmcp.com/apis/amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Amazon search](https://feedmcp.com/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search Amazon products by keyword in 11 country stores: title, price, list price, rating, review count and image, 10 a page, page by page | $0.01 |
+| [Amazon product](https://feedmcp.com/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Amazon product by ASIN or link: title, brand, price, list price, rating, review count, stock, category, best-seller ranks, bullet points, images and seller | $0.006 |
+| [Amazon product reviews](https://feedmcp.com/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | The buyer reviews shown on an Amazon product page: title, text, stars, date, helpful votes and verified purchase, usually about ten | $0.006 |
+| [Amazon best sellers](https://feedmcp.com/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | The Amazon Best Sellers list of a category: rank, product, price, rating, review count and image, 20 a page, page by page | $0.006 |
+| [Amazon category products](https://feedmcp.com/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Products in an Amazon US category: title, price, rating, review count, units bought in the past month, sponsored or not, best-seller rank and image, 24 a page, page by page | $0.03 |
+
+## [eBay](https://feedmcp.com/apis/ebay/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [eBay search](https://feedmcp.com/apis/ebay/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search live eBay listings on 13 country sites: title, price, condition, shipping, seller and image, filterable by condition and price, 20 a page, page by page | $0.006 |
+| [eBay sold listings](https://feedmcp.com/apis/ebay/products/sold/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | What recently sold on eBay for a keyword: sold price, shipping, sale date, condition, seller and image, on 13 country sites, looking back as many days as you set, 20 a page, page by page | $0.006 |
+| [eBay item](https://feedmcp.com/apis/ebay/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One eBay item: title, price, condition, Buy It Now or auction, stock, units sold, brand, category, item specifics, images, location, shipping, and the seller's feedback score and positive rate | $0.003 |
+
+## [Etsy](https://feedmcp.com/apis/etsy/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Etsy search](https://feedmcp.com/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search Etsy listings: title, price, list price, shop ID, shop rating and review count, and image, by price or newest, in the currency you choose, 20 a page, page by page | $0.006 |
+| [Etsy listing](https://feedmcp.com/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Etsy listing: title, description, price, list price, stock, rating, review count, variant options, tags, images, category, ships-from country and shop | $0.006 |
+
+## [Temu](https://feedmcp.com/apis/temu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Temu search](https://feedmcp.com/apis/temu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search Temu products (US store): title, price, list price, rating, review count, units sold, shop ID and image, by sales, newest or price, about 20 in one call, with no further pages | $0.006 |
+| [Temu product](https://feedmcp.com/apis/temu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Temu product: title, price, list price, rating, review count, units sold, category, price and stock of each variant, specs, images, video, and the shop's rating, followers and total sales | $0.01 |
+
+## [AliExpress](https://feedmcp.com/apis/aliexpress/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [AliExpress search](https://feedmcp.com/apis/aliexpress/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search AliExpress products by keyword: title, price, list price, rating, units sold and images, by sales or price, about 20 in one call, with no further pages | $0.006 |
+| [AliExpress product](https://feedmcp.com/apis/aliexpress/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One AliExpress product: title, description, price, list price, rating, review count, units sold, price and stock of each variant, shipping fee and origin, specs, images, video and store, for the destination country and currency you choose | $0.006 |
+| [AliExpress product reviews](https://feedmcp.com/apis/aliexpress/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | An AliExpress product's buyer reviews: English translation and original text, stars, date, variant bought, buyer country, photos, helpful votes and follow-up review, 20 a page, page by page | $0.006 |
+
+## [Walmart](https://feedmcp.com/apis/walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Walmart search](https://feedmcp.com/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search Walmart.com products by keyword: title, price, was price, rating, review count, in stock or not, seller, category and image, 20–40 a page | $0.006 |
+| [Walmart product reviews](https://feedmcp.com/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | A Walmart product's buyer reviews: title, text, stars, date, helpful votes and verified purchase, up to 40 in one call, with no further pages | $0.006 |
+
+## [Alibaba.com](https://feedmcp.com/apis/alibaba/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Alibaba.com search](https://feedmcp.com/apis/alibaba/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Search wholesale products on Alibaba.com: title, price range, quantity tiers, minimum order, units sold, certificates, and the supplier with country, years and rating, by sales, price range or supplier country, 48 a page, up to 10 pages | $0.006 |
+| [Alibaba.com product](https://feedmcp.com/apis/alibaba/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | One Alibaba.com product: title, description, price range, quantity tiers, minimum order, units sold, variants, specs, certificates, images, video and ships-from country, plus the supplier's years, rating, review count and on-time delivery rate | $0.003 |
+
+## [AI answers (GEO)](https://feedmcp.com/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [ChatGPT answer and sources](https://feedmcp.com/apis/ai_answers/chatgpt/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Ask ChatGPT a question and get the full answer plus the pages it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on | $0.006 |
+| [Google AI Overview answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_overview/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Ask Google AI Overview a question and get the full answer plus the sites it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on | $0.006 |
+| [Google AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Ask Google AI Mode a question and get the full answer plus the sites it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on | $0.006 |
+| [Gemini answer and sources](https://feedmcp.com/apis/ai_answers/gemini/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Ask Gemini a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on | $0.006 |
+| [Perplexity answer and sources](https://feedmcp.com/apis/ai_answers/perplexity/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Ask Perplexity a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on | $0.006 |
+| [Copilot answer and sources](https://feedmcp.com/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | Ask Copilot a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on | $0.006 |
 
 ---
 

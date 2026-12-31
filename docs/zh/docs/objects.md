@@ -43,7 +43,7 @@ canonical: "https://feedmcp.com/zh/docs/objects/"
 
 ## 评论 <code>comment</code>
 
-用到它的接口：[`xiaohongshu.notes.comments.list`](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`douyin.videos.comments.list`](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_mp.articles.comments.list`](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`weibo.posts.comments.list`](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`bilibili.videos.comments.list`](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.videos.comments.list`](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.shop.products.reviews.list`](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`youtube.videos.comments.list`](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`instagram.posts.comments.list`](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`x.posts.replies.list`](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`threads.posts.replies.list`](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`reddit.posts.comments.list`](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`facebook.posts.comments.list`](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`kuaishou.videos.comments.list`](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_channels.videos.comments.list`](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`zhihu.answers.comments.list`](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.videos.comments.replies.list`](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`douyin.videos.comments.replies.list`](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`xiaohongshu.notes.comments.replies.list`](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`kuaishou.videos.comments.replies.list`](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`zhihu.comments.replies.list`](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`weibo.comments.replies.list`](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`instagram.posts.comments.replies.list`](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`bilibili.videos.comments.replies.list`](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_mp.articles.comments.replies.list`](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`youtube.videos.comments.replies.list`](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_channels.videos.comments.replies.list`](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)
+用到它的接口：[`xiaohongshu.notes.comments.list`](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`douyin.videos.comments.list`](https://feedmcp.com/zh/apis/douyin/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_mp.articles.comments.list`](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`weibo.posts.comments.list`](https://feedmcp.com/zh/apis/weibo/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`bilibili.videos.comments.list`](https://feedmcp.com/zh/apis/bilibili/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.videos.comments.list`](https://feedmcp.com/zh/apis/tiktok/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.shop.products.reviews.list`](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`youtube.videos.comments.list`](https://feedmcp.com/zh/apis/youtube/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`instagram.posts.comments.list`](https://feedmcp.com/zh/apis/instagram/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`x.posts.replies.list`](https://feedmcp.com/zh/apis/x/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`threads.posts.replies.list`](https://feedmcp.com/zh/apis/threads/posts/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`reddit.posts.comments.list`](https://feedmcp.com/zh/apis/reddit/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`facebook.posts.comments.list`](https://feedmcp.com/zh/apis/facebook/posts/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`kuaishou.videos.comments.list`](https://feedmcp.com/zh/apis/kuaishou/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_channels.videos.comments.list`](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`zhihu.answers.comments.list`](https://feedmcp.com/zh/apis/zhihu/answers/comments/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.videos.comments.replies.list`](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`douyin.videos.comments.replies.list`](https://feedmcp.com/zh/apis/douyin/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`xiaohongshu.notes.comments.replies.list`](https://feedmcp.com/zh/apis/xiaohongshu/notes/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`kuaishou.videos.comments.replies.list`](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`zhihu.comments.replies.list`](https://feedmcp.com/zh/apis/zhihu/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`weibo.comments.replies.list`](https://feedmcp.com/zh/apis/weibo/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`instagram.posts.comments.replies.list`](https://feedmcp.com/zh/apis/instagram/posts/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`bilibili.videos.comments.replies.list`](https://feedmcp.com/zh/apis/bilibili/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_mp.articles.comments.replies.list`](https://feedmcp.com/zh/apis/wechat_mp/articles/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`youtube.videos.comments.replies.list`](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`wechat_channels.videos.comments.replies.list`](https://feedmcp.com/zh/apis/wechat_channels/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`jd.products.reviews.list`](https://feedmcp.com/zh/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`amazon.products.reviews.list`](https://feedmcp.com/zh/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`aliexpress.products.reviews.list`](https://feedmcp.com/zh/apis/aliexpress/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`walmart.products.reviews.list`](https://feedmcp.com/zh/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
@@ -56,10 +56,15 @@ canonical: "https://feedmcp.com/zh/docs/objects/"
 | `likes` | number \| null | 点赞数（Reddit 是得分，Facebook 是表情回应数） |
 | `reply_count` | number \| null | 回复数 |
 | `replies_token` | string \| null | 取这条评论的回复要传的令牌（只有 YouTube，传给[评论的回复](https://feedmcp.com/zh/apis/youtube/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)） |
-| `rating` | number \| null | 星级，1–5（只有 TikTok Shop 商品评价） |
-| `variant` | string \| null | 买的规格（只有 TikTok Shop 商品评价） |
-| `images` | string[] | 买家晒图（只有 TikTok Shop 商品评价） |
-| `verified_purchase` | boolean \| null | 是否已验证购买（只有 TikTok Shop 商品评价） |
+| `rating` | number \| null | 星级，1–5（只有商品评价） |
+| `variant` | string \| null | 买的规格（只有商品评价） |
+| `images` | string[] | 买家晒图（只有商品评价） |
+| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊和沃尔玛的商品评价） |
+| `title` | string | 评价标题（亚马逊和沃尔玛） |
+| `original_text` | string | 评价人写的原文；只有速卖通，text 是英文译文时才有 |
+| `videos` | string[] | 买家视频（只有京东评价，有视频时才有） |
+| `location` | string | 评价者所在省份或国家（京东、亚马逊、速卖通） |
+| `follow_up` | {text, created_at} | 追评（京东和速卖通，写了追评才有） |
 
 ## 账号 <code>account</code>
 
@@ -134,25 +139,47 @@ canonical: "https://feedmcp.com/zh/docs/objects/"
 | `impressions` | {min, max} \| null | 展示量区间（平台公开时才有；TikTok 是触达人数区间） |
 | `paid_by` | string \| null | 出资方（LinkedIn，以及 Meta 的政治广告） |
 
+## AI 回答 <code>answer</code>
+
+用到它的接口：[`ai_answers.chatgpt.get`](https://feedmcp.com/zh/apis/ai_answers/chatgpt/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ai_answers.google_ai_overview.get`](https://feedmcp.com/zh/apis/ai_answers/google_ai_overview/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ai_answers.google_ai_mode.get`](https://feedmcp.com/zh/apis/ai_answers/google_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ai_answers.gemini.get`](https://feedmcp.com/zh/apis/ai_answers/gemini/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ai_answers.perplexity.get`](https://feedmcp.com/zh/apis/ai_answers/perplexity/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ai_answers.copilot.get`](https://feedmcp.com/zh/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)
+
+| 字段 | 类型 | 说明 |
+| --- | --- | --- |
+| `platform` | string | 固定是 ai_answers |
+| `type` | string | 固定是 answer |
+| `engine` | string | 哪家 AI，和接口名里的一样，例如 chatgpt、gemini |
+| `status` | string | completed 已答完；processing 还在答，这次没扣费，过一会儿只传 task_id 再调一次 |
+| `task_id` | string | 取这个回答用的编号，24 小时内有效。已经收过费的回答再取不收费 |
+| `retry_after_seconds` | number | 建议隔多少秒再来取（只有 processing 时有） |
+| `prompt` | string \| null | 问的问题 |
+| `text` | string | 回答正文，纯文字 |
+| `markdown` | string \| null | 回答正文，保留标题、列表和表格 |
+| `country` | string \| null | 从哪个国家提问的（Perplexity 和 Copilot 不能选国家，这里是 null） |
+| `citations` | object[] | 回答标出的来源：position 第几条、url、title、site 网站。Google 的两个只给到网站，不到具体页面 |
+| `links` | object[] | 回答正文里带的链接：url、text、site |
+| `answered_at` | string \| null | 回答的时间，ISO 8601，UTC |
+
 ## 商品 <code>product</code>
 
-用到它的接口：[`tiktok.shop.products.search`](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.shop.products.get`](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.shop.sellers.products.list`](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)
+用到它的接口：[`tiktok.shop.products.search`](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.shop.products.get`](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`tiktok.shop.sellers.products.list`](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`xiaohongshu.shop.products.search`](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`xiaohongshu.shop.products.get`](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`douyin.shop.products.get`](https://feedmcp.com/zh/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`jd.products.search`](https://feedmcp.com/zh/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`alibaba1688.products.search`](https://feedmcp.com/zh/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`alibaba1688.products.get`](https://feedmcp.com/zh/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`alibaba1688.products.image.search`](https://feedmcp.com/zh/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`amazon.products.search`](https://feedmcp.com/zh/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`amazon.products.get`](https://feedmcp.com/zh/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`amazon.bestsellers.list`](https://feedmcp.com/zh/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`amazon.categories.products.list`](https://feedmcp.com/zh/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`jd.products.images.get`](https://feedmcp.com/zh/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`alibaba1688.shops.products.list`](https://feedmcp.com/zh/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`pinduoduo.products.search`](https://feedmcp.com/zh/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`pinduoduo.shops.products.list`](https://feedmcp.com/zh/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`xianyu.products.search`](https://feedmcp.com/zh/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`xianyu.products.get`](https://feedmcp.com/zh/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ebay.products.search`](https://feedmcp.com/zh/apis/ebay/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ebay.products.sold.search`](https://feedmcp.com/zh/apis/ebay/products/sold/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`ebay.products.get`](https://feedmcp.com/zh/apis/ebay/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`etsy.products.search`](https://feedmcp.com/zh/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`etsy.products.get`](https://feedmcp.com/zh/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`temu.products.search`](https://feedmcp.com/zh/apis/temu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`temu.products.get`](https://feedmcp.com/zh/apis/temu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`facebook.marketplace.products.search`](https://feedmcp.com/zh/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`facebook.marketplace.products.get`](https://feedmcp.com/zh/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`aliexpress.products.search`](https://feedmcp.com/zh/apis/aliexpress/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`aliexpress.products.get`](https://feedmcp.com/zh/apis/aliexpress/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`walmart.products.search`](https://feedmcp.com/zh/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`alibaba.products.search`](https://feedmcp.com/zh/apis/alibaba/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`alibaba.products.get`](https://feedmcp.com/zh/apis/alibaba/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `id` | string | 商品 ID，可以直接传给商品详情和商品评价接口 |
-| `platform` | string | 平台：tiktok |
+| `platform` | string | 平台：tiktok、xiaohongshu、douyin、jd、alibaba1688、pinduoduo、xianyu、amazon、ebay、etsy、temu、aliexpress、walmart、alibaba、facebook |
 | `url` | string \| null | 商品页链接 |
 | `title` | string \| null | 商品标题 |
 | `images` | string[] | 商品图片（列表里只有主图） |
 | `price.amount` | number \| null | 售价 |
 | `price.original` | number \| null | 原价（有折扣时才有） |
+| `price.max` | number | 价格区间的上限（1688、闲鱼、速卖通详情和阿里国际站，规格或数量不同价格不同时才有；amount 是最低价） |
+| `price.after_discount` | number | 比 amount 更低的到手价：拼多多搜索是算上补贴和优惠券后的价，阿里国际站是正在进行的促销价 |
 | `price.currency` | string \| null | 币种，例如 USD |
 | `rating` | number \| null | 评分，满分 5 |
 | `review_count` | number \| null | 评价数 |
 | `sold_count` | number \| null | 销量 |
 | `category` | string \| null | 最细一级的类目 |
-| `shop.id` | string \| null | 店铺 ID，可以直接传给店铺的商品接口 |
+| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688 和拼多多的可以直接传给店铺的商品接口 |
 | `shop.name` | string \| null | 店铺名 |
 | `shop.rating` | number \| null | 店铺评分（只有商品详情） |
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
@@ -162,6 +189,74 @@ canonical: "https://feedmcp.com/zh/docs/objects/"
 | `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
 | `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
 | `variants[].stock` | number \| null | 这个规格的库存 |
+| `variants[].image` | string \| null | 这个规格的图片 |
+| `brand` | string | 品牌（亚马逊、eBay、Temu 商品详情） |
+| `in_stock` | boolean | 是否有货 |
+| `stock` | number | 总库存 |
+| `good_rate` | number | 好评率，0–1（只有京东搜索） |
+| `repurchase_rate` | number | 复购率，0–1（只有 1688 搜索） |
+| `min_order / unit` | number / string | 起订量和计量单位（1688 和阿里国际站） |
+| `price_tiers` | {min, max, price}[] | 按数量的阶梯价，max 为 null 是「以上」（只有阿里国际站） |
+| `shop.url` | string | 店铺或卖家主页链接 |
+| `shop.self_operated` | boolean | 是否平台自营（只有京东） |
+| `shop.years` | number | 供应商开店年数（1688 搜索和阿里国际站） |
+| `shop.review_count` | number | 店铺或卖家收到的评价数 |
+| `shop.good_rate` | number | 店铺或卖家好评率，0–1（eBay 和速卖通详情） |
+| `shop.country` | string | 店铺或供应商所在国家 |
+| `shop.on_time_rate` | number | 供应商准时交货率，0–1（只有阿里国际站详情） |
+| `shop.products` | number | 店铺或卖家在售的件数 |
+| `condition` | string \| null | 成色，平台上的原文 |
+| `listing_type` | string | 一口价还是拍卖，例如 Buy It Now、Auction |
+| `sold_at` | string \| null | 成交日期 |
+| `sold` | boolean \| null | 是否已经卖出 |
+| `location` | string \| null | 商品所在地 |
+| `posted_at` | string \| null | 发布或上架时间 |
+| `want_count` | number \| null | 想要的人数（只有闲鱼） |
+| `view_count / collect_count` | number \| null | 浏览数和收藏数（只有闲鱼商品详情） |
+| `sponsored` | boolean | 是不是广告位（亚马逊类目商品、速卖通和阿里国际站搜索） |
+| `rank` | number | 在列表里的名次，翻页后接着往下数 |
+| `bestseller_ranks` | {rank, category}[] | 各类目的畅销排名（只有亚马逊） |
+| `tags` | string[] | 促销、服务或商品标签 |
+| `options` | {name, values}[] | 可选规格（抖音、Etsy 和阿里国际站，不分规格给价格） |
+| `attributes` | {name, value}[] | 商品参数，例如 {"name": "材质", "value": "不锈钢"} |
+| `detail_images` | string[] | 详情页里的长图 |
+| `videos` | string[] | 商品视频链接（Temu、速卖通和阿里国际站的商品详情） |
+| `shipping` | {fee, from, text} | 运费、发货地和说明；fee 为 0 是包邮 |
+
+## 店铺 <code>shop</code>
+
+用到它的接口：[`alibaba1688.shops.get`](https://feedmcp.com/zh/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)、[`alibaba1688.factories.get`](https://feedmcp.com/zh/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)
+
+| 字段 | 类型 | 说明 |
+| --- | --- | --- |
+| `id` | string | 卖家会员编号，可以直接传给店铺商品和工厂档案接口 |
+| `platform` | string | 平台：alibaba1688 |
+| `url` | string \| null | 店铺链接 |
+| `name` | string \| null | 店铺名 |
+| `rating` | number \| null | 服务评分，满分 5 |
+| `followers` | number \| null | 粉丝数（只有店铺资料） |
+| `years` | number \| null | 开店年数 |
+| `badges` | string[] | 平台给的标识：超级工厂、实力商家、源头旗舰 |
+| `impressions` | {name, count}[] | 买家印象标签和提到的次数 |
+| `attributes` | {name, value}[] | 店铺基本信息，例如成立时间、企业面积 |
+| `description` | string \| null | 工厂介绍 |
+| `location / address` | string \| null | 所在城市和详细地址 |
+| `established_at` | string \| null | 成立日期 |
+| `main_products` | string[] | 主营产品 |
+| `employees` | string \| null | 员工人数，例如 101~200人 |
+| `factory_area_m2` | number \| null | 厂房面积（平方米） |
+| `production_lines` | number \| null | 产线数 |
+| `equipment` | {name, model, brand, count}[] | 设备 |
+| `processing_modes` | string[] | 加工方式，例如来图加工、来样加工 |
+| `min_order` | string \| null | 起订量 |
+| `annual_sales / monthly_output` | string \| null | 年交易额和月产量 |
+| `own_brands / patent_count` | string[] / number | 自有品牌和专利数 |
+| `certifications / audits` | string[] | 资质证书和第三方验厂 |
+| `vat_invoice` | boolean \| null | 能不能开增值税专用发票 |
+| `repurchase_rate / response_rate / fulfillment_rate` | number \| null | 回头率、响应率、履约率，0–1 |
+| `rankings` | {name, rank}[] | 上了哪些榜、第几名 |
+| `company` | object \| null | 工商登记：name、credit_code、registered_capital、type、established_at、address、business_scope |
+| `images / videos` | string[] | 工厂照片和视频 |
 
 ## 达人 <code>creator</code>
 

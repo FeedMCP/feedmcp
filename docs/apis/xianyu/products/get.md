@@ -1,0 +1,230 @@
+---
+title: "Xianyu listing API: $0.025 a call | FeedMCP"
+description: "One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold. $0.025 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free."
+canonical: "https://feedmcp.com/apis/xianyu/products/get/"
+---
+[Data APIs](../../../apis.md) / [Xianyu (Goofish)](../../xianyu.md)
+
+
+# Xianyu listing API
+
+One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold.
+
+| Item | Value |
+| --- | --- |
+| Endpoint | `GET https://api.feedmcp.com/v1/xianyu/products/get` |
+| ID | `xianyu.products.get` |
+| Price | **$0.025** / call |
+| Returns | One Product object |
+| Auth | `Authorization: Bearer $FEEDMCP_API_KEY` |
+
+> `price.amount` is the seller's price; the page can show less after platform discounts. Seller names are masked by Xianyu. A deleted listing returns not found or a platform error, both free.
+
+## Parameters
+
+| Name | Type | Required | Description |
+| --- | --- | --- | --- |
+| `id` | string | <span class="nw">one of</span> | Listing ID (the number after goofish.com/item?id=) |
+| `url` | string | <span class="nw">one of</span> | Listing link (goofish.com/item?id=…) |
+
+## Returned fields
+
+`data.item` is one Product object, with the same fields on every platform:
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | string | Product ID; pass it to the product and review endpoints |
+| `platform` | string | Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook |
+| `url` | string \| null | Product page link |
+| `title` | string \| null | Product title |
+| `images` | string[] | Product images (the main image only in lists) |
+| `price.amount` | number \| null | Price |
+| `price.original` | number \| null | List price (only when discounted) |
+| `price.max` | number | Top of the price range (1688, Xianyu and AliExpress product endpoints, and Alibaba.com, when variants or quantities differ in price; amount is the lowest) |
+| `price.currency` | string \| null | Currency, such as USD |
+| `rating` | number \| null | Rating out of 5 |
+| `review_count` | number \| null | Reviews |
+| `sold_count` | number \| null | Units sold |
+| `category` | string \| null | The most specific category |
+| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list |
+| `shop.name` | string \| null | Shop name |
+| `shop.rating` | number \| null | Shop rating (product endpoint only) |
+| `shop.followers` | number \| null | Shop followers (product endpoint only) |
+| `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
+| `country` | string \| null | Country store, such as US |
+| `description` | string \| null | Description (product endpoint only) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
+| `variants[].stock` | number \| null | Units in stock for this variant |
+| `stock` | number | Total units in stock |
+| `shop.url` | string | Link of the shop or seller |
+| `shop.products` | number | Items the shop or seller lists |
+| `condition` | string \| null | Condition, as the platform words it |
+| `sold` | boolean \| null | Already sold or not |
+| `location` | string \| null | Where the item is |
+| `posted_at` | string \| null | When it was listed |
+| `want_count` | number \| null | How many people want it (Xianyu only) |
+| `view_count / collect_count` | number \| null | Views and favorites (Xianyu listing endpoint only) |
+| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"} |
+| `shipping` | {fee, from, text} | Shipping fee, origin and note; a fee of 0 is free shipping |
+
+## When you are charged
+
+$0.025 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+
+Each answer carries `meta.billing`: what this call cost and the balance left.
+
+## Request
+
+Want to see a real response first? Sign in and run it in the console [Playground](https://feedmcp.com/console/playground/?endpoint=xianyu.products.get&utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis): same price, failed calls are free.
+
+### cURL
+
+```bash
+curl "https://api.feedmcp.com/v1/xianyu/products/get?id=1109822467400" \
+  -H "Authorization: Bearer $FEEDMCP_API_KEY"
+```
+
+### Python
+
+```python
+import os, requests
+
+r = requests.get(
+    "https://api.feedmcp.com/v1/xianyu/products/get",
+    params={"id": "1109822467400"},
+    headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
+    timeout=30,
+)
+print(r.json())
+```
+
+### JavaScript
+
+```js
+const res = await fetch("https://api.feedmcp.com/v1/xianyu/products/get?id=1109822467400", {
+  headers: { Authorization: `Bearer ${process.env.FEEDMCP_API_KEY}` },
+});
+console.log(await res.json());
+```
+
+### MCP
+
+From an AI with FeedMCP installed, the `call` tool:
+
+```json
+{
+  "endpoint": "xianyu.products.get",
+  "params": {
+    "id": "1109822467400"
+  },
+  "max_price": "0.025"
+}
+```
+
+## Response
+
+The data below is made up; the shape is the real one.
+
+```json
+{
+  "code": "ok",
+  "request_id": "req_7Qm2kXb9TzLp",
+  "data": {
+    "item": {
+      "id": "1109822467400",
+      "platform": "xianyu",
+      "url": "https://www.goofish.com/item?id=1109822467400",
+      "title": "露营炉具，用过两次",
+      "rating": null,
+      "review_count": null,
+      "sold_count": null,
+      "category": null,
+      "shop": {
+        "id": "2200000000001",
+        "name": "露***王",
+        "url": "https://www.goofish.com/personal?userId=2200000000001",
+        "products": 17,
+        "sold_count": 74
+      },
+      "country": "CN",
+      "images": [
+        "https://img.alicdn.com/bao/uploaded/a.jpg"
+      ],
+      "description": "去年买的，功能正常，配件齐全。",
+      "price": {
+        "amount": 158,
+        "original": null,
+        "currency": "CNY"
+      },
+      "condition": "几乎全新",
+      "sold": false,
+      "stock": 1,
+      "location": "武汉",
+      "posted_at": "2026-12-28T05:16:47.000Z",
+      "want_count": 9,
+      "view_count": 224,
+      "collect_count": 2,
+      "shipping": {
+        "fee": 0,
+        "from": "武汉",
+        "text": null
+      },
+      "variants": [],
+      "attributes": [
+        {
+          "name": "分类",
+          "value": "炉具"
+        }
+      ]
+    }
+  },
+  "page": null,
+  "warnings": [],
+  "meta": {
+    "endpoint": "xianyu.products.get",
+    "platform": "xianyu",
+    "fetched_at": "2026-11-19T08:00:00.000Z",
+    "source": "FeedMCP",
+    "catalog_revision": "b9df6b08efe95614",
+    "billing": {
+      "charged": true,
+      "amount": "0.025",
+      "currency": "USD",
+      "balance": "9.98"
+    }
+  }
+}
+```
+
+Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis): each says whether you were charged (`charged`) and whether to retry (`retry`).
+
+## Other Xianyu (Goofish) endpoints
+
+- [Xianyu listing search](https://feedmcp.com/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+
+## Questions
+
+### How much does the Xianyu listing endpoint cost?
+
+$0.025 per call that returns data. Not found, no data, bad parameters, platform errors and timeouts are free.
+
+### Do I need a platform account?
+
+No. Only public data is read.
+
+### Where do I find the ID or link?
+
+A listing ID is the number after goofish.com/item?id= ; the link itself works too.
+
+### How do I use it from an AI?
+
+Install the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) and ask; your AI calls `xianyu.products.get`.
+
+---
+
+HTML version: https://feedmcp.com/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis
+
+---
+
+> Live page: [https://feedmcp.com/apis/xianyu/products/get/](https://feedmcp.com/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) · [Get a free $0.10 API key (no card)](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)

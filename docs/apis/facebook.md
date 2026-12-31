@@ -1,6 +1,6 @@
 ---
-title: "Facebook API: 5 endpoints, pay per call | FeedMCP"
-description: "Facebook data API: posts, comments and accounts, from $0.006 a call."
+title: "Facebook API: 7 endpoints, pay per call | FeedMCP"
+description: "Facebook data API: posts, comments, accounts, Marketplace listings and search, from $0.003 a call."
 canonical: "https://feedmcp.com/apis/facebook/"
 ---
 [Data APIs](../apis.md) / Facebook
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/apis/facebook/"
 
 # Facebook data API
 
-Call 5 public Facebook endpoints over one unified REST API and hosted MCP server — covering posts, comments and accounts from **$0.006/call**, pay per call with no subscription and **$0.00 charged on failures**. No Facebook account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 7 public Facebook endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, Marketplace listings and search from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Facebook account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/facebook/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
-## The 5 endpoints
+## The 7 endpoints
 
 ### Posts (2)
 
@@ -37,6 +37,13 @@ Call 5 public Facebook endpoints over one unified REST API and hosted MCP server
 | --- | --- | --- |
 | [Facebook video transcript](https://feedmcp.com/apis/facebook/posts/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What is said in a Facebook video post or reel, as one text; captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
 
+### Marketplace (2)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Facebook Marketplace search](https://feedmcp.com/apis/facebook/marketplace/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Facebook Marketplace listings by keyword and city: title, price, city, posting time and image, 20 a page, page by page | $0.006 |
+| [Facebook Marketplace listing](https://feedmcp.com/apis/facebook/marketplace/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One Facebook Marketplace listing: title, description, price, condition, city, posting time, sold or not, delivery options, attributes, images and the seller's rating | $0.003 |
+
 ## A typical use and its bill
 
 One page of comments under a Facebook post (the platform decides how many, usually 10–40): $0.006 a page, billed per page.
@@ -47,13 +54,13 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 
 - "What are people complaining about under this Facebook post? Top 20 by likes."
 - "How did this Facebook account's last 10 posts do?"
-- "What did this Facebook account post this week? Pick the 3 most viewed."
+- "Search Facebook for camping gear and give me the 10 posts with the most engagement."
 
 ## Questions
 
 ### How much does the Facebook API cost?
 
-From $0.006 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.003 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Facebook account?
 
