@@ -1,16 +1,17 @@
 ---
 title: "TikTok数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「TikTok数据」Agent Skill：用户需要TikTok的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 15 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「TikTok数据」Agent Skill：用户需要TikTok的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 19 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-tiktok/"
 ---
 # TikTok数据（Agent Skill）
 
-FeedMCP 的「TikTok数据」Agent Skill：用户需要TikTok的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 15 个接口拿到真实数据。失败不收费。
+FeedMCP 的「TikTok数据」Agent Skill：用户需要TikTok的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 19 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 查一下这个 TikTok 达人的数据
 - TikTok Shop 上这个商品卖得怎么样？
+- TikTok Shop 马来西亚站现在什么卖得最好？
 - 在 TikTok 广告库搜这个品牌
 
 ## 用到的接口
@@ -29,6 +30,10 @@ FeedMCP 的「TikTok数据」Agent Skill：用户需要TikTok的公开数据时�
 | [`tiktok.shop.products.get`](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok Shop 商品详情 | $0.006 |
 | [`tiktok.shop.products.reviews.list`](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok Shop 商品评价 | $0.006 |
 | [`tiktok.shop.sellers.products.list`](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok Shop 店铺的商品 | $0.006 |
+| [`tiktok.shop.bestsellers.list`](https://feedmcp.com/zh/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok Shop 热销榜 | $0.003 |
+| [`tiktok.shop.categories.products.list`](https://feedmcp.com/zh/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok Shop 类目商品 | $0.003 |
+| [`tiktok.shop.categories.list`](https://feedmcp.com/zh/apis/tiktok/shop/categories/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok Shop 类目表 | $0.003 |
+| [`tiktok.shop.creators.get`](https://feedmcp.com/zh/apis/tiktok/shop/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok Shop 带货达人 | $0.003 |
 | [`tiktok.videos.comments.replies.list`](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok 评论的回复 | $0.003 |
 | [`tiktok.users.search`](https://feedmcp.com/zh/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok 账号搜索 | $0.003 |
 | [`tiktok.videos.transcript.get`](https://feedmcp.com/zh/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | TikTok 视频字幕 | $0.006 |

@@ -43,7 +43,7 @@ Comments under a video: text, time, commenter, likes and reply count, page by pa
 | `rating` | number \| null | Stars, 1–5 (product reviews only) |
 | `variant` | string \| null | Variant bought (product reviews only) |
 | `images` | string[] | Buyer photos (product reviews only) |
-| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon and Walmart reviews) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon, Walmart and Shopee reviews) |
 
 ## When you are charged
 
@@ -145,7 +145,7 @@ The data below is made up; the shape is the real one.
     "platform": "bilibili",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.003",

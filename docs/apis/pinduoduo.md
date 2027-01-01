@@ -1,6 +1,6 @@
 ---
 title: "Pinduoduo Data API (2026): Product Search, Prices After Coupons & Shop Products | FeedMCP"
-description: "Third-party Pinduoduo API, no account needed: keyword search with group-buy price, price after coupons, units sold, stock and shop, sorted by sales or price (20 a page, $0.025), plus everything a shop sells ($0.025). Failures free; $0.10 trial."
+description: "Third-party Pinduoduo API, no account needed: keyword search with group-buy price, price after coupons, units sold, stock and shop, sorted by sales or price (20 a page, $0.025), everything a shop sells ($0.025), and whether up to 50 products are in the 10-billion subsidy programme ($0.0093). Failures free; $0.10 trial."
 canonical: "https://feedmcp.com/apis/pinduoduo/"
 ---
 [Data APIs](../apis.md) / Pinduoduo
@@ -8,15 +8,16 @@ canonical: "https://feedmcp.com/apis/pinduoduo/"
 
 # Pinduoduo data API
 
-Call 2 public Pinduoduo endpoints over one unified REST API and hosted MCP server — covering products and search from **$0.025/call**, pay per call with no subscription and **$0.00 charged on failures**. No Pinduoduo account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 3 public Pinduoduo endpoints over one unified REST API and hosted MCP server — covering products and search from **$0.0093/call**, pay per call with no subscription and **$0.00 charged on failures**. No Pinduoduo account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
-## The 2 endpoints
+## The 3 endpoints
 
-### Products (2)
+### Products (3)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
 | [Pinduoduo product search](https://feedmcp.com/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Search Pinduoduo products by keyword: title, group-buy price, price after coupons, units sold, stock, shop, labels and image, by sales or price, 20 a page, up to 10 pages | $0.025 |
+| [Pinduoduo subsidy check](https://feedmcp.com/apis/pinduoduo/products/subsidy/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Whether each of a batch of Pinduoduo products is in the 10-billion subsidy programme (百亿补贴) right now, up to 50 in one call at one price. Only yes or no, without title or price | $0.0093 |
 | [Pinduoduo shop products](https://feedmcp.com/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What a Pinduoduo shop sells: title, group-buy price, list price and image, up to 20 a page, page by page | $0.025 |
 
 ## Use it in your AI
@@ -26,12 +27,13 @@ With the [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium
 - "Search Pinduoduo for vacuum flasks by sales and table the price, price after coupons and shop."
 - "List what this Pinduoduo shop sells, sorted by price."
 - "Compare the price of the same earbuds on JD.com and Pinduoduo."
+- "Search Pinduoduo for vacuum flasks and tell me which of the top 20 are in the 10-billion subsidy programme."
 
 ## Questions
 
 ### How much does the Pinduoduo API cost?
 
-From $0.025 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
+From $0.0093 a call; each endpoint has its own price, listed above. Failures, timeouts and missing objects are free. New accounts get trial credit, no card needed.
 
 ### Do I need a Pinduoduo account?
 
@@ -39,7 +41,7 @@ No. Only public data is read; no platform account, cookie or authorisation is ne
 
 ### Where do I find the IDs?
 
-A shop ID is a number: shop.id in search results, or pass a shop link that contains mall_id=.
+A product ID is the number after goods_id= in a product link; a shop ID is shop.id in search results, or pass a shop link that contains mall_id=.
 
 ### How fresh is the data?
 

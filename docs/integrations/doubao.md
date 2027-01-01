@@ -15,7 +15,7 @@ Copy one message from the quickstart into the Doubao Work desktop app to query p
 | Method | Paste one message into Doubao Work, or add a custom connector (HTTP / OAuth) |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| Coverage | 33 platforms · 237 endpoints |
+| Coverage | 45 platforms · 311 endpoints |
 | Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
@@ -65,7 +65,7 @@ Set a total spend cap on the API key in the console, and use `X-Max-Price` / `ma
 
 ### Which platforms can Doubao Work read through FeedMCP?
 
-All 33 platforms and 237 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
+All 45 platforms and 311 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, Taobao, 1688, Pinduoduo, Xianyu (Goofish), Dewu (POIZON), Amazon, eBay, Etsy, Temu, Shopee, AliExpress, Walmart, Alibaba.com, Google Shopping, Shopify, Google Search, Google Trends, Similarweb, Ahrefs, Semrush, SEO Keywords & Backlinks, Web Page Checks and AI answers (GEO). See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
 
 ### How should users in mainland China connect Doubao Work to FeedMCP?
 

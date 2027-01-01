@@ -1,6 +1,6 @@
 ---
-title: "快手 API：8 个接口，按次付费 | FeedMCP"
-description: "快手数据接口：内容、评论、账号、搜索和热榜，每次 $0.003 起，失败不收费，不需要快手账号。"
+title: "快手 API：9 个接口，按次付费 | FeedMCP"
+description: "快手数据接口：内容、评论、账号、商品、搜索和热榜，每次 $0.003 起，失败不收费，不需要快手账号。"
 canonical: "https://feedmcp.com/zh/apis/kuaishou/"
 ---
 [数据接口](../apis.md) / 快手
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/apis/kuaishou/"
 
 # 快手数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 8 个快手公开数据接口，覆盖内容、评论、账号、搜索和热榜，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要快手账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 9 个快手公开数据接口，覆盖内容、评论、账号、商品、搜索和热榜，每次 **$0.003 起**，纯按次付费（无月费）、**失败不收费**。不需要快手账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
-## 8 个接口
+## 9 个接口
 
 ### 内容（3）
 
@@ -33,6 +33,12 @@ canonical: "https://feedmcp.com/zh/apis/kuaishou/"
 | --- | --- | --- |
 | [快手账号资料](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 账号的昵称、快手号、简介、头像、认证，以及粉丝、关注、作品和获赞数 | $0.03 |
 | [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词找快手账号：数字用户 ID、昵称、头像、简介、认证，以及粉丝和作品数，每页 20 个 | $0.03 |
+
+### 商品（1）
+
+| 接口 | 能拿到什么 | 每次 |
+| --- | --- | --- |
+| [快手带货榜](https://feedmcp.com/zh/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 快手此刻的热销商品榜，一次给整张榜（最多 50 个）：名次、标题、价格、人气值、好评率、店铺 ID 和主图 | $0.003 |
 
 ### 热榜（1）
 

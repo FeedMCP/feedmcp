@@ -1,6 +1,6 @@
 ---
-title: "Etsy MCP 服务：2 个接口，让 Claude、Cursor 读 Etsy | FeedMCP"
-description: "Etsy 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 2 个 Etsy 接口，每次 $0.006 起，免登录无封号风险。"
+title: "Etsy MCP 服务：3 个接口，让 Claude、Cursor 读 Etsy | FeedMCP"
+description: "Etsy 远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 3 个 Etsy 接口，每次 $0.003 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/etsy/"
 ---
 [MCP](../mcp.md) / [Etsy](../apis/etsy.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/etsy/"
 
 # Etsy MCP 服务：让 Claude、Cursor 与 AI 直接读 Etsy 数据
 
-一行配置把 **Etsy MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **2 个 Etsy 公开数据接口**。每次 **$0.006 起**，按次付费，失败不收费，无需 Etsy 账号或 Cookie。
+一行配置把 **Etsy MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **3 个 Etsy 公开数据接口**。每次 **$0.003 起**，按次付费，失败不收费，无需 Etsy 账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -36,12 +36,13 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
-## 2. 在 AI 里可以覆盖的 2 个 Etsy 接口
+## 2. 在 AI 里可以覆盖的 3 个 Etsy 接口
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
 | [Etsy 商品搜索](https://feedmcp.com/zh/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `etsy.products.search` | 按关键词搜 Etsy 商品：标题、价格、原价、店铺 ID、店铺评分和评价数、主图，可按价格或最新排序，可换币种，每页 20 个，可往后翻页 | $0.006 |
 | [Etsy 商品详情](https://feedmcp.com/zh/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `etsy.products.get` | 一个 Etsy 商品的标题、描述、价格、原价、库存、评分、评价数、规格选项、标签、图片、类目、发货国家和店铺 | $0.006 |
+| [Etsy 店铺商品](https://feedmcp.com/zh/apis/etsy/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `etsy.shops.products.list` | 一家 Etsy 店铺在卖的商品：标题、价格、划线价、主图，以及店铺评分和评价数，可按最新或价格排序，每页最多 48 个 | $0.003 |
 
 ## 3. 装好后直接对 AI 这样说
 
@@ -53,7 +54,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 ### 怎么在 Claude Code 或 Cursor 中安装 Etsy MCP 服务？
 
-在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.006 起，失败不收费。
+在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.003 起，失败不收费。
 
 ### 使用 Etsy MCP 需要我自己的 Etsy 账号或 Cookie 吗？
 

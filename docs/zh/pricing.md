@@ -1,11 +1,11 @@
 ---
 title: "社媒数据 API 定价：$0.003/次起、注册送 $0.10、$10 起充支持微信与支付宝、失败不收费 | FeedMCP"
-description: "FeedMCP 纯按次付费、无月费、余额永不过期、失败不收费。低至 $0.0005/条、$0.003/次起（72% 接口 ≤ $0.006/次：微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论均 $0.003，小红书/公众号按上游成本透明计价 $0.03–$0.04）；注册免绑卡送 $0.10，$10 起充支持微信支付与支付宝，首充满 $25 送 $5。"
+description: "FeedMCP 纯按次付费、无月费、余额永不过期、失败不收费。低至 $0.0005/条、$0.003/次起（64% 接口 ≤ $0.006/次：微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论均 $0.003，小红书/公众号按上游成本透明计价 $0.03–$0.04）；注册免绑卡送 $0.10，$10 起充支持微信支付与支付宝，首充满 $25 送 $5。"
 canonical: "https://feedmcp.com/zh/pricing/"
 ---
 # 社媒数据 API 定价
 
-纯按次付费，低至 **$0.0005/条、$0.003/次起（72% 接口 ≤ $0.006/次）**——微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论/热榜均仅 **$0.003/次**（按页返回 20–50 条标准化数据，折合单条约 $0.0001），小红书/抖音主搜索/公众号按上游风控成本透明计价（$0.03–$0.04/次）。无月费、余额永不过期、**失败调用扣费 $0.00**。新用户邮箱注册即送 **$0.10 免费试用额度**（免绑卡，最多可调 33 次 `$0.003` 接口）；在线自助 **$10 起充**（支持微信支付、支付宝、信用卡、Apple Pay），单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。
+纯按次付费，低至 **$0.0005/条、$0.003/次起（64% 接口 ≤ $0.006/次）**——微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论/热榜均仅 **$0.003/次**（按页返回 20–50 条标准化数据，折合单条约 $0.0001），小红书/抖音主搜索/公众号按上游风控成本透明计价（$0.03–$0.04/次）。无月费、余额永不过期、**失败调用扣费 $0.00**。新用户邮箱注册即送 **$0.10 免费试用额度**（免绑卡，最多可调 33 次 `$0.003` 接口）；在线自助 **$10 起充**（支持微信支付、支付宝、信用卡、Apple Pay），单笔 $25 起多送 5%，最高送 20%；第一次单笔充值 $25 以上再送 $5。历史实付跨订单累计，每满 $100 再送 $5，可重复获得。
 
 > **第 11 版价格** · 下方示例按基础价计算。部分接口会自动切换到更高的备用价，试用账户可能优先使用稳定线路。设置 X-Max-Price 或 MCP 的 max_price 可限制费用。未设置时，按余额和 Key 上限允许的档位自动切换，实际扣费见 meta.billing。
 
@@ -14,12 +14,12 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | 项目 | 规则与价格 |
 | --- | --- |
 | 主流平台基础价 | 微博/知乎/B 站全系（含搜索）**$0.003**；抖音评论/热榜/资料/巨量算数爆款搜索 **$0.003**、主搜索 **$0.03**；TikTok/YouTube/Instagram 基础 **$0.003**；小红书评论 **$0.03**、搜索 **$0.04**；公众号/视频号 **$0.03** |
-| 起步价与折合单条 | 按条 **$0.0005 起**（X），按次 **$0.003 起**（**72% 接口 ≤ $0.006/次**）；每页返回 20–50 条已清洗数据，微博/知乎/B 站/抖音评论折合单条约 **$0.0001**（约千条 $0.10） |
+| 起步价与折合单条 | 按条 **$0.0005 起**（X），按次 **$0.003 起**（**64% 接口 ≤ $0.006/次**）；每页返回 20–50 条已清洗数据，微博/知乎/B 站/抖音评论折合单条约 **$0.0001**（约千条 $0.10） |
 | 免费试用 | 注册送 **$0.10**（免绑卡）：可调 33 次 `$0.003` 接口（微博、知乎、B 站、抖音评论/热榜、TikTok、YouTube），或 3 次 `$0.03` 接口（小红书评论、公众号、视频号、抖音搜索） |
 | 最低起充与支付 | **$10 起充**（余额永不过期，无月费），支持微信支付、支付宝、信用卡、Apple Pay、Google Pay，付款后数秒自动到账 |
 | 充值赠送 | 第一次单笔充 $25 以上额外送 **$5**；单笔 $25 起再享 **5%–20%** 阶梯赠送（如首充 $25 到账 $31.25） |
 | 失败与空结果 | 平台报错、超时、对象不存在均 **$0.00**；支持单 Key 花费上限、`X-Max-Price` 单次限价、24 小时 `Idempotency-Key` 防重扣 |
-| 按次基础价档位 | $0.003 / $0.006 / $0.01 / $0.025 / $0.03 / $0.04 / $0.06 / $0.09 / $0.22（按条单价 $0.0005 / $0.0006） |
+| 按次基础价档位 | $0.003 / $0.006 / $0.0062 / $0.007 / $0.0079 / $0.0081 / $0.0086 / $0.0087 / $0.0093 / $0.0099 / $0.01 / $0.0116 / $0.0124 / $0.0145 / $0.0155 / $0.0159 / $0.0203 / $0.0209 / $0.0233 / $0.025 / $0.03 / $0.0355 / $0.04 / $0.0465 / $0.0543 / $0.0558 / $0.06 / $0.062 / $0.0698 / $0.0775 / $0.09 / $0.1008 / $0.22 / $0.2511（按条单价 $0.0005 / $0.0006 / $0.0038） |
 | 跨平台搜索 | 16 个平台全部成功，基础价合计 $0.215，含自动备用最高 $0.455。只收成功分项。 |
 | 备用线路价 | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12 / $0.15（仅高风控接口自动容灾时适用，详见下表） |
 
@@ -64,7 +64,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | 列表翻页 | 每页单独收 |
 | 按条计费的接口 | 按返回的条数收，每次有下限和上限 |
 
-## 全部 237 个接口的价格
+## 全部 311 个接口的价格
 
 ### TikTok
 
@@ -82,6 +82,10 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.get` | $0.006 |
 | [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.products.reviews.list` | $0.006 |
 | [TikTok Shop 店铺的商品](https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.sellers.products.list` | $0.006 |
+| [TikTok Shop 热销榜](https://feedmcp.com/zh/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.bestsellers.list` | $0.003 |
+| [TikTok Shop 类目商品](https://feedmcp.com/zh/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.categories.products.list` | $0.003 |
+| [TikTok Shop 类目表](https://feedmcp.com/zh/apis/tiktok/shop/categories/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.categories.list` | $0.003 |
+| [TikTok Shop 带货达人](https://feedmcp.com/zh/apis/tiktok/shop/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.shop.creators.get` | $0.003 |
 | [TikTok 评论的回复](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.comments.replies.list` | $0.003 |
 | [TikTok 账号搜索](https://feedmcp.com/zh/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.users.search` | $0.003 |
 | [TikTok 视频字幕](https://feedmcp.com/zh/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `tiktok.videos.transcript.get` | $0.006 |
@@ -247,6 +251,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.pgy.keywords.related` | $0.06 |
 | [小红书商品搜索](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.shop.products.search` | $0.025 |
 | [小红书商品详情](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.shop.products.get` | $0.025 |
+| [小红书商品评价](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xiaohongshu.shop.products.reviews.list` | $0.0086 |
 
 ### 抖音
 
@@ -282,6 +287,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.index.creators.videos.list` | $0.003 |
 | [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.users.history` | $0.003 |
 | [抖音商品详情](https://feedmcp.com/zh/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.shop.products.get` | $0.025 |
+| [抖音商品搜索](https://feedmcp.com/zh/apis/douyin/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `douyin.shop.products.search` | $0.0124 |
 
 ### 快手
 
@@ -293,6 +299,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [快手账号资料](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.get` | $0.03 |
 | [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.videos.list` | $0.03 |
 | [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.trends.list` | $0.003 |
+| [快手带货榜](https://feedmcp.com/zh/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.shop.bestsellers.list` | $0.003 |
 | [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.videos.comments.replies.list` | $0.003 |
 | [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `kuaishou.users.search` | $0.03 |
 
@@ -375,8 +382,18 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | 接口 | ID | 每次 |
 | --- | --- | --- |
 | [京东商品搜索](https://feedmcp.com/zh/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `jd.products.search` | $0.03 |
+| [京东商品详情](https://feedmcp.com/zh/apis/jd/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `jd.products.get` | $0.01 |
+| [京东商品各规格价格和库存](https://feedmcp.com/zh/apis/jd/products/skus/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `jd.products.skus.list` | $0.0038/条（每次 $0.0038–0.076） |
 | [京东商品评价](https://feedmcp.com/zh/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `jd.products.reviews.list` | $0.025 |
+| [京东店铺的商品](https://feedmcp.com/zh/apis/jd/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `jd.shops.products.list` | $0.0079 |
 | [京东商品详情图](https://feedmcp.com/zh/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `jd.products.images.get` | $0.025 |
+
+### 淘宝
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [淘宝商品搜索](https://feedmcp.com/zh/apis/taobao/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `taobao.products.search` | $0.0209 |
+| [淘宝商品详情](https://feedmcp.com/zh/apis/taobao/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `taobao.products.get` | $0.007 |
 
 ### 1688
 
@@ -384,9 +401,12 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | --- | --- | --- |
 | [1688 商品搜索](https://feedmcp.com/zh/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.products.search` | $0.01 |
 | [1688 商品详情](https://feedmcp.com/zh/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.products.get` | $0.01 |
+| [1688 商品评价](https://feedmcp.com/zh/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.products.reviews.list` | $0.025 |
 | [1688 以图搜货](https://feedmcp.com/zh/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.products.image.search` | $0.025 |
 | [1688 店铺资料](https://feedmcp.com/zh/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.shops.get` | $0.006 |
 | [1688 店铺的商品](https://feedmcp.com/zh/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.shops.products.list` | $0.025 |
+| [1688 工厂搜索](https://feedmcp.com/zh/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.factories.search` | $0.025 |
+| [1688 工厂的商品](https://feedmcp.com/zh/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.factories.products.list` | $0.0079 |
 | [1688 工厂档案](https://feedmcp.com/zh/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba1688.factories.get` | $0.006 |
 
 ### 拼多多
@@ -394,6 +414,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | 接口 | ID | 每次 |
 | --- | --- | --- |
 | [拼多多商品搜索](https://feedmcp.com/zh/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinduoduo.products.search` | $0.025 |
+| [拼多多百亿补贴查询](https://feedmcp.com/zh/apis/pinduoduo/products/subsidy/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinduoduo.products.subsidy.list` | $0.0093 |
 | [拼多多店铺的商品](https://feedmcp.com/zh/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `pinduoduo.shops.products.list` | $0.025 |
 
 ### 闲鱼
@@ -402,6 +423,16 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | --- | --- | --- |
 | [闲鱼商品搜索](https://feedmcp.com/zh/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xianyu.products.search` | $0.025 |
 | [闲鱼商品详情](https://feedmcp.com/zh/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xianyu.products.get` | $0.025 |
+| [闲鱼卖家在售商品](https://feedmcp.com/zh/apis/xianyu/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xianyu.sellers.products.list` | $0.003 |
+| [闲鱼热搜词](https://feedmcp.com/zh/apis/xianyu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `xianyu.trends.list` | $0.003 |
+
+### 得物
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [得物商品搜索](https://feedmcp.com/zh/apis/dewu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `dewu.products.search` | $0.0159 |
+| [得物各尺码价格](https://feedmcp.com/zh/apis/dewu/products/sizes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `dewu.products.sizes.get` | $0.003 |
+| [得物商品价格](https://feedmcp.com/zh/apis/dewu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `dewu.products.get` | $0.025 |
 
 ### 亚马逊
 
@@ -409,6 +440,10 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | --- | --- | --- |
 | [亚马逊商品搜索](https://feedmcp.com/zh/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.products.search` | $0.01 |
 | [亚马逊商品详情](https://feedmcp.com/zh/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.products.get` | $0.006 |
+| [亚马逊商品历史价格](https://feedmcp.com/zh/apis/amazon/products/price_history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.products.price_history.get` | $0.025 |
+| [亚马逊各卖家报价](https://feedmcp.com/zh/apis/amazon/products/offers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.products.offers.list` | $0.025 |
+| [亚马逊商品库存](https://feedmcp.com/zh/apis/amazon/products/stock/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.products.stock.get` | $0.0087 |
+| [亚马逊卖家的商品](https://feedmcp.com/zh/apis/amazon/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.sellers.products.list` | $0.003 |
 | [亚马逊商品评价](https://feedmcp.com/zh/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.products.reviews.list` | $0.006 |
 | [亚马逊畅销榜](https://feedmcp.com/zh/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.bestsellers.list` | $0.006 |
 | [亚马逊类目商品](https://feedmcp.com/zh/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `amazon.categories.products.list` | $0.03 |
@@ -427,6 +462,7 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | --- | --- | --- |
 | [Etsy 商品搜索](https://feedmcp.com/zh/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `etsy.products.search` | $0.006 |
 | [Etsy 商品详情](https://feedmcp.com/zh/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `etsy.products.get` | $0.006 |
+| [Etsy 店铺商品](https://feedmcp.com/zh/apis/etsy/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `etsy.shops.products.list` | $0.003 |
 
 ### Temu
 
@@ -434,6 +470,14 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | --- | --- | --- |
 | [Temu 商品搜索](https://feedmcp.com/zh/apis/temu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `temu.products.search` | $0.006 |
 | [Temu 商品详情](https://feedmcp.com/zh/apis/temu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `temu.products.get` | $0.01 |
+
+### Shopee
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Shopee 商品搜索](https://feedmcp.com/zh/apis/shopee/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `shopee.products.search` | $0.0099 |
+| [Shopee 商品资料和规格](https://feedmcp.com/zh/apis/shopee/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `shopee.products.get` | $0.003 |
+| [Shopee 商品评价](https://feedmcp.com/zh/apis/shopee/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `shopee.products.reviews.list` | $0.0203 |
 
 ### 速卖通
 
@@ -448,6 +492,8 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | 接口 | ID | 每次 |
 | --- | --- | --- |
 | [沃尔玛商品搜索](https://feedmcp.com/zh/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `walmart.products.search` | $0.006 |
+| [沃尔玛商品详情](https://feedmcp.com/zh/apis/walmart/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `walmart.products.get` | $0.003 |
+| [沃尔玛类目商品](https://feedmcp.com/zh/apis/walmart/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `walmart.categories.products.list` | $0.003 |
 | [沃尔玛商品评价](https://feedmcp.com/zh/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `walmart.products.reviews.list` | $0.006 |
 
 ### 阿里国际站
@@ -456,6 +502,86 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | --- | --- | --- |
 | [阿里国际站商品搜索](https://feedmcp.com/zh/apis/alibaba/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba.products.search` | $0.006 |
 | [阿里国际站商品详情](https://feedmcp.com/zh/apis/alibaba/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `alibaba.products.get` | $0.003 |
+
+### Google 购物
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Google 购物搜索](https://feedmcp.com/zh/apis/google_shopping/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_shopping.products.search` | $0.003 |
+| [Google 购物各店报价](https://feedmcp.com/zh/apis/google_shopping/products/offers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_shopping.products.offers.list` | $0.003 |
+| [Google 购物商品评价](https://feedmcp.com/zh/apis/google_shopping/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_shopping.products.reviews.list` | $0.003 |
+| [Google 购物历史价格](https://feedmcp.com/zh/apis/google_shopping/products/price_history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_shopping.products.price_history.get` | $0.003 |
+
+### Shopify
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Shopify 店铺商品](https://feedmcp.com/zh/apis/shopify/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `shopify.shops.products.list` | $0.003 |
+
+### Google 搜索
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Google 搜索结果](https://feedmcp.com/zh/apis/google_search/results/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_search.results.search` | $0.003 |
+| [Google 相关问题和相关搜索](https://feedmcp.com/zh/apis/google_search/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_search.keywords.related.list` | $0.003 |
+| [Google 关键词搜索量（批量）](https://feedmcp.com/zh/apis/google_search/keywords/volume/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_search.keywords.volume.list` | $0.2511 |
+
+### Google 趋势
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Google 趋势走势](https://feedmcp.com/zh/apis/google_trends/keywords/history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_trends.keywords.history.get` | $0.0062 |
+| [Google 趋势对比](https://feedmcp.com/zh/apis/google_trends/keywords/compare/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_trends.keywords.compare.list` | $0.0062 |
+| [Google 搜索联想词](https://feedmcp.com/zh/apis/google_trends/suggestions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_trends.suggestions.list` | $0.003 |
+| [Google 热搜榜](https://feedmcp.com/zh/apis/google_trends/trending/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_trends.trending.list` | $0.003 |
+| [Google 趋势分地区热度](https://feedmcp.com/zh/apis/google_trends/keywords/regions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_trends.keywords.regions.list` | $0.003 |
+| [Google 趋势相关词](https://feedmcp.com/zh/apis/google_trends/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `google_trends.keywords.related.list` | $0.003 |
+
+### Similarweb
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Similarweb 网站流量](https://feedmcp.com/zh/apis/similarweb/sites/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `similarweb.sites.get` | $0.006 |
+| [Similarweb 同类网站](https://feedmcp.com/zh/apis/similarweb/sites/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `similarweb.sites.similar.list` | $0.003 |
+| [Similarweb 网站受众](https://feedmcp.com/zh/apis/similarweb/sites/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `similarweb.sites.audience.get` | $0.006 |
+
+### Ahrefs
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Ahrefs 网站概况](https://feedmcp.com/zh/apis/ahrefs/domains/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ahrefs.domains.get` | $0.0116 |
+| [Ahrefs 外链](https://feedmcp.com/zh/apis/ahrefs/domains/backlinks/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ahrefs.domains.backlinks.list` | $0.0233 |
+| [Ahrefs 关键词难度](https://feedmcp.com/zh/apis/ahrefs/keywords/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ahrefs.keywords.get` | $0.0124 |
+| [Ahrefs 关键词建议](https://feedmcp.com/zh/apis/ahrefs/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ahrefs.keywords.related.list` | $0.0086 |
+
+### Semrush
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [Semrush 网站概况](https://feedmcp.com/zh/apis/semrush/domains/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `semrush.domains.get` | $0.0124 |
+| [Semrush 关键词数据](https://feedmcp.com/zh/apis/semrush/keywords/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `semrush.keywords.get` | $0.0124 |
+
+### SEO 关键词和外链
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [网站排名的关键词](https://feedmcp.com/zh/apis/seo/domains/keywords/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.domains.keywords.list` | $0.1008 |
+| [网站流量最多的网页](https://feedmcp.com/zh/apis/seo/domains/pages/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.domains.pages.list` | $0.0698 |
+| [网站的搜索竞争对手](https://feedmcp.com/zh/apis/seo/domains/competitors/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.domains.competitors.list` | $0.0465 |
+| [和竞品的关键词差距](https://feedmcp.com/zh/apis/seo/domains/keyword_gap/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.domains.keyword_gap.list` | $0.0543 |
+| [外链明细](https://feedmcp.com/zh/apis/seo/domains/backlinks/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.domains.backlinks.list` | $0.0775 |
+| [链接过来的网站](https://feedmcp.com/zh/apis/seo/domains/referring_domains/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.domains.referring_domains.list` | $0.062 |
+| [外链锚文本](https://feedmcp.com/zh/apis/seo/domains/anchors/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.domains.anchors.list` | $0.062 |
+| [关键词搜索量和难度（批量）](https://feedmcp.com/zh/apis/seo/keywords/metrics/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.keywords.metrics.list` | $0.0698 |
+| [长尾关键词](https://feedmcp.com/zh/apis/seo/keywords/suggestions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.keywords.suggestions.list` | $0.0698 |
+| [AI 提问量](https://feedmcp.com/zh/apis/seo/keywords/ai_volume/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `seo.keywords.ai_volume.list` | $0.0558 |
+
+### 网页检测
+
+| 接口 | ID | 每次 |
+| --- | --- | --- |
+| [网页 SEO 体检](https://feedmcp.com/zh/apis/web/pages/audit/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `web.pages.audit.get` | $0.003 |
+| [网页测速](https://feedmcp.com/zh/apis/web/pages/speed/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `web.pages.speed.get` | $0.0155 |
 
 ### AI 回答（GEO）
 
@@ -467,6 +593,14 @@ canonical: "https://feedmcp.com/zh/pricing/"
 | [Gemini 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/gemini/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.gemini.get` | $0.006 |
 | [Perplexity 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/perplexity/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.perplexity.get` | $0.006 |
 | [Copilot 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.copilot.get` | $0.006 |
+| [Bing AI 模式的回答和来源](https://feedmcp.com/zh/apis/ai_answers/bing_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.bing_ai_mode.get` | $0.003 |
+| [Claude 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/claude/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.claude.get` | $0.0145 |
+| [Grok 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/grok/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.grok.get` | $0.0081 |
+| [Meta AI 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/meta_ai/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.meta_ai.get` | $0.007 |
+| [豆包的回答和来源](https://feedmcp.com/zh/apis/ai_answers/doubao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.doubao.get` | $0.0116 |
+| [DeepSeek 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/deepseek/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.deepseek.get` | $0.0355 |
+| [元宝的回答和来源](https://feedmcp.com/zh/apis/ai_answers/yuanbao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.yuanbao.get` | $0.0355 |
+| [千问的回答和来源](https://feedmcp.com/zh/apis/ai_answers/qwen/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | `ai_answers.qwen.get` | $0.0116 |
 
 机器可读的价格表：[prices.json](https://feedmcp.com/prices.json)，或者调用 `GET https://api.feedmcp.com/v1/catalog/prices`（免费，不要 Key）。
 

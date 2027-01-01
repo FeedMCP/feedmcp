@@ -34,29 +34,29 @@ One Xianyu (Goofish) listing: title, description, price, condition, sold or not,
 | Field | Type | Description |
 | --- | --- | --- |
 | `id` | string | Product ID; pass it to the product and review endpoints |
-| `platform` | string | Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook |
+| `platform` | string | Platform: tiktok, xiaohongshu, douyin, kuaishou, jd, taobao, alibaba1688, pinduoduo, xianyu, dewu, amazon, ebay, etsy, temu, shopee, aliexpress, walmart, alibaba, google_shopping, shopify or facebook |
 | `url` | string \| null | Product page link |
 | `title` | string \| null | Product title |
 | `images` | string[] | Product images (the main image only in lists) |
 | `price.amount` | number \| null | Price |
 | `price.original` | number \| null | List price (only when discounted) |
-| `price.max` | number | Top of the price range (1688, Xianyu and AliExpress product endpoints, and Alibaba.com, when variants or quantities differ in price; amount is the lowest) |
+| `price.max` | number | Top of the price range (Taobao, 1688, Xianyu, Dewu and AliExpress product endpoints, Alibaba.com and Shopify, when variants or quantities differ in price; amount is the lowest) |
 | `price.currency` | string \| null | Currency, such as USD |
 | `rating` | number \| null | Rating out of 5 |
 | `review_count` | number \| null | Reviews |
 | `sold_count` | number \| null | Units sold |
 | `category` | string \| null | The most specific category |
-| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list |
+| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688, Pinduoduo, Xianyu and Amazon, pass it to the shop's product list |
 | `shop.name` | string \| null | Shop name |
-| `shop.rating` | number \| null | Shop rating (product endpoint only) |
+| `shop.rating` | number \| null | Shop rating (product endpoints, Amazon and Google Shopping offers, and Etsy) |
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
 | `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
 | `country` | string \| null | Country store, such as US |
-| `description` | string \| null | Description (product endpoint only) |
-| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `description` | string \| null | Description (product endpoints and Shopify store products) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoints and Shopify store products) |
 | `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
 | `variants[].stock` | number \| null | Units in stock for this variant |
-| `stock` | number | Total units in stock |
+| `stock` | number \| null | Total units in stock; for this variant on JD.com variants, and what the default seller has left on Amazon |
 | `shop.url` | string | Link of the shop or seller |
 | `shop.products` | number | Items the shop or seller lists |
 | `condition` | string \| null | Condition, as the platform words it |
@@ -65,7 +65,7 @@ One Xianyu (Goofish) listing: title, description, price, condition, sold or not,
 | `posted_at` | string \| null | When it was listed |
 | `want_count` | number \| null | How many people want it (Xianyu only) |
 | `view_count / collect_count` | number \| null | Views and favorites (Xianyu listing endpoint only) |
-| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"} |
+| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"}; the variant name on JD.com variants |
 | `shipping` | {fee, from, text} | Shipping fee, origin and note; a fee of 0 is free shipping |
 
 ## When you are charged
@@ -186,7 +186,7 @@ The data below is made up; the shape is the real one.
     "platform": "xianyu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.025",
@@ -202,6 +202,8 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 ## Other Xianyu (Goofish) endpoints
 
 - [Xianyu listing search](https://feedmcp.com/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [Xianyu seller listings](https://feedmcp.com/apis/xianyu/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Xianyu trending searches](https://feedmcp.com/apis/xianyu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
 ## Questions
 
@@ -215,7 +217,7 @@ No. Only public data is read.
 
 ### Where do I find the ID or link?
 
-A listing ID is the number after goofish.com/item?id= ; the link itself works too.
+A listing ID is the number after goofish.com/item?id= ; the link itself works too. A seller ID is shop.id in listing results.
 
 ### How do I use it from an AI?
 

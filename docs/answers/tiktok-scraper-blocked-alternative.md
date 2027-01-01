@@ -1,6 +1,6 @@
 ---
 title: "TikTok scraper blocked or returning empty responses—what pay-per-call API works? | FeedMCP"
-description: "Self-hosted TikTok scrapers frequently break on signatures and captchas. FeedMCP gives you 15 ready-to-call TikTok endpoints: videos, comments, profiles…"
+description: "Self-hosted TikTok scrapers frequently break on signatures and captchas. FeedMCP gives you 19 ready-to-call TikTok endpoints: videos, comments, profiles…"
 canonical: "https://feedmcp.com/answers/tiktok-scraper-blocked-alternative/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/tiktok-scraper-blocked-alternative/"
 
 # TikTok scraper blocked or returning empty responses—what pay-per-call API works?
 
-Self-hosted TikTok scrapers frequently break on signatures and captchas. **FeedMCP** gives you **15 ready-to-call TikTok endpoints**: videos, comments, profiles and trends at **$0.003/call**, Ads Library and TikTok Shop at **$0.006/call**, and transcripts at **$0.006/call**—and failed or empty non-search calls are **free**.
+Self-hosted TikTok scrapers frequently break on signatures and captchas. **FeedMCP** gives you **19 ready-to-call TikTok endpoints**: videos, comments, profiles and trends at **$0.003/call**, Ads Library and TikTok Shop at **$0.006/call**, and transcripts at **$0.006/call**—and failed or empty non-search calls are **free**.
 
 No residential proxy bills or monthly subscriptions—test up to 33 core calls with the $0.10 free trial credit first. See our [Douyin & TikTok API comparison](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/search" \
 
 ### TikTok scraper blocked or returning empty responses—what pay-per-call API works?
 
-Self-hosted TikTok scrapers frequently break on signatures and captchas. **FeedMCP** gives you **15 ready-to-call TikTok endpoints**: videos, comments, profiles and trends at **$0.003/call**, Ads Library and TikTok Shop at **$0.006/call**, and transcripts at **$0.006/call**—and failed or empty non-search calls are **free**.
+Self-hosted TikTok scrapers frequently break on signatures and captchas. **FeedMCP** gives you **19 ready-to-call TikTok endpoints**: videos, comments, profiles and trends at **$0.003/call**, Ads Library and TikTok Shop at **$0.006/call**, and transcripts at **$0.006/call**—and failed or empty non-search calls are **free**.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

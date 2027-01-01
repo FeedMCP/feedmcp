@@ -35,7 +35,7 @@ Products in an Amazon US category: title, price, rating, review count, units bou
 | Field | Type | Description |
 | --- | --- | --- |
 | `id` | string | Product ID; pass it to the product and review endpoints |
-| `platform` | string | Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook |
+| `platform` | string | Platform: tiktok, xiaohongshu, douyin, kuaishou, jd, taobao, alibaba1688, pinduoduo, xianyu, dewu, amazon, ebay, etsy, temu, shopee, aliexpress, walmart, alibaba, google_shopping, shopify or facebook |
 | `url` | string \| null | Product page link |
 | `title` | string \| null | Product title |
 | `images` | string[] | Product images (the main image only in lists) |
@@ -46,14 +46,14 @@ Products in an Amazon US category: title, price, rating, review count, units bou
 | `review_count` | number \| null | Reviews |
 | `sold_count` | number \| null | Units sold |
 | `category` | string \| null | The most specific category |
-| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list |
+| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688, Pinduoduo, Xianyu and Amazon, pass it to the shop's product list |
 | `shop.name` | string \| null | Shop name |
-| `shop.rating` | number \| null | Shop rating (product endpoint only) |
+| `shop.rating` | number \| null | Shop rating (product endpoints, Amazon and Google Shopping offers, and Etsy) |
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
 | `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
 | `country` | string \| null | Country store, such as US |
-| `description` | string \| null | Description (product endpoint only) |
-| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `description` | string \| null | Description (product endpoints and Shopify store products) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoints and Shopify store products) |
 | `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
 | `variants[].stock` | number \| null | Units in stock for this variant |
 | `sponsored` | boolean | Sponsored placement or not (Amazon category products, AliExpress and Alibaba.com search) |
@@ -189,7 +189,7 @@ The data below is made up; the shape is the real one.
     "platform": "amazon",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -206,6 +206,10 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 - [Amazon search](https://feedmcp.com/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
 - [Amazon product](https://feedmcp.com/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Amazon price history](https://feedmcp.com/apis/amazon/products/price_history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [Amazon offers](https://feedmcp.com/apis/amazon/products/offers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [Amazon product stock](https://feedmcp.com/apis/amazon/products/stock/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0087
+- [Amazon seller products](https://feedmcp.com/apis/amazon/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [Amazon product reviews](https://feedmcp.com/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Amazon best sellers](https://feedmcp.com/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
@@ -221,7 +225,7 @@ No. Only public data is read.
 
 ### Where do I find the ID or link?
 
-A product ID is the ASIN: the 10 letters and digits after /dp/ in a product link; the link itself works too, and sets the country store.
+A product ID is the ASIN: the 10 letters and digits after /dp/ in a product link; the link itself works too, and sets the country store. A seller ID starts with A and follows seller= or me= in a link.
 
 ### How do I get more items?
 

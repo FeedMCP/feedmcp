@@ -8,13 +8,13 @@ canonical: "https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/"
 
 # 抖音数据采集 API 哪家好（2026）？官方开放平台、第三方 API、自建爬虫与 FeedMCP 对比
 
-**先说结论**：要抖音的视频、评论、账号、搜索和达人数据，最省事的是第三方按次计费 API。抖音开放平台的接口大多以用户授权为前提，读的是授权账号自己的数据，视频搜索要单独申请权限；自建爬虫要一直跟 `a_bogus` 签名、滑块验证和代理池较劲。第三方里，**TikHub** 有约 330 个抖音接口（同一个动作常有 Web、App 等几个版本），按次计费；**JustOneAPI** 文档列出 61 个抖音接口，侧重星图、直播和抖音电商，价格要登录后台才能看；**FeedMCP** 精选 30 个常用接口（含星图 12 个、巨量算数 8 个），调用失败不收费，每次调用可设价格上限，分析一位达人（资料、最近 30 条作品和每条的第一页评论）约 $0.099，盯 10 个关键词一个月约 $9.00；同一把 Key、同一套字段还能查 TikTok、小红书、YouTube 等 33 个平台，AI 用一个 MCP 地址就能调用。
+**先说结论**：要抖音的视频、评论、账号、搜索和达人数据，最省事的是第三方按次计费 API。抖音开放平台的接口大多以用户授权为前提，读的是授权账号自己的数据，视频搜索要单独申请权限；自建爬虫要一直跟 `a_bogus` 签名、滑块验证和代理池较劲。第三方里，**TikHub** 有约 331 个抖音接口（同一个动作常有 Web、App 等几个版本），按次计费；**JustOneAPI** 文档列出 61 个抖音接口，侧重星图、直播和抖音电商，价格要登录后台才能看；**FeedMCP** 精选 31 个常用接口（含星图 12 个、巨量算数 8 个），调用失败不收费，每次调用可设价格上限，分析一位达人（资料、最近 30 条作品和每条的第一页评论）约 $0.099，盯 10 个关键词一个月约 $9.00；同一把 Key、同一套字段还能查 TikTok、小红书、YouTube 等 45 个平台，AI 用一个 MCP 地址就能调用。
 
 ## 按需求选（一分钟版）
 
 - 只要视频、评论、账号、搜索这些基础数据：三家第三方都够用，区别在计费细节。FeedMCP 调用失败不扣费、每次调用都能设价格上限，做一件事花多少钱事先就能算清。
 - 要用星图的达人报价、粉丝画像、性价比来筛达人：FeedMCP 有 12 个常用星图接口（达人搜索、资料、报价、粉丝和观众画像、传播数据、性价比、相似达人等），抖音账号可以直接换成星图 ID 查报价。
-- 要同时看抖音和 TikTok、小红书、YouTube、Instagram：选 FeedMCP，33 个平台都返回同一套帖子、评论、账号字段，不用每个平台各写一套解析。
+- 要同时看抖音和 TikTok、小红书、YouTube、Instagram：选 FeedMCP，45 个平台都返回同一套帖子、评论、账号字段，不用每个平台各写一套解析。
 - 只分析自家企业号的数据：走抖音开放平台，官方渠道、数据最权威。
 - 在 Claude、Cursor、WorkBuddy 里让 AI 直接查：三家第三方都有远程 MCP。TikHub 每个平台一个地址，光抖音就有 329 个工具；JustOneAPI 和 FeedMCP 都是一个地址，FeedMCP 只有 4 个工具，AI 先查目录再调用，占的上下文少。
 
@@ -22,7 +22,7 @@ canonical: "https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/"
 
 | 方案 | 抖音数据范围 | 计费方式 | 失败与花费控制 | 免费试用 | AI / MCP 接入 |
 | --- | --- | --- | --- | --- | --- |
-| **FeedMCP** | 30 个接口：基础 10 个（视频、评论和回复、账号、搜索、热榜、账号每日数据）、星图 12 个、巨量算数 8 个 | 按次计费，每个接口标价公开；分析一位达人（33 次调用）约 $0.099 | 失败不收费；每次调用可设价格上限，每把 Key 可设总额度 | 注册送 $0.10，不用绑卡 | 一个地址覆盖 33 个平台，4 个工具；支持 OAuth 授权 |
+| **FeedMCP** | 31 个接口：基础 11 个（视频、评论和回复、账号、搜索、热榜、账号每日数据）、星图 12 个、巨量算数 8 个 | 按次计费，每个接口标价公开；分析一位达人（33 次调用）约 $0.099 | 失败不收费；每次调用可设价格上限，每把 Key 可设总额度 | 注册送 $0.10，不用绑卡 | 一个地址覆盖 45 个平台，4 个工具；支持 OAuth 授权 |
 | **TikHub** | 约 330 个接口，分 Web、App V3、搜索、热点榜、星图、巨量算数、DOU+ 等系列，同一个动作常有几个版本 | 按次计费（单价见其价格页） | 价格页未写明失败是否收费；文档未列出单次限价 | 注册送 $0.05（约 50 次），部分接口不能用 | 每个平台一个地址，抖音 329 个工具；用 API Key 连接 |
 | **JustOneAPI** | 文档列出 61 个，含基础数据、星图、直播、抖音电商和抖音指数 | 价格登录后台查看 | 官网与文档未写明失败是否收费 | 注册后可在线免费试用 | 一个地址，支持 OAuth 和 API Token |
 | 抖音开放平台（官方） | 以用户授权为主：授权账号的资料、粉丝画像和作品数据；视频搜索、图文搜索要单独申请权限；没有读取任意作品评论或星图报价的接口 | 要注册开发者、创建应用并通过审核 | — | — | 无 |
@@ -74,7 +74,7 @@ curl -G "https://api.feedmcp.com/v1/douyin/videos/search" \
 
 ## TikTok 数据怎么拿
 
-TikTok 官方的 Research API 只对通过审核的学术研究者开放，Commercial Content API 只覆盖广告等商业内容，做产品或业务分析基本用不上。FeedMCP 有 15 个 TikTok 接口：视频、评论和回复、账号、搜索、热门搜索，另有 TikTok 广告库、TikTok Shop 商品和评价、视频字幕（$0.006/次）。它们和抖音接口用同一把 Key、返回同一套字段，出海团队可以一边看抖音，一边看 TikTok。
+TikTok 官方的 Research API 只对通过审核的学术研究者开放，Commercial Content API 只覆盖广告等商业内容，做产品或业务分析基本用不上。FeedMCP 有 19 个 TikTok 接口：视频、评论和回复、账号、搜索、热门搜索，另有 TikTok 广告库、TikTok Shop 商品和评价、视频字幕（$0.006/次）。它们和抖音接口用同一把 Key、返回同一套字段，出海团队可以一边看抖音，一边看 TikTok。
 
 ## 资料来源
 
@@ -97,8 +97,8 @@ TikTok 官方的 Research API 只对通过审核的学术研究者开放，Comme
 
 ## 进一步了解
 
-- [抖音 30 个接口和价格](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [TikTok 15 个接口](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [抖音 31 个接口和价格](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [TikTok 19 个接口](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [用 Python 调用抖音 API](https://feedmcp.com/zh/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [FeedMCP 和 TikHub 怎么选](https://feedmcp.com/zh/compare/feedmcp-vs-tikhub/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [FeedMCP 和 JustOneAPI 怎么选](https://feedmcp.com/zh/compare/feedmcp-vs-justoneapi/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)

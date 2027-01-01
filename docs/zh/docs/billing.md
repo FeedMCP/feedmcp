@@ -15,13 +15,14 @@ canonical: "https://feedmcp.com/zh/docs/billing/"
 - 成功取到数据：按接口标价扣一次
 - 搜索的空结果：也扣（空结果也是一个答案），小红书笔记搜索除外
 - 热榜是空的：不扣，按平台出错处理，可以重试
+- 部分 SEO 接口（关键词、外链、热度走势等）没有数据：也扣，接口页上都写明了
 - 其他接口没取到数据、对象不存在：不扣
 - 参数错误、平台出错、超时：不扣
 - 列表每页单独扣
 
 ## 按条计费
 
-少数接口（`x.posts.quotes.list`、`x.users.mentions.list`、`x.posts.thread.list`、`x.users.search`）按返回的条数收费：每条单价 × 条数，每次不低于下限、不高于上限，价格写成「$0.0005/条（每次 $0.0005–0.01）」。调用时先按上限预扣，拿到结果后按实际条数扣，多的马上退回。返回的 `meta.billing` 里 `unit` 是 `item`，`items` 是这次的条数，`amount` 是实际扣的钱。用 X-Max-Price 时按上限比较。
+少数接口（`x.posts.quotes.list`、`x.users.mentions.list`、`x.posts.thread.list`、`x.users.search`、`jd.products.skus.list`）按返回的条数收费：每条单价 × 条数，每次不低于下限、不高于上限，价格写成「$0.0005/条（每次 $0.0005–0.01）」。调用时先按上限预扣，拿到结果后按实际条数扣，多的马上退回。返回的 `meta.billing` 里 `unit` 是 `item`，`items` 是这次的条数，`amount` 是实际扣的钱。用 X-Max-Price 时按上限比较。
 
 部分接口有多个价格档位。没有传最高价时，系统可在余额和 Key 限额内自动切换，试用账户可能优先使用较贵的稳定线路。仅接受基础价时，将限价设为目录中的基础价。跨平台搜索对整次请求限价。
 

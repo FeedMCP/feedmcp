@@ -1,15 +1,15 @@
 ---
-title: "FeedMCP Agent Skills: 72 social media data skills for AI agents"
-description: "Agent Skills that teach Claude, Codex, Cursor and other agents to pull social media data with FeedMCP: comment analysis, competitor monitoring, influencer search, transcripts and more. 72 skills across 33 platforms and 237 endpoints."
+title: "FeedMCP Agent Skills: 78 social media data skills for AI agents"
+description: "Agent Skills that teach Claude, Codex, Cursor and other agents to pull social media data with FeedMCP: comment analysis, competitor monitoring, influencer search, transcripts and more. 78 skills across 45 platforms and 311 endpoints."
 canonical: "https://feedmcp.com/skills/"
 ---
 # FeedMCP Agent Skills
 
-Agent Skills that teach Claude, Codex, Cursor and other agents to pull social media data with FeedMCP: comment analysis, competitor monitoring, influencer search, transcripts and more. 72 skills across 33 platforms and 237 endpoints.
+Agent Skills that teach Claude, Codex, Cursor and other agents to pull social media data with FeedMCP: comment analysis, competitor monitoring, influencer search, transcripts and more. 78 skills across 45 platforms and 311 endpoints.
 
 ## Main skill
 
-- [`feedmcp`](https://feedmcp.com/.well-known/agent-skills/feedmcp/SKILL.md): connect to all 237 FeedMCP endpoints
+- [`feedmcp`](https://feedmcp.com/.well-known/agent-skills/feedmcp/SKILL.md): connect to all 311 FeedMCP endpoints
 
 ## Cross-platform tasks
 
@@ -18,6 +18,7 @@ Agent Skills that teach Claude, Codex, Cursor and other agents to pull social me
 | [Comment analysis](https://feedmcp.com/skills/comment-analysis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `comment-analysis` | What are people praising and complaining about under this video? |
 | [Competitor content monitoring](https://feedmcp.com/skills/competitor-monitoring/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `competitor-monitoring` | What did our competitors post this week, and which post took off? |
 | [Brand visibility in AI answers (GEO)](https://feedmcp.com/skills/geo-brand-visibility/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `geo-brand-visibility` | Does ChatGPT recommend our brand? |
+| [Website traffic and SEO research](https://feedmcp.com/skills/seo-website-research/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo-website-research` | How many visits do these competitor sites get, and which keywords bring them? |
 | [Brand mentions](https://feedmcp.com/skills/brand-mentions/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `brand-mentions` | What are people saying about our brand across platforms? |
 | [Trending topics](https://feedmcp.com/skills/trending-topics/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `trending-topics` | What is trending on Douyin, Weibo and Bilibili right now? |
 | [Account audit](https://feedmcp.com/skills/account-audit/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `account-audit` | How is this creator doing: followers, posting frequency, engagement? |
@@ -87,13 +88,18 @@ Agent Skills that teach Claude, Codex, Cursor and other agents to pull social me
 | [Bilibili data](https://feedmcp.com/skills/feedmcp-bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-bilibili` | Search Bilibili for reviews of this product |
 | [JD.com data](https://feedmcp.com/skills/feedmcp-jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-jd` | Search JD.com for vacuum flasks with prices and positive-review rates |
 | [1688 data](https://feedmcp.com/skills/feedmcp-alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-alibaba1688` | Find suppliers for this product on 1688 |
+| [Taobao data](https://feedmcp.com/skills/feedmcp-taobao/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-taobao` | Search Taobao for wireless earbuds with prices after coupon and shops |
 | [Pinduoduo data](https://feedmcp.com/skills/feedmcp-pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-pinduoduo` | Search Pinduoduo for vacuum flasks by sales, with prices after coupons |
 | [Xianyu (Goofish) data](https://feedmcp.com/skills/feedmcp-xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-xianyu` | What do used iPhone 15 Pro phones cost on Xianyu now? |
+| [Dewu (POIZON) data](https://feedmcp.com/skills/feedmcp-dewu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-dewu` | What does this pair cost on Dewu now? |
 | [eBay data](https://feedmcp.com/skills/feedmcp-ebay/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-ebay` | What has this model sold for on eBay lately? |
 | [Etsy data](https://feedmcp.com/skills/feedmcp-etsy/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-etsy` | Search Etsy for ceramic mugs with prices and shop ratings |
 | [Temu data](https://feedmcp.com/skills/feedmcp-temu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-temu` | Search Temu for water bottles by sales |
+| [Shopee data](https://feedmcp.com/skills/feedmcp-shopee/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-shopee` | Search Shopee Singapore for water bottles by price |
 | [AliExpress data](https://feedmcp.com/skills/feedmcp-aliexpress/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-aliexpress` | Search AliExpress for phone cases by sales |
 | [Walmart data](https://feedmcp.com/skills/feedmcp-walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-walmart` | Search Walmart for air fryers with prices and ratings |
+| [Google Shopping data](https://feedmcp.com/skills/feedmcp-google-shopping/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-google-shopping` | Compare store prices for these earbuds on Google Shopping |
+| [Shopify data](https://feedmcp.com/skills/feedmcp-shopify/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-shopify` | List every product and price of this Shopify store |
 | [Alibaba.com data](https://feedmcp.com/skills/feedmcp-alibaba/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-alibaba` | Find yoga mat suppliers on Alibaba.com with price tiers and minimum order |
 | [Amazon data](https://feedmcp.com/skills/feedmcp-amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `feedmcp-amazon` | Search Amazon for water bottles with prices and ratings |
 

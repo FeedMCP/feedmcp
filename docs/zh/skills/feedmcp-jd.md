@@ -1,24 +1,30 @@
 ---
 title: "京东数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「京东数据」Agent Skill：用户需要京东的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 3 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「京东数据」Agent Skill：用户需要京东的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 6 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-jd/"
 ---
 # 京东数据（Agent Skill）
 
-FeedMCP 的「京东数据」Agent Skill：用户需要京东的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 3 个接口拿到真实数据。失败不收费。
+FeedMCP 的「京东数据」Agent Skill：用户需要京东的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 6 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 在京东搜保温杯，列出价格和好评率
+- 这个京东商品现在多少钱、有货吗？
 - 这个京东商品的差评都在说什么？
 - 这几个京东商品哪个评价更好？
+- 这个京东商品每个规格多少钱、有没有货？
+- 这家京东店铺在卖什么？
 
 ## 用到的接口
 
 | 接口 | 用途 | 价格 |
 | --- | --- | --- |
 | [`jd.products.search`](https://feedmcp.com/zh/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 京东商品搜索 | $0.03 |
+| [`jd.products.get`](https://feedmcp.com/zh/apis/jd/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 京东商品详情 | $0.01 |
+| [`jd.products.skus.list`](https://feedmcp.com/zh/apis/jd/products/skus/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 京东商品各规格价格和库存 | $0.076 |
 | [`jd.products.reviews.list`](https://feedmcp.com/zh/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 京东商品评价 | $0.025 |
+| [`jd.shops.products.list`](https://feedmcp.com/zh/apis/jd/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 京东店铺的商品 | $0.0079 |
 | [`jd.products.images.get`](https://feedmcp.com/zh/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 京东商品详情图 | $0.025 |
 
 ## 做法

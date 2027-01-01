@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/official-api-pricing/tiktok/"
 
 # Is the TikTok API Free? (2026) Display, Research & Commercial API Limits
 
-**Official TikTok APIs charge $0, but there is no official commercial API for searching public TikTok videos, comments, trends or TikTok Shop**: Display API only reads data for users who sign into your app via OAuth (600 req/min), Research API is restricted to vetted academic/non-profit researchers (1,000 req/day, strictly non-commercial), and Commercial Content API focuses on ad transparency data. With **FeedMCP**, 15 public TikTok endpoints require no app review or TikTok login: video search, details, comments, profiles and trends cost **$0.003/call**, Ad Library and TikTok Shop endpoints cost **$0.006/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit (up to 33 calls) and failed calls free.
+**Official TikTok APIs charge $0, but there is no official commercial API for searching public TikTok videos, comments, trends or TikTok Shop**: Display API only reads data for users who sign into your app via OAuth (600 req/min), Research API is restricted to vetted academic/non-profit researchers (1,000 req/day, strictly non-commercial), and Commercial Content API focuses on ad transparency data. With **FeedMCP**, 19 public TikTok endpoints require no app review or TikTok login: video search, details, comments, profiles and trends cost **$0.003/call**, Ad Library and TikTok Shop endpoints cost **$0.006/call**, and video transcripts cost **$0.006/call**—with $0.10 free trial credit (up to 33 calls) and failed calls free.
 
-Verified 2026-12-31 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
+Verified 2027-01-01 · Live FeedMCP prices synced from [prices.json](https://feedmcp.com/prices.json)
 
 ## What does the official TikTok API cost? Quotas & access rules
 
@@ -36,7 +36,7 @@ TikTok splits its developer platform into four free ($0) APIs where the real bar
 
 ## What the same jobs cost with FeedMCP
 
-FeedMCP provides 15 normalized TikTok public data endpoints—including Ad Library, transcripts and TikTok Shop—with zero monthly fee and free failed calls:
+FeedMCP provides 19 normalized TikTok public data endpoints—including Ad Library, transcripts and TikTok Shop—with zero monthly fee and free failed calls:
 
 | Job | Endpoint | Price | Estimated cost | Failure & empty rule |
 | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ No. Timeouts, deleted videos, missing transcripts and upstream errors are always
 
 ## Official sources
 
-Official TikTok pricing and quota details verified on 2026-12-31 from:
+Official TikTok pricing and quota details verified on 2027-01-01 from:
 
 - [TikTok Display API overview](https://developers.tiktok.com/products/display-api/)
 - [TikTok Research API overview](https://developers.tiktok.com/products/research-api/)
@@ -100,7 +100,7 @@ Official TikTok pricing and quota details verified on 2026-12-31 from:
 
 ## More about TikTok
 
-- [All 15 TikTok API endpoints](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing)
+- [All 19 TikTok API endpoints](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing)
 - [TikTok MCP server setup](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing)
 - [Douyin & TikTok API comparison](https://feedmcp.com/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-official-api-pricing)
 

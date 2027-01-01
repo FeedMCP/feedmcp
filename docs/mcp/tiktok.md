@@ -1,6 +1,6 @@
 ---
-title: "TikTok MCP Server (Hosted OAuth 2.1, No Login): 15 Public Data Endpoints for Claude, ChatGPT & Cursor | FeedMCP"
-description: "Hosted Streamable HTTP TikTok MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 15 public endpoints from $0.003/call via 4 compact tools. OAuth 2.1 or API key, no TikTok login or cookies, failed calls free."
+title: "TikTok MCP Server (Hosted OAuth 2.1, No Login): 19 Public Data Endpoints for Claude, ChatGPT & Cursor | FeedMCP"
+description: "Hosted Streamable HTTP TikTok MCP server (https://api.feedmcp.com/mcp) for Claude, ChatGPT, Claude Code, Cursor & Codex: 19 public endpoints from $0.003/call via 4 compact tools. OAuth 2.1 or API key, no TikTok login or cookies, failed calls free."
 canonical: "https://feedmcp.com/mcp/tiktok/"
 ---
 [MCP](../mcp.md) / [TikTok](../apis/tiktok.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/tiktok/"
 
 # TikTok MCP Server: Let Claude, Cursor & AI Agents Read TikTok Data
 
-Connect the **TikTok MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **15 TikTok public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no TikTok login or cookies needed.
+Connect the **TikTok MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **19 TikTok public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no TikTok login or cookies needed.
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -43,7 +43,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [15 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
 
-## 2. All 15 TikTok endpoints available via MCP
+## 2. All 19 TikTok endpoints available via MCP
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
@@ -59,6 +59,10 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 | [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.shop.products.get` | One TikTok Shop product: title, description, images, price, list price, price and stock of each variant, units sold, rating, reviews, category, and the shop's rating, followers and total sales | $0.006 |
 | [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.shop.products.reviews.list` | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page | $0.006 |
 | [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.shop.sellers.products.list` | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page | $0.006 |
+| [TikTok Shop best sellers](https://feedmcp.com/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.shop.bestsellers.list` | Hot-selling products of one country store by total units sold, the whole list in one call (up to 50): rank, title, price, list price, units sold, rating, reviews, shop and image. Mexico, Japan and six Southeast Asian countries | $0.003 |
+| [TikTok Shop category products](https://feedmcp.com/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.shop.categories.products.list` | Products in one TikTok Shop category: title, price, list price, units sold, rating, reviews, shop and image, by country store, 10–20 a page, page by page | $0.003 |
+| [TikTok Shop categories](https://feedmcp.com/apis/tiktok/shop/categories/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.shop.categories.list` | Every first- and second-level TikTok Shop category, about 240: ID, English name, parent, link and image; the ID goes straight into the category products endpoint and is the same in every country store | $0.003 |
+| [TikTok Shop creator](https://feedmcp.com/apis/tiktok/shop/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.shop.creators.get` | How a TikTok creator sells: followers, products in the showcase, total units sold, average views, the categories they sell in and bio | $0.003 |
 | [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.videos.comments.replies.list` | Replies under one TikTok comment: text, time, author and likes, page by page | $0.003 |
 | [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.users.search` | Find TikTok accounts by keyword: username, name, bio, avatar, verification, followers, following, videos and likes, 20 a page | $0.003 |
 | [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `tiktok.videos.transcript.get` | What is said in a TikTok video: full text and timed segments; TikTok captions first, AI transcription for videos up to two minutes otherwise | $0.006 |

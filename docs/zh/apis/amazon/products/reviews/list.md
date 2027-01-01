@@ -46,9 +46,9 @@ canonical: "https://feedmcp.com/zh/apis/amazon/products/reviews/list/"
 | `rating` | number \| null | 星级，1–5（只有商品评价） |
 | `variant` | string \| null | 买的规格（只有商品评价） |
 | `images` | string[] | 买家晒图（只有商品评价） |
-| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊和沃尔玛的商品评价） |
-| `title` | string | 评价标题（亚马逊和沃尔玛） |
-| `location` | string | 评价者所在省份或国家（京东、亚马逊、速卖通） |
+| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊、沃尔玛和 Shopee 的商品评价） |
+| `title` | string | 评价标题（亚马逊、沃尔玛和 Google 购物） |
+| `location` | string | 评价者所在省份或国家（京东、1688、亚马逊、速卖通） |
 
 ## 什么时候扣费
 
@@ -76,7 +76,7 @@ r = requests.get(
     "https://api.feedmcp.com/v1/amazon/products/reviews/list",
     params={"id": "B07J2Z5DBM"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
-    timeout=30,
+    timeout=60,
 )
 print(r.json())
 ```
@@ -162,7 +162,7 @@ console.log(await res.json());
     "platform": "amazon",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -179,6 +179,10 @@ console.log(await res.json());
 
 - [亚马逊商品搜索](https://feedmcp.com/zh/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.01
 - [亚马逊商品详情](https://feedmcp.com/zh/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [亚马逊商品历史价格](https://feedmcp.com/zh/apis/amazon/products/price_history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [亚马逊各卖家报价](https://feedmcp.com/zh/apis/amazon/products/offers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [亚马逊商品库存](https://feedmcp.com/zh/apis/amazon/products/stock/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0087
+- [亚马逊卖家的商品](https://feedmcp.com/zh/apis/amazon/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [亚马逊畅销榜](https://feedmcp.com/zh/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [亚马逊类目商品](https://feedmcp.com/zh/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
 
@@ -194,7 +198,7 @@ console.log(await res.json());
 
 ### ID 或链接怎么找？
 
-商品 ID 是 ASIN：商品链接 /dp/ 后面的 10 位字母数字；也可以直接传商品链接，国家站以链接为准。
+商品 ID 是 ASIN：商品链接 /dp/ 后面的 10 位字母数字；也可以直接传商品链接，国家站以链接为准。卖家 ID 以 A 开头，在链接的 seller= 或 me= 后面。
 
 ### 怎么取更多条？
 

@@ -1,6 +1,6 @@
 ---
-title: "Kuaishou API: 8 endpoints, pay per call | FeedMCP"
-description: "Kuaishou data API: posts, comments, accounts, search and trending, from $0.003 a call."
+title: "Kuaishou API: 9 endpoints, pay per call | FeedMCP"
+description: "Kuaishou data API: posts, comments, accounts, shop products, search and trending, from $0.003 a call."
 canonical: "https://feedmcp.com/apis/kuaishou/"
 ---
 [Data APIs](../apis.md) / Kuaishou
@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/apis/kuaishou/"
 
 # Kuaishou data API
 
-Call 8 public Kuaishou endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Kuaishou account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 9 public Kuaishou endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, shop products, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No Kuaishou account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
-## The 8 endpoints
+## The 9 endpoints
 
 ### Posts (3)
 
@@ -33,6 +33,12 @@ Call 8 public Kuaishou endpoints over one unified REST API and hosted MCP server
 | --- | --- | --- |
 | [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | An account: name, Kuaishou ID, bio, avatar, verification, followers, following, videos and likes | $0.03 |
 | [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Find Kuaishou accounts by keyword: numeric user ID, name, avatar, bio, verification, followers and videos, 20 a page | $0.03 |
+
+### Shop (1)
+
+| Endpoint | What you get | Per call |
+| --- | --- | --- |
+| [Kuaishou Shop best sellers](https://feedmcp.com/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | The products selling best on Kuaishou right now, the whole list in one call (up to 50): rank, title, price, popularity, positive review rate, shop ID and image | $0.003 |
 
 ### Trending (1)
 

@@ -1,6 +1,6 @@
 ---
-title: "闲鱼 MCP 服务：2 个接口，让 Claude、Cursor 读闲鱼 | FeedMCP"
-description: "闲鱼远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 2 个闲鱼接口，每次 $0.025 起，免登录无封号风险。"
+title: "闲鱼 MCP 服务：4 个接口，让 Claude、Cursor 读闲鱼 | FeedMCP"
+description: "闲鱼远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 4 个闲鱼接口，每次 $0.003 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/xianyu/"
 ---
 [MCP](../mcp.md) / [闲鱼](../apis/xianyu.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/xianyu/"
 
 # 闲鱼 MCP 服务：让 Claude、Cursor 与 AI 直接读闲鱼数据
 
-一行配置把 **闲鱼 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **2 个闲鱼公开数据接口**。每次 **$0.025 起**，按次付费，失败不收费，无需闲鱼账号或 Cookie。
+一行配置把 **闲鱼 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **4 个闲鱼公开数据接口**。每次 **$0.003 起**，按次付费，失败不收费，无需闲鱼账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -36,12 +36,14 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
-## 2. 在 AI 里可以覆盖的 2 个闲鱼接口
+## 2. 在 AI 里可以覆盖的 4 个闲鱼接口
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
 | [闲鱼商品搜索](https://feedmcp.com/zh/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xianyu.products.search` | 按关键词搜闲鱼的二手商品：标题、价格、所在地、想要人数、标签、发布时间、卖家昵称和主图，可按最新或价格排序、按价格区间筛选，每页 20 个，可往后翻页 | $0.025 |
 | [闲鱼商品详情](https://feedmcp.com/zh/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xianyu.products.get` | 一个闲鱼商品的标题、描述、价格、成色、是否已卖出、想要、浏览和收藏人数、所在地、运费、发布时间、图片、参数，以及卖家在售和已卖出的件数 | $0.025 |
+| [闲鱼卖家在售商品](https://feedmcp.com/zh/apis/xianyu/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xianyu.sellers.products.list` | 一个闲鱼卖家正在卖的商品：标题、价格、想要人数、是否包邮、成色等标签和主图，还有在售总件数，每页 10 个，最多 20 页 | $0.003 |
+| [闲鱼热搜词](https://feedmcp.com/zh/apis/xianyu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xianyu.trends.list` | 闲鱼搜索页此刻的热搜词，约 10 个，带名次，可以直接拿去搜商品 | $0.003 |
 
 ## 3. 装好后直接对 AI 这样说
 
@@ -53,7 +55,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 ### 怎么在 Claude Code 或 Cursor 中安装闲鱼 MCP 服务？
 
-在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.025 起，失败不收费。
+在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.003 起，失败不收费。
 
 ### 使用闲鱼 MCP 需要我自己的闲鱼账号或 Cookie 吗？
 

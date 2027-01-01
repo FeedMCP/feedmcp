@@ -42,10 +42,11 @@ Ask Perplexity a question and get the full answer plus the pages it cites. See w
 | `retry_after_seconds` | number | Suggested seconds to wait before calling again (only while processing) |
 | `prompt` | string \| null | The question asked |
 | `text` | string | The answer as plain text |
-| `markdown` | string \| null | The answer with headings, lists and tables |
-| `country` | string \| null | Country it was asked from (null for Perplexity and Copilot, which have no country option) |
-| `citations` | object[] | Sources the answer cites: position, url, title and site. The two Google ones give the site, not the exact page |
-| `links` | object[] | Links inside the answer text: url, text and site |
+| `markdown` | string \| null | The answer with headings, lists and tables (null for Bing AI Mode, Grok, Meta AI, Doubao and Qwen) |
+| `country` | string \| null | Country it was asked from (null for AIs without a country option) |
+| `citations` | object[] | Sources of the answer: position, url, title and site. The two Google ones sometimes give the site, not the exact page; Doubao, Qwen and Grok list the pages they used, whether or not the text cites them |
+| `links` | object[] | Links in the answer: url, text and site. For Doubao, Qwen and Yuanbao these are the videos shown with it |
+| `search_queries` | string[] | Searches it ran (Doubao, Qwen and Grok for now; empty for the others) |
 | `answered_at` | string \| null | When it was answered, ISO 8601, UTC |
 
 ## When you are charged
@@ -148,6 +149,7 @@ The data below is made up; the shape is the real one.
           "site": "example.com"
         }
       ],
+      "search_queries": [],
       "answered_at": "2025-11-18T10:00:00.000Z"
     }
   },
@@ -158,7 +160,7 @@ The data below is made up; the shape is the real one.
     "platform": "ai_answers",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -178,6 +180,14 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 - [Google AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Gemini answer and sources](https://feedmcp.com/apis/ai_answers/gemini/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Copilot answer and sources](https://feedmcp.com/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Bing AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/bing_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Claude answer and sources](https://feedmcp.com/apis/ai_answers/claude/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0145
+- [Grok answer and sources](https://feedmcp.com/apis/ai_answers/grok/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0081
+- [Meta AI answer and sources](https://feedmcp.com/apis/ai_answers/meta_ai/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.007
+- [Doubao answer and sources](https://feedmcp.com/apis/ai_answers/doubao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0116
+- [DeepSeek answer and sources](https://feedmcp.com/apis/ai_answers/deepseek/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0355
+- [Yuanbao answer and sources](https://feedmcp.com/apis/ai_answers/yuanbao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0355
+- [Qwen answer and sources](https://feedmcp.com/apis/ai_answers/qwen/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0116
 
 ## Questions
 

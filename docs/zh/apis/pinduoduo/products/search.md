@@ -35,29 +35,29 @@ canonical: "https://feedmcp.com/zh/apis/pinduoduo/products/search/"
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `id` | string | 商品 ID，可以直接传给商品详情和商品评价接口 |
-| `platform` | string | 平台：tiktok、xiaohongshu、douyin、jd、alibaba1688、pinduoduo、xianyu、amazon、ebay、etsy、temu、aliexpress、walmart、alibaba、facebook |
+| `platform` | string | 平台：tiktok、xiaohongshu、douyin、kuaishou、jd、taobao、alibaba1688、pinduoduo、xianyu、dewu、amazon、ebay、etsy、temu、shopee、aliexpress、walmart、alibaba、google_shopping、shopify、facebook |
 | `url` | string \| null | 商品页链接 |
 | `title` | string \| null | 商品标题 |
 | `images` | string[] | 商品图片（列表里只有主图） |
 | `price.amount` | number \| null | 售价 |
 | `price.original` | number \| null | 原价（有折扣时才有） |
-| `price.after_discount` | number | 比 amount 更低的到手价：拼多多搜索是算上补贴和优惠券后的价，阿里国际站是正在进行的促销价 |
+| `price.after_discount` | number | 比 amount 更低的到手价：拼多多搜索是算上补贴和优惠券后的价，京东各规格是秒杀价或百亿补贴价，淘宝是券后价，阿里国际站是正在进行的促销价 |
 | `price.currency` | string \| null | 币种，例如 USD |
 | `rating` | number \| null | 评分，满分 5 |
 | `review_count` | number \| null | 评价数 |
 | `sold_count` | number \| null | 销量 |
 | `category` | string \| null | 最细一级的类目 |
-| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688 和拼多多的可以直接传给店铺的商品接口 |
+| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688、拼多多、闲鱼和亚马逊的可以直接传给店铺的商品接口 |
 | `shop.name` | string \| null | 店铺名 |
-| `shop.rating` | number \| null | 店铺评分（只有商品详情） |
+| `shop.rating` | number \| null | 店铺评分（商品详情、亚马逊和 Google 购物的报价、Etsy） |
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
 | `shop.sold_count` | number \| null | 店铺总销量（只有商品详情） |
 | `country` | string \| null | 国家站，例如 US |
-| `description` | string \| null | 商品描述（只有商品详情） |
-| `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
+| `description` | string \| null | 商品描述（商品详情和 Shopify 店铺商品） |
+| `variants[].options` | object | 规格，例如 {"Color": "Black"}（商品详情和 Shopify 店铺商品） |
 | `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
 | `variants[].stock` | number \| null | 这个规格的库存 |
-| `stock` | number | 总库存 |
+| `stock` | number \| null | 总库存；京东各规格是这个规格的库存，亚马逊是默认卖家剩下的件数 |
 | `rank` | number | 在列表里的名次，翻页后接着往下数 |
 | `tags` | string[] | 促销、服务或商品标签 |
 
@@ -195,7 +195,7 @@ console.log(await res.json());
     "platform": "pinduoduo",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.025",
@@ -210,6 +210,7 @@ console.log(await res.json());
 
 ## 拼多多的其他接口
 
+- [拼多多百亿补贴查询](https://feedmcp.com/zh/apis/pinduoduo/products/subsidy/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0093
 - [拼多多店铺的商品](https://feedmcp.com/zh/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 
 ## 常见问题
@@ -224,7 +225,7 @@ console.log(await res.json());
 
 ### ID 或链接怎么找？
 
-店铺 ID 是一串数字：搜索结果里的 shop.id，也可以传带 mall_id= 的店铺链接。
+商品 ID 是商品链接里 goods_id= 后面的数字；店铺 ID 是搜索结果里的 shop.id，也可以传带 mall_id= 的店铺链接。
 
 ### 怎么取更多条？
 

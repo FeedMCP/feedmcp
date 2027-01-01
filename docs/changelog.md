@@ -9,9 +9,45 @@ canonical: "https://feedmcp.com/changelog/"
 
 Rates start at $0.003 per call or $0.0005 per item. Some endpoints may automatically use a higher backup tier. [See all current rates and backup tiers](https://feedmcp.com/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site)
 
+## 2027-01-01 · New SEO section: Google rankings, keywords, backlinks, website traffic and page audits
+
+30 new endpoints. Google Search: organic results, up to the top 30 in one call, plus People Also Ask, related searches and bulk search volume. Keywords: volume and difficulty in bulk, long-tail suggestions, AI prompt volume, and keyword data from Ahrefs and Semrush. Websites: ranking keywords, top pages, organic competitors, keyword gaps, backlinks, referring domains and anchor text, website overviews from Ahrefs and Semrush, and traffic, audience and similar sites from Similarweb. Google Trends: interest over time, keyword comparison, interest by region, related queries, trending searches and autocomplete. Pages: an SEO audit and a speed test. Some endpoints charge for a lookup that finds no data; their pages say so. New objects cover keywords, backlinks, anchor text, search results, interest over time and more. 311 endpoints on 45 platforms in all.
+
+## 2027-01-01 · AI answers: DeepSeek, Yuanbao, Claude, Grok and Meta AI
+
+5 new endpoints send your question to the DeepSeek, Yuanbao, Claude, Grok or Meta AI website and return the full answer with its sources; no answer, no charge. Meta AI takes about 30 seconds, Claude about 45, Grok 60 to 90, Yuanbao about two minutes, and DeepSeek seven to nine, so submit first and collect later. Claude gives no sources when it answers without searching the web. Grok also returns the searches it ran. 281 endpoints on 38 platforms in all.
+
+## 2027-01-01 · AI answers: Doubao and Qwen
+
+2 new endpoints send your question to the Doubao or Qwen website and return the full answer, the pages it used and the searches it ran; no answer, no charge. Qwen usually takes about 30 seconds; Doubao, asked without signing in, takes 30 seconds to four minutes. The AI answer object gains a `search_queries` field, empty for the other AIs for now. 276 endpoints on 38 platforms in all.
+
+## 2027-01-01 · 8 e-commerce endpoints: Shopee, Taobao search, Dewu search and more
+
+8 new endpoints: Shopee product search, product content with variants, and buyer reviews you can filter by stars, in Singapore, Malaysia, Thailand, the Philippines, Vietnam, Indonesia, Taiwan, Brazil and more; Taobao and Tmall product search with price after coupon and list price; Dewu search and price by size from its international store, in Korean won; everything a JD.com shop sells; and what a 1688 factory sells, with price tiers and units sold in the last year. Empty results are free. 274 endpoints on 38 platforms in all.
+
+## 2027-01-01 · 9 e-commerce endpoints: Taobao products, Douyin product search and more
+
+9 new endpoints: Taobao and Tmall product details with the price and stock of every variant; Douyin product search; Xiaohongshu product reviews; price, stock and purchase limit of every JD.com variant, billed per variant; a Pinduoduo subsidy check for up to 50 products at once; Xianyu seller listings and trending searches; Amazon US stock levels; and the TikTok Shop category list. Empty results are free. 266 endpoints on 37 platforms in all.
+
+## 2026-12-31 · Bing AI Mode, and faster answers from ChatGPT, Gemini and Google AI Mode
+
+1 new endpoint sends your question to Bing AI Mode and returns the full answer with the pages it cites. You can pick the country and language; most answers take 20 to 30 seconds, and no answer means no charge. ChatGPT now answers in about 30 seconds instead of five to six minutes, and Gemini and Google AI Mode usually finish within 30, with sources that point to the exact page. These three and Google AI Overview also retry on a second route at the same price when the first one has no answer. 257 endpoints on 36 platforms in all.
+
+## 2026-12-31 · 6 e-commerce endpoints: TikTok Shop best sellers, 1688 factory search, Dewu prices and more
+
+6 new endpoints: TikTok Shop best sellers (Mexico, Japan and six Southeast Asian countries), category products and creators; Kuaishou best sellers; 1688 factory search by product, with floor area, staff and fulfilment rate; and Dewu product prices, with the lowest, highest and retail price, style code and every size. Empty results are free. 256 endpoints on 36 platforms in all.
+
+## 2026-12-31 · 9 e-commerce endpoints: store offers, price history, shop catalogs and Shopify
+
+9 new endpoints: store offers, buyer reviews and a year of price history on Google Shopping; seller offers and a seller’s whole catalog on Amazon US; Walmart product details and category products; Etsy shop listings; and Shopify store products, which lists everything a store sells from its address. Empty results are free. 250 endpoints on 35 platforms in all.
+
+## 2026-12-31 · Google Shopping, Amazon price history, JD.com product details and 1688 reviews
+
+4 new endpoints: Google Shopping search, which compares prices across stores for one keyword in 42 countries and regions; Amazon price history, one row a day with the lowest and highest price on record; JD.com product details with price, stock, specs and the product ID of every variant; and 1688 product reviews, which you can narrow to negative ones or ones with photos. Empty results are free. 241 endpoints on 34 platforms in all.
+
 ## 2026-12-31 · GEO: answers and sources from ChatGPT, Gemini, Perplexity and three more AIs
 
-6 new endpoints send one question to ChatGPT, Google AI Overview, Google AI Mode, Gemini, Perplexity or Copilot and return the full answer with the sources it cites, as a new `answer` object. Slow answers come back as `processing` with a `task_id` to collect them later; you pay only when the answer arrives, once per answer. 237 endpoints on 33 platforms in all.
+6 new endpoints send one question to ChatGPT, Google AI Overview, Google AI Mode, Gemini, Perplexity or Copilot and return the full answer with the sources it cites, as a new `answer` object. Slow answers come back as `processing` with a `task_id` to collect them later; you pay only when the answer arrives, once per answer.
 
 ## 2026-12-31 · E-commerce data: Amazon, eBay, Etsy, Temu, AliExpress, Walmart, JD.com, 1688 and more
 

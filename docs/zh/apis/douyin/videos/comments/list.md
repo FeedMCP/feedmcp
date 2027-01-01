@@ -55,7 +55,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/videos/comments/list/"
 | `rating` | number \| null | 星级，1–5（只有商品评价） |
 | `variant` | string \| null | 买的规格（只有商品评价） |
 | `images` | string[] | 买家晒图（只有商品评价） |
-| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊和沃尔玛的商品评价） |
+| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊、沃尔玛和 Shopee 的商品评价） |
 
 ## 什么时候扣费
 
@@ -157,7 +157,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.003",
@@ -201,6 +201,7 @@ console.log(await res.json());
 - [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [抖音商品详情](https://feedmcp.com/zh/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [抖音商品搜索](https://feedmcp.com/zh/apis/douyin/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0124
 
 ## 常见问题
 

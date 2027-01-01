@@ -45,8 +45,8 @@ A Walmart product's buyer reviews: title, text, stars, date, helpful votes and v
 | `rating` | number \| null | Stars, 1–5 (product reviews only) |
 | `variant` | string \| null | Variant bought (product reviews only) |
 | `images` | string[] | Buyer photos (product reviews only) |
-| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon and Walmart reviews) |
-| `title` | string | Review title (Amazon and Walmart) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon, Walmart and Shopee reviews) |
+| `title` | string | Review title (Amazon, Walmart and Google Shopping) |
 
 ## When you are charged
 
@@ -150,7 +150,7 @@ The data below is made up; the shape is the real one.
     "platform": "walmart",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -166,6 +166,8 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 ## Other Walmart endpoints
 
 - [Walmart search](https://feedmcp.com/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Walmart product](https://feedmcp.com/apis/walmart/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
+- [Walmart category products](https://feedmcp.com/apis/walmart/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 
 ## Questions
 
@@ -179,7 +181,7 @@ No. Only public data is read.
 
 ### Where do I find the ID or link?
 
-A product ID is the number after /ip/ in a product link; the link itself works too.
+A product ID is the number after /ip/ in a product link; a category is the number at the end of a browse link, such as 3944_1089430_37807; the links themselves work too.
 
 ### How do I get more items?
 

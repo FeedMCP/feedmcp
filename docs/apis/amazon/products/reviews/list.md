@@ -46,9 +46,9 @@ The buyer reviews shown on an Amazon product page: title, text, stars, date, hel
 | `rating` | number \| null | Stars, 1–5 (product reviews only) |
 | `variant` | string \| null | Variant bought (product reviews only) |
 | `images` | string[] | Buyer photos (product reviews only) |
-| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon and Walmart reviews) |
-| `title` | string | Review title (Amazon and Walmart) |
-| `location` | string | Reviewer's province or country (JD.com, Amazon and AliExpress) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon, Walmart and Shopee reviews) |
+| `title` | string | Review title (Amazon, Walmart and Google Shopping) |
+| `location` | string | Reviewer's province or country (JD.com, 1688, Amazon and AliExpress) |
 
 ## When you are charged
 
@@ -76,7 +76,7 @@ r = requests.get(
     "https://api.feedmcp.com/v1/amazon/products/reviews/list",
     params={"id": "B07J2Z5DBM"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
-    timeout=30,
+    timeout=60,
 )
 print(r.json())
 ```
@@ -162,7 +162,7 @@ The data below is made up; the shape is the real one.
     "platform": "amazon",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -179,6 +179,10 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 - [Amazon search](https://feedmcp.com/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
 - [Amazon product](https://feedmcp.com/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
+- [Amazon price history](https://feedmcp.com/apis/amazon/products/price_history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [Amazon offers](https://feedmcp.com/apis/amazon/products/offers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [Amazon product stock](https://feedmcp.com/apis/amazon/products/stock/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0087
+- [Amazon seller products](https://feedmcp.com/apis/amazon/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.003
 - [Amazon best sellers](https://feedmcp.com/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [Amazon category products](https://feedmcp.com/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
 
@@ -194,7 +198,7 @@ No. Only public data is read.
 
 ### Where do I find the ID or link?
 
-A product ID is the ASIN: the 10 letters and digits after /dp/ in a product link; the link itself works too, and sets the country store.
+A product ID is the ASIN: the 10 letters and digits after /dp/ in a product link; the link itself works too, and sets the country store. A seller ID starts with A and follows seller= or me= in a link.
 
 ### How do I get more items?
 

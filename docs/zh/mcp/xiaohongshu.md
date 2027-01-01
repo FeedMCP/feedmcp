@@ -1,6 +1,6 @@
 ---
-title: "小红书 MCP 服务：24 个接口，让 Claude、Cursor 读小红书 | FeedMCP"
-description: "小红书远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 24 个小红书接口，每次 $0.025 起，免登录无封号风险。"
+title: "小红书 MCP 服务：25 个接口，让 Claude、Cursor 读小红书 | FeedMCP"
+description: "小红书远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 25 个小红书接口，每次 $0.0086 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/xiaohongshu/"
 ---
 [MCP](../mcp.md) / [小红书](../apis/xiaohongshu.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/xiaohongshu/"
 
 # 小红书 MCP 服务：让 Claude、Cursor 与 AI 直接读小红书数据
 
-一行配置把 **小红书 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **24 个小红书公开数据接口**。每次 **$0.025 起**，按次付费，失败不收费，无需小红书账号或 Cookie。
+一行配置把 **小红书 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **25 个小红书公开数据接口**。每次 **$0.0086 起**，按次付费，失败不收费，无需小红书账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -36,7 +36,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
-## 2. 在 AI 里可以覆盖的 24 个小红书接口
+## 2. 在 AI 里可以覆盖的 25 个小红书接口
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
@@ -64,6 +64,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 | [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.pgy.keywords.related` | 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费 | $0.06 |
 | [小红书商品搜索](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.shop.products.search` | 按关键词搜小红书商城的商品：标题、售价、原价、销量、是否有货、店铺和主图，每页约 20 个，可往后翻页 | $0.025 |
 | [小红书商品详情](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.shop.products.get` | 一个小红书商品的标题、售价、原价、销量、各规格的价格和有没有货、商品参数、主图和详情图、优惠，以及店铺评分和总销量 | $0.025 |
+| [小红书商品评价](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `xiaohongshu.shop.products.reviews.list` | 一个小红书商品的买家评价：内容、星级、日期、买的规格、图片、印象标签、点赞数和回复数，每页 20 条，可往后翻页 | $0.0086 |
 
 ## 3. 装好后直接对 AI 这样说
 
@@ -75,7 +76,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 ### 怎么在 Claude Code 或 Cursor 中安装小红书 MCP 服务？
 
-在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.025 起，失败不收费。
+在 Claude Code 中运行 `claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp --header "Authorization: Bearer $FEEDMCP_API_KEY"`，或在 Cursor 的 `~/.cursor/mcp.json` 中填入远程地址 `https://api.feedmcp.com/mcp`。ChatGPT、Claude 的连接器只填地址，用 OAuth 登录授权，不用 Key。寻找接口和查价格（`find`、`describe`）免费；调用数据接口（`call`）按次计费，每次 $0.0086 起，失败不收费。
 
 ### 使用小红书 MCP 需要我自己的小红书账号或 Cookie 吗？
 

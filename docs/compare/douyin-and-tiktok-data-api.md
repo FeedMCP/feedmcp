@@ -8,13 +8,13 @@ canonical: "https://feedmcp.com/compare/douyin-and-tiktok-data-api/"
 
 # Best Douyin data API in 2026: the official open platform, third-party APIs, DIY scrapers and FeedMCP compared
 
-**Short answer**: for Douyin videos, comments, accounts, search and creator data, a third-party pay-per-call API is the least work. Douyin's open platform is built around user authorization, so it mostly returns the authorizing account's own data, and video search needs a separate permission; a DIY scraper means maintaining `a_bogus` signatures, slider captchas and proxy pools forever. Among third parties, **TikHub** has about 330 Douyin endpoints (often several Web and App versions of one action) and charges per call; **JustOneAPI** documents 61 Douyin endpoints focused on Xingtu, live rooms and Douyin e-commerce, with prices shown only after sign-in; **FeedMCP** offers a curated set of 30 commonly used endpoints (12 Xingtu, 8 Ocean Engine Index), does not charge failed calls and lets every call carry a price cap; reviewing one creator (profile, latest 30 videos and the first page of comments on each) costs about $0.099, and watching 10 keywords for a month about $9.00. The same key and the same fields also cover TikTok, Xiaohongshu, YouTube and the rest of its 33 platforms, with one MCP address for AI agents.
+**Short answer**: for Douyin videos, comments, accounts, search and creator data, a third-party pay-per-call API is the least work. Douyin's open platform is built around user authorization, so it mostly returns the authorizing account's own data, and video search needs a separate permission; a DIY scraper means maintaining `a_bogus` signatures, slider captchas and proxy pools forever. Among third parties, **TikHub** has about 330 Douyin endpoints (often several Web and App versions of one action) and charges per call; **JustOneAPI** documents 61 Douyin endpoints focused on Xingtu, live rooms and Douyin e-commerce, with prices shown only after sign-in; **FeedMCP** offers a curated set of 31 commonly used endpoints (12 Xingtu, 8 Ocean Engine Index), does not charge failed calls and lets every call carry a price cap; reviewing one creator (profile, latest 30 videos and the first page of comments on each) costs about $0.099, and watching 10 keywords for a month about $9.00. The same key and the same fields also cover TikTok, Xiaohongshu, YouTube and the rest of its 45 platforms, with one MCP address for AI agents.
 
 ## Pick by need (the one-minute version)
 
 - Just videos, comments, accounts and search: any of the three third parties will do; the difference is in billing. FeedMCP does not charge failed calls and lets every call carry a price cap, so you know what a job costs before you run it.
 - Filtering creators by Xingtu rate cards, follower insights and cost efficiency: FeedMCP has 12 commonly used Xingtu endpoints (creator search, profile, rate card, follower and audience insights, reach, cost efficiency, similar creators and more), and a Douyin account maps straight to a Xingtu ID for its rate card.
-- Douyin alongside TikTok, Xiaohongshu, YouTube and Instagram: FeedMCP. All 33 platforms return the same post, comment and account fields, so you write one parser.
+- Douyin alongside TikTok, Xiaohongshu, YouTube and Instagram: FeedMCP. All 45 platforms return the same post, comment and account fields, so you write one parser.
 - Only your own brand account's data: use the Douyin open platform, the official and most authoritative source.
 - Letting an AI query Douyin from Claude, Cursor or WorkBuddy: all three third parties offer a remote MCP server. TikHub uses one address per platform with 329 tools for Douyin alone; JustOneAPI and FeedMCP use one address each, and FeedMCP exposes only 4 tools, so the agent looks things up in the catalog before calling and spends less context.
 
@@ -22,7 +22,7 @@ canonical: "https://feedmcp.com/compare/douyin-and-tiktok-data-api/"
 
 | Option | Douyin coverage | Billing | Failed calls and spend control | Free trial | AI / MCP |
 | --- | --- | --- | --- | --- | --- |
-| **FeedMCP** | 30 endpoints: 10 core (videos, comments and replies, accounts, search, trending, daily account data), 12 Xingtu, 8 Ocean Engine Index | Per call, every endpoint's price published; reviewing one creator (33 calls) costs about $0.099 | Failed calls free; a price cap on every call and a spending limit per key | $0.10 on sign-up, no card | One address for all 33 platforms, 4 tools; OAuth supported |
+| **FeedMCP** | 31 endpoints: 11 core (videos, comments and replies, accounts, search, trending, daily account data), 12 Xingtu, 8 Ocean Engine Index | Per call, every endpoint's price published; reviewing one creator (33 calls) costs about $0.099 | Failed calls free; a price cap on every call and a spending limit per key | $0.10 on sign-up, no card | One address for all 45 platforms, 4 tools; OAuth supported |
 | **TikHub** | About 330 endpoints across Web, App V3, search, billboard, Xingtu, Ocean Engine Index, DOU+ and more, often several versions of one action | Per call (unit prices on its pricing page) | Failed-call billing not stated on the pricing page; no per-call cap documented | $0.05 on sign-up (about 50 calls); some endpoints excluded | One address per platform, 329 Douyin tools; API key |
 | **JustOneAPI** | 61 in its docs, covering core data, Xingtu, live rooms, e-commerce and Douyin Index | Prices shown after sign-in | Failed-call billing not stated on its site or docs | Free online trial after sign-up | One address; OAuth or API token |
 | Douyin open platform (official) | Built around user authorization: the authorizing account's profile, follower insights and video data; video and image-post search need separate permissions; no endpoint for comments on arbitrary videos or Xingtu rate cards | Developer registration, an app and review | — | — | None |
@@ -74,7 +74,7 @@ Failed calls are not charged; current prices are in the [Douyin endpoint catalog
 
 ## What about TikTok
 
-TikTok's official Research API is open only to approved academic researchers, and its Commercial Content API covers ads and other commercial content, so neither fits product or business analysis. FeedMCP has 15 TikTok endpoints: videos, comments and replies, accounts, search and trending searches, plus the TikTok ad library, TikTok Shop products and reviews, and video transcripts ($0.006 a call). They share the key and the fields with the Douyin endpoints, so a cross-border team can watch Douyin and TikTok side by side.
+TikTok's official Research API is open only to approved academic researchers, and its Commercial Content API covers ads and other commercial content, so neither fits product or business analysis. FeedMCP has 19 TikTok endpoints: videos, comments and replies, accounts, search and trending searches, plus the TikTok ad library, TikTok Shop products and reviews, and video transcripts ($0.006 a call). They share the key and the fields with the Douyin endpoints, so a cross-border team can watch Douyin and TikTok side by side.
 
 ## Sources
 
@@ -97,8 +97,8 @@ All checked on 2026-12-09. Prices and endpoints change, so confirm on each vendo
 
 ## Next steps
 
-- [All 30 Douyin endpoints and prices](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
-- [All 15 TikTok endpoints](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [All 31 Douyin endpoints and prices](https://feedmcp.com/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
+- [All 19 TikTok endpoints](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [Call the Douyin API from Python](https://feedmcp.com/guides/douyin-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [FeedMCP vs TikHub](https://feedmcp.com/compare/feedmcp-vs-tikhub/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)
 - [FeedMCP vs JustOneAPI](https://feedmcp.com/compare/feedmcp-vs-justoneapi/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-compare)

@@ -1,6 +1,6 @@
 ---
-title: "Kuaishou MCP Server: 8 Endpoints for AI Agents | FeedMCP"
-description: "Kuaishou remote MCP server for Claude Code, Cursor & Codex: 8 endpoints from $0.003/call, set up with one command."
+title: "Kuaishou MCP Server: 9 Endpoints for AI Agents | FeedMCP"
+description: "Kuaishou remote MCP server for Claude Code, Cursor & Codex: 9 endpoints from $0.003/call, set up with one command."
 canonical: "https://feedmcp.com/mcp/kuaishou/"
 ---
 [MCP](../mcp.md) / [Kuaishou](../apis/kuaishou.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/mcp/kuaishou/"
 
 # Kuaishou MCP Server: Let Claude, Cursor & AI Agents Read Kuaishou Data
 
-Connect the **Kuaishou MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **8 Kuaishou public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no Kuaishou login or cookies needed.
+Connect the **Kuaishou MCP server** (via FeedMCP's hosted Streamable HTTP endpoint `https://api.feedmcp.com/mcp`) to Claude, ChatGPT, Claude Code, Cursor, Codex or Windsurf in one command and query **9 Kuaishou public data endpoints** in plain language. OAuth 2.1 or API key, 4 compact tools (no context bloat), from **$0.003/call**, failed calls free, no Kuaishou login or cookies needed.
 
 ## 1. Add the MCP server to your AI
 
@@ -36,7 +36,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) for **$0.10 free trial credit** (no card) and create a spend-capped key for your agent. For WorkBuddy, DeepSeek, ChatGPT, Windsurf, Dify, n8n and OpenClaw, see all [15 AI client guides](https://feedmcp.com/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp).
 
-## 2. All 8 Kuaishou endpoints available via MCP
+## 2. All 9 Kuaishou endpoints available via MCP
 
 | Endpoint | ID | What it returns | Price |
 | --- | --- | --- | --- |
@@ -46,6 +46,7 @@ Need an API key? Sign up in the [console](https://feedmcp.com/console/keys/?utm_
 | [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `kuaishou.users.get` | An account: name, Kuaishou ID, bio, avatar, verification, followers, following, videos and likes | $0.03 |
 | [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `kuaishou.users.videos.list` | An account's videos, newest first, with plays, page by page | $0.03 |
 | [Kuaishou trending](https://feedmcp.com/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `kuaishou.trends.list` | Kuaishou trending terms and their heat right now | $0.003 |
+| [Kuaishou Shop best sellers](https://feedmcp.com/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `kuaishou.shop.bestsellers.list` | The products selling best on Kuaishou right now, the whole list in one call (up to 50): rank, title, price, popularity, positive review rate, shop ID and image | $0.003 |
 | [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `kuaishou.videos.comments.replies.list` | Replies under one Kuaishou comment: text, time, author and likes, page by page | $0.003 |
 | [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-mcp) | `kuaishou.users.search` | Find Kuaishou accounts by keyword: numeric user ID, name, avatar, bio, verification, followers and videos, 20 a page | $0.03 |
 

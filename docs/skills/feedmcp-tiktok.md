@@ -1,16 +1,17 @@
 ---
 title: "TikTok data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's TikTok data Agent Skill: use it when the user needs public TikTok data. Claude, Codex, Cursor and other agents call 15 endpoints step by step. Failed calls are free."
+description: "FeedMCP's TikTok data Agent Skill: use it when the user needs public TikTok data. Claude, Codex, Cursor and other agents call 19 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-tiktok/"
 ---
 # TikTok data (Agent Skill)
 
-FeedMCP's TikTok data Agent Skill: use it when the user needs public TikTok data. Claude, Codex, Cursor and other agents call 15 endpoints step by step. Failed calls are free.
+FeedMCP's TikTok data Agent Skill: use it when the user needs public TikTok data. Claude, Codex, Cursor and other agents call 19 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
 - Look up this TikTok creator
 - How is this product selling on TikTok Shop?
+- What sells best on TikTok Shop Malaysia right now?
 - Search the TikTok ad library for this brand
 
 ## Endpoints used
@@ -29,6 +30,10 @@ FeedMCP's TikTok data Agent Skill: use it when the user needs public TikTok data
 | [`tiktok.shop.products.get`](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok Shop product | $0.006 |
 | [`tiktok.shop.products.reviews.list`](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok Shop product reviews | $0.006 |
 | [`tiktok.shop.sellers.products.list`](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok Shop seller products | $0.006 |
+| [`tiktok.shop.bestsellers.list`](https://feedmcp.com/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok Shop best sellers | $0.003 |
+| [`tiktok.shop.categories.products.list`](https://feedmcp.com/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok Shop category products | $0.003 |
+| [`tiktok.shop.categories.list`](https://feedmcp.com/apis/tiktok/shop/categories/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok Shop categories | $0.003 |
+| [`tiktok.shop.creators.get`](https://feedmcp.com/apis/tiktok/shop/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok Shop creator | $0.003 |
 | [`tiktok.videos.comments.replies.list`](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok comment replies | $0.003 |
 | [`tiktok.users.search`](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok account search | $0.003 |
 | [`tiktok.videos.transcript.get`](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | TikTok transcript | $0.006 |

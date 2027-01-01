@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/docs/"
 ---
 # Docs
 
-One HTTP interface for public data from 33 platforms, with one set of parameter names, one response shape and one error shape.
+One HTTP interface for public data from 45 platforms, with one set of parameter names, one response shape and one error shape.
 
 | Page | What is in it |
 | --- | --- |
@@ -19,8 +19,8 @@ One HTTP interface for public data from 33 platforms, with one set of parameter 
 
 ## Interactive API docs & official SDKs
 
-- **Apifox Interactive Docs (Chinese, 237 endpoints)**: [feedmcp.apifox.cn](https://feedmcp.apifox.cn)
-- **Official Python SDK (zero dependencies)**: `pip install feedmcp-sdk` ([PyPI](https://pypi.org/project/feedmcp-sdk/) · [GitHub](https://github.com/FeedMCP/feedmcp) · [237-endpoint reference](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md))
+- **Apifox Interactive Docs (Chinese, 311 endpoints)**: [feedmcp.apifox.cn](https://feedmcp.apifox.cn)
+- **Official Python SDK (zero dependencies)**: `pip install feedmcp-sdk` ([PyPI](https://pypi.org/project/feedmcp-sdk/) · [GitHub](https://github.com/FeedMCP/feedmcp) · [311-endpoint reference](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md))
 - **Official JS / TS SDK (zero dependencies)**: `npm install feedmcp` ([npm](https://www.npmjs.com/package/feedmcp))
 
 For AI agents: [llms.txt](https://feedmcp.com/llms.txt), [llms-full.txt](https://feedmcp.com/llms-full.txt), [agents.md](https://feedmcp.com/agents.md), [openapi.json](https://feedmcp.com/openapi.json).

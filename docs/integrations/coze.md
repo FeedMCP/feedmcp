@@ -8,14 +8,14 @@ canonical: "https://feedmcp.com/integrations/coze/"
 
 # Connect Coze China (now TRAE Lite) to Xiaohongshu, Douyin & WeChat Data with an MCP Plugin
 
-Coze China (coze.cn) was renamed TRAE Lite on December 11, 2026. Accounts with the Resource library can create a plugin from the FeedMCP MCP server and use it in agents and workflows to read public data from Xiaohongshu, Douyin, WeChat and 30 more platforms. In TRAE Lite coding, store your key as an environment variable and let the AI call the FeedMCP REST API.
+Coze China (coze.cn) was renamed TRAE Lite on December 11, 2026. Accounts with the Resource library can create a plugin from the FeedMCP MCP server and use it in agents and workflows to read public data from Xiaohongshu, Douyin, WeChat and 42 more platforms. In TRAE Lite coding, store your key as an environment variable and let the AI call the FeedMCP REST API.
 
 | Item | Value |
 | --- | --- |
 | Method | MCP plugin (Resource library), or env variable + REST API (TRAE Lite coding) |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| Coverage | 33 platforms · 237 endpoints |
+| Coverage | 45 platforms · 311 endpoints |
 | Billing | Pay per call (from $0.0005), failures free, $0.10 trial credit ($10 min top-up, Alipay supported) |
 
 ## Setup steps
@@ -68,7 +68,7 @@ curl -i https://api.feedmcp.com/v1/catalog/status
 ## Tips & guardrails
 
 - The plugin stores your own key. **Don't list it in the plugin store**, or other people's calls will spend your balance. Give the key a spend cap.
-- Don't import the whole `openapi.json` as a Coze plugin: it has 237 endpoints, while the MCP plugin has only 4 tools. The model finds the endpoint with `find` and fetches data with `call`, so it picks the right one more often.
+- Don't import the whole `openapi.json` as a Coze plugin: it has 311 endpoints, while the MCP plugin has only 4 tools. The model finds the endpoint with `find` and fetches data with `call`, so it picks the right one more often.
 
 ## Questions
 
@@ -82,7 +82,7 @@ Set a total spend cap on the API key in the console, and use `X-Max-Price` / `ma
 
 ### Which platforms can Coze China (now TRAE Lite) read through FeedMCP?
 
-All 33 platforms and 237 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
+All 45 platforms and 311 endpoints: TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, Taobao, 1688, Pinduoduo, Xianyu (Goofish), Dewu (POIZON), Amazon, eBay, Etsy, Temu, Shopee, AliExpress, Walmart, Alibaba.com, Google Shopping, Shopify, Google Search, Google Trends, Similarweb, Ahrefs, Semrush, SEO Keywords & Backlinks, Web Page Checks and AI answers (GEO). See [all endpoints](https://feedmcp.com/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-integrations).
 
 ### How should users in mainland China connect Coze China (now TRAE Lite) to FeedMCP?
 

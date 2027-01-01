@@ -1,28 +1,30 @@
 ---
 title: "拼多多数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「拼多多数据」Agent Skill：用户需要拼多多的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「拼多多数据」Agent Skill：用户需要拼多多的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 3 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-pinduoduo/"
 ---
 # 拼多多数据（Agent Skill）
 
-FeedMCP 的「拼多多数据」Agent Skill：用户需要拼多多的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。
+FeedMCP 的「拼多多数据」Agent Skill：用户需要拼多多的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 3 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 在拼多多搜保温杯，按销量列出券后价
 - 这家拼多多店铺在卖什么？
 - 比一比这几款在拼多多的价格
+- 这几个拼多多商品在不在百亿补贴里？
 
 ## 用到的接口
 
 | 接口 | 用途 | 价格 |
 | --- | --- | --- |
 | [`pinduoduo.products.search`](https://feedmcp.com/zh/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 拼多多商品搜索 | $0.025 |
+| [`pinduoduo.products.subsidy.list`](https://feedmcp.com/zh/apis/pinduoduo/products/subsidy/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 拼多多百亿补贴查询 | $0.0093 |
 | [`pinduoduo.shops.products.list`](https://feedmcp.com/zh/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 拼多多店铺的商品 | $0.025 |
 
 ## 做法
 
-1. 先看用户给的是什么。店铺 ID 是一串数字：搜索结果里的 shop.id，也可以传带 mall_id= 的店铺链接
+1. 先看用户给的是什么。商品 ID 是商品链接里 goods_id= 后面的数字；店铺 ID 是搜索结果里的 shop.id，也可以传带 mall_id= 的店铺链接
 2. 从表里选和问题对应的接口；通过 MCP 时，用 `describe` 免费查看参数。
 3. 列表类接口用返回的 cursor 翻页，够用就停。
 4. 用结果里的数据和链接回答，并说明花了多少钱。

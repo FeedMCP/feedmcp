@@ -1,17 +1,18 @@
 ---
 title: "Douyin data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 30 endpoints step by step. Failed calls are free."
+description: "FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 31 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-douyin/"
 ---
 # Douyin data (Agent Skill)
 
-FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 30 endpoints step by step. Failed calls are free.
+FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data. Claude, Codex, Cursor and other agents call 31 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
 - Export every video from this Douyin creator
 - This creator's Xingtu rate
 - Douyin index for this keyword
+- Search the Douyin shop for vacuum flasks with prices
 
 ## Endpoints used
 
@@ -47,6 +48,7 @@ FeedMCP's Douyin data Agent Skill: use it when the user needs public Douyin data
 | [`douyin.index.creators.videos.list`](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin creator top videos | $0.003 |
 | [`douyin.users.history`](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin account daily figures | $0.003 |
 | [`douyin.shop.products.get`](https://feedmcp.com/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin shop product | $0.025 |
+| [`douyin.shop.products.search`](https://feedmcp.com/apis/douyin/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Douyin shop product search | $0.0124 |
 
 ## Steps
 

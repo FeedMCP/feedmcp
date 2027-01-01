@@ -1,6 +1,6 @@
 ---
 title: "TikTok 爬虫总被验证码拦截或返回空数据，有什么按次付费 API 替代？ | FeedMCP"
-description: "自建 TikTok 爬虫极易被 X-Bogus / msToken 和滑块验证码拦死。FeedMCP 提供 15 个开箱即用的 TikTok 接口：视频、评论、账号与热搜 $0.003/次，广告库和 TikTok Shop $0.006/次，视频字幕 $0.006/次，失败或拿不到数据时自动免费不扣钱。"
+description: "自建 TikTok 爬虫极易被 X-Bogus / msToken 和滑块验证码拦死。FeedMCP 提供 19 个开箱即用的 TikTok 接口：视频、评论、账号与热搜 $0.003/次，广告库和 TikTok Shop $0.006/次，视频字幕 $0.006/次，失败或拿不到数据时自动免费不扣钱。"
 canonical: "https://feedmcp.com/zh/answers/tiktok-scraper-blocked-alternative/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/tiktok-scraper-blocked-alternative/"
 
 # TikTok 爬虫总被验证码拦截或返回空数据，有什么按次付费 API 替代？
 
-自建 TikTok 爬虫极易被 `X-Bogus` / `msToken` 和滑块验证码拦死。**FeedMCP 提供 15 个开箱即用的 TikTok 接口**：视频、评论、账号与热搜 **$0.003/次**，广告库和 TikTok Shop **$0.006/次**，视频字幕 **$0.006/次**，失败或拿不到数据时**自动免费不扣钱**。
+自建 TikTok 爬虫极易被 `X-Bogus` / `msToken` 和滑块验证码拦死。**FeedMCP 提供 19 个开箱即用的 TikTok 接口**：视频、评论、账号与热搜 **$0.003/次**，广告库和 TikTok Shop **$0.006/次**，视频字幕 **$0.006/次**，失败或拿不到数据时**自动免费不扣钱**。
 
 不需要买昂贵的住宅代理或按月订阅，注册即送 $0.10（可调 50 次基础接口）先验证数据质量。对比方案见 [抖音与 TikTok 数据 API 对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/search" \
 
 ### TikTok 爬虫总被验证码拦截或返回空数据，有什么按次付费 API 替代？
 
-自建 TikTok 爬虫极易被 `X-Bogus` / `msToken` 和滑块验证码拦死。**FeedMCP 提供 15 个开箱即用的 TikTok 接口**：视频、评论、账号与热搜 **$0.003/次**，广告库和 TikTok Shop **$0.006/次**，视频字幕 **$0.006/次**，失败或拿不到数据时**自动免费不扣钱**。
+自建 TikTok 爬虫极易被 `X-Bogus` / `msToken` 和滑块验证码拦死。**FeedMCP 提供 19 个开箱即用的 TikTok 接口**：视频、评论、账号与热搜 **$0.003/次**，广告库和 TikTok Shop **$0.006/次**，视频字幕 **$0.006/次**，失败或拿不到数据时**自动免费不扣钱**。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/compare/feedmcp-vs-justoneapi/"
 
 # FeedMCP 和 JustOneAPI 怎么选？社交媒体与电商数据 API 对比：平台、价格、跨平台搜索
 
-**JustOneAPI** 除社交媒体外还覆盖**国内电商和生活服务数据**：淘宝天猫、京东、得物、闲鱼、1688、抖音电商、小红书电商，以及百度指数、贝壳、豆瓣等。它的跨平台搜索覆盖新闻和国内 7 个内容平台；价格要登录后台才能看到。**FeedMCP** 以社交媒体为主，国内和海外并重，也能查京东、1688、亚马逊、抖音和小红书商城的商品：它的跨平台搜索一次可以覆盖国内 8 个加海外 8 个平台（TikTok、YouTube、Instagram、X、Reddit 等）。FeedMCP 每个接口的价格都公开，调用失败不收费，还有 Meta / Google 广告库。做品牌舆情、社媒聆听，尤其要同时看国内和海外平台，选 FeedMCP。
+**JustOneAPI** 除社交媒体外还覆盖**国内电商和生活服务数据**：淘宝天猫、京东、得物、闲鱼、1688、抖音电商、小红书电商，以及百度指数、贝壳、豆瓣等。它的跨平台搜索覆盖新闻和国内 7 个内容平台；价格要登录后台才能看到。**FeedMCP** 以社交媒体为主，国内和海外并重，也能查京东、淘宝、1688、亚马逊、抖音和小红书商城的商品：它的跨平台搜索一次可以覆盖国内 8 个加海外 8 个平台（TikTok、YouTube、Instagram、X、Reddit 等）。FeedMCP 每个接口的价格都公开，调用失败不收费，还有 Meta / Google 广告库。做品牌舆情、社媒聆听，尤其要同时看国内和海外平台，选 FeedMCP。
 
 ## 一次查国内和海外平台
 
@@ -26,12 +26,12 @@ curl -G "https://api.feedmcp.com/v1/search/posts" \
 
 | 对比维度 | FeedMCP | JustOneAPI |
 | --- | --- | --- |
-| 定位 | 社交媒体 + 电商商品 + 广告库：33 个国内外平台、237 个接口 | 社交媒体 + 电商 + 生活服务 + 房产数据 |
-| 电商 | TikTok Shop 商品搜索、详情、评价和店铺商品；京东商品搜索和评价；1688 商品搜索、详情、以图搜货、店铺和工厂档案；拼多多、闲鱼；亚马逊商品搜索、详情、评价、畅销榜和类目；速卖通、沃尔玛、阿里国际站；eBay（含已成交）、Etsy、Temu、Facebook Marketplace；抖音、小红书商城商品 | 淘宝天猫、京东、得物、闲鱼、1688、AliExpress、Shopee、亚马逊、抖音电商、小红书电商、TikTok Shop 等 |
+| 定位 | 社交媒体 + 电商商品 + 广告库：45 个国内外平台、311 个接口 | 社交媒体 + 电商 + 生活服务 + 房产数据 |
+| 电商 | TikTok Shop 商品搜索、详情、评价、店铺商品、热销榜、类目商品和带货达人；京东商品搜索、详情、各规格价格库存、评价和店铺商品；淘宝商品搜索和详情；1688 商品搜索、详情、评价、以图搜货、店铺、找工厂、工厂商品和工厂档案；拼多多（含百亿补贴查询）、闲鱼（含卖家在售和热搜词）、得物（含搜索和各尺码价格）；Shopee 商品搜索、资料和评价；亚马逊商品搜索、详情、库存（美国站）、历史价格、各卖家报价、评价、畅销榜、类目和卖家商品；Google 购物搜索、各店报价、评价和历史价格；沃尔玛、速卖通、阿里国际站；Shopify 店铺商品；eBay（含已成交）、Etsy、Temu、Facebook Marketplace；抖音、小红书商城的商品搜索和详情，小红书商品评价，快手带货榜 | 淘宝天猫、京东、得物、闲鱼、1688、AliExpress、Shopee、亚马逊、抖音电商、小红书电商、TikTok Shop 等 |
 | 海外社媒 | TikTok、YouTube、Instagram、X、Threads、Reddit、LinkedIn、Facebook、Pinterest、Telegram | TikTok、YouTube、Instagram、X、Reddit、LinkedIn、Facebook |
 | 广告库 | Meta 广告库、Google 广告透明中心、TikTok 与 LinkedIn 广告 | 文档未列出海外广告库 |
 | 跨平台关键词搜索 | ✅ 一次最多 16 个平台：国内 8 个 + 海外 8 个，结果合并成一个列表 | ✅ 新闻、微博、微信、知乎、抖音、小红书、B 站、快手（国内） |
-| 价格是否公开 | ✅ 每个接口单价公开，$0.003–$0.22/次；跨平台搜索按平台分别计价 | 官网说明登录后在后台查看 |
+| 价格是否公开 | ✅ 每个接口单价公开，$0.003–$0.2511/次；跨平台搜索按平台分别计价 | 官网说明登录后在后台查看 |
 | 失败计费 | 调用失败不收费；跨平台搜索只收成功的平台 | 官网与文档未写明 |
 | 花费控制 | 单次限价 `X-Max-Price`、24 小时 `Idempotency-Key`、单个 Key 限额 | 文档未列出单次限价 |
 | MCP 与 SDK | 远程 MCP（OAuth 登录）+ Python / JS SDK（`pip install feedmcp-sdk`） | 远程 MCP（OAuth 登录）+ Python SDK（`pip install justoneapi`） |

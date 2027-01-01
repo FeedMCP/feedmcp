@@ -1,28 +1,31 @@
 ---
 title: "沃尔玛数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「沃尔玛数据」Agent Skill：用户需要沃尔玛的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「沃尔玛数据」Agent Skill：用户需要沃尔玛的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 4 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-walmart/"
 ---
 # 沃尔玛数据（Agent Skill）
 
-FeedMCP 的「沃尔玛数据」Agent Skill：用户需要沃尔玛的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。
+FeedMCP 的「沃尔玛数据」Agent Skill：用户需要沃尔玛的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 4 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 在沃尔玛搜空气炸锅，列出价格和评分
 - 这个沃尔玛商品的评价在抱怨什么？
 - 比一比沃尔玛和亚马逊的价格
+- 沃尔玛这个类目里什么卖得最好？
 
 ## 用到的接口
 
 | 接口 | 用途 | 价格 |
 | --- | --- | --- |
 | [`walmart.products.search`](https://feedmcp.com/zh/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 沃尔玛商品搜索 | $0.006 |
+| [`walmart.products.get`](https://feedmcp.com/zh/apis/walmart/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 沃尔玛商品详情 | $0.003 |
+| [`walmart.categories.products.list`](https://feedmcp.com/zh/apis/walmart/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 沃尔玛类目商品 | $0.003 |
 | [`walmart.products.reviews.list`](https://feedmcp.com/zh/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 沃尔玛商品评价 | $0.006 |
 
 ## 做法
 
-1. 先看用户给的是什么。商品 ID 是商品链接 /ip/ 后面的数字；也可以直接传商品链接
+1. 先看用户给的是什么。商品 ID 是商品链接 /ip/ 后面的数字；类目是类目链接末尾的数字，例如 3944_1089430_37807；也可以直接传链接
 2. 从表里选和问题对应的接口；通过 MCP 时，用 `describe` 免费查看参数。
 3. 列表类接口用返回的 cursor 翻页，够用就停。
 4. 用结果里的数据和链接回答，并说明花了多少钱。

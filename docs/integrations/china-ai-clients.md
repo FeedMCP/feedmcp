@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/integrations/china-ai-clients/"
 
 # Chinese AI clients that work with FeedMCP: compatibility list
 
-Doubao Work, QwenWork, Coze, Trae, CodeBuddy, WorkBuddy, Cherry Studio, Dify and Lingma can all connect to the FeedMCP remote MCP server (`https://api.feedmcp.com/mcp`) and read public data from Xiaohongshu, Douyin, WeChat, Bilibili, Zhihu, Weibo and the rest of 33 platforms. Setup paths below were checked against each vendor's official docs (December 2026).
+Doubao Work, QwenWork, Coze, Trae, CodeBuddy, WorkBuddy, Cherry Studio, Dify and Lingma can all connect to the FeedMCP remote MCP server (`https://api.feedmcp.com/mcp`) and read public data from Xiaohongshu, Douyin, WeChat, Bilibili, Zhihu, Weibo and the rest of 45 platforms. Setup paths below were checked against each vendor's official docs (December 2026).
 
 | Client | Method | Sign-in | Where to set it up | Instructions |
 | --- | --- | --- | --- | --- |

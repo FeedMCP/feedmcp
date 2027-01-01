@@ -1,12 +1,12 @@
 # FeedMCP
 
-> FeedMCP connects 33 social and e-commerce platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (72% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 237 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO). (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
+> FeedMCP connects 45 social and e-commerce platforms and ad libraries through one MCP server and REST API. Pure pay-per-call with no monthly subscription, from $0.0005/item and $0.003/call (64% of endpoints ≤ $0.006/call: TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends at $0.003/call; Xiaohongshu, Douyin main search and WeChat transparently priced by upstream cost at $0.03–$0.04/call). Failed calls are free. New users get $0.10 in free trial credit, no card required. 311 public data endpoints share one set of parameter names, response format and error format. Coverage includes TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, Taobao, 1688, Pinduoduo, Xianyu (Goofish), Dewu (POIZON), Amazon, eBay, Etsy, Temu, Shopee, AliExpress, Walmart, Alibaba.com, Google Shopping, Shopify, Google Search, Google Trends, Similarweb, Ahrefs, Semrush, SEO Keywords & Backlinks, Web Page Checks and AI answers (GEO). (FeedMCP provides social data APIs and is unrelated to similarly named RSS tools.)
 
-Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/zh/llms.txt
+Catalog revision a0cc8800aa84cbc8, price book 11. 中文：https://feedmcp.com/zh/llms.txt
 
 ## Call it
 
-- Pricing tiers at a glance: each call returns a normalized page of 20–50 items, with 72% of endpoints ≤ $0.006/call (TikTok, YouTube, Weibo, Zhihu, Bilibili search & Douyin comments/trends $0.003/call ≈ $0.0001/item; Reddit/LinkedIn/Facebook/Ad Libraries $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), and $0.00 on failures, timeouts or 404s.
+- Pricing tiers at a glance: each call returns a normalized page of 20–50 items, with 64% of endpoints ≤ $0.006/call (TikTok, YouTube, Weibo, Zhihu, Bilibili search & Douyin comments/trends $0.003/call ≈ $0.0001/item; Reddit/LinkedIn/Facebook/Ad Libraries $0.006/call; Xiaohongshu/Douyin main search/WeChat $0.03–$0.04/call), and $0.00 on failures, timeouts or 404s.
 - Base URL `https://api.feedmcp.com`. The key goes in `Authorization: Bearer $FEEDMCP_API_KEY`, never in the URL. An OAuth access token (fmo_…) works in the same header and is billed the same way.
 - Get a free $0.10 trial API key (no card): https://feedmcp.com/console/keys/?utm_source=llms_txt
 - An endpoint ID with dots as slashes is its path: `douyin.videos.comments.list` → `GET /v1/douyin/videos/comments/list`. Parameters in the query string, or POST JSON.
@@ -55,6 +55,10 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/): `tiktok.shop.products.get`, $0.006. One TikTok Shop product: title, description, images, price, list price, price and stock of each variant, units sold, rating, reviews, category, and the shop's rating, followers and total sales
 - [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/): `tiktok.shop.products.reviews.list`, $0.006. A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page
 - [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/): `tiktok.shop.sellers.products.list`, $0.006. A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page
+- [TikTok Shop best sellers](https://feedmcp.com/apis/tiktok/shop/bestsellers/list/): `tiktok.shop.bestsellers.list`, $0.003. Hot-selling products of one country store by total units sold, the whole list in one call (up to 50): rank, title, price, list price, units sold, rating, reviews, shop and image. Mexico, Japan and six Southeast Asian countries
+- [TikTok Shop category products](https://feedmcp.com/apis/tiktok/shop/categories/products/list/): `tiktok.shop.categories.products.list`, $0.003. Products in one TikTok Shop category: title, price, list price, units sold, rating, reviews, shop and image, by country store, 10–20 a page, page by page
+- [TikTok Shop categories](https://feedmcp.com/apis/tiktok/shop/categories/list/): `tiktok.shop.categories.list`, $0.003. Every first- and second-level TikTok Shop category, about 240: ID, English name, parent, link and image; the ID goes straight into the category products endpoint and is the same in every country store
+- [TikTok Shop creator](https://feedmcp.com/apis/tiktok/shop/creators/get/): `tiktok.shop.creators.get`, $0.003. How a TikTok creator sells: followers, products in the showcase, total units sold, average views, the categories they sell in and bio
 - [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/): `tiktok.videos.comments.replies.list`, $0.003. Replies under one TikTok comment: text, time, author and likes, page by page
 - [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/): `tiktok.users.search`, $0.003. Find TikTok accounts by keyword: username, name, bio, avatar, verification, followers, following, videos and likes, 20 a page
 - [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/): `tiktok.videos.transcript.get`, $0.006. What is said in a TikTok video: full text and timed segments; TikTok captions first, AI transcription for videos up to two minutes otherwise
@@ -196,6 +200,7 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/): `xiaohongshu.pgy.keywords.related`, $0.06. What people search on Xiaohongshu before and after a keyword, with each word’s search index, for topic ideas. Niche words may have none; an empty list is not charged
 - [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/): `xiaohongshu.shop.products.search`, $0.025. Search products in the Xiaohongshu (RedNote) shop: title, price, list price, units sold, stock, shop and image, about 20 a page, page by page
 - [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/): `xiaohongshu.shop.products.get`, $0.025. One Xiaohongshu shop product: title, price, list price, units sold, price and availability of each variant, attributes, images, promotions, and the shop's rating and total sales
+- [Xiaohongshu product reviews](https://feedmcp.com/apis/xiaohongshu/shop/products/reviews/list/): `xiaohongshu.shop.products.reviews.list`, $0.0086. A Xiaohongshu product's buyer reviews: text, stars, date, variant bought, photos, impression tags, likes and replies, 20 a page, page by page
 
 ### Douyin
 
@@ -229,6 +234,7 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/): `douyin.index.creators.videos.list`, $0.003. A creator’s top videos over up to 30 days, by likes, comments, shares, new followers, index or newest, 12 per ranking
 - [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/): `douyin.users.history`, $0.003. A Douyin account’s new likes, videos, comments or shares for each recent day
 - [Douyin shop product](https://feedmcp.com/apis/douyin/shop/products/get/): `douyin.shop.products.get`, $0.025. One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop
+- [Douyin shop product search](https://feedmcp.com/apis/douyin/shop/products/search/): `douyin.shop.products.search`, $0.0124. Search Douyin shop products by keyword: title, price, image, shop and search position, plus sales in the last 30 days, positive-review rate and category when the platform gives them. First page only, about 10–30 products
 
 ### Kuaishou
 
@@ -238,6 +244,7 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/): `kuaishou.users.get`, $0.03. An account: name, Kuaishou ID, bio, avatar, verification, followers, following, videos and likes
 - [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/): `kuaishou.users.videos.list`, $0.03. An account's videos, newest first, with plays, page by page
 - [Kuaishou trending](https://feedmcp.com/apis/kuaishou/trends/list/): `kuaishou.trends.list`, $0.003. Kuaishou trending terms and their heat right now
+- [Kuaishou Shop best sellers](https://feedmcp.com/apis/kuaishou/shop/bestsellers/list/): `kuaishou.shop.bestsellers.list`, $0.003. The products selling best on Kuaishou right now, the whole list in one call (up to 50): rank, title, price, popularity, positive review rate, shop ID and image
 - [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/): `kuaishou.videos.comments.replies.list`, $0.003. Replies under one Kuaishou comment: text, time, author and likes, page by page
 - [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/): `kuaishou.users.search`, $0.03. Find Kuaishou accounts by keyword: numeric user ID, name, avatar, bio, verification, followers and videos, 20 a page
 
@@ -306,32 +313,56 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 ### JD.com
 
 - [JD.com product search](https://feedmcp.com/apis/jd/products/search/): `jd.products.search`, $0.03. Search JD.com products by keyword: title, price, review count, positive-review rate, shop, JD-operated or not, promotion and image, 20 a page, page by page
+- [JD.com product](https://feedmcp.com/apis/jd/products/get/): `jd.products.get`, $0.01. One JD.com product: title, price, brand, stock, shop, sold by JD or not, the product ID and image of every variant, and specs such as model and barcode; most also have review count, positive rate and service guarantees
+- [JD.com product variants](https://feedmcp.com/apis/jd/products/skus/list/): `jd.products.skus.list`, $0.0038 per item ($0.0038–0.076 a call). One row per variant (SKU) of a JD.com product: variant name, price, flash-sale or subsidy price, in stock or not, stock, purchase limit, delivery promise, image and shop. Billed per variant returned
 - [JD.com product reviews](https://feedmcp.com/apis/jd/products/reviews/list/): `jd.products.reviews.list`, $0.025. A JD.com product's buyer reviews: text, stars, time, variant bought, images, videos and follow-up review, filterable by positive, negative, with photos or with follow-up, about 10 a page, page by page
+- [JD.com shop products](https://feedmcp.com/apis/jd/shops/products/list/): `jd.shops.products.list`, $0.0079. Everything a JD.com shop sells: title, link, image, shop name and whether JD sells it itself, newest first, about 20 a page, page by page. No prices: look those up by id with the JD.com product endpoint
 - [JD.com product description images](https://feedmcp.com/apis/jd/products/images/get/): `jd.products.images.get`, $0.025. Every picture in the description of a JD.com product, as image links in page order, all in one call
+
+### Taobao
+
+- [Taobao product search](https://feedmcp.com/apis/taobao/products/search/): `taobao.products.search`, $0.0209. Search Taobao and Tmall products by keyword: title, price after coupon, list price, shop, location, Tmall or not, free shipping and image, about 20 a page, up to 50 pages. Most prices are affiliate prices after coupon, often below the product page; for the page price, look the id up with the Taobao product endpoint
+- [Taobao product](https://feedmcp.com/apis/taobao/products/get/): `taobao.products.get`, $0.007. One Taobao or Tmall product: title, page price, price and stock of each variant, images, description pictures and shop name, plus list price, price after coupon, units sold, brand, attributes and location when the page shows them
 
 ### 1688
 
 - [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/): `alibaba1688.products.search`, $0.01. Search wholesale products on 1688: title, starting price, minimum order, units sold, repurchase rate, supplier and image, filterable by price and city, 20 a page, page by page
 - [1688 product](https://feedmcp.com/apis/alibaba1688/products/get/): `alibaba1688.products.get`, $0.01. One 1688 product: title, price range, minimum order, stock, units sold, price and stock of each variant, attributes, images, ship-from city, shipping fee and supplier
+- [1688 product reviews](https://feedmcp.com/apis/alibaba1688/products/reviews/list/): `alibaba1688.products.reviews.list`, $0.025. A 1688 product's buyer reviews: text, stars, time, variant and quantity bought, and photos, filterable by positive, neutral, negative, with photos or with text, up to 20 a page
 - [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/): `alibaba1688.products.image.search`, $0.025. Pass the link of a product photo and get the 5 closest products on 1688: title, price, minimum order, orders, supplier and image
 - [1688 shop](https://feedmcp.com/apis/alibaba1688/shops/get/): `alibaba1688.shops.get`, $0.006. One 1688 shop: name, service rating, followers, years on the platform, supplier badges, buyers' impression tags and basic facts; the link of any product it sells works too
 - [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/): `alibaba1688.shops.products.list`, $0.025. What a 1688 shop sells: title, price, list price, minimum order, units sold, listing date and image, by sales, price or newest, 40 a page, up to 10 pages
+- [1688 factory search](https://feedmcp.com/apis/alibaba1688/factories/search/): `alibaba1688.factories.search`, $0.025. Find source factories on 1688 by product: name, city, main products, floor area, staff, years on 1688, repurchase, response and fulfilment rates, audits and certificates, rankings and a few of their products, about 20 a page, page by page
+- [1688 factory products](https://feedmcp.com/apis/alibaba1688/factories/products/list/): `alibaba1688.factories.products.list`, $0.0079. What a 1688 factory sells: title, price, price by quantity, minimum order, units sold in the last year, listing date, feature tags and image, 20 a page, up to 10 pages
 - [1688 factory profile](https://feedmcp.com/apis/alibaba1688/factories/get/): `alibaba1688.factories.get`, $0.006. One 1688 factory: address, founding date, staff, floor area, production lines and equipment, yearly sales, processing modes, minimum order, certificates and audits, repurchase, response and fulfilment rates, rankings and business registration
 
 ### Pinduoduo
 
 - [Pinduoduo product search](https://feedmcp.com/apis/pinduoduo/products/search/): `pinduoduo.products.search`, $0.025. Search Pinduoduo products by keyword: title, group-buy price, price after coupons, units sold, stock, shop, labels and image, by sales or price, 20 a page, up to 10 pages
+- [Pinduoduo subsidy check](https://feedmcp.com/apis/pinduoduo/products/subsidy/list/): `pinduoduo.products.subsidy.list`, $0.0093. Whether each of a batch of Pinduoduo products is in the 10-billion subsidy programme (百亿补贴) right now, up to 50 in one call at one price. Only yes or no, without title or price
 - [Pinduoduo shop products](https://feedmcp.com/apis/pinduoduo/shops/products/list/): `pinduoduo.shops.products.list`, $0.025. What a Pinduoduo shop sells: title, group-buy price, list price and image, up to 20 a page, page by page
 
 ### Xianyu (Goofish)
 
 - [Xianyu listing search](https://feedmcp.com/apis/xianyu/products/search/): `xianyu.products.search`, $0.025. Search second-hand listings on Xianyu (Goofish): title, price, location, how many want it, labels, posting time, seller name and image, by newest or price, with a price range, 20 a page, page by page
 - [Xianyu listing](https://feedmcp.com/apis/xianyu/products/get/): `xianyu.products.get`, $0.025. One Xianyu (Goofish) listing: title, description, price, condition, sold or not, wants, views and favorites, location, shipping fee, posting time, images, attributes, and how many items the seller lists and has sold
+- [Xianyu seller listings](https://feedmcp.com/apis/xianyu/sellers/products/list/): `xianyu.sellers.products.list`, $0.003. What one Xianyu (Goofish) seller has for sale: title, price, wants, free shipping or not, condition and other labels, image, and how many items are listed in all, 10 a page, up to 20 pages
+- [Xianyu trending searches](https://feedmcp.com/apis/xianyu/trends/list/): `xianyu.trends.list`, $0.003. The trending searches on Xianyu (Goofish) right now, about 10, with rank; feed them straight into product search
+
+### Dewu (POIZON)
+
+- [Dewu (POIZON) search](https://feedmcp.com/apis/dewu/products/search/): `dewu.products.search`, $0.0159. Search POIZON, Dewu's international store, by keyword or style code: English title, style code, brand, category, release date, lowest price, units sold and image, 20 a page, page by page. Prices are in Korean won; keywords work in Chinese and English
+- [Dewu (POIZON) price by size](https://feedmcp.com/apis/dewu/products/sizes/get/): `dewu.products.sizes.get`, $0.003. Price and availability of every size of one product on POIZON, Dewu's international store, plus the highest price, style code, brand, release date, specs and images. Prices are in Korean won; the spu_id it returns works with the Dewu product price endpoint for the price in CNY
+- [Dewu (POIZON) product price](https://feedmcp.com/apis/dewu/products/get/): `dewu.products.get`, $0.025. One Dewu product: lowest and highest price, official retail price, style code, brand, category, every size and images. Prices are in CNY from Dewu in China; the price and stock of each size are not included
 
 ### Amazon
 
 - [Amazon search](https://feedmcp.com/apis/amazon/products/search/): `amazon.products.search`, $0.01. Search Amazon products by keyword in 11 country stores: title, price, list price, rating, review count and image, 10 a page, page by page
 - [Amazon product](https://feedmcp.com/apis/amazon/products/get/): `amazon.products.get`, $0.006. One Amazon product by ASIN or link: title, brand, price, list price, rating, review count, stock, category, best-seller ranks, bullet points, images and seller
+- [Amazon price history](https://feedmcp.com/apis/amazon/products/price_history/get/): `amazon.products.price_history.get`, $0.025. How the price of an Amazon product has moved: one row a day with Buy Box, Amazon, lowest new and lowest new FBA prices, plus the lowest and highest price on record with their dates, and the current price, rating and stock, up to 10 years back
+- [Amazon offers](https://feedmcp.com/apis/amazon/products/offers/list/): `amazon.products.offers.list`, $0.025. Every seller of one Amazon US product: price, condition, who ships it, delivery note, seller rating and positive feedback, and which one holds the Buy Box, about 10 at a time
+- [Amazon product stock](https://feedmcp.com/apis/amazon/products/stock/get/): `amazon.products.stock.get`, $0.0087. How many units the default seller of an Amazon US product has left right now: the exact count when it can be counted, a lower bound when the seller limits purchases or has 999 or more, plus the purchase limit. No title or price
+- [Amazon seller products](https://feedmcp.com/apis/amazon/sellers/products/list/): `amazon.sellers.products.list`, $0.003. What an Amazon US seller has for sale: title, price, list price, rating, units bought in the past month, deal labels and image, about 16 a page, page by page
 - [Amazon product reviews](https://feedmcp.com/apis/amazon/products/reviews/list/): `amazon.products.reviews.list`, $0.006. The buyer reviews shown on an Amazon product page: title, text, stars, date, helpful votes and verified purchase, usually about ten
 - [Amazon best sellers](https://feedmcp.com/apis/amazon/bestsellers/list/): `amazon.bestsellers.list`, $0.006. The Amazon Best Sellers list of a category: rank, product, price, rating, review count and image, 20 a page, page by page
 - [Amazon category products](https://feedmcp.com/apis/amazon/categories/products/list/): `amazon.categories.products.list`, $0.03. Products in an Amazon US category: title, price, rating, review count, units bought in the past month, sponsored or not, best-seller rank and image, 24 a page, page by page
@@ -346,11 +377,18 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 
 - [Etsy search](https://feedmcp.com/apis/etsy/products/search/): `etsy.products.search`, $0.006. Search Etsy listings: title, price, list price, shop ID, shop rating and review count, and image, by price or newest, in the currency you choose, 20 a page, page by page
 - [Etsy listing](https://feedmcp.com/apis/etsy/products/get/): `etsy.products.get`, $0.006. One Etsy listing: title, description, price, list price, stock, rating, review count, variant options, tags, images, category, ships-from country and shop
+- [Etsy shop listings](https://feedmcp.com/apis/etsy/shops/products/list/): `etsy.shops.products.list`, $0.003. What an Etsy shop has for sale: title, price, list price and image, plus the shop rating and review count, newest first or by price, up to 48 a page
 
 ### Temu
 
 - [Temu search](https://feedmcp.com/apis/temu/products/search/): `temu.products.search`, $0.006. Search Temu products (US store): title, price, list price, rating, review count, units sold, shop ID and image, by sales, newest or price, about 20 in one call, with no further pages
 - [Temu product](https://feedmcp.com/apis/temu/products/get/): `temu.products.get`, $0.01. One Temu product: title, price, list price, rating, review count, units sold, category, price and stock of each variant, specs, images, video, and the shop's rating, followers and total sales
+
+### Shopee
+
+- [Shopee search](https://feedmcp.com/apis/shopee/products/search/): `shopee.products.search`, $0.0099. Search Shopee products by keyword: title, price, image and location, in 8 stores (Singapore, Malaysia, Thailand, Philippines, Vietnam, Indonesia, Taiwan and Brazil), with price range and order; returns the first 20. Units sold and rating are missing in most stores; Brazil has them
+- [Shopee product content](https://feedmcp.com/apis/shopee/products/get/): `shopee.products.get`, $0.003. One Shopee product: title, description, brand, category, which variants are in stock, attributes, images, video and the shop (rating, followers, number of products), in 9 country stores. No price or units sold: use the search for prices
+- [Shopee product reviews](https://feedmcp.com/apis/shopee/products/reviews/list/): `shopee.products.reviews.list`, $0.0203. A Shopee product's buyer reviews: stars, text, date, variant bought, photos, video and the seller's reply, about 20 a page, page by page. They run from 5 stars down to 1, so use rating to read the bad ones; many buyers leave stars without text
 
 ### AliExpress
 
@@ -361,6 +399,8 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 ### Walmart
 
 - [Walmart search](https://feedmcp.com/apis/walmart/products/search/): `walmart.products.search`, $0.006. Search Walmart.com products by keyword: title, price, was price, rating, review count, in stock or not, seller, category and image, 20–40 a page
+- [Walmart product](https://feedmcp.com/apis/walmart/products/get/): `walmart.products.get`, $0.003. One Walmart.com product: title, price, was price, brand, rating, review count, in stock or not, description and all images
+- [Walmart category products](https://feedmcp.com/apis/walmart/categories/products/list/): `walmart.categories.products.list`, $0.003. Products in a Walmart.com category: title, price, was price, rating, review count, in stock or not, seller and image, by best sellers, rating, newest or price, about 40 a page, up to 25 pages
 - [Walmart product reviews](https://feedmcp.com/apis/walmart/products/reviews/list/): `walmart.products.reviews.list`, $0.006. A Walmart product's buyer reviews: title, text, stars, date, helpful votes and verified purchase, up to 40 in one call, with no further pages
 
 ### Alibaba.com
@@ -368,22 +408,93 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [Alibaba.com search](https://feedmcp.com/apis/alibaba/products/search/): `alibaba.products.search`, $0.006. Search wholesale products on Alibaba.com: title, price range, quantity tiers, minimum order, units sold, certificates, and the supplier with country, years and rating, by sales, price range or supplier country, 48 a page, up to 10 pages
 - [Alibaba.com product](https://feedmcp.com/apis/alibaba/products/get/): `alibaba.products.get`, $0.003. One Alibaba.com product: title, description, price range, quantity tiers, minimum order, units sold, variants, specs, certificates, images, video and ships-from country, plus the supplier's years, rating, review count and on-time delivery rate
 
+### Google Shopping
+
+- [Google Shopping search](https://feedmcp.com/apis/google_shopping/products/search/): `google_shopping.products.search`, $0.003. Search Google Shopping by keyword and compare prices across stores: title, price, list price, store, rating, review count, delivery note, deal labels and image, in 42 countries and regions, filterable by price, 20–40 a page
+- [Google Shopping offers](https://feedmcp.com/apis/google_shopping/products/offers/list/): `google_shopping.products.offers.list`, $0.003. Every store selling one Google Shopping product: price, stock, pre-owned or not, shipping, returns and a link to the store, about 13 stores on the first page and 10 on each next one, in 42 countries and regions
+- [Google Shopping product reviews](https://feedmcp.com/apis/google_shopping/products/reviews/list/): `google_shopping.products.reviews.list`, $0.003. Buyer reviews of one Google Shopping product, gathered by Google from many sites: title, text, stars, approximate date, reviewer and source site, by star rating or newest first, 20 a page
+- [Google Shopping price history](https://feedmcp.com/apis/google_shopping/products/price_history/get/): `google_shopping.products.price_history.get`, $0.003. How the price of one Google Shopping product moved over the past year in each store: latest, lowest and highest price with dates, and every price change, usually for 3–5 stores, in 42 countries and regions
+
+### Shopify
+
+- [Shopify store products](https://feedmcp.com/apis/shopify/shops/products/list/): `shopify.shops.products.list`, $0.003. The whole catalog of a Shopify store, newest first: title, price, compare-at price, every variant with price, SKU and stock, vendor, type, tags, description, images and publish time, up to 100 a page
+
+### Google Search
+
+- [Google search results](https://feedmcp.com/apis/google_search/results/search/): `google_search.results.search`, $0.003. Organic Google results for a keyword: position, title, address, snippet, site name and date, by country, language, device and time range. 10 to 30 in one call and up to position 100 page by page. Use it to check rankings and watch competitors
+- [Google related questions and searches](https://feedmcp.com/apis/google_search/keywords/related/list/): `google_search.keywords.related.list`, $0.003. The People Also Ask questions and related searches on the Google results page for a keyword, by country, language and device. Use them for FAQs, topics and long-tail keywords
+- [Google keyword search volume in bulk](https://feedmcp.com/apis/google_search/keywords/volume/list/): `google_search.keywords.volume.list`, $0.2511. US monthly Google search volume for up to 1,000 keywords in one call, with the last 12 months. One price per call, so more keywords cost less each; for up to 100, seo.keywords.metrics.list is cheaper and adds difficulty and bids
+
+### Google Trends
+
+- [Google Trends interest over time](https://feedmcp.com/apis/google_trends/keywords/history/get/): `google_trends.keywords.history.get`, $0.0062. How interest in a keyword moves over time on a scale of 0 to 100, from the past hour back to 2004, by country. Use it to spot seasons and see whether a keyword is rising or falling
+- [Google Trends comparison](https://feedmcp.com/apis/google_trends/keywords/compare/list/): `google_trends.keywords.compare.list`, $0.0062. Compare search interest in 2 to 5 keywords on one scale: a series for each, where 100 is the highest point of any of them, from the past hour back to 2004, by country
+- [Google autocomplete suggestions](https://feedmcp.com/apis/google_trends/suggestions/list/): `google_trends.suggestions.list`, $0.003. What Google suggests in the search box as you type a keyword, up to 10, for web, images, news, YouTube or shopping search, by country and language. Use it to find long-tail keywords
+- [Google trending searches](https://feedmcp.com/apis/google_trends/trending/list/): `google_trends.trending.list`, $0.003. The 10 searches rising on Google right now in a country or region: approximate volume, when it started and the related news with links, in 52 countries and regions
+- [Google Trends interest by region](https://feedmcp.com/apis/google_trends/keywords/regions/list/): `google_trends.keywords.regions.list`, $0.003. Which countries search for a keyword most, or which states and provinces once you pick a country; pass up to five keywords to see which one each place searches more. From the past day to five years
+- [Google Trends related queries](https://feedmcp.com/apis/google_trends/keywords/related/list/): `google_trends.keywords.related.list`, $0.003. What people who search for a keyword also search for: up to 25 top queries with relative interest and up to 25 rising ones with their growth, by country, period and search type. Use it to find new keywords and topics
+
+### Similarweb
+
+- [Similarweb website traffic](https://feedmcp.com/apis/similarweb/sites/get/): `similarweb.sites.get`, $0.006. Traffic estimate for a website: monthly visits, bounce rate, pages per visit, average visit time, global and country rank, top five countries, top three traffic sources, social sources, top search keywords, similar sites and company details
+- [Similarweb similar sites](https://feedmcp.com/apis/similarweb/sites/similar/list/): `similarweb.sites.similar.list`, $0.003. Up to 20 websites most like a given one: domain, similarity, monthly visits, category, rank in its main country and description. Use it to find competitors
+- [Similarweb website audience](https://feedmcp.com/apis/similarweb/sites/audience/get/): `similarweb.sites.audience.get`, $0.006. Who visits a website: gender split, age groups, the categories, topics and sites they also visit, and how its search traffic splits into organic and paid
+
+### Ahrefs
+
+- [Ahrefs website overview](https://feedmcp.com/apis/ahrefs/domains/get/): `ahrefs.domains.get`, $0.0116. Ahrefs figures for a website: Domain Rating (DR), monthly organic traffic, what that traffic would cost in ads, backlinks and referring domains
+- [Ahrefs backlinks](https://feedmcp.com/apis/ahrefs/domains/backlinks/list/): `ahrefs.domains.backlinks.list`, $0.0233. The top 20 links to a website: source page and title, target page, anchor text and the Domain Rating (DR) of the source site
+- [Ahrefs keyword difficulty](https://feedmcp.com/apis/ahrefs/keywords/get/): `ahrefs.keywords.get`, $0.0124. Ahrefs figures for one keyword: Keyword Difficulty (KD, 0–100), monthly searches, cost per click and about how many referring domains it takes to reach the top 10
+- [Ahrefs keyword ideas](https://feedmcp.com/apis/ahrefs/keywords/related/list/): `ahrefs.keywords.related.list`, $0.0086. Up to 20 related keywords and 20 questions from Ahrefs for a seed keyword, each with a search volume range and a difficulty band
+
+### Semrush
+
+- [Semrush website overview](https://feedmcp.com/apis/semrush/domains/get/): `semrush.domains.get`, $0.0124. Semrush figures for a website: Authority Score, monthly organic traffic and ranking keywords, traffic value, paid traffic, backlinks, referring domains, AI visibility and the 10 keywords that bring the most traffic, by country
+- [Semrush keyword overview](https://feedmcp.com/apis/semrush/keywords/get/): `semrush.keywords.get`, $0.0124. Semrush figures for one keyword: monthly searches, difficulty, cost per click, ad competition and intent, plus up to 30 related keywords and 30 questions, each with volume and difficulty, by country
+
+### SEO Keywords & Backlinks
+
+- [Keywords a website ranks for](https://feedmcp.com/apis/seo/domains/keywords/list/): `seo.domains.keywords.list`, $0.1008. The keywords a website ranks for on Google, those that bring the most traffic first: position, ranking page, estimated traffic, search volume, difficulty, cost per click and intent, by country, 100 a page, page by page
+- [Top pages of a website](https://feedmcp.com/apis/seo/domains/pages/list/): `seo.domains.pages.list`, $0.0698. Which pages of a website get traffic from Google: the 100 that rank for the most keywords, each with estimated monthly traffic, its ad value, keywords in the top 3 and top 10, and keywords gained, up and down, by country
+- [Organic competitors of a website](https://feedmcp.com/apis/seo/domains/competitors/list/): `seo.domains.competitors.list`, $0.0465. Up to 50 websites that rank on Google for the same keywords as yours: shared keywords, average position, all their ranking keywords, estimated monthly traffic and its ad value, by country
+- [Keyword gap with a competitor](https://feedmcp.com/apis/seo/domains/keyword_gap/list/): `seo.domains.keyword_gap.list`, $0.0543. Compare your website with a competitor: keywords they rank for and you do not, or keywords you both rank for, up to 100, those that bring them the most traffic first, with search volume, difficulty, cost per click, intent and both positions
+- [Backlinks in detail](https://feedmcp.com/apis/seo/domains/backlinks/list/): `seo.domains.backlinks.list`, $0.0775. Who links to a website or a single page: up to 100 linking sites, one link each, with the source page, anchor text, dofollow or not, first and last seen, how strong the source is and a spam score
+- [Referring domains of a website](https://feedmcp.com/apis/seo/domains/referring_domains/list/): `seo.domains.referring_domains.list`, $0.062. Which websites link to a website: the 100 strongest, each with its links, linking pages, nofollow pages, spam score and when it was first seen
+- [Anchor text of a website](https://feedmcp.com/apis/seo/domains/anchors/list/): `seo.domains.anchors.list`, $0.062. The words others use to link to a website: up to 100 anchors, each with its links, the websites using it, nofollow websites, spam score and when it was first seen
+- [Keyword volume and difficulty in bulk](https://feedmcp.com/apis/seo/keywords/metrics/list/): `seo.keywords.metrics.list`, $0.0698. Figures for up to 100 keywords in one call: monthly searches, difficulty (0–100), cost per click, ad competition, bid range, intent and the last 12 months, by country. One keyword costs the same as 100
+- [Long-tail keyword suggestions](https://feedmcp.com/apis/seo/keywords/suggestions/list/): `seo.keywords.suggestions.list`, $0.0698. Up to 100 searches that contain your keyword, the most searched first, each with monthly searches, difficulty, cost per click, intent and the last 12 months, by country
+- [AI prompt volume](https://feedmcp.com/apis/seo/keywords/ai_volume/list/): `seo.keywords.ai_volume.list`, $0.0558. About how often people in the US ask AI assistants about your keywords each month, up to 100 in one call, with the last 12 months. Use it to choose keywords for GEO. The figures are estimates
+
+### Web Page Checks
+
+- [Web page SEO audit](https://feedmcp.com/apis/web/pages/audit/get/): `web.pages.audit.get`, $0.003. Check the SEO of one web page: whether it can be indexed, title and description, canonical, h1, image alt text, link counts, structured data, social cards, hreflang, and whether robots.txt blocks Google or the crawlers of ChatGPT, Claude and Perplexity, with a list of issues by severity
+- [Web page speed test](https://feedmcp.com/apis/web/pages/speed/get/): `web.pages.speed.get`, $0.0155. Test a web page live with Google Lighthouse: scores for performance, accessibility, best practices and SEO, load timings such as LCP, CLS and TBT, page weight, and the audits it fails. Mobile or desktop, usually a little over a minute
+
 ### AI answers (GEO)
 
 - [ChatGPT answer and sources](https://feedmcp.com/apis/ai_answers/chatgpt/get/): `ai_answers.chatgpt.get`, $0.006. Ask ChatGPT a question and get the full answer plus the pages it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
-- [Google AI Overview answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_overview/get/): `ai_answers.google_ai_overview.get`, $0.006. Ask Google AI Overview a question and get the full answer plus the sites it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on
-- [Google AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_mode/get/): `ai_answers.google_ai_mode.get`, $0.006. Ask Google AI Mode a question and get the full answer plus the sites it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+- [Google AI Overview answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_overview/get/): `ai_answers.google_ai_overview.get`, $0.006. Ask Google AI Overview a question and get the full answer plus the sources it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on
+- [Google AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/google_ai_mode/get/): `ai_answers.google_ai_mode.get`, $0.006. Ask Google AI Mode a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
 - [Gemini answer and sources](https://feedmcp.com/apis/ai_answers/gemini/get/): `ai_answers.gemini.get`, $0.006. Ask Gemini a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
 - [Perplexity answer and sources](https://feedmcp.com/apis/ai_answers/perplexity/get/): `ai_answers.perplexity.get`, $0.006. Ask Perplexity a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
 - [Copilot answer and sources](https://feedmcp.com/apis/ai_answers/copilot/get/): `ai_answers.copilot.get`, $0.006. Ask Copilot a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+- [Bing AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/bing_ai_mode/get/): `ai_answers.bing_ai_mode.get`, $0.003. Ask Bing AI Mode a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+- [Claude answer and sources](https://feedmcp.com/apis/ai_answers/claude/get/): `ai_answers.claude.get`, $0.0145. Ask Claude a question and get the full answer plus the pages it cites when it searches the web. See whether your brand is mentioned and which sites the AI relies on. This is the website
+- [Grok answer and sources](https://feedmcp.com/apis/ai_answers/grok/get/): `ai_answers.grok.get`, $0.0081. Ask Grok a question and get the full answer plus the pages it used and the searches it ran. See whether your brand is mentioned and which sites the AI relies on. This is the website
+- [Meta AI answer and sources](https://feedmcp.com/apis/ai_answers/meta_ai/get/): `ai_answers.meta_ai.get`, $0.007. Ask Meta AI a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on. This is the assistant behind Facebook and Instagram, asked on its website
+- [Doubao answer and sources](https://feedmcp.com/apis/ai_answers/doubao/get/): `ai_answers.doubao.get`, $0.0116. Ask Doubao a question and get the full answer plus the pages it used and the searches it ran. See whether your brand is mentioned and which sites the AI relies on. This is the website, not signed in
+- [DeepSeek answer and sources](https://feedmcp.com/apis/ai_answers/deepseek/get/): `ai_answers.deepseek.get`, $0.0355. Ask DeepSeek a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on. This is the website, not the official API
+- [Yuanbao answer and sources](https://feedmcp.com/apis/ai_answers/yuanbao/get/): `ai_answers.yuanbao.get`, $0.0355. Ask Yuanbao a question and get the full answer plus the pages it cites and the videos shown with it. See whether your brand is mentioned and which sites the AI relies on. This is the website
+- [Qwen answer and sources](https://feedmcp.com/apis/ai_answers/qwen/get/): `ai_answers.qwen.get`, $0.0116. Ask Qwen a question and get the full answer plus the pages it used and the searches it ran. See whether your brand is mentioned and which sites the AI relies on. This is the website
 
 ## Agent Skills
 
-- 72 Agent Skills that teach agents common jobs step by step (comment analysis, competitor monitoring, influencer search, transcripts, per-platform data). Overview: https://feedmcp.com/skills/
+- 78 Agent Skills that teach agents common jobs step by step (comment analysis, competitor monitoring, influencer search, transcripts, per-platform data). Overview: https://feedmcp.com/skills/
 - Index (Agent Skills discovery): https://feedmcp.com/.well-known/agent-skills/index.json
 - [Comment analysis](https://feedmcp.com/skills/comment-analysis/): `comment-analysis` · https://feedmcp.com/.well-known/agent-skills/comment-analysis/SKILL.md
 - [Competitor content monitoring](https://feedmcp.com/skills/competitor-monitoring/): `competitor-monitoring` · https://feedmcp.com/.well-known/agent-skills/competitor-monitoring/SKILL.md
 - [Brand visibility in AI answers (GEO)](https://feedmcp.com/skills/geo-brand-visibility/): `geo-brand-visibility` · https://feedmcp.com/.well-known/agent-skills/geo-brand-visibility/SKILL.md
+- [Website traffic and SEO research](https://feedmcp.com/skills/seo-website-research/): `seo-website-research` · https://feedmcp.com/.well-known/agent-skills/seo-website-research/SKILL.md
 - [Brand mentions](https://feedmcp.com/skills/brand-mentions/): `brand-mentions` · https://feedmcp.com/.well-known/agent-skills/brand-mentions/SKILL.md
 - [Trending topics](https://feedmcp.com/skills/trending-topics/): `trending-topics` · https://feedmcp.com/.well-known/agent-skills/trending-topics/SKILL.md
 - [Account audit](https://feedmcp.com/skills/account-audit/): `account-audit` · https://feedmcp.com/.well-known/agent-skills/account-audit/SKILL.md
@@ -443,13 +554,18 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [Bilibili data](https://feedmcp.com/skills/feedmcp-bilibili/): `feedmcp-bilibili` · https://feedmcp.com/.well-known/agent-skills/feedmcp-bilibili/SKILL.md
 - [JD.com data](https://feedmcp.com/skills/feedmcp-jd/): `feedmcp-jd` · https://feedmcp.com/.well-known/agent-skills/feedmcp-jd/SKILL.md
 - [1688 data](https://feedmcp.com/skills/feedmcp-alibaba1688/): `feedmcp-alibaba1688` · https://feedmcp.com/.well-known/agent-skills/feedmcp-alibaba1688/SKILL.md
+- [Taobao data](https://feedmcp.com/skills/feedmcp-taobao/): `feedmcp-taobao` · https://feedmcp.com/.well-known/agent-skills/feedmcp-taobao/SKILL.md
 - [Pinduoduo data](https://feedmcp.com/skills/feedmcp-pinduoduo/): `feedmcp-pinduoduo` · https://feedmcp.com/.well-known/agent-skills/feedmcp-pinduoduo/SKILL.md
 - [Xianyu (Goofish) data](https://feedmcp.com/skills/feedmcp-xianyu/): `feedmcp-xianyu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-xianyu/SKILL.md
+- [Dewu (POIZON) data](https://feedmcp.com/skills/feedmcp-dewu/): `feedmcp-dewu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-dewu/SKILL.md
 - [eBay data](https://feedmcp.com/skills/feedmcp-ebay/): `feedmcp-ebay` · https://feedmcp.com/.well-known/agent-skills/feedmcp-ebay/SKILL.md
 - [Etsy data](https://feedmcp.com/skills/feedmcp-etsy/): `feedmcp-etsy` · https://feedmcp.com/.well-known/agent-skills/feedmcp-etsy/SKILL.md
 - [Temu data](https://feedmcp.com/skills/feedmcp-temu/): `feedmcp-temu` · https://feedmcp.com/.well-known/agent-skills/feedmcp-temu/SKILL.md
+- [Shopee data](https://feedmcp.com/skills/feedmcp-shopee/): `feedmcp-shopee` · https://feedmcp.com/.well-known/agent-skills/feedmcp-shopee/SKILL.md
 - [AliExpress data](https://feedmcp.com/skills/feedmcp-aliexpress/): `feedmcp-aliexpress` · https://feedmcp.com/.well-known/agent-skills/feedmcp-aliexpress/SKILL.md
 - [Walmart data](https://feedmcp.com/skills/feedmcp-walmart/): `feedmcp-walmart` · https://feedmcp.com/.well-known/agent-skills/feedmcp-walmart/SKILL.md
+- [Google Shopping data](https://feedmcp.com/skills/feedmcp-google-shopping/): `feedmcp-google-shopping` · https://feedmcp.com/.well-known/agent-skills/feedmcp-google-shopping/SKILL.md
+- [Shopify data](https://feedmcp.com/skills/feedmcp-shopify/): `feedmcp-shopify` · https://feedmcp.com/.well-known/agent-skills/feedmcp-shopify/SKILL.md
 - [Alibaba.com data](https://feedmcp.com/skills/feedmcp-alibaba/): `feedmcp-alibaba` · https://feedmcp.com/.well-known/agent-skills/feedmcp-alibaba/SKILL.md
 - [Amazon data](https://feedmcp.com/skills/feedmcp-amazon/): `feedmcp-amazon` · https://feedmcp.com/.well-known/agent-skills/feedmcp-amazon/SKILL.md
 
@@ -474,11 +590,11 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [No API Key: Connect Claude & ChatGPT to Live Reddit, X, YouTube & LinkedIn via OAuth 2.1 MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-reddit-x-youtube/)
 - [Terms of Service (commercial SaaS & AI agent usage)](https://feedmcp.com/terms/)
 - [Official API Pricing, Quotas & Limits (8 platforms)](https://feedmcp.com/official-api-pricing/)
-- [Live Status (33 platforms, 237 endpoints)](https://feedmcp.com/status/)
+- [Live Status (45 platforms, 311 endpoints)](https://feedmcp.com/status/)
 - [No API Key: Connect ChatGPT & Claude to Xiaohongshu & Douyin via OAuth MCP](https://feedmcp.com/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/)
-- [Apifox Interactive Chinese Docs (237 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
+- [Apifox Interactive Chinese Docs (311 endpoints, LLMs.txt enabled)](https://feedmcp.apifox.cn)
 - [Official Python SDK: pip install feedmcp-sdk (PyPI)](https://pypi.org/project/feedmcp-sdk/)
-- [Official GitHub Repo & 237-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
+- [Official GitHub Repo & 311-Endpoint Reference (docs/reference.md)](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md)
 - [Billing](https://feedmcp.com/docs/billing/)
 - [Errors](https://feedmcp.com/docs/errors/)
 - [Objects](https://feedmcp.com/docs/objects/)
@@ -495,7 +611,7 @@ Catalog revision b9df6b08efe95614, price book 11. 中文：https://feedmcp.com/z
 - [Reddit Official API Pricing](https://feedmcp.com/official-api-pricing/reddit/): Free (100 QPM) only for pre-approved non-commercial apps; commercial ($0.24/1k framework) requires custom contract (FeedMCP from $0.006)
 - [Telegram Official API Pricing](https://feedmcp.com/official-api-pricing/telegram/): Bot API & MTProto are $0; only Gateway verification ($0.01/code) and paid bot broadcasts (>30 msg/s, 0.1 Stars) cost money (FeedMCP from $0.003)
 - [WeChat Official Accounts Official API Pricing](https://feedmcp.com/official-api-pricing/wechat/): API calls are $0 (¥300/yr verification for businesses), strictly limited to your own account—cannot read external articles or read counts (FeedMCP from $0.03)
-- [Xiaohongshu (RedNote) Official API Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/): No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API (FeedMCP from $0.025)
+- [Xiaohongshu (RedNote) Official API Pricing](https://feedmcp.com/official-api-pricing/xiaohongshu/): No per-call fee, but restricted to verified merchants/advertisers & PGY enterprise partners; zero official public note-search or comment API (FeedMCP from $0.0086)
 
 Contact: support@feedmcp.com
 
@@ -901,6 +1017,46 @@ TikTok Shop seller products (TikTok Shop 店铺的商品). A shop's products: ti
 - Returns: a page of product objects
 - Parameters: `id` (one of the group): Shop ID (shop.id in a product); `url` (one of the group): Shop link (tiktok.com/shop/store/…); `sort` [top|new]: top (best sellers) or new; `country` [US|GB|DE|FR|IT|ES|IE|MX|BR|JP|ID|MY|PH|SG|TH|VN]: The shop's country store, default US; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/tiktok/shop/sellers/products/list/
+
+## tiktok.shop.bestsellers.list
+
+TikTok Shop best sellers (TikTok Shop 热销榜). Hot-selling products of one country store by total units sold, the whole list in one call (up to 50): rank, title, price, list price, units sold, rating, reviews, shop and image. Mexico, Japan and six Southeast Asian countries
+
+- `GET https://api.feedmcp.com/v1/tiktok/shop/bestsellers/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `country` [MX|JP|ID|MY|PH|SG|TH|VN]: Which country store, default MY. The US store has no best-seller list: use category products or product search for US products
+- Docs: https://feedmcp.com/apis/tiktok/shop/bestsellers/list/
+
+## tiktok.shop.categories.products.list
+
+TikTok Shop category products (TikTok Shop 类目商品). Products in one TikTok Shop category: title, price, list price, units sold, rating, reviews, shop and image, by country store, 10–20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/tiktok/shop/categories/products/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `category_id` (one of the group): Category ID, the same in every country store. Top-level categories: 601450 Beauty & Personal Care, 700645 Health, 601152 Womenswear & Underwear, 824328 Menswear & Underwear, 601352 Shoes, 824584 Luggage & Bags, 605248 Fashion Accessories, 953224 Jewelry, 802184 Kids' Fashion, 602284 Baby & Maternity, 601303 Modest Fashion, 600001 Home Supplies, 600024 Kitchenware, 600942 Household Appliances, 600154 Textiles & Soft Furnishings, 604453 Furniture, 604968 Home Improvement, 604579 Tools & Hardware, 601739 Phones & Electronics, 601755 Computers & Office, 603014 Sports & Outdoor, 604206 Toys & Hobbies, 951432 Collectibles, 602118 Pet Supplies, 605196 Automotive & Motorcycle, 700437 Food & Beverages, 801928 Books, Magazines & Audio, 856720 Pre-Owned. For a subcategory, use the number at the end of its link; `url` (one of the group): Category link (shop.tiktok.com/us/c/…/601450); `country` [US|MX|JP|ID|MY|PH|SG|TH|VN]: Which country store, default US; prices are in its currency, and a country in the link (such as /mx/) takes precedence; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/tiktok/shop/categories/products/list/
+
+## tiktok.shop.categories.list
+
+TikTok Shop categories (TikTok Shop 类目表). Every first- and second-level TikTok Shop category, about 240: ID, English name, parent, link and image; the ID goes straight into the category products endpoint and is the same in every country store
+
+- `GET https://api.feedmcp.com/v1/tiktok/shop/categories/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of category objects
+- Parameters: `parent_id`: Only the subcategories of one top-level category: pass its ID; leave it out for all of them
+- Docs: https://feedmcp.com/apis/tiktok/shop/categories/list/
+
+## tiktok.shop.creators.get
+
+TikTok Shop creator (TikTok Shop 带货达人). How a TikTok creator sells: followers, products in the showcase, total units sold, average views, the categories they sell in and bio
+
+- `GET https://api.feedmcp.com/v1/tiktok/shop/creators/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one account object
+- Parameters: `id` (required): Username (after @, without the @); `country` [US|GB|DE|FR|IT|ES|IE|MX|BR|JP|ID]: The country store the creator sells in, default US
+- Docs: https://feedmcp.com/apis/tiktok/shop/creators/get/
 
 ## youtube.videos.search
 
@@ -1471,6 +1627,16 @@ Kuaishou trending (快手热榜). Kuaishou trending terms and their heat right n
 - Returns: a page of trend objects
 - Parameters: none
 - Docs: https://feedmcp.com/apis/kuaishou/trends/list/
+
+## kuaishou.shop.bestsellers.list
+
+Kuaishou Shop best sellers (快手带货榜). The products selling best on Kuaishou right now, the whole list in one call (up to 50): rank, title, price, popularity, positive review rate, shop ID and image
+
+- `GET https://api.feedmcp.com/v1/kuaishou/shop/bestsellers/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: none
+- Docs: https://feedmcp.com/apis/kuaishou/shop/bestsellers/list/
 
 ## wechat_channels.users.get
 
@@ -2462,6 +2628,16 @@ Xiaohongshu shop product (小红书商品详情). One Xiaohongshu shop product: 
 - Parameters: `id` (one of the group): Product ID (id in product search results, 24 characters); `url` (one of the group): Product link (xiaohongshu.com/goods-detail/…)
 - Docs: https://feedmcp.com/apis/xiaohongshu/shop/products/get/
 
+## xiaohongshu.shop.products.reviews.list
+
+Xiaohongshu product reviews (小红书商品评价). A Xiaohongshu product's buyer reviews: text, stars, date, variant bought, photos, impression tags, likes and replies, 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/xiaohongshu/shop/products/reviews/list`
+- Price: $0.0086 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (one of the group): Product ID (id in product search results, 24 characters); `url` (one of the group): Product link (xiaohongshu.com/goods-detail/…); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/xiaohongshu/shop/products/reviews/list/
+
 ## douyin.shop.products.get
 
 Douyin shop product (抖音商品详情). One Douyin shop product: title, price, list price, units sold, variant options, attributes, images, shipping, guarantees and shop
@@ -2471,6 +2647,16 @@ Douyin shop product (抖音商品详情). One Douyin shop product: title, price,
 - Returns: one product object
 - Parameters: `id` (one of the group): Product ID (the number after id= in the product link); `url` (one of the group): Product link (haohuo.jinritemai.com/…?id=…)
 - Docs: https://feedmcp.com/apis/douyin/shop/products/get/
+
+## douyin.shop.products.search
+
+Douyin shop product search (抖音商品搜索). Search Douyin shop products by keyword: title, price, image, shop and search position, plus sales in the last 30 days, positive-review rate and category when the platform gives them. First page only, about 10–30 products
+
+- `GET https://api.feedmcp.com/v1/douyin/shop/products/search`
+- Price: $0.0124 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword
+- Docs: https://feedmcp.com/apis/douyin/shop/products/search/
 
 ## jd.products.search
 
@@ -2482,6 +2668,26 @@ JD.com product search (京东商品搜索). Search JD.com products by keyword: t
 - Parameters: `keyword` (required): Search keyword; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/jd/products/search/
 
+## jd.products.get
+
+JD.com product (京东商品详情). One JD.com product: title, price, brand, stock, shop, sold by JD or not, the product ID and image of every variant, and specs such as model and barcode; most also have review count, positive rate and service guarantees
+
+- `GET https://api.feedmcp.com/v1/jd/products/get`
+- Price: $0.01 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after item.jd.com/); `url` (one of the group): Product link
+- Docs: https://feedmcp.com/apis/jd/products/get/
+
+## jd.products.skus.list
+
+JD.com product variants (京东商品各规格价格和库存). One row per variant (SKU) of a JD.com product: variant name, price, flash-sale or subsidy price, in stock or not, stock, purchase limit, delivery promise, image and shop. Billed per variant returned
+
+- `GET https://api.feedmcp.com/v1/jd/products/skus/list`
+- Price: $0.0038 per item ($0.0038–0.076 a call); nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Product ID (the number after item.jd.com/); the variant whose ID you pass comes first; `url` (one of the group): Product link; `limit`: How many variants at most, default 10, up to 20; billed for the variants actually returned
+- Docs: https://feedmcp.com/apis/jd/products/skus/list/
+
 ## jd.products.reviews.list
 
 JD.com product reviews (京东商品评价). A JD.com product's buyer reviews: text, stars, time, variant bought, images, videos and follow-up review, filterable by positive, negative, with photos or with follow-up, about 10 a page, page by page
@@ -2491,6 +2697,36 @@ JD.com product reviews (京东商品评价). A JD.com product's buyer reviews: t
 - Returns: a page of comment objects
 - Parameters: `id` (one of the group): Product ID (the number after item.jd.com/); `url` (one of the group): Product link; `filter` [all|positive|neutral|negative|with_photos|with_videos|with_followup]: Which reviews: all, positive, neutral, negative, with_photos, with_videos or with_followup; `sort` [default|latest]: Order: default or latest; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/jd/products/reviews/list/
+
+## jd.shops.products.list
+
+JD.com shop products (京东店铺的商品). Everything a JD.com shop sells: title, link, image, shop name and whether JD sells it itself, newest first, about 20 a page, page by page. No prices: look those up by id with the JD.com product endpoint
+
+- `GET https://api.feedmcp.com/v1/jd/shops/products/list`
+- Price: $0.0079 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Shop ID (shop.id in JD.com product results); `url` (one of the group): Shop link (mall.jd.com/index-number.html); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/jd/shops/products/list/
+
+## taobao.products.search
+
+Taobao product search (淘宝商品搜索). Search Taobao and Tmall products by keyword: title, price after coupon, list price, shop, location, Tmall or not, free shipping and image, about 20 a page, up to 50 pages. Most prices are affiliate prices after coupon, often below the product page; for the page price, look the id up with the Taobao product endpoint
+
+- `GET https://api.feedmcp.com/v1/taobao/products/search`
+- Price: $0.0209 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/taobao/products/search/
+
+## taobao.products.get
+
+Taobao product (淘宝商品详情). One Taobao or Tmall product: title, page price, price and stock of each variant, images, description pictures and shop name, plus list price, price after coupon, units sold, brand, attributes and location when the page shows them
+
+- `GET https://api.feedmcp.com/v1/taobao/products/get`
+- Price: $0.007 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after id= in the product link); `url` (one of the group): Product link (item.taobao.com or detail.tmall.com) or an e.tb.cn share link
+- Docs: https://feedmcp.com/apis/taobao/products/get/
 
 ## alibaba1688.products.search
 
@@ -2511,6 +2747,16 @@ JD.com product reviews (京东商品评价). A JD.com product's buyer reviews: t
 - Returns: one product object
 - Parameters: `id` (one of the group): Product ID (the number after /offer/); `url` (one of the group): Product link (detail.1688.com/offer/….html)
 - Docs: https://feedmcp.com/apis/alibaba1688/products/get/
+
+## alibaba1688.products.reviews.list
+
+1688 product reviews (1688 商品评价). A 1688 product's buyer reviews: text, stars, time, variant and quantity bought, and photos, filterable by positive, neutral, negative, with photos or with text, up to 20 a page
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/products/reviews/list`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (one of the group): Product ID (the number after /offer/); `url` (one of the group): Product link; `filter` [all|positive|neutral|negative|with_photos|with_text]: Which reviews: all, positive, neutral, negative, with_photos or with_text; `sort` [default|latest]: Order: default or latest (latest only works with filter=all); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/alibaba1688/products/reviews/list/
 
 ## alibaba1688.products.image.search
 
@@ -2541,6 +2787,46 @@ Amazon product (亚马逊商品详情). One Amazon product by ASIN or link: titl
 - Returns: one product object
 - Parameters: `id` (one of the group): Product ID: the ASIN (10 characters after /dp/); `url` (one of the group): Product link; `country` [US|GB|DE|FR|IT|ES|CA|AU|IN|JP|SG]: Amazon country store, default US; a product link takes precedence
 - Docs: https://feedmcp.com/apis/amazon/products/get/
+
+## amazon.products.price_history.get
+
+Amazon price history (亚马逊商品历史价格). How the price of an Amazon product has moved: one row a day with Buy Box, Amazon, lowest new and lowest new FBA prices, plus the lowest and highest price on record with their dates, and the current price, rating and stock, up to 10 years back
+
+- `GET https://api.feedmcp.com/v1/amazon/products/price_history/get`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID: the ASIN (10 characters after /dp/); `url` (one of the group): Product link; `country` [US|GB|DE|FR|IT|ES|CA|IN|JP]: Amazon country store, default US; a product link takes precedence; `days`: How many days back, default 180, up to 3650
+- Docs: https://feedmcp.com/apis/amazon/products/price_history/get/
+
+## amazon.products.offers.list
+
+Amazon offers (亚马逊各卖家报价). Every seller of one Amazon US product: price, condition, who ships it, delivery note, seller rating and positive feedback, and which one holds the Buy Box, about 10 at a time
+
+- `GET https://api.feedmcp.com/v1/amazon/products/offers/list`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Product ID: the ASIN (10 characters after /dp/); `url` (one of the group): amazon.com product link; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/amazon/products/offers/list/
+
+## amazon.products.stock.get
+
+Amazon product stock (亚马逊商品库存). How many units the default seller of an Amazon US product has left right now: the exact count when it can be counted, a lower bound when the seller limits purchases or has 999 or more, plus the purchase limit. No title or price
+
+- `GET https://api.feedmcp.com/v1/amazon/products/stock/get`
+- Price: $0.0087 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID: the ASIN (10 characters after /dp/); for a product with variants, the ASIN of one variant; `url` (one of the group): amazon.com product link
+- Docs: https://feedmcp.com/apis/amazon/products/stock/get/
+
+## amazon.sellers.products.list
+
+Amazon seller products (亚马逊卖家的商品). What an Amazon US seller has for sale: title, price, list price, rating, units bought in the past month, deal labels and image, about 16 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/amazon/sellers/products/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Seller ID (starts with A, after seller= or me= in a link); `url` (one of the group): amazon.com seller or storefront link; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/amazon/sellers/products/list/
 
 ## amazon.products.reviews.list
 
@@ -2602,6 +2888,26 @@ JD.com product description images (京东商品详情图). Every picture in the 
 - Parameters: `id` (one of the group): Seller member ID (id from the 1688 shop endpoint, usually starts with b2b-), or the ID of one of the shop's products; `url` (one of the group): Shop link that contains memberId=, or the link of one of the shop's products; `sort` [default|sales|price_asc|price_desc|latest]: Order: default, sales, price_asc, price_desc or latest; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/alibaba1688/shops/products/list/
 
+## alibaba1688.factories.search
+
+1688 factory search (1688 工厂搜索). Find source factories on 1688 by product: name, city, main products, floor area, staff, years on 1688, repurchase, response and fulfilment rates, audits and certificates, rankings and a few of their products, about 20 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/factories/search`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: a page of shop objects
+- Parameters: `keyword` (required): Product or factory words, in Chinese, up to 60 characters; `sort` [default|response_rate|fulfillment_rate|interested_buyers]: Order: default, response_rate, fulfillment_rate or interested_buyers (most interested buyers first); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/alibaba1688/factories/search/
+
+## alibaba1688.factories.products.list
+
+1688 factory products (1688 工厂的商品). What a 1688 factory sells: title, price, price by quantity, minimum order, units sold in the last year, listing date, feature tags and image, 20 a page, up to 10 pages
+
+- `GET https://api.feedmcp.com/v1/alibaba1688/factories/products/list`
+- Price: $0.0079 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Member ID of the factory (id from the 1688 factory search, usually starts with b2b-); `url` (one of the group): Shop link that contains memberId=; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/alibaba1688/factories/products/list/
+
 ## alibaba1688.factories.get
 
 1688 factory profile (1688 工厂档案). One 1688 factory: address, founding date, staff, floor area, production lines and equipment, yearly sales, processing modes, minimum order, certificates and audits, repurchase, response and fulfilment rates, rankings and business registration
@@ -2621,6 +2927,16 @@ Pinduoduo product search (拼多多商品搜索). Search Pinduoduo products by k
 - Returns: a page of product objects
 - Parameters: `keyword` (required): Search keyword, up to 80 characters; `sort` [default|sales|price_asc|price_desc]: Order: default, sales, price_asc or price_desc; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/pinduoduo/products/search/
+
+## pinduoduo.products.subsidy.list
+
+Pinduoduo subsidy check (拼多多百亿补贴查询). Whether each of a batch of Pinduoduo products is in the 10-billion subsidy programme (百亿补贴) right now, up to 50 in one call at one price. Only yes or no, without title or price
+
+- `GET https://api.feedmcp.com/v1/pinduoduo/products/subsidy/list`
+- Price: $0.0093 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `ids` (required): 1–50 product IDs separated by commas (id in pinduoduo.products.search results); product links that contain goods_id= work too
+- Docs: https://feedmcp.com/apis/pinduoduo/products/subsidy/list/
 
 ## pinduoduo.shops.products.list
 
@@ -2651,6 +2967,56 @@ Xianyu listing (闲鱼商品详情). One Xianyu (Goofish) listing: title, descri
 - Returns: one product object
 - Parameters: `id` (one of the group): Listing ID (the number after goofish.com/item?id=); `url` (one of the group): Listing link (goofish.com/item?id=…)
 - Docs: https://feedmcp.com/apis/xianyu/products/get/
+
+## xianyu.sellers.products.list
+
+Xianyu seller listings (闲鱼卖家在售商品). What one Xianyu (Goofish) seller has for sale: title, price, wants, free shipping or not, condition and other labels, image, and how many items are listed in all, 10 a page, up to 20 pages
+
+- `GET https://api.feedmcp.com/v1/xianyu/sellers/products/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Seller ID (shop.id in Xianyu listing results); `url` (one of the group): Seller page link (goofish.com/personal?userId=…); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/xianyu/sellers/products/list/
+
+## xianyu.trends.list
+
+Xianyu trending searches (闲鱼热搜词). The trending searches on Xianyu (Goofish) right now, about 10, with rank; feed them straight into product search
+
+- `GET https://api.feedmcp.com/v1/xianyu/trends/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of trend objects
+- Parameters: none
+- Docs: https://feedmcp.com/apis/xianyu/trends/list/
+
+## dewu.products.search
+
+Dewu (POIZON) search (得物商品搜索). Search POIZON, Dewu's international store, by keyword or style code: English title, style code, brand, category, release date, lowest price, units sold and image, 20 a page, page by page. Prices are in Korean won; keywords work in Chinese and English
+
+- `GET https://api.feedmcp.com/v1/dewu/products/search`
+- Price: $0.0159 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Keyword or style code, such as nike dunk low or DD1391-100, up to 120 characters; `sort` [default|sales|latest|price_asc|price_desc]: Order: default, sales, latest (newest release first), price_asc or price_desc; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/dewu/products/search/
+
+## dewu.products.sizes.get
+
+Dewu (POIZON) price by size (得物各尺码价格). Price and availability of every size of one product on POIZON, Dewu's international store, plus the highest price, style code, brand, release date, specs and images. Prices are in Korean won; the spu_id it returns works with the Dewu product price endpoint for the price in CNY
+
+- `GET https://api.feedmcp.com/v1/dewu/products/sizes/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): International-store product ID (id from the Dewu search); SPU numbers from Dewu in China do not work; `url` (one of the group): poizon.com product link
+- Docs: https://feedmcp.com/apis/dewu/products/sizes/get/
+
+## dewu.products.get
+
+Dewu (POIZON) product price (得物商品价格). One Dewu product: lowest and highest price, official retail price, style code, brand, category, every size and images. Prices are in CNY from Dewu in China; the price and stock of each size are not included
+
+- `GET https://api.feedmcp.com/v1/dewu/products/get`
+- Price: $0.025 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (SPU, the number after spuId= in a product link); `url` (one of the group): Product link or share link (dewu.com, dw4.co)
+- Docs: https://feedmcp.com/apis/dewu/products/get/
 
 ## ebay.products.search
 
@@ -2702,6 +3068,16 @@ Etsy listing (Etsy 商品详情). One Etsy listing: title, description, price, l
 - Parameters: `id` (one of the group): Listing ID (the number after /listing/); `url` (one of the group): Listing link
 - Docs: https://feedmcp.com/apis/etsy/products/get/
 
+## etsy.shops.products.list
+
+Etsy shop listings (Etsy 店铺商品). What an Etsy shop has for sale: title, price, list price and image, plus the shop rating and review count, newest first or by price, up to 48 a page
+
+- `GET https://api.feedmcp.com/v1/etsy/shops/products/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (one of the group): Shop name (after etsy.com/shop/); `url` (one of the group): Shop link; `sort` [latest|price_asc|price_desc]: Order: latest, price_asc or price_desc; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/etsy/shops/products/list/
+
 ## temu.products.search
 
 Temu search (Temu 商品搜索). Search Temu products (US store): title, price, list price, rating, review count, units sold, shop ID and image, by sales, newest or price, about 20 in one call, with no further pages
@@ -2721,6 +3097,36 @@ Temu product (Temu 商品详情). One Temu product: title, price, list price, ra
 - Returns: one product object
 - Parameters: `id` (one of the group): Product ID (the number after goods_id= or -g-); `url` (one of the group): Product link
 - Docs: https://feedmcp.com/apis/temu/products/get/
+
+## shopee.products.search
+
+Shopee search (Shopee 商品搜索). Search Shopee products by keyword: title, price, image and location, in 8 stores (Singapore, Malaysia, Thailand, Philippines, Vietnam, Indonesia, Taiwan and Brazil), with price range and order; returns the first 20. Units sold and rating are missing in most stores; Brazil has them
+
+- `GET https://api.feedmcp.com/v1/shopee/products/search`
+- Price: $0.0099 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Keyword; the local language finds more; `country` [SG|MY|TH|PH|VN|ID|TW|BR]: Shopee country store, default SG (Singapore); `sort` [default|sales|latest|price_asc|price_desc]: Order: default, sales, latest, price_asc or price_desc; `min_price`: Lowest price (the store's currency); `max_price`: Highest price (the store's currency)
+- Docs: https://feedmcp.com/apis/shopee/products/search/
+
+## shopee.products.get
+
+Shopee product content (Shopee 商品资料和规格). One Shopee product: title, description, brand, category, which variants are in stock, attributes, images, video and the shop (rating, followers, number of products), in 9 country stores. No price or units sold: use the search for prices
+
+- `GET https://api.feedmcp.com/v1/shopee/products/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID written as shop ID.item ID (id in search results); `url` (one of the group): Product link (shopee.sg/product/… or …-i.shopID.itemID); `country` [SG|MY|TH|PH|VN|ID|TW|BR|MX]: Country store the product is in: needed with id; a product link sets it by itself
+- Docs: https://feedmcp.com/apis/shopee/products/get/
+
+## shopee.products.reviews.list
+
+Shopee product reviews (Shopee 商品评价). A Shopee product's buyer reviews: stars, text, date, variant bought, photos, video and the seller's reply, about 20 a page, page by page. They run from 5 stars down to 1, so use rating to read the bad ones; many buyers leave stars without text
+
+- `GET https://api.feedmcp.com/v1/shopee/products/reviews/list`
+- Price: $0.0203 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (one of the group): Product ID written as shop ID.item ID (id in search results); `url` (one of the group): Product link (shopee.sg/product/… or …-i.shopID.itemID); `country` [SG|MY|TH|PH|VN|ID|TW|BR|MX]: Country store the product is in: needed with id; a product link sets it by itself; `rating`: Only reviews with this many stars, 1–5; leave it out for all; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/shopee/products/reviews/list/
 
 ## facebook.marketplace.products.search
 
@@ -2782,6 +3188,26 @@ Walmart search (沃尔玛商品搜索). Search Walmart.com products by keyword: 
 - Parameters: `keyword` (required): Search keyword; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
 - Docs: https://feedmcp.com/apis/walmart/products/search/
 
+## walmart.products.get
+
+Walmart product (沃尔玛商品详情). One Walmart.com product: title, price, was price, brand, rating, review count, in stock or not, description and all images
+
+- `GET https://api.feedmcp.com/v1/walmart/products/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (one of the group): Product ID (the number after /ip/); `url` (one of the group): Product link
+- Docs: https://feedmcp.com/apis/walmart/products/get/
+
+## walmart.categories.products.list
+
+Walmart category products (沃尔玛类目商品). Products in a Walmart.com category: title, price, was price, rating, review count, in stock or not, seller and image, by best sellers, rating, newest or price, about 40 a page, up to 25 pages
+
+- `GET https://api.feedmcp.com/v1/walmart/categories/products/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `category` (one of the group): Category number: the digits at the end of a browse link, levels joined by underscores, such as 3944_1089430_37807; `url` (one of the group): Category link (walmart.com/browse/… or walmart.com/cp/…); `sort` [default|sales|rating|latest|price_asc|price_desc]: Order: default, sales (best sellers), rating, latest, price_asc or price_desc; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/walmart/categories/products/list/
+
 ## walmart.products.reviews.list
 
 Walmart product reviews (沃尔玛商品评价). A Walmart product's buyer reviews: title, text, stars, date, helpful votes and verified purchase, up to 40 in one call, with no further pages
@@ -2812,6 +3238,356 @@ Alibaba.com product (阿里国际站商品详情). One Alibaba.com product: titl
 - Parameters: `id` (one of the group): Product ID (the number before .html in the link); `url` (one of the group): Product link (alibaba.com/product-detail/…)
 - Docs: https://feedmcp.com/apis/alibaba/products/get/
 
+## google_shopping.products.search
+
+Google Shopping search (Google 购物搜索). Search Google Shopping by keyword and compare prices across stores: title, price, list price, store, rating, review count, delivery note, deal labels and image, in 42 countries and regions, filterable by price, 20–40 a page
+
+- `GET https://api.feedmcp.com/v1/google_shopping/products/search`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|CA|AU|NZ|IE|DE|AT|CH|FR|BE|NL|IT|ES|PT|SE|NO|DK|FI|PL|CZ|GR|TR|AE|SA|ZA|IN|JP|KR|TW|HK|SG|MY|TH|VN|PH|ID|BR|MX|AR|CL|CO]: Google Shopping of which country or region, default US; prices are in its currency; `sort` [default|price_desc|rating]: Order: default (relevance), price_desc or rating; `min_price`: Lowest price (local currency); `max_price`: Highest price (local currency); `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/google_shopping/products/search/
+
+## google_shopping.products.offers.list
+
+Google Shopping offers (Google 购物各店报价). Every store selling one Google Shopping product: price, stock, pre-owned or not, shipping, returns and a link to the store, about 13 stores on the first page and 10 on each next one, in 42 countries and regions
+
+- `GET https://api.feedmcp.com/v1/google_shopping/products/offers/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `id` (required): Product ID: the id in google_shopping.products.search results, for one whose multi_store is true; `country` [US|GB|CA|AU|NZ|IE|DE|AT|CH|FR|BE|NL|IT|ES|PT|SE|NO|DK|FI|PL|CZ|GR|TR|AE|SA|ZA|IN|JP|KR|TW|HK|SG|MY|TH|VN|PH|ID|BR|MX|AR|CL|CO]: Country or region, default US; use the same one as in the search. Prices are in its currency; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/google_shopping/products/offers/list/
+
+## google_shopping.products.reviews.list
+
+Google Shopping product reviews (Google 购物商品评价). Buyer reviews of one Google Shopping product, gathered by Google from many sites: title, text, stars, approximate date, reviewer and source site, by star rating or newest first, 20 a page
+
+- `GET https://api.feedmcp.com/v1/google_shopping/products/reviews/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of comment objects
+- Parameters: `id` (required): Product ID: the id in google_shopping.products.search results, for one whose multi_store is true; `country` [US|GB|CA|AU|NZ|IE|DE|AT|CH|FR|BE|NL|IT|ES|PT|SE|NO|DK|FI|PL|CZ|GR|TR|AE|SA|ZA|IN|JP|KR|TW|HK|SG|MY|TH|VN|PH|ID|BR|MX|AR|CL|CO]: Country or region, default US; use the same one as in the search. Prices are in its currency; `rating`: Only reviews with this many stars, 1–5; leave it out for all; `sort` [default|latest]: Order: default (most relevant) or latest; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/google_shopping/products/reviews/list/
+
+## google_shopping.products.price_history.get
+
+Google Shopping price history (Google 购物历史价格). How the price of one Google Shopping product moved over the past year in each store: latest, lowest and highest price with dates, and every price change, usually for 3–5 stores, in 42 countries and regions
+
+- `GET https://api.feedmcp.com/v1/google_shopping/products/price_history/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one product object
+- Parameters: `id` (required): Product ID: the id in google_shopping.products.search results, for one whose multi_store is true; `country` [US|GB|CA|AU|NZ|IE|DE|AT|CH|FR|BE|NL|IT|ES|PT|SE|NO|DK|FI|PL|CZ|GR|TR|AE|SA|ZA|IN|JP|KR|TW|HK|SG|MY|TH|VN|PH|ID|BR|MX|AR|CL|CO]: Country or region, default US; use the same one as in the search. Prices are in its currency
+- Docs: https://feedmcp.com/apis/google_shopping/products/price_history/get/
+
+## shopify.shops.products.list
+
+Shopify store products (Shopify 店铺商品). The whole catalog of a Shopify store, newest first: title, price, compare-at price, every variant with price, SKU and stock, vendor, type, tags, description, images and publish time, up to 100 a page
+
+- `GET https://api.feedmcp.com/v1/shopify/shops/products/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of product objects
+- Parameters: `store` (required): Store address, such as allbirds.com; the myshopify.com address or store name works too; `limit`: Items per page, default 20, at most 100; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/shopify/shops/products/list/
+
+## google_search.results.search
+
+Google search results (Google 搜索结果). Organic Google results for a keyword: position, title, address, snippet, site name and date, by country, language, device and time range. 10 to 30 in one call and up to position 100 page by page. Use it to check rankings and watch competitors
+
+- `GET https://api.feedmcp.com/v1/google_search/results/search`
+- Price: $0.003 per call, also when empty
+- Returns: a page of search_result objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|HK|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO|CZ|GR|HU|RO|UA|EG|NG|KE|PK|BD|RU]: Country or region to search from, a two-letter code; `language` [en|zh-CN|zh-TW|ja|ko|es|fr|de|it|pt|pt-BR|nl|pl|ru|tr|ar|id|th|vi|hi]: Search language; match it to the language of your keyword; `device` [desktop|mobile]: Results as seen on a computer (desktop) or a phone (mobile); `pages`: How many pages to fetch in the first call, about 10 results each, up to 3, at the same price; `time` [any|day|week|month|year]: Only pages from the past day, week, month or year; any for no limit; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/google_search/results/search/
+
+## google_search.keywords.related.list
+
+Google related questions and searches (Google 相关问题和相关搜索). The People Also Ask questions and related searches on the Google results page for a keyword, by country, language and device. Use them for FAQs, topics and long-tail keywords
+
+- `GET https://api.feedmcp.com/v1/google_search/keywords/related/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of trend objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|HK|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO|CZ|GR|HU|RO|UA|EG|NG|KE|PK|BD|RU]: Country or region to search from, a two-letter code; `language` [en|zh-CN|zh-TW|ja|ko|es|fr|de|it|pt|pt-BR|nl|pl|ru|tr|ar|id|th|vi|hi]: Search language; match it to the language of your keyword; `device` [desktop|mobile]: Results as seen on a computer (desktop) or a phone (mobile)
+- Docs: https://feedmcp.com/apis/google_search/keywords/related/list/
+
+## google_search.keywords.volume.list
+
+Google keyword search volume in bulk (Google 关键词搜索量（批量）). US monthly Google search volume for up to 1,000 keywords in one call, with the last 12 months. One price per call, so more keywords cost less each; for up to 100, seo.keywords.metrics.list is cheaper and adds difficulty and bids
+
+- `GET https://api.feedmcp.com/v1/google_search/keywords/volume/list`
+- Price: $0.2511 per call, also when empty
+- Returns: a page of keyword objects
+- Parameters: `keywords` (required): Keywords, up to 1,000, separated by commas
+- Docs: https://feedmcp.com/apis/google_search/keywords/volume/list/
+
+## similarweb.sites.get
+
+Similarweb website traffic (Similarweb 网站流量). Traffic estimate for a website: monthly visits, bounce rate, pages per visit, average visit time, global and country rank, top five countries, top three traffic sources, social sources, top search keywords, similar sites and company details
+
+- `GET https://api.feedmcp.com/v1/similarweb/sites/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: one site object
+- Parameters: `domain` (required): Domain of the website, such as nike.com; a link from the site works too. Subdomains are measured on their own; a leading www. is dropped
+- Docs: https://feedmcp.com/apis/similarweb/sites/get/
+
+## similarweb.sites.similar.list
+
+Similarweb similar sites (Similarweb 同类网站). Up to 20 websites most like a given one: domain, similarity, monthly visits, category, rank in its main country and description. Use it to find competitors
+
+- `GET https://api.feedmcp.com/v1/similarweb/sites/similar/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of site objects
+- Parameters: `domain` (required): Domain of the website, such as nike.com; a link from the site works too. Subdomains are measured on their own; a leading www. is dropped
+- Docs: https://feedmcp.com/apis/similarweb/sites/similar/list/
+
+## similarweb.sites.audience.get
+
+Similarweb website audience (Similarweb 网站受众). Who visits a website: gender split, age groups, the categories, topics and sites they also visit, and how its search traffic splits into organic and paid
+
+- `GET https://api.feedmcp.com/v1/similarweb/sites/audience/get`
+- Price: $0.006 per call; nothing when nothing is found
+- Returns: a page of breakdown objects
+- Parameters: `domain` (required): Domain of the website, such as nike.com; a link from the site works too. Subdomains are measured on their own; a leading www. is dropped
+- Docs: https://feedmcp.com/apis/similarweb/sites/audience/get/
+
+## google_trends.keywords.history.get
+
+Google Trends interest over time (Google 趋势走势). How interest in a keyword moves over time on a scale of 0 to 100, from the past hour back to 2004, by country. Use it to spot seasons and see whether a keyword is rising or falling
+
+- `GET https://api.feedmcp.com/v1/google_trends/keywords/history/get`
+- Price: $0.0062 per call, also when empty
+- Returns: one interest object
+- Parameters: `keyword` (required): Search keyword; `country`: Country or region, a two-letter uppercase code; mainland China is not covered; `time` [hour|four_hours|day|week|month|quarter|year|five_years|all]: How far back: hour, four_hours, day, week, month, quarter, year, five_years, or all for 2004 to now
+- Docs: https://feedmcp.com/apis/google_trends/keywords/history/get/
+
+## google_trends.keywords.compare.list
+
+Google Trends comparison (Google 趋势对比). Compare search interest in 2 to 5 keywords on one scale: a series for each, where 100 is the highest point of any of them, from the past hour back to 2004, by country
+
+- `GET https://api.feedmcp.com/v1/google_trends/keywords/compare/list`
+- Price: $0.0062 per call, also when empty
+- Returns: a page of interest objects
+- Parameters: `keywords` (required): The 2 to 5 keywords to compare, separated by commas; `country`: Country or region, a two-letter uppercase code; mainland China is not covered; `time` [hour|four_hours|day|week|month|quarter|year|five_years|all]: How far back: hour, four_hours, day, week, month, quarter, year, five_years, or all for 2004 to now
+- Docs: https://feedmcp.com/apis/google_trends/keywords/compare/list/
+
+## google_trends.suggestions.list
+
+Google autocomplete suggestions (Google 搜索联想词). What Google suggests in the search box as you type a keyword, up to 10, for web, images, news, YouTube or shopping search, by country and language. Use it to find long-tail keywords
+
+- `GET https://api.feedmcp.com/v1/google_trends/suggestions/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of trend objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|HK|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO|CZ|GR|HU|RO|UA|EG|NG|KE|PK|BD|RU]: Country or region to search from, a two-letter code; `language` [en|zh-CN|zh-TW|ja|ko|es|fr|de|it|pt|pt-BR|nl|pl|ru|tr|ar|id|th|vi|hi]: Language; match it to the language of your keyword; `type` [web|images|news|youtube|shopping]: Which search: web, images, news, youtube or shopping
+- Docs: https://feedmcp.com/apis/google_trends/suggestions/list/
+
+## google_trends.trending.list
+
+Google trending searches (Google 热搜榜). The 10 searches rising on Google right now in a country or region: approximate volume, when it started and the related news with links, in 52 countries and regions
+
+- `GET https://api.feedmcp.com/v1/google_trends/trending/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of trend objects
+- Parameters: `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|HK|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO|CZ|GR|HU|RO|UA|EG|NG|KE|PK|BD|RU]: Country or region, a two-letter code
+- Docs: https://feedmcp.com/apis/google_trends/trending/list/
+
+## google_trends.keywords.regions.list
+
+Google Trends interest by region (Google 趋势分地区热度). Which countries search for a keyword most, or which states and provinces once you pick a country; pass up to five keywords to see which one each place searches more. From the past day to five years
+
+- `GET https://api.feedmcp.com/v1/google_trends/keywords/regions/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of breakdown objects
+- Parameters: `keywords` (required): Keywords, up to five, separated by commas; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|CN|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO|PE|VE|CZ|GR|HU|RO|BG|RS|SK|UA|RU|KZ|EG|NG|KE|MA|DZ|PK|BD|LK]: Only this country or region, a two-letter code; leave it out for the whole world; `time` [day|week|month|quarter|year|five_years]: How far back: day, week, month, quarter, year or five_years; `type` [web|images|news|youtube|shopping]: Which search: web, images, news, youtube or shopping
+- Docs: https://feedmcp.com/apis/google_trends/keywords/regions/list/
+
+## google_trends.keywords.related.list
+
+Google Trends related queries (Google 趋势相关词). What people who search for a keyword also search for: up to 25 top queries with relative interest and up to 25 rising ones with their growth, by country, period and search type. Use it to find new keywords and topics
+
+- `GET https://api.feedmcp.com/v1/google_trends/keywords/related/list`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: a page of trend objects
+- Parameters: `keyword` (required): Search keyword; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|CN|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO|PE|VE|CZ|GR|HU|RO|BG|RS|SK|UA|RU|KZ|EG|NG|KE|MA|DZ|PK|BD|LK]: Only this country or region, a two-letter code; leave it out for the whole world; `time` [day|week|month|quarter|year|five_years]: How far back: day, week, month, quarter, year or five_years; `type` [web|images|news|youtube|shopping]: Which search: web, images, news, youtube or shopping
+- Docs: https://feedmcp.com/apis/google_trends/keywords/related/list/
+
+## ahrefs.domains.get
+
+Ahrefs website overview (Ahrefs 网站概况). Ahrefs figures for a website: Domain Rating (DR), monthly organic traffic, what that traffic would cost in ads, backlinks and referring domains
+
+- `GET https://api.feedmcp.com/v1/ahrefs/domains/get`
+- Price: $0.0116 per call; nothing when nothing is found
+- Returns: one site object
+- Parameters: `domain` (required): Domain of the website, such as nike.com; a link from the site works too. Subdomains are measured on their own; a leading www. is dropped
+- Docs: https://feedmcp.com/apis/ahrefs/domains/get/
+
+## ahrefs.domains.backlinks.list
+
+Ahrefs backlinks (Ahrefs 外链). The top 20 links to a website: source page and title, target page, anchor text and the Domain Rating (DR) of the source site
+
+- `GET https://api.feedmcp.com/v1/ahrefs/domains/backlinks/list`
+- Price: $0.0233 per call, also when empty
+- Returns: a page of backlink objects
+- Parameters: `domain` (required): Domain of the website, such as nike.com; a link from the site works too. Subdomains are measured on their own; a leading www. is dropped
+- Docs: https://feedmcp.com/apis/ahrefs/domains/backlinks/list/
+
+## ahrefs.keywords.get
+
+Ahrefs keyword difficulty (Ahrefs 关键词难度). Ahrefs figures for one keyword: Keyword Difficulty (KD, 0–100), monthly searches, cost per click and about how many referring domains it takes to reach the top 10
+
+- `GET https://api.feedmcp.com/v1/ahrefs/keywords/get`
+- Price: $0.0124 per call, also when empty
+- Returns: one keyword object
+- Parameters: `keyword` (required): Search keyword; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not
+- Docs: https://feedmcp.com/apis/ahrefs/keywords/get/
+
+## ahrefs.keywords.related.list
+
+Ahrefs keyword ideas (Ahrefs 关键词建议). Up to 20 related keywords and 20 questions from Ahrefs for a seed keyword, each with a search volume range and a difficulty band
+
+- `GET https://api.feedmcp.com/v1/ahrefs/keywords/related/list`
+- Price: $0.0086 per call, also when empty
+- Returns: a page of keyword objects
+- Parameters: `keyword` (required): Search keyword; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not
+- Docs: https://feedmcp.com/apis/ahrefs/keywords/related/list/
+
+## semrush.domains.get
+
+Semrush website overview (Semrush 网站概况). Semrush figures for a website: Authority Score, monthly organic traffic and ranking keywords, traffic value, paid traffic, backlinks, referring domains, AI visibility and the 10 keywords that bring the most traffic, by country
+
+- `GET https://api.feedmcp.com/v1/semrush/domains/get`
+- Price: $0.0124 per call, also when empty
+- Returns: one site object
+- Parameters: `domain` (required): Main domain of a website, such as nike.com, or a link from it; not a subdomain; `country`: Google figures for which country or region, a two-letter uppercase code; 100 are covered, mainland China is not
+- Docs: https://feedmcp.com/apis/semrush/domains/get/
+
+## semrush.keywords.get
+
+Semrush keyword overview (Semrush 关键词数据). Semrush figures for one keyword: monthly searches, difficulty, cost per click, ad competition and intent, plus up to 30 related keywords and 30 questions, each with volume and difficulty, by country
+
+- `GET https://api.feedmcp.com/v1/semrush/keywords/get`
+- Price: $0.0124 per call; nothing when nothing is found
+- Returns: one keyword object
+- Parameters: `keyword` (required): Search keyword; `country`: Google figures for which country or region, a two-letter uppercase code; 100 are covered, mainland China is not
+- Docs: https://feedmcp.com/apis/semrush/keywords/get/
+
+## seo.domains.keywords.list
+
+Keywords a website ranks for (网站排名的关键词). The keywords a website ranks for on Google, those that bring the most traffic first: position, ranking page, estimated traffic, search volume, difficulty, cost per click and intent, by country, 100 a page, page by page
+
+- `GET https://api.feedmcp.com/v1/seo/domains/keywords/list`
+- Price: $0.1008 per call, also when empty
+- Returns: a page of keyword objects
+- Parameters: `domain` (required): Main domain of a website, such as nike.com, or a link from it; not a subdomain; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not; `language`: Searches in which language, a two-letter lowercase code such as en or de; leave it out for the main language of the country; `cursor`: Pagination cursor. Leave it out for the first page; pass page.next_cursor for the next. Each page is billed on its own
+- Docs: https://feedmcp.com/apis/seo/domains/keywords/list/
+
+## seo.domains.pages.list
+
+Top pages of a website (网站流量最多的网页). Which pages of a website get traffic from Google: the 100 that rank for the most keywords, each with estimated monthly traffic, its ad value, keywords in the top 3 and top 10, and keywords gained, up and down, by country
+
+- `GET https://api.feedmcp.com/v1/seo/domains/pages/list`
+- Price: $0.0698 per call, also when empty
+- Returns: a page of site_page objects
+- Parameters: `domain` (required): Main domain of a website, such as nike.com, or a link from it; not a subdomain; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not; `language`: Searches in which language, a two-letter lowercase code such as en or de; leave it out for the main language of the country
+- Docs: https://feedmcp.com/apis/seo/domains/pages/list/
+
+## seo.domains.competitors.list
+
+Organic competitors of a website (网站的搜索竞争对手). Up to 50 websites that rank on Google for the same keywords as yours: shared keywords, average position, all their ranking keywords, estimated monthly traffic and its ad value, by country
+
+- `GET https://api.feedmcp.com/v1/seo/domains/competitors/list`
+- Price: $0.0465 per call; nothing when nothing is found
+- Returns: a page of site objects
+- Parameters: `domain` (required): Main domain of a website, such as nike.com, or a link from it; not a subdomain; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not; `language`: Searches in which language, a two-letter lowercase code such as en or de; leave it out for the main language of the country
+- Docs: https://feedmcp.com/apis/seo/domains/competitors/list/
+
+## seo.domains.keyword_gap.list
+
+Keyword gap with a competitor (和竞品的关键词差距). Compare your website with a competitor: keywords they rank for and you do not, or keywords you both rank for, up to 100, those that bring them the most traffic first, with search volume, difficulty, cost per click, intent and both positions
+
+- `GET https://api.feedmcp.com/v1/seo/domains/keyword_gap/list`
+- Price: $0.0543 per call; nothing when nothing is found
+- Returns: a page of keyword objects
+- Parameters: `domain` (required): Your website, by its main domain, such as nike.com; `competitor` (required): The competitor, by its main domain, such as adidas.com; `type` [competitor_only|shared]: competitor_only for keywords they rank for and you do not, shared for keywords you both rank for; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not; `language`: Searches in which language, a two-letter lowercase code such as en or de; leave it out for the main language of the country
+- Docs: https://feedmcp.com/apis/seo/domains/keyword_gap/list/
+
+## seo.domains.backlinks.list
+
+Backlinks in detail (外链明细). Who links to a website or a single page: up to 100 linking sites, one link each, with the source page, anchor text, dofollow or not, first and last seen, how strong the source is and a spam score
+
+- `GET https://api.feedmcp.com/v1/seo/domains/backlinks/list`
+- Price: $0.0775 per call, also when empty
+- Returns: a page of backlink objects
+- Parameters: `domain` (one of the group): Domain of a website, such as nike.com, for links to the whole site; `url` (one of the group): Full address of a page, for links to that page alone
+- Docs: https://feedmcp.com/apis/seo/domains/backlinks/list/
+
+## seo.domains.referring_domains.list
+
+Referring domains of a website (链接过来的网站). Which websites link to a website: the 100 strongest, each with its links, linking pages, nofollow pages, spam score and when it was first seen
+
+- `GET https://api.feedmcp.com/v1/seo/domains/referring_domains/list`
+- Price: $0.062 per call; nothing when nothing is found
+- Returns: a page of site objects
+- Parameters: `domain` (required): Main domain of a website, such as nike.com, or a link from it; not a subdomain
+- Docs: https://feedmcp.com/apis/seo/domains/referring_domains/list/
+
+## seo.domains.anchors.list
+
+Anchor text of a website (外链锚文本). The words others use to link to a website: up to 100 anchors, each with its links, the websites using it, nofollow websites, spam score and when it was first seen
+
+- `GET https://api.feedmcp.com/v1/seo/domains/anchors/list`
+- Price: $0.062 per call; nothing when nothing is found
+- Returns: a page of anchor objects
+- Parameters: `domain` (required): Main domain of a website, such as nike.com, or a link from it; not a subdomain
+- Docs: https://feedmcp.com/apis/seo/domains/anchors/list/
+
+## seo.keywords.metrics.list
+
+Keyword volume and difficulty in bulk (关键词搜索量和难度（批量）). Figures for up to 100 keywords in one call: monthly searches, difficulty (0–100), cost per click, ad competition, bid range, intent and the last 12 months, by country. One keyword costs the same as 100
+
+- `GET https://api.feedmcp.com/v1/seo/keywords/metrics/list`
+- Price: $0.0698 per call, also when empty
+- Returns: a page of keyword objects
+- Parameters: `keywords` (required): Keywords, up to 100, separated by commas; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not; `language`: Searches in which language, a two-letter lowercase code such as en or de; leave it out for the main language of the country
+- Docs: https://feedmcp.com/apis/seo/keywords/metrics/list/
+
+## seo.keywords.suggestions.list
+
+Long-tail keyword suggestions (长尾关键词). Up to 100 searches that contain your keyword, the most searched first, each with monthly searches, difficulty, cost per click, intent and the last 12 months, by country
+
+- `GET https://api.feedmcp.com/v1/seo/keywords/suggestions/list`
+- Price: $0.0698 per call, also when empty
+- Returns: a page of keyword objects
+- Parameters: `keyword` (required): Search keyword; `country`: Google figures for which country or region, a two-letter uppercase code; 94 are covered, mainland China is not; `language`: Searches in which language, a two-letter lowercase code such as en or de; leave it out for the main language of the country
+- Docs: https://feedmcp.com/apis/seo/keywords/suggestions/list/
+
+## seo.keywords.ai_volume.list
+
+AI prompt volume (AI 提问量). About how often people in the US ask AI assistants about your keywords each month, up to 100 in one call, with the last 12 months. Use it to choose keywords for GEO. The figures are estimates
+
+- `GET https://api.feedmcp.com/v1/seo/keywords/ai_volume/list`
+- Price: $0.0558 per call, also when empty
+- Returns: a page of keyword objects
+- Parameters: `keywords` (required): Keywords, up to 100, separated by commas
+- Docs: https://feedmcp.com/apis/seo/keywords/ai_volume/list/
+
+## web.pages.audit.get
+
+Web page SEO audit (网页 SEO 体检). Check the SEO of one web page: whether it can be indexed, title and description, canonical, h1, image alt text, link counts, structured data, social cards, hreflang, and whether robots.txt blocks Google or the crawlers of ChatGPT, Claude and Perplexity, with a list of issues by severity
+
+- `GET https://api.feedmcp.com/v1/web/pages/audit/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one page_audit object
+- Parameters: `url` (required): Full address of the page. It has to be public: no IP addresses, ports or pages behind a login
+- Docs: https://feedmcp.com/apis/web/pages/audit/get/
+
+## web.pages.speed.get
+
+Web page speed test (网页测速). Test a web page live with Google Lighthouse: scores for performance, accessibility, best practices and SEO, load timings such as LCP, CLS and TBT, page weight, and the audits it fails. Mobile or desktop, usually a little over a minute
+
+- `GET https://api.feedmcp.com/v1/web/pages/speed/get`
+- Price: $0.0155 per call; nothing when nothing is found
+- Returns: one page_speed object
+- Parameters: `url` (one of the group): Full address of the page. It has to be public: no IP addresses, ports or pages behind a login; `device` [mobile|desktop]: Test as a phone (mobile) or a computer (desktop); `task_id` (one of the group): The task_id from a test that was still running: collects the result without testing again. Valid for 24 hours; each test is charged once
+- Docs: https://feedmcp.com/apis/web/pages/speed/get/
+
 ## ai_answers.chatgpt.get
 
 ChatGPT answer and sources (ChatGPT 的回答和来源). Ask ChatGPT a question and get the full answer plus the pages it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
@@ -2824,7 +3600,7 @@ ChatGPT answer and sources (ChatGPT 的回答和来源). Ask ChatGPT a question 
 
 ## ai_answers.google_ai_overview.get
 
-Google AI Overview answer and sources (Google AI 概览的回答和来源). Ask Google AI Overview a question and get the full answer plus the sites it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on
+Google AI Overview answer and sources (Google AI 概览的回答和来源). Ask Google AI Overview a question and get the full answer plus the sources it cites; if the search shows no AI Overview you are told so and not charged. See whether your brand is mentioned and which sites the AI relies on
 
 - `GET https://api.feedmcp.com/v1/ai_answers/google_ai_overview/get`
 - Price: $0.006 per call; nothing when nothing is found
@@ -2834,7 +3610,7 @@ Google AI Overview answer and sources (Google AI 概览的回答和来源). Ask 
 
 ## ai_answers.google_ai_mode.get
 
-Google AI Mode answer and sources (Google AI 模式的回答和来源). Ask Google AI Mode a question and get the full answer plus the sites it cites and the links in the answer. See whether your brand is mentioned and which sites the AI relies on
+Google AI Mode answer and sources (Google AI 模式的回答和来源). Ask Google AI Mode a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
 
 - `GET https://api.feedmcp.com/v1/ai_answers/google_ai_mode/get`
 - Price: $0.006 per call; nothing when nothing is found
@@ -2871,6 +3647,86 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - Returns: one answer object
 - Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
 - Docs: https://feedmcp.com/apis/ai_answers/copilot/get/
+
+## ai_answers.bing_ai_mode.get
+
+Bing AI Mode answer and sources (Bing AI 模式的回答和来源). Ask Bing AI Mode a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on
+
+- `GET https://api.feedmcp.com/v1/ai_answers/bing_ai_mode/get`
+- Price: $0.003 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `country` [US|GB|CA|AU|NZ|IE|IN|SG|JP|KR|TW|MY|TH|ID|PH|VN|DE|FR|ES|IT|NL|SE|PL|CH|AT|BE|PT|DK|NO|FI|TR|AE|SA|IL|ZA|BR|MX|AR|CL|CO]: Country to ask from, a two-letter code; `language` [en|zh-CN|zh-TW|ja|ko|es|fr|de|it|pt|pt-BR|nl|pl|ru|tr|ar|id|th|vi|hi]: Language; match it to the language of your question; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/bing_ai_mode/get/
+
+## ai_answers.claude.get
+
+Claude answer and sources (Claude 的回答和来源). Ask Claude a question and get the full answer plus the pages it cites when it searches the web. See whether your brand is mentioned and which sites the AI relies on. This is the website
+
+- `GET https://api.feedmcp.com/v1/ai_answers/claude/get`
+- Price: $0.0145 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 500 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/claude/get/
+
+## ai_answers.grok.get
+
+Grok answer and sources (Grok 的回答和来源). Ask Grok a question and get the full answer plus the pages it used and the searches it ran. See whether your brand is mentioned and which sites the AI relies on. This is the website
+
+- `GET https://api.feedmcp.com/v1/ai_answers/grok/get`
+- Price: $0.0081 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/grok/get/
+
+## ai_answers.meta_ai.get
+
+Meta AI answer and sources (Meta AI 的回答和来源). Ask Meta AI a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on. This is the assistant behind Facebook and Instagram, asked on its website
+
+- `GET https://api.feedmcp.com/v1/ai_answers/meta_ai/get`
+- Price: $0.007 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/meta_ai/get/
+
+## ai_answers.doubao.get
+
+Doubao answer and sources (豆包的回答和来源). Ask Doubao a question and get the full answer plus the pages it used and the searches it ran. See whether your brand is mentioned and which sites the AI relies on. This is the website, not signed in
+
+- `GET https://api.feedmcp.com/v1/ai_answers/doubao/get`
+- Price: $0.0116 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/doubao/get/
+
+## ai_answers.deepseek.get
+
+DeepSeek answer and sources (DeepSeek 的回答和来源). Ask DeepSeek a question and get the full answer plus the pages it cites. See whether your brand is mentioned and which sites the AI relies on. This is the website, not the official API
+
+- `GET https://api.feedmcp.com/v1/ai_answers/deepseek/get`
+- Price: $0.0355 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/deepseek/get/
+
+## ai_answers.yuanbao.get
+
+Yuanbao answer and sources (元宝的回答和来源). Ask Yuanbao a question and get the full answer plus the pages it cites and the videos shown with it. See whether your brand is mentioned and which sites the AI relies on. This is the website
+
+- `GET https://api.feedmcp.com/v1/ai_answers/yuanbao/get`
+- Price: $0.0355 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/yuanbao/get/
+
+## ai_answers.qwen.get
+
+Qwen answer and sources (千问的回答和来源). Ask Qwen a question and get the full answer plus the pages it used and the searches it ran. See whether your brand is mentioned and which sites the AI relies on. This is the website
+
+- `GET https://api.feedmcp.com/v1/ai_answers/qwen/get`
+- Price: $0.0116 per call; nothing when nothing is found
+- Returns: one answer object
+- Parameters: `prompt` (one of the group): The question to ask, up to 2,000 characters, in any language. Every call is a new conversation; `task_id` (one of the group): The task_id from an answer that was still processing: collects that answer instead of asking again. Valid for 24 hours; one answer is only charged once; `sample`: To ask the same question several times at once, give each call a different number. Asking again with the same number while the first is still running waits for that answer instead of asking twice
+- Docs: https://feedmcp.com/apis/ai_answers/qwen/get/
 
 # Objects
 
@@ -2915,12 +3771,16 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - `rating` (number | null): Stars, 1–5 (product reviews only)
 - `variant` (string | null): Variant bought (product reviews only)
 - `images` (string[]): Buyer photos (product reviews only)
-- `verified_purchase` (boolean | null): Verified purchase (TikTok Shop, Amazon and Walmart reviews)
-- `title` (string): Review title (Amazon and Walmart)
+- `verified_purchase` (boolean | null): Verified purchase (TikTok Shop, Amazon, Walmart and Shopee reviews)
+- `title` (string): Review title (Amazon, Walmart and Google Shopping)
 - `original_text` (string): The review as written; AliExpress only, when text is an English translation
-- `videos` (string[]): Buyer videos (JD.com reviews only, when there are any)
-- `location` (string): Reviewer's province or country (JD.com, Amazon and AliExpress)
+- `videos` (string[]): Buyer videos (JD.com and Shopee reviews, when there are any)
+- `location` (string): Reviewer's province or country (JD.com, 1688, Amazon and AliExpress)
 - `follow_up` ({text, created_at}): Follow-up review (JD.com and AliExpress, when the buyer wrote one)
+- `tags` (string[]): Impression tags the buyer picked, in Chinese (Xiaohongshu product reviews only)
+- `quantity` (number | null): Units bought (1688 only)
+- `seller_reply` (string | null): Seller's reply (1688 and Shopee, when the platform returns one)
+- `source` (string | null): Site the review comes from (Google Shopping only)
 
 ## account
 
@@ -2942,6 +3802,10 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - `metrics.employees` (number | null): Employees (LinkedIn companies only)
 - `metrics.weekly_active_users` (number | null): Weekly active users (subreddits only)
 - `metrics.articles` (number | null): Articles (Zhihu account search only)
+- `metrics.products` (number | null): Products in the showcase (TikTok Shop creators only)
+- `metrics.sold` (number | null): Units sold in total (TikTok Shop creators only)
+- `metrics.avg_views` (number | null): Average views (TikTok Shop creators only)
+- `categories` (string[]): Categories the creator sells in (TikTok Shop creators only)
 - `private` (boolean | null): Private account (Instagram account search only)
 - `owner` (object | null): The registered owner: name, country, registered_at, verified_at and third_party_services (account owner endpoint only)
 - `metrics.ads` (number | null): Roughly how many ads (Google advertisers only)
@@ -2960,6 +3824,174 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - `heat` (number | null): Heat (each platform counts its own way)
 - `label` (string | null): Label, such as pinned or hot
 - `url` (string | null): Search link on the platform
+- `growth_pct` (number | null): Growth over the previous period of the same length, in percent (only when label is rising)
+- `breakout` (boolean): True for the sharpest rises, which Google calls Breakout
+- `started_at` (string | null): When it started trending, ISO 8601, UTC
+- `news` (object[]): Related news: title, url and source
+
+## site
+
+- `rank` (number): Position: for similar sites 1 is the most similar; competitors and referring domains keep the order returned
+- `id` (string): Domain; pass it to the other website endpoints
+- `platform` (string): Where the figures come from: similarweb, ahrefs, semrush or seo
+- `url` (string): Link to the site
+- `name` (string | null): Company or site name (null for similar sites)
+- `description` (string | null): Description of the site
+- `category` (string | null): Category, such as lifestyle/fashion_and_apparel
+- `similarity` (number | null): How similar it is, 0–1
+- `month` (string | null): Month the figures are for, YYYY-MM
+- `country` (string | null): Country the traffic and ranking figures are for
+- `metrics.monthly_visits` (number | null): Visits in a month (estimate)
+- `metrics.bounce_rate` (number | null): Bounce rate, 0–1: share of visits that see a single page
+- `metrics.pages_per_visit` (number | null): Pages per visit
+- `metrics.avg_visit_seconds` (number | null): Average visit in seconds
+- `metrics.global_rank` (number | null): Global rank
+- `metrics.country_rank` (number | null): Rank in the country with most of its visits
+- `metrics.category_rank` (number | null): Rank in its category
+- `metrics.domain_rating` (number | null): Ahrefs Domain Rating (DR), 0–100
+- `metrics.authority_score` (number | null): Semrush Authority Score, 0–100
+- `metrics.monthly_traffic` (number | null): Monthly organic search traffic (estimate)
+- `metrics.keywords` (number | null): Keywords it ranks for on Google
+- `metrics.shared_keywords` (number | null): Keywords both websites rank for
+- `metrics.average_position` (number | null): Average position of this website on the shared keywords
+- `metrics.traffic_value_usd` (number | null): What that organic traffic would cost in ads each month, in US dollars
+- `metrics.paid_traffic / paid_keywords / paid_traffic_cost_usd` (number | null): Monthly search ad traffic, keywords bought and estimated spend in US dollars
+- `metrics.backlinks` (number | null): Backlinks
+- `metrics.dofollow_backlinks / nofollow_backlinks` (number | null): Dofollow and nofollow backlinks
+- `metrics.referring_domains` (number | null): Websites that link to it
+- `metrics.ai_visibility` (number | null): Visibility in AI answers, 0–100
+- `metrics.referring_pages / nofollow_pages` (number | null): Pages of this website that link to you, and how many are nofollow
+- `metrics.link_rank` (number | null): Strength of these links, 0–1000
+- `metrics.spam_score` (number | null): Spam score, 0–100; higher is more suspicious
+- `first_seen_at` (string | null): When its link was first seen, ISO 8601
+- `top_country` (string | null): Country that sends the most organic traffic
+- `top_rankings` (object[]): Keywords that bring the most traffic, up to 10: keyword, position, url, volume, monthly_traffic, difficulty, cpc_usd and intents
+- `top_countries` ({country, share}[]): Countries with the most visits and their share (0–1)
+- `traffic_sources` ({source, share}[]): Top three traffic sources, largest first: direct, organic, paid, referrals, social_organic, mail, gen_ai and so on. Usually only the share of the first is public; the others are null
+- `social_sources` ({name, share}[]): Share of each platform in its social traffic (0–1)
+- `top_keywords` (string[]): Search keywords that bring the most traffic
+- `similar_sites` (string[]): Domains of similar sites, up to 10
+- `company` (object | null): Company: name, founded, employees_min and employees_max, country and city
+
+## keyword
+
+- `keyword` (string): The keyword
+- `platform` (string): Where the figures come from: ahrefs, semrush, google_search or seo
+- `country` (string | null): Country the figures are for, a two-letter code
+- `type` (string): idea or question
+- `volume` (number | null): Searches in a month; null when there is no figure
+- `volume_range` (string | null): Monthly searches as a range, such as 1000+, 10000+ or <100
+- `difficulty` (number | null): Difficulty, 0–100; higher is harder to rank in the top 10
+- `difficulty_level` (string | null): Difficulty band: easy, medium, hard or super_hard; null without data
+- `cpc_usd` (number | null): Cost per click of a search ad, in US dollars
+- `competition` (number | null): How hard advertisers compete for it, 0–1
+- `competition_level` (string | null): How hard advertisers compete for it: low, medium or high
+- `bid_low_usd / bid_high_usd` (number | null): Range of bids for an ad above the results, in US dollars
+- `intents` (string[]): Search intent: informational, navigational, commercial or transactional
+- `position` (number | null): Organic position of the website you asked about; null when it does not rank
+- `absolute_position` (number | null): Position counting ads, images and everything else
+- `url` (string | null): The page that ranks
+- `monthly_traffic` (number | null): Visits the keyword brings each month (estimate)
+- `competitor_position / competitor_url / competitor_traffic` (number | string | null): Position and ranking page of the competitor, and the visits the keyword brings it each month
+- `referring_domains_needed` (number | null): About how many websites must link to a page for it to reach the top 10
+- `referring_domains_median` (number | null): Median number of websites linking to the pages that rank now
+- `monthly` ({month, volume}[]): Searches in each of the last 12 months, oldest first; month is YYYY-MM
+- `related_keywords / questions` ({keyword, volume, difficulty}[]): Related keywords and questions, up to 30 each, the most searched first
+- `updated_at` (string | null): When the figures were updated, ISO 8601
+
+## backlink
+
+- `source_url / source_title` (string / string | null): The page the link is on, and its title
+- `source_domain` (string | null): Domain of the source
+- `target_url` (string | null): The page it points to
+- `anchor` (string | null): Anchor text; usually null for image links
+- `platform` (string): Where the data comes from: ahrefs or seo
+- `domain_rating` (number | null): Domain Rating (DR) of the source site, 0–100
+- `domain_rank / page_rank` (number | null): Strength of the source site and the source page, 0–1000
+- `links_from_domain` (number | null): How many links that site gives in all; only one is listed
+- `dofollow` (boolean | null): Whether the link is dofollow
+- `link_type` (string | null): anchor, image, redirect, canonical or other
+- `spam_score` (number | null): Spam score of the source page, 0–100; higher is more suspicious
+- `language / country` (string | null): Language and country of the source page
+- `first_seen_at / last_seen_at` (string | null): When the link was first and last seen, ISO 8601
+
+## anchor
+
+- `anchor` (string | null): The anchor text; null when there is none, mostly images
+- `type` (string | null): text or no_text
+- `platform` (string): Always seo
+- `metrics.backlinks` (number | null): Links that use it
+- `metrics.referring_domains / nofollow_domains` (number | null): Websites that use it, and how many are nofollow
+- `metrics.link_rank` (number | null): Strength of these links, 0–1000
+- `metrics.spam_score` (number | null): Spam score, 0–100; higher is more suspicious
+- `first_seen_at` (string | null): When it was first seen, ISO 8601
+
+## site_page
+
+- `id / url` (string): Address of the page
+- `platform` (string): Always seo
+- `metrics.monthly_traffic` (number | null): Estimated monthly visits from organic Google search
+- `metrics.traffic_value_usd` (number | null): What that traffic would cost in ads each month, in US dollars
+- `metrics.keywords` (number | null): Keywords the page ranks for
+- `metrics.keywords_top_3 / keywords_top_10` (number | null): Keywords in the top 3 and the top 10
+- `metrics.keywords_new / keywords_up / keywords_down` (number | null): Keywords that are new, moved up or moved down
+
+## search_result
+
+- `position` (number): Organic position, counted on across pages
+- `url` (string): Link to the page
+- `title` (string | null): Title
+- `snippet` (string | null): Snippet
+- `site` (string | null): Name of the site
+- `date` (string | null): Date as Google shows it, such as Dec 8, 2026 or 4 weeks ago
+- `platform` (string): Always google_search
+
+## interest
+
+- `keyword` (string): The keyword
+- `platform` (string): Always google_trends
+- `country` (string): Country or region
+- `time` (string): How far back, the same as the time you passed
+- `points` ({date, value}[]): The series, oldest first. value runs from 0 to 100, where 100 is the highest point of the period; when comparing, the highest of all the keywords
+
+## page_audit
+
+- `id` (string): The address that finally opened
+- `platform` (string): Always web
+- `url / final_url` (string): The address you passed and the one it ended on
+- `redirects` ({url, status}[]): Addresses it redirected through
+- `response_ms` (number): Milliseconds until the page started to arrive, measured from our servers
+- `html_bytes` (number): Size of the HTML in bytes
+- `indexable` (boolean | null): Whether search engines may index it; null when robots.txt cannot be read
+- `issues` (object[]): Issues found, worst first: code, level (error, warning or notice), message, message_zh (Chinese) and count
+- `title / description` (string | null): Title and meta description
+- `canonical` (string | null): Canonical address
+- `lang` (string | null): Language the page declares
+- `h1` (string[]): The h1 headings
+- `headings` (object): How many headings of each level, h1 to h6
+- `word_count` (number): Words in the text; Chinese and Japanese are counted by character
+- `images` ({total, missing_alt}): Images, and how many have no alt text
+- `links` ({internal, external, nofollow}): Internal, external and nofollow links
+- `structured_data` (string[]): Types of structured data (JSON-LD), such as Product or FAQPage
+- `open_graph / twitter_card` (object / string | null): Card details used when the link is shared
+- `hreflang` ({lang, url}[]): Addresses of other language versions
+- `robots_directives` (string[]): What the page tells search engines, such as index, follow
+- `robots_txt` (object | null): found, sitemaps and crawlers, with allowed for each crawler on this page; null when it cannot be read
+
+## page_speed
+
+- `status` (string): completed, or processing: still running and not charged yet; call again later with only task_id
+- `task_id` (string): Collects this result, valid for 24 hours. Collecting a result you already paid for is free
+- `retry_after_seconds` (number): Only when processing: how many seconds to wait before collecting
+- `id` (string): The address that finally opened
+- `platform` (string): Always web
+- `url / final_url` (string): The address you passed and the one it ended on
+- `device` (string): mobile or desktop
+- `tested_at` (string | null): When it was tested, ISO 8601, UTC
+- `scores` (object): Scores from 0 to 100: performance, accessibility, best_practices and seo
+- `lab` (object): Timings in milliseconds: fcp_ms, lcp_ms, tbt_ms, speed_index_ms, interactive_ms and server_response_ms; cls measures layout shift, lower is better
+- `page_bytes` (number | null): Total bytes the page downloads
+- `issues` (object[]): Audits the page fails, performance first: id, category (performance, accessibility, best_practices or seo), title, detail and score (0–100)
 
 ## ad
 
@@ -2993,55 +4025,75 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - `retry_after_seconds` (number): Suggested seconds to wait before calling again (only while processing)
 - `prompt` (string | null): The question asked
 - `text` (string): The answer as plain text
-- `markdown` (string | null): The answer with headings, lists and tables
-- `country` (string | null): Country it was asked from (null for Perplexity and Copilot, which have no country option)
-- `citations` (object[]): Sources the answer cites: position, url, title and site. The two Google ones give the site, not the exact page
-- `links` (object[]): Links inside the answer text: url, text and site
+- `markdown` (string | null): The answer with headings, lists and tables (null for Bing AI Mode, Grok, Meta AI, Doubao and Qwen)
+- `country` (string | null): Country it was asked from (null for AIs without a country option)
+- `citations` (object[]): Sources of the answer: position, url, title and site. The two Google ones sometimes give the site, not the exact page; Doubao, Qwen and Grok list the pages they used, whether or not the text cites them
+- `links` (object[]): Links in the answer: url, text and site. For Doubao, Qwen and Yuanbao these are the videos shown with it
+- `search_queries` (string[]): Searches it ran (Doubao, Qwen and Grok for now; empty for the others)
 - `answered_at` (string | null): When it was answered, ISO 8601, UTC
+
+## category
+
+- `id` (string): Category ID; pass it as category_id to the category products endpoint
+- `platform` (string): Platform: tiktok
+- `name` (string): Category name, in English
+- `parent_id` (string | null): ID of the parent category; null for top-level ones
+- `level` (number | null): Level, 1 or 2
+- `url` (string | null): Category page link
+- `image` (string | null): Category picture
 
 ## product
 
 - `id` (string): Product ID; pass it to the product and review endpoints
-- `platform` (string): Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook
+- `platform` (string): Platform: tiktok, xiaohongshu, douyin, kuaishou, jd, taobao, alibaba1688, pinduoduo, xianyu, dewu, amazon, ebay, etsy, temu, shopee, aliexpress, walmart, alibaba, google_shopping, shopify or facebook
 - `url` (string | null): Product page link
 - `title` (string | null): Product title
 - `images` (string[]): Product images (the main image only in lists)
 - `price.amount` (number | null): Price
 - `price.original` (number | null): List price (only when discounted)
-- `price.max` (number): Top of the price range (1688, Xianyu and AliExpress product endpoints, and Alibaba.com, when variants or quantities differ in price; amount is the lowest)
-- `price.after_discount` (number): Lower price than amount: after subsidies and coupons on Pinduoduo search, or the running promotion on Alibaba.com
+- `price.max` (number): Top of the price range (Taobao, 1688, Xianyu, Dewu and AliExpress product endpoints, Alibaba.com and Shopify, when variants or quantities differ in price; amount is the lowest)
+- `price.after_discount` (number): Lower price than amount: after subsidies and coupons on Pinduoduo search, the flash-sale or subsidy price on JD.com variants, after the coupon on Taobao, or the running promotion on Alibaba.com
+- `price.basis` (string | null): Which price amount is (Taobao search only): promotion is the affiliate price after coupon, page the product-page price, and list means only the list price was found, so amount is null
 - `price.currency` (string | null): Currency, such as USD
 - `rating` (number | null): Rating out of 5
 - `review_count` (number | null): Reviews
 - `sold_count` (number | null): Units sold
 - `category` (string | null): The most specific category
-- `shop.id` (string | null): Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list
+- `shop.id` (string | null): Shop ID; on TikTok Shop, 1688, Pinduoduo, Xianyu and Amazon, pass it to the shop's product list
 - `shop.name` (string | null): Shop name
-- `shop.rating` (number | null): Shop rating (product endpoint only)
+- `shop.rating` (number | null): Shop rating (product endpoints, Amazon and Google Shopping offers, and Etsy)
 - `shop.followers` (number | null): Shop followers (product endpoint only)
 - `shop.sold_count` (number | null): Shop units sold (product endpoint only)
 - `country` (string | null): Country store, such as US
-- `description` (string | null): Description (product endpoint only)
-- `variants[].options` (object): Variant options, such as {"Color": "Black"} (product endpoint only)
+- `description` (string | null): Description (product endpoints and Shopify store products)
+- `variants[].options` (object): Variant options, such as {"Color": "Black"} (product endpoints and Shopify store products)
 - `variants[].price` (number | null): Price of this variant; list price in original, currency as in price.currency
 - `variants[].stock` (number | null): Units in stock for this variant
+- `variants[].in_stock` (boolean | null): This variant in stock or not (Dewu price by size and Shopee)
 - `variants[].image` (string | null): Picture of this variant
-- `brand` (string): Brand (Amazon, eBay and Temu product endpoints)
-- `in_stock` (boolean): In stock or not
-- `stock` (number): Total units in stock
-- `good_rate` (number): Positive-review rate, 0–1 (JD.com search only)
+- `variants[].sku` (string | null): The store's own SKU (Shopify only)
+- `brand` (string | null): Brand
+- `in_stock` (boolean | null): In stock or not
+- `stock` (number | null): Total units in stock; for this variant on JD.com variants, and what the default seller has left on Amazon
+- `stock_at_least` (number | null): At least this many left when the exact count cannot be read (the seller limits purchases, or has 999 or more); stock is then null
+- `purchase_limit` (number | null): Most units one buyer can order; null when there is no limit
+- `subsidized` (boolean | null): In the 10-billion subsidy programme right now or not (Pinduoduo subsidy check only)
+- `good_rate` (number | null): Positive-review rate, 0–1 (JD.com search and product endpoints, Douyin product search and Kuaishou best sellers)
+- `heat` (number | null): Popularity figure shown by Kuaishou, such as 816000 (Kuaishou best sellers only)
 - `repurchase_rate` (number): Repurchase rate, 0–1 (1688 search only)
 - `min_order / unit` (number / string): Minimum order and its unit (1688 and Alibaba.com)
-- `price_tiers` ({min, max, price}[]): Price by quantity; a null max means and above (Alibaba.com only)
+- `price_tiers` ({min, max, price}[]): Price by quantity; a null max means and above (Alibaba.com and 1688 factory products)
 - `shop.url` (string): Link of the shop or seller
 - `shop.self_operated` (boolean): Sold by the platform itself (JD.com only)
 - `shop.years` (number): Years the supplier has been on the platform (1688 search and Alibaba.com)
 - `shop.review_count` (number): Reviews or feedback the shop or seller has
-- `shop.good_rate` (number): Positive feedback rate of the shop or seller, 0–1 (eBay, and AliExpress product endpoint)
+- `shop.good_rate` (number): Positive feedback rate of the shop or seller, 0–1 (eBay, AliExpress product endpoint and Amazon offers)
 - `shop.country` (string): Country of the shop or supplier
 - `shop.on_time_rate` (number): Supplier's on-time delivery rate, 0–1 (Alibaba.com product endpoint only)
 - `shop.products` (number): Items the shop or seller lists
 - `condition` (string | null): Condition, as the platform words it
+- `buy_box` (boolean | null): Whether this seller holds the Buy Box (Amazon offers only); null when it was not marked this time
+- `multi_store` (boolean): True when the id works for offers, reviews and price history (Google Shopping search only)
 - `listing_type` (string): Buy It Now or Auction
 - `sold_at` (string | null): Date it sold
 - `sold` (boolean | null): Already sold or not
@@ -3049,15 +4101,24 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - `posted_at` (string | null): When it was listed
 - `want_count` (number | null): How many people want it (Xianyu only)
 - `view_count / collect_count` (number | null): Views and favorites (Xianyu listing endpoint only)
+- `collect_count` (number | null): Favorites (Dewu price by size only)
+- `spu_id` (string | null): Product ID on Dewu in China; pass it to the [Dewu product endpoint](/apis/dewu/products/get/) for the price in CNY
 - `sponsored` (boolean): Sponsored placement or not (Amazon category products, AliExpress and Alibaba.com search)
 - `rank` (number): Position on the list, counted on across pages
 - `bestseller_ranks` ({rank, category}[]): Best seller rank by category (Amazon only)
 - `tags` (string[]): Promotion, service or product labels
-- `options` ({name, values}[]): Variant options (Douyin, Etsy and Alibaba.com, without a price for each)
-- `attributes` ({name, value}[]): Product specs, such as {"name": "Material", "value": "Stainless steel"}
+- `options` ({name, values}[]): Variant options (Douyin, Dewu, Etsy, Shopee and Alibaba.com, without a price for each)
+- `attributes` ({name, value}[]): Product specs, such as {"name": "Material", "value": "Stainless steel"}; the variant name on JD.com variants
 - `detail_images` (string[]): Pictures in the product description
-- `videos` (string[]): Product videos (Temu, AliExpress and Alibaba.com product endpoints)
+- `videos` (string[]): Product videos (Temu, Shopee, AliExpress and Alibaba.com product endpoints)
 - `shipping` ({fee, from, text}): Shipping fee, origin and note; a fee of 0 is free shipping
+- `price_history.lowest / highest` ({price, date}): Lowest and highest price on record, with the date (Amazon price history only)
+- `price_history.basis` (string): Which price the lowest and highest are taken from: buy_box, amazon (sold by Amazon), new (lowest third-party new) or new_fba (lowest third-party new, shipped by Amazon)
+- `price_history.points` ({date, buy_box, amazon, new, new_fba}[]): One row a day with the price at the end of that day; days without a change are left out. Null means no such offer at the time, and prices that never existed are left out
+- `price_history.tracked_since / updated_at` (string): When tracking started and when it was last updated
+- `store_prices[].store` (string): Store name (Google Shopping price history only)
+- `store_prices[].latest / lowest / highest` ({price, date}): Latest, lowest and highest price in this store, with the date; currency as in price.currency
+- `store_prices[].points` ({date, price}[]): Date and new price of every change, oldest first; days without a change are left out
 
 ## shop
 
@@ -3068,11 +4129,12 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - `rating` (number | null): Service rating out of 5
 - `followers` (number | null): Followers (shop endpoint only)
 - `years` (number | null): Years on the platform
-- `badges` (string[]): Platform badges, in Chinese: 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship)
+- `badges` (string[]): Platform badges, in Chinese, such as 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship) and 金牌制造 (gold manufacturer)
 - `impressions` ({name, count}[]): Buyers' impression tags and how often each came up
 - `attributes` ({name, value}[]): Basic facts, such as founding year and floor area
 - `description` (string | null): About the factory
-- `location / address` (string | null): City and full address
+- `location` (string | null): City
+- `address` (string | null): Full address
 - `established_at` (string | null): Founding date
 - `main_products` (string[]): Main products
 - `employees` (string | null): Staff, such as 101~200人
@@ -3083,10 +4145,16 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 - `min_order` (string | null): Minimum order
 - `annual_sales / monthly_output` (string | null): Yearly sales and monthly output
 - `own_brands / patent_count` (string[] / number): Own brands and patents
-- `certifications / audits` (string[]): Certificates and third-party audits
+- `certifications` (string[]): Certificates
+- `audits` (string[]): Third-party audits, such as sgs or tuv
 - `vat_invoice` (boolean | null): Issues VAT invoices or not
 - `repurchase_rate / response_rate / fulfillment_rate` (number | null): Repurchase, response and fulfilment rates, 0–1
 - `rankings` ({name, rank}[]): Rankings it is on, with position
+- `rank` (number | null): Position in the search results; null for sponsored rows
+- `sponsored` (boolean | null): Sponsored placement or not
+- `interested_buyers` (number | null): Interested buyers
+- `tags` (string[]): Certificate and service labels, in Chinese
+- `products` ({id, title, url, image}[]): A few of its products; pass `id` to the product endpoint
 - `company` (object | null): Business registration: name, credit_code, registered_capital, type, established_at, address and business_scope
 - `images / videos` (string[]): Factory photos and videos
 
@@ -3130,6 +4198,7 @@ Copilot answer and sources (Copilot 的回答和来源). Ask Copilot a question 
 
 - `platform` (string): Platform
 - `dimension` (string): Dimension: gender, age, province, city, city_tier, device, interest, crowd (consumer groups) or content
+- `dimension` (string): Dimension: gender, age, search_traffic, interest, topic or site for website audiences; region for Google interest by region
 - `title` (string | null): The platform's name for it, such as 年龄分布
 - `summary` (string | null): The one-line summary the platform gives
 - `items` ({label, value, share, tgi}[]): Count, share (0–1) and TGI (100 is average, above means stronger preference; Ocean Engine only) per item, largest first

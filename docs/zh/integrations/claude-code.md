@@ -1,6 +1,6 @@
 ---
 title: "Claude Code 接入小红书、抖音、公众号 MCP 配置教程 | FeedMCP"
-description: "一行命令把 FeedMCP 装进 Claude Code，让终端里的 AI 编程助手直接查询 TikTok、YouTube、X、小红书、抖音、公众号等 33 个平台的公开数据，按次付费、失败不收费。"
+description: "一行命令把 FeedMCP 装进 Claude Code，让终端里的 AI 编程助手直接查询 TikTok、YouTube、X、小红书、抖音、公众号等 45 个平台的公开数据，按次付费、失败不收费。"
 canonical: "https://feedmcp.com/zh/integrations/claude-code/"
 ---
 [客户端接入](../integrations.md) / Claude Code
@@ -8,14 +8,14 @@ canonical: "https://feedmcp.com/zh/integrations/claude-code/"
 
 # Claude Code 接入小红书、抖音、公众号 MCP 配置教程
 
-一行命令把 FeedMCP 装进 Claude Code，让终端里的 AI 编程助手直接查询 TikTok、YouTube、X、小红书、抖音、公众号等 33 个平台的公开数据，按次付费、失败不收费。
+一行命令把 FeedMCP 装进 Claude Code，让终端里的 AI 编程助手直接查询 TikTok、YouTube、X、小红书、抖音、公众号等 45 个平台的公开数据，按次付费、失败不收费。
 
 | 项目 | 说明 |
 | --- | --- |
 | 支持方式 | 原生远程 MCP（Streamable HTTP） |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| 覆盖范围 | 33 个平台 · 237 个接口 |
+| 覆盖范围 | 45 个平台 · 311 个接口 |
 | 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充，支持微信支付和支付宝） |
 
 ## 接入步骤
@@ -61,7 +61,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 ### 在 Claude Code 里能读哪些平台的数据？
 
-全部 33 个平台、237 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、1688、拼多多、闲鱼、亚马逊、eBay、Etsy、Temu、速卖通、沃尔玛、阿里国际站、AI 回答。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+全部 45 个平台、311 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、淘宝、1688、拼多多、闲鱼、得物、亚马逊、eBay、Etsy、Temu、Shopee、速卖通、沃尔玛、阿里国际站、Google 购物、Shopify、Google 搜索、Google 趋势、Similarweb、Ahrefs、Semrush、SEO 关键词和外链、网页检测、AI 回答。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
 
 ## 其他 AI 客户端接入
 

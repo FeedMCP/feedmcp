@@ -40,7 +40,7 @@ canonical: "https://feedmcp.com/zh/apis/alibaba1688/shops/get/"
 | `rating` | number \| null | 服务评分，满分 5 |
 | `followers` | number \| null | 粉丝数（只有店铺资料） |
 | `years` | number \| null | 开店年数 |
-| `badges` | string[] | 平台给的标识：超级工厂、实力商家、源头旗舰 |
+| `badges` | string[] | 平台给的标识，例如超级工厂、实力商家、源头旗舰、金牌制造 |
 | `impressions` | {name, count}[] | 买家印象标签和提到的次数 |
 | `attributes` | {name, value}[] | 店铺基本信息，例如成立时间、企业面积 |
 
@@ -70,7 +70,7 @@ r = requests.get(
     "https://api.feedmcp.com/v1/alibaba1688/shops/get",
     params={"id": "b2b-221305055870519f50"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
-    timeout=30,
+    timeout=60,
 )
 print(r.json())
 ```
@@ -148,7 +148,7 @@ console.log(await res.json());
     "platform": "alibaba1688",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -165,8 +165,11 @@ console.log(await res.json());
 
 - [1688 商品搜索](https://feedmcp.com/zh/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.01
 - [1688 商品详情](https://feedmcp.com/zh/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.01
+- [1688 商品评价](https://feedmcp.com/zh/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 - [1688 以图搜货](https://feedmcp.com/zh/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 - [1688 店铺的商品](https://feedmcp.com/zh/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [1688 工厂搜索](https://feedmcp.com/zh/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [1688 工厂的商品](https://feedmcp.com/zh/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0079
 - [1688 工厂档案](https://feedmcp.com/zh/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 
 ## 常见问题

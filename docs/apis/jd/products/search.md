@@ -34,7 +34,7 @@ Search JD.com products by keyword: title, price, review count, positive-review r
 | Field | Type | Description |
 | --- | --- | --- |
 | `id` | string | Product ID; pass it to the product and review endpoints |
-| `platform` | string | Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook |
+| `platform` | string | Platform: tiktok, xiaohongshu, douyin, kuaishou, jd, taobao, alibaba1688, pinduoduo, xianyu, dewu, amazon, ebay, etsy, temu, shopee, aliexpress, walmart, alibaba, google_shopping, shopify or facebook |
 | `url` | string \| null | Product page link |
 | `title` | string \| null | Product title |
 | `images` | string[] | Product images (the main image only in lists) |
@@ -45,17 +45,17 @@ Search JD.com products by keyword: title, price, review count, positive-review r
 | `review_count` | number \| null | Reviews |
 | `sold_count` | number \| null | Units sold |
 | `category` | string \| null | The most specific category |
-| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list |
+| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688, Pinduoduo, Xianyu and Amazon, pass it to the shop's product list |
 | `shop.name` | string \| null | Shop name |
-| `shop.rating` | number \| null | Shop rating (product endpoint only) |
+| `shop.rating` | number \| null | Shop rating (product endpoints, Amazon and Google Shopping offers, and Etsy) |
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
 | `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
 | `country` | string \| null | Country store, such as US |
-| `description` | string \| null | Description (product endpoint only) |
-| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `description` | string \| null | Description (product endpoints and Shopify store products) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoints and Shopify store products) |
 | `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
 | `variants[].stock` | number \| null | Units in stock for this variant |
-| `good_rate` | number | Positive-review rate, 0–1 (JD.com search only) |
+| `good_rate` | number \| null | Positive-review rate, 0–1 (JD.com search and product endpoints, Douyin product search and Kuaishou best sellers) |
 | `shop.url` | string | Link of the shop or seller |
 | `shop.self_operated` | boolean | Sold by the platform itself (JD.com only) |
 | `tags` | string[] | Promotion, service or product labels |
@@ -194,7 +194,7 @@ The data below is made up; the shape is the real one.
     "platform": "jd",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.03",
@@ -209,7 +209,10 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 ## Other JD.com endpoints
 
+- [JD.com product](https://feedmcp.com/apis/jd/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
+- [JD.com product variants](https://feedmcp.com/apis/jd/products/skus/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0038 per item ($0.0038–0.076 a call)
 - [JD.com product reviews](https://feedmcp.com/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [JD.com shop products](https://feedmcp.com/apis/jd/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0079
 - [JD.com product description images](https://feedmcp.com/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 
 ## Questions

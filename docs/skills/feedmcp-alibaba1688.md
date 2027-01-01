@@ -1,17 +1,20 @@
 ---
 title: "1688 data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's 1688 data Agent Skill: use it when the user needs public 1688 data. Claude, Codex, Cursor and other agents call 6 endpoints step by step. Failed calls are free."
+description: "FeedMCP's 1688 data Agent Skill: use it when the user needs public 1688 data. Claude, Codex, Cursor and other agents call 9 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-alibaba1688/"
 ---
 # 1688 data (Agent Skill)
 
-FeedMCP's 1688 data Agent Skill: use it when the user needs public 1688 data. Claude, Codex, Cursor and other agents call 6 endpoints step by step. Failed calls are free.
+FeedMCP's 1688 data Agent Skill: use it when the user needs public 1688 data. Claude, Codex, Cursor and other agents call 9 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
 - Find suppliers for this product on 1688
 - Find the same product on 1688 from this picture
 - Wholesale price and minimum order of this 1688 product
+- What do buyers of this 1688 product say?
+- Find factories on 1688 that make this product
+- What does this 1688 factory sell, and at what price tiers?
 
 ## Endpoints used
 
@@ -19,9 +22,12 @@ FeedMCP's 1688 data Agent Skill: use it when the user needs public 1688 data. Cl
 | --- | --- | --- |
 | [`alibaba1688.products.search`](https://feedmcp.com/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 product search | $0.01 |
 | [`alibaba1688.products.get`](https://feedmcp.com/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 product | $0.01 |
+| [`alibaba1688.products.reviews.list`](https://feedmcp.com/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 product reviews | $0.025 |
 | [`alibaba1688.products.image.search`](https://feedmcp.com/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 image search | $0.025 |
 | [`alibaba1688.shops.get`](https://feedmcp.com/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 shop | $0.006 |
 | [`alibaba1688.shops.products.list`](https://feedmcp.com/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 shop products | $0.025 |
+| [`alibaba1688.factories.search`](https://feedmcp.com/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 factory search | $0.025 |
+| [`alibaba1688.factories.products.list`](https://feedmcp.com/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 factory products | $0.0079 |
 | [`alibaba1688.factories.get`](https://feedmcp.com/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | 1688 factory profile | $0.006 |
 
 ## Steps

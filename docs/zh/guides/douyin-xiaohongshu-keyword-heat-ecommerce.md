@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/guides/douyin-xiaohongshu-keyword-heat-ecomme
 
 # 电商选品怎么每天批量看抖音和小红书的关键词热度与爆款数据？（2026）
 
-做电商选品和消费品投放，只靠人工翻千瓜、飞瓜网页看板很难把「多品类关键词逐日升温曲线 + 双平台爆款视频/笔记互动增量」自动汇总进自己的飞书表或 BI 系统。通过 FeedMCP，**一把 API Key 同时覆盖抖音巨量算数（每日指数 `$0.01`、关联词 `$0.003`、高指数低粉爆款视频 `$0.003`）和小红书蒲公英（关键词每日指数与关联词 `$0.06`、热榜笔记 `$0.06`、关键词搜笔记 `$0.06`）**，所有内容与互动字段完全统一，失败扣费 `$0.00`。查看[抖音 30 个接口](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)、[小红书 24 个接口](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
+做电商选品和消费品投放，只靠人工翻千瓜、飞瓜网页看板很难把「多品类关键词逐日升温曲线 + 双平台爆款视频/笔记互动增量」自动汇总进自己的飞书表或 BI 系统。通过 FeedMCP，**一把 API Key 同时覆盖抖音巨量算数（每日指数 `$0.01`、关联词 `$0.003`、高指数低粉爆款视频 `$0.003`）和小红书蒲公英（关键词每日指数与关联词 `$0.06`、热榜笔记 `$0.06`、关键词搜笔记 `$0.06`）**，所有内容与互动字段完全统一，失败扣费 `$0.00`。查看[抖音 31 个接口](https://feedmcp.com/zh/apis/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)、[小红书 25 个接口](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)和[实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-guides)。
 
 ## 涉及的接口与价格
 
@@ -91,7 +91,7 @@ if __name__ == "__main__":
     print(f"Exported {dy_n} Douyin + {xhs_n} Xiaohongshu viral posts")
 ```
 
-> **更省代码的方式**：也可以直接安装官方零依赖 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）调用 `client.call()`、`client.paginate()` 与跨平台 `client.search_posts()`，或在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) / [GitHub 237 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) 中直接查阅和试调参数。
+> **更省代码的方式**：也可以直接安装官方零依赖 Python SDK（`pip install feedmcp-sdk`，[PyPI](https://pypi.org/project/feedmcp-sdk/)）调用 `client.call()`、`client.paginate()` 与跨平台 `client.search_posts()`，或在 [Apifox 中文在线文档](https://feedmcp.apifox.cn) / [GitHub 311 接口单页速查](https://github.com/FeedMCP/feedmcp/blob/main/docs/reference.md) 中直接查阅和试调参数。
 
 ## 费用估算
 

@@ -34,29 +34,29 @@ canonical: "https://feedmcp.com/zh/apis/xianyu/products/get/"
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `id` | string | 商品 ID，可以直接传给商品详情和商品评价接口 |
-| `platform` | string | 平台：tiktok、xiaohongshu、douyin、jd、alibaba1688、pinduoduo、xianyu、amazon、ebay、etsy、temu、aliexpress、walmart、alibaba、facebook |
+| `platform` | string | 平台：tiktok、xiaohongshu、douyin、kuaishou、jd、taobao、alibaba1688、pinduoduo、xianyu、dewu、amazon、ebay、etsy、temu、shopee、aliexpress、walmart、alibaba、google_shopping、shopify、facebook |
 | `url` | string \| null | 商品页链接 |
 | `title` | string \| null | 商品标题 |
 | `images` | string[] | 商品图片（列表里只有主图） |
 | `price.amount` | number \| null | 售价 |
 | `price.original` | number \| null | 原价（有折扣时才有） |
-| `price.max` | number | 价格区间的上限（1688、闲鱼、速卖通详情和阿里国际站，规格或数量不同价格不同时才有；amount 是最低价） |
+| `price.max` | number | 价格区间的上限（淘宝、1688、闲鱼、得物、速卖通详情、阿里国际站和 Shopify，规格或数量不同价格不同时才有；amount 是最低价） |
 | `price.currency` | string \| null | 币种，例如 USD |
 | `rating` | number \| null | 评分，满分 5 |
 | `review_count` | number \| null | 评价数 |
 | `sold_count` | number \| null | 销量 |
 | `category` | string \| null | 最细一级的类目 |
-| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688 和拼多多的可以直接传给店铺的商品接口 |
+| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688、拼多多、闲鱼和亚马逊的可以直接传给店铺的商品接口 |
 | `shop.name` | string \| null | 店铺名 |
-| `shop.rating` | number \| null | 店铺评分（只有商品详情） |
+| `shop.rating` | number \| null | 店铺评分（商品详情、亚马逊和 Google 购物的报价、Etsy） |
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
 | `shop.sold_count` | number \| null | 店铺总销量（只有商品详情） |
 | `country` | string \| null | 国家站，例如 US |
-| `description` | string \| null | 商品描述（只有商品详情） |
-| `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
+| `description` | string \| null | 商品描述（商品详情和 Shopify 店铺商品） |
+| `variants[].options` | object | 规格，例如 {"Color": "Black"}（商品详情和 Shopify 店铺商品） |
 | `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
 | `variants[].stock` | number \| null | 这个规格的库存 |
-| `stock` | number | 总库存 |
+| `stock` | number \| null | 总库存；京东各规格是这个规格的库存，亚马逊是默认卖家剩下的件数 |
 | `shop.url` | string | 店铺或卖家主页链接 |
 | `shop.products` | number | 店铺或卖家在售的件数 |
 | `condition` | string \| null | 成色，平台上的原文 |
@@ -65,7 +65,7 @@ canonical: "https://feedmcp.com/zh/apis/xianyu/products/get/"
 | `posted_at` | string \| null | 发布或上架时间 |
 | `want_count` | number \| null | 想要的人数（只有闲鱼） |
 | `view_count / collect_count` | number \| null | 浏览数和收藏数（只有闲鱼商品详情） |
-| `attributes` | {name, value}[] | 商品参数，例如 {"name": "材质", "value": "不锈钢"} |
+| `attributes` | {name, value}[] | 商品参数，例如 {"name": "材质", "value": "不锈钢"}；京东各规格里是这个规格的名字 |
 | `shipping` | {fee, from, text} | 运费、发货地和说明；fee 为 0 是包邮 |
 
 ## 什么时候扣费
@@ -186,7 +186,7 @@ console.log(await res.json());
     "platform": "xianyu",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.025",
@@ -202,6 +202,8 @@ console.log(await res.json());
 ## 闲鱼的其他接口
 
 - [闲鱼商品搜索](https://feedmcp.com/zh/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [闲鱼卖家在售商品](https://feedmcp.com/zh/apis/xianyu/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [闲鱼热搜词](https://feedmcp.com/zh/apis/xianyu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 
 ## 常见问题
 
@@ -215,7 +217,7 @@ console.log(await res.json());
 
 ### ID 或链接怎么找？
 
-商品 ID 是商品链接 goofish.com/item?id= 后面的数字；也可以直接传商品链接。
+商品 ID 是商品链接 goofish.com/item?id= 后面的数字；也可以直接传商品链接。卖家 ID 是商品结果里的 shop.id。
 
 ### 怎么在 AI 里用？
 

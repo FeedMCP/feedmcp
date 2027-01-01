@@ -59,7 +59,7 @@ When a list has `page.next_cursor`, pass it back unchanged as `cursor` with the 
 
 ## Answers that take a while
 
-The [AI answer endpoints](https://feedmcp.com/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs) wait for the AI to finish, which can take more than 45 seconds. In that case you first get `data.item.status: "processing"` and a `task_id`, free of charge; call the same endpoint again 20 seconds later with only `task_id`. It is valid for 24 hours and one answer is charged once.
+The [AI answer endpoints](https://feedmcp.com/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs) wait for the AI to finish, which can take more than 45 seconds. In that case you first get `data.item.status: "processing"` and a `task_id`, free of charge; call the same endpoint again 20 seconds later with only `task_id`. It is valid for 24 hours and one answer is charged once. The [web page speed test](https://feedmcp.com/apis/web/pages/speed/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-docs) works the same way.
 
 ## view=full
 

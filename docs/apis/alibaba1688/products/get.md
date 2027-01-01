@@ -34,32 +34,32 @@ One 1688 product: title, price range, minimum order, stock, units sold, price an
 | Field | Type | Description |
 | --- | --- | --- |
 | `id` | string | Product ID; pass it to the product and review endpoints |
-| `platform` | string | Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook |
+| `platform` | string | Platform: tiktok, xiaohongshu, douyin, kuaishou, jd, taobao, alibaba1688, pinduoduo, xianyu, dewu, amazon, ebay, etsy, temu, shopee, aliexpress, walmart, alibaba, google_shopping, shopify or facebook |
 | `url` | string \| null | Product page link |
 | `title` | string \| null | Product title |
 | `images` | string[] | Product images (the main image only in lists) |
 | `price.amount` | number \| null | Price |
 | `price.original` | number \| null | List price (only when discounted) |
-| `price.max` | number | Top of the price range (1688, Xianyu and AliExpress product endpoints, and Alibaba.com, when variants or quantities differ in price; amount is the lowest) |
+| `price.max` | number | Top of the price range (Taobao, 1688, Xianyu, Dewu and AliExpress product endpoints, Alibaba.com and Shopify, when variants or quantities differ in price; amount is the lowest) |
 | `price.currency` | string \| null | Currency, such as USD |
 | `rating` | number \| null | Rating out of 5 |
 | `review_count` | number \| null | Reviews |
 | `sold_count` | number \| null | Units sold |
 | `category` | string \| null | The most specific category |
-| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list |
+| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688, Pinduoduo, Xianyu and Amazon, pass it to the shop's product list |
 | `shop.name` | string \| null | Shop name |
-| `shop.rating` | number \| null | Shop rating (product endpoint only) |
+| `shop.rating` | number \| null | Shop rating (product endpoints, Amazon and Google Shopping offers, and Etsy) |
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
 | `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
 | `country` | string \| null | Country store, such as US |
-| `description` | string \| null | Description (product endpoint only) |
-| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `description` | string \| null | Description (product endpoints and Shopify store products) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoints and Shopify store products) |
 | `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
 | `variants[].stock` | number \| null | Units in stock for this variant |
 | `variants[].image` | string \| null | Picture of this variant |
-| `stock` | number | Total units in stock |
+| `stock` | number \| null | Total units in stock; for this variant on JD.com variants, and what the default seller has left on Amazon |
 | `min_order / unit` | number / string | Minimum order and its unit (1688 and Alibaba.com) |
-| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"} |
+| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"}; the variant name on JD.com variants |
 | `detail_images` | string[] | Pictures in the product description |
 | `shipping` | {fee, from, text} | Shipping fee, origin and note; a fee of 0 is free shipping |
 
@@ -188,7 +188,7 @@ The data below is made up; the shape is the real one.
     "platform": "alibaba1688",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.01",
@@ -204,9 +204,12 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 ## Other 1688 endpoints
 
 - [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
+- [1688 product reviews](https://feedmcp.com/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 - [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 - [1688 shop](https://feedmcp.com/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [1688 factory search](https://feedmcp.com/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [1688 factory products](https://feedmcp.com/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0079
 - [1688 factory profile](https://feedmcp.com/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions

@@ -1,17 +1,18 @@
 ---
 title: "小红书数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「小红书数据」Agent Skill：用户需要小红书的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 24 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「小红书数据」Agent Skill：用户需要小红书的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 25 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-xiaohongshu/"
 ---
 # 小红书数据（Agent Skill）
 
-FeedMCP 的「小红书数据」Agent Skill：用户需要小红书的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 24 个接口拿到真实数据。失败不收费。
+FeedMCP 的「小红书数据」Agent Skill：用户需要小红书的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 25 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 在小红书搜一下这个关键词
 - 这个小红书博主的蒲公英报价
 - 这条笔记的评论都在说什么？
+- 这个小红书商品的买家评价怎么样？
 
 ## 用到的接口
 
@@ -41,6 +42,7 @@ FeedMCP 的「小红书数据」Agent Skill：用户需要小红书的公开数�
 | [`xiaohongshu.pgy.keywords.related`](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 蒲公英关键词关联词 | $0.06 |
 | [`xiaohongshu.shop.products.search`](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 小红书商品搜索 | $0.025 |
 | [`xiaohongshu.shop.products.get`](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 小红书商品详情 | $0.025 |
+| [`xiaohongshu.shop.products.reviews.list`](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 小红书商品评价 | $0.0086 |
 
 ## 做法
 

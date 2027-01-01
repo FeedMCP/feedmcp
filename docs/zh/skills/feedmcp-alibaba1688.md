@@ -1,17 +1,20 @@
 ---
 title: "1688数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「1688数据」Agent Skill：用户需要1688的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 6 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「1688数据」Agent Skill：用户需要1688的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 9 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-alibaba1688/"
 ---
 # 1688数据（Agent Skill）
 
-FeedMCP 的「1688数据」Agent Skill：用户需要1688的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 6 个接口拿到真实数据。失败不收费。
+FeedMCP 的「1688数据」Agent Skill：用户需要1688的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 9 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 在 1688 找这个产品的货源
 - 用这张图在 1688 找同款
 - 这个 1688 商品的批发价和起订量
+- 这个 1688 商品的买家评价怎么样？
+- 在 1688 找做这个产品的工厂
+- 这家 1688 工厂卖什么，阶梯价是多少？
 
 ## 用到的接口
 
@@ -19,9 +22,12 @@ FeedMCP 的「1688数据」Agent Skill：用户需要1688的公开数据时，�
 | --- | --- | --- |
 | [`alibaba1688.products.search`](https://feedmcp.com/zh/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 商品搜索 | $0.01 |
 | [`alibaba1688.products.get`](https://feedmcp.com/zh/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 商品详情 | $0.01 |
+| [`alibaba1688.products.reviews.list`](https://feedmcp.com/zh/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 商品评价 | $0.025 |
 | [`alibaba1688.products.image.search`](https://feedmcp.com/zh/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 以图搜货 | $0.025 |
 | [`alibaba1688.shops.get`](https://feedmcp.com/zh/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 店铺资料 | $0.006 |
 | [`alibaba1688.shops.products.list`](https://feedmcp.com/zh/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 店铺的商品 | $0.025 |
+| [`alibaba1688.factories.search`](https://feedmcp.com/zh/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 工厂搜索 | $0.025 |
+| [`alibaba1688.factories.products.list`](https://feedmcp.com/zh/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 工厂的商品 | $0.0079 |
 | [`alibaba1688.factories.get`](https://feedmcp.com/zh/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 1688 工厂档案 | $0.006 |
 
 ## 做法

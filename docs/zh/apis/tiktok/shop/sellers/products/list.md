@@ -35,7 +35,7 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/"
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `id` | string | 商品 ID，可以直接传给商品详情和商品评价接口 |
-| `platform` | string | 平台：tiktok、xiaohongshu、douyin、jd、alibaba1688、pinduoduo、xianyu、amazon、ebay、etsy、temu、aliexpress、walmart、alibaba、facebook |
+| `platform` | string | 平台：tiktok、xiaohongshu、douyin、kuaishou、jd、taobao、alibaba1688、pinduoduo、xianyu、dewu、amazon、ebay、etsy、temu、shopee、aliexpress、walmart、alibaba、google_shopping、shopify、facebook |
 | `url` | string \| null | 商品页链接 |
 | `title` | string \| null | 商品标题 |
 | `images` | string[] | 商品图片（列表里只有主图） |
@@ -46,14 +46,14 @@ canonical: "https://feedmcp.com/zh/apis/tiktok/shop/sellers/products/list/"
 | `review_count` | number \| null | 评价数 |
 | `sold_count` | number \| null | 销量 |
 | `category` | string \| null | 最细一级的类目 |
-| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688 和拼多多的可以直接传给店铺的商品接口 |
+| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688、拼多多、闲鱼和亚马逊的可以直接传给店铺的商品接口 |
 | `shop.name` | string \| null | 店铺名 |
-| `shop.rating` | number \| null | 店铺评分（只有商品详情） |
+| `shop.rating` | number \| null | 店铺评分（商品详情、亚马逊和 Google 购物的报价、Etsy） |
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
 | `shop.sold_count` | number \| null | 店铺总销量（只有商品详情） |
 | `country` | string \| null | 国家站，例如 US |
-| `description` | string \| null | 商品描述（只有商品详情） |
-| `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
+| `description` | string \| null | 商品描述（商品详情和 Shopify 店铺商品） |
+| `variants[].options` | object | 规格，例如 {"Color": "Black"}（商品详情和 Shopify 店铺商品） |
 | `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
 | `variants[].stock` | number \| null | 这个规格的库存 |
 
@@ -179,7 +179,7 @@ console.log(await res.json());
     "platform": "tiktok",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -205,6 +205,10 @@ console.log(await res.json());
 - [TikTok Shop 商品搜索](https://feedmcp.com/zh/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [TikTok Shop 商品详情](https://feedmcp.com/zh/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [TikTok Shop 商品评价](https://feedmcp.com/zh/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [TikTok Shop 热销榜](https://feedmcp.com/zh/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [TikTok Shop 类目商品](https://feedmcp.com/zh/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [TikTok Shop 类目表](https://feedmcp.com/zh/apis/tiktok/shop/categories/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [TikTok Shop 带货达人](https://feedmcp.com/zh/apis/tiktok/shop/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [TikTok 评论的回复](https://feedmcp.com/zh/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [TikTok 账号搜索](https://feedmcp.com/zh/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [TikTok 视频字幕](https://feedmcp.com/zh/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006

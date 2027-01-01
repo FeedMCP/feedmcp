@@ -5,7 +5,7 @@ canonical: "https://feedmcp.com/integrations/"
 ---
 # Connect FeedMCP to your AI client or workflow
 
-Connect FeedMCP's remote MCP server (`https://api.feedmcp.com/mcp`) or OpenAPI spec (`https://feedmcp.com/openapi.json`) to your favorite AI assistant or automation tool to query 237 endpoints across 33 social platforms.
+Connect FeedMCP's remote MCP server (`https://api.feedmcp.com/mcp`) or OpenAPI spec (`https://feedmcp.com/openapi.json`) to your favorite AI assistant or automation tool to query 311 endpoints across 45 social platforms.
 
 | Client / Tool | Method | Guide |
 | --- | --- | --- |

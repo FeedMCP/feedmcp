@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/shop/products/get/"
 | 返回 | 一个 商品对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> 商品 ID 从抖音商品分享链接里取；目前没有按关键词搜抖音商品的接口。
+> 商品 ID 用抖音商品搜索结果里的 `id`，也可以从商品分享链接里取。
 
 ## 参数
 
@@ -34,7 +34,7 @@ canonical: "https://feedmcp.com/zh/apis/douyin/shop/products/get/"
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `id` | string | 商品 ID，可以直接传给商品详情和商品评价接口 |
-| `platform` | string | 平台：tiktok、xiaohongshu、douyin、jd、alibaba1688、pinduoduo、xianyu、amazon、ebay、etsy、temu、aliexpress、walmart、alibaba、facebook |
+| `platform` | string | 平台：tiktok、xiaohongshu、douyin、kuaishou、jd、taobao、alibaba1688、pinduoduo、xianyu、dewu、amazon、ebay、etsy、temu、shopee、aliexpress、walmart、alibaba、google_shopping、shopify、facebook |
 | `url` | string \| null | 商品页链接 |
 | `title` | string \| null | 商品标题 |
 | `images` | string[] | 商品图片（列表里只有主图） |
@@ -45,20 +45,20 @@ canonical: "https://feedmcp.com/zh/apis/douyin/shop/products/get/"
 | `review_count` | number \| null | 评价数 |
 | `sold_count` | number \| null | 销量 |
 | `category` | string \| null | 最细一级的类目 |
-| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688 和拼多多的可以直接传给店铺的商品接口 |
+| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688、拼多多、闲鱼和亚马逊的可以直接传给店铺的商品接口 |
 | `shop.name` | string \| null | 店铺名 |
-| `shop.rating` | number \| null | 店铺评分（只有商品详情） |
+| `shop.rating` | number \| null | 店铺评分（商品详情、亚马逊和 Google 购物的报价、Etsy） |
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
 | `shop.sold_count` | number \| null | 店铺总销量（只有商品详情） |
 | `country` | string \| null | 国家站，例如 US |
-| `description` | string \| null | 商品描述（只有商品详情） |
-| `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
+| `description` | string \| null | 商品描述（商品详情和 Shopify 店铺商品） |
+| `variants[].options` | object | 规格，例如 {"Color": "Black"}（商品详情和 Shopify 店铺商品） |
 | `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
 | `variants[].stock` | number \| null | 这个规格的库存 |
-| `in_stock` | boolean | 是否有货 |
+| `in_stock` | boolean \| null | 是否有货 |
 | `tags` | string[] | 促销、服务或商品标签 |
-| `options` | {name, values}[] | 可选规格（抖音、Etsy 和阿里国际站，不分规格给价格） |
-| `attributes` | {name, value}[] | 商品参数，例如 {"name": "材质", "value": "不锈钢"} |
+| `options` | {name, values}[] | 可选规格（抖音、得物、Etsy、Shopee 和阿里国际站，不分规格给价格） |
+| `attributes` | {name, value}[] | 商品参数，例如 {"name": "材质", "value": "不锈钢"}；京东各规格里是这个规格的名字 |
 | `detail_images` | string[] | 详情页里的长图 |
 | `shipping` | {fee, from, text} | 运费、发货地和说明；fee 为 0 是包邮 |
 
@@ -184,7 +184,7 @@ console.log(await res.json());
     "platform": "douyin",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.025",
@@ -228,6 +228,7 @@ console.log(await res.json());
 - [巨量算数达人粉丝画像](https://feedmcp.com/zh/apis/douyin/index/creators/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 - [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [抖音商品搜索](https://feedmcp.com/zh/apis/douyin/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0124
 
 ## 常见问题
 

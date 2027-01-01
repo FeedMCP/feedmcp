@@ -46,9 +46,9 @@ An AliExpress product's buyer reviews: English translation and original text, st
 | `rating` | number \| null | Stars, 1–5 (product reviews only) |
 | `variant` | string \| null | Variant bought (product reviews only) |
 | `images` | string[] | Buyer photos (product reviews only) |
-| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon and Walmart reviews) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon, Walmart and Shopee reviews) |
 | `original_text` | string | The review as written; AliExpress only, when text is an English translation |
-| `location` | string | Reviewer's province or country (JD.com, Amazon and AliExpress) |
+| `location` | string | Reviewer's province or country (JD.com, 1688, Amazon and AliExpress) |
 | `follow_up` | {text, created_at} | Follow-up review (JD.com and AliExpress, when the buyer wrote one) |
 
 ## When you are charged
@@ -166,7 +166,7 @@ The data below is made up; the shape is the real one.
     "platform": "aliexpress",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",

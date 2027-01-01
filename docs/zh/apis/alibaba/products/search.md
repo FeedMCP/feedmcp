@@ -38,31 +38,31 @@ canonical: "https://feedmcp.com/zh/apis/alibaba/products/search/"
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `id` | string | 商品 ID，可以直接传给商品详情和商品评价接口 |
-| `platform` | string | 平台：tiktok、xiaohongshu、douyin、jd、alibaba1688、pinduoduo、xianyu、amazon、ebay、etsy、temu、aliexpress、walmart、alibaba、facebook |
+| `platform` | string | 平台：tiktok、xiaohongshu、douyin、kuaishou、jd、taobao、alibaba1688、pinduoduo、xianyu、dewu、amazon、ebay、etsy、temu、shopee、aliexpress、walmart、alibaba、google_shopping、shopify、facebook |
 | `url` | string \| null | 商品页链接 |
 | `title` | string \| null | 商品标题 |
 | `images` | string[] | 商品图片（列表里只有主图） |
 | `price.amount` | number \| null | 售价 |
 | `price.original` | number \| null | 原价（有折扣时才有） |
-| `price.max` | number | 价格区间的上限（1688、闲鱼、速卖通详情和阿里国际站，规格或数量不同价格不同时才有；amount 是最低价） |
-| `price.after_discount` | number | 比 amount 更低的到手价：拼多多搜索是算上补贴和优惠券后的价，阿里国际站是正在进行的促销价 |
+| `price.max` | number | 价格区间的上限（淘宝、1688、闲鱼、得物、速卖通详情、阿里国际站和 Shopify，规格或数量不同价格不同时才有；amount 是最低价） |
+| `price.after_discount` | number | 比 amount 更低的到手价：拼多多搜索是算上补贴和优惠券后的价，京东各规格是秒杀价或百亿补贴价，淘宝是券后价，阿里国际站是正在进行的促销价 |
 | `price.currency` | string \| null | 币种，例如 USD |
 | `rating` | number \| null | 评分，满分 5 |
 | `review_count` | number \| null | 评价数 |
 | `sold_count` | number \| null | 销量 |
 | `category` | string \| null | 最细一级的类目 |
-| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688 和拼多多的可以直接传给店铺的商品接口 |
+| `shop.id` | string \| null | 店铺 ID；TikTok Shop、1688、拼多多、闲鱼和亚马逊的可以直接传给店铺的商品接口 |
 | `shop.name` | string \| null | 店铺名 |
-| `shop.rating` | number \| null | 店铺评分（只有商品详情） |
+| `shop.rating` | number \| null | 店铺评分（商品详情、亚马逊和 Google 购物的报价、Etsy） |
 | `shop.followers` | number \| null | 店铺粉丝数（只有商品详情） |
 | `shop.sold_count` | number \| null | 店铺总销量（只有商品详情） |
 | `country` | string \| null | 国家站，例如 US |
-| `description` | string \| null | 商品描述（只有商品详情） |
-| `variants[].options` | object | 规格，例如 {"Color": "Black"}（只有商品详情） |
+| `description` | string \| null | 商品描述（商品详情和 Shopify 店铺商品） |
+| `variants[].options` | object | 规格，例如 {"Color": "Black"}（商品详情和 Shopify 店铺商品） |
 | `variants[].price` | number \| null | 这个规格的售价；原价在 original，币种同 price.currency |
 | `variants[].stock` | number \| null | 这个规格的库存 |
 | `min_order / unit` | number / string | 起订量和计量单位（1688 和阿里国际站） |
-| `price_tiers` | {min, max, price}[] | 按数量的阶梯价，max 为 null 是「以上」（只有阿里国际站） |
+| `price_tiers` | {min, max, price}[] | 按数量的阶梯价，max 为 null 是「以上」（阿里国际站和 1688 工厂商品） |
 | `shop.url` | string | 店铺或卖家主页链接 |
 | `shop.years` | number | 供应商开店年数（1688 搜索和阿里国际站） |
 | `shop.review_count` | number | 店铺或卖家收到的评价数 |
@@ -244,7 +244,7 @@ console.log(await res.json());
     "platform": "alibaba",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",

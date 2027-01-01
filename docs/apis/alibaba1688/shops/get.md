@@ -40,7 +40,7 @@ One 1688 shop: name, service rating, followers, years on the platform, supplier 
 | `rating` | number \| null | Service rating out of 5 |
 | `followers` | number \| null | Followers (shop endpoint only) |
 | `years` | number \| null | Years on the platform |
-| `badges` | string[] | Platform badges, in Chinese: 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship) |
+| `badges` | string[] | Platform badges, in Chinese, such as 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship) and 金牌制造 (gold manufacturer) |
 | `impressions` | {name, count}[] | Buyers' impression tags and how often each came up |
 | `attributes` | {name, value}[] | Basic facts, such as founding year and floor area |
 
@@ -70,7 +70,7 @@ r = requests.get(
     "https://api.feedmcp.com/v1/alibaba1688/shops/get",
     params={"id": "b2b-221305055870519f50"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
-    timeout=30,
+    timeout=60,
 )
 print(r.json())
 ```
@@ -148,7 +148,7 @@ The data below is made up; the shape is the real one.
     "platform": "alibaba1688",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -165,8 +165,11 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 - [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
 - [1688 product](https://feedmcp.com/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
+- [1688 product reviews](https://feedmcp.com/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 - [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 - [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [1688 factory search](https://feedmcp.com/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [1688 factory products](https://feedmcp.com/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0079
 - [1688 factory profile](https://feedmcp.com/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 
 ## Questions

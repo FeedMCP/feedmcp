@@ -8,9 +8,9 @@ canonical: "https://feedmcp.com/zh/official-api-pricing/tiktok/"
 
 # TikTok 官方 API 收费吗（2026）？Display、Research 与商业内容 API 门槛全解析
 
-**TikTok 官方开发者 API 全部免费（$0），但没有面向商业开发者开放「搜索全网公开视频、评论或 TikTok Shop」的官方接口**：Display API 只能读取完成 OAuth 登录的用户自己的账号与视频（600 次/分钟），Research API 仅审批欧美等地高校与非营利学术机构（默认 1,000 次/天、严禁商业用途），Commercial Content API 主要聚焦欧盟等地区广告透明数据。使用 **FeedMCP** 无需应用审核或 TikTok 账号：15 个 TikTok 接口覆盖视频搜索/详情/评论/热榜（**$0.003/次**）、广告库与 TikTok Shop 商品/评价（**$0.006/次**）、视频逐字稿（**$0.006/次**）；注册送 $0.10 试用额度（可调 33 次），失败不收费。
+**TikTok 官方开发者 API 全部免费（$0），但没有面向商业开发者开放「搜索全网公开视频、评论或 TikTok Shop」的官方接口**：Display API 只能读取完成 OAuth 登录的用户自己的账号与视频（600 次/分钟），Research API 仅审批欧美等地高校与非营利学术机构（默认 1,000 次/天、严禁商业用途），Commercial Content API 主要聚焦欧盟等地区广告透明数据。使用 **FeedMCP** 无需应用审核或 TikTok 账号：19 个 TikTok 接口覆盖视频搜索/详情/评论/热榜（**$0.003/次**）、广告库与 TikTok Shop 商品/评价（**$0.006/次**）、视频逐字稿（**$0.006/次**）；注册送 $0.10 试用额度（可调 33 次），失败不收费。
 
-核对日期：2026-12-31 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
+核对日期：2027-01-01 · FeedMCP 实时价格来自 [prices.json](https://feedmcp.com/prices.json)
 
 ## TikTok官方 API 怎么收费？配额与门槛一览
 
@@ -36,7 +36,7 @@ TikTok 官方按产品线拆分了四套 API，都不收钱，真正的「成本
 
 ## 同样需求在 FeedMCP 上的实时单价
 
-FeedMCP 提供 15 个 TikTok 公开数据接口（含广告库、视频字幕与 TikTok Shop），无月费、免审核，失败或空记录（非搜索）不收费：
+FeedMCP 提供 19 个 TikTok 公开数据接口（含广告库、视频字幕与 TikTok Shop），无月费、免审核，失败或空记录（非搜索）不收费：
 
 | 你的需求 | FeedMCP 接口 | 单价 | 千条 / 常见任务估算 | 失败与空结果规则 |
 | --- | --- | --- | --- | --- |
@@ -78,11 +78,11 @@ TikTok 官方的 Display API、Research API、Content Posting API 和 Commercial
 
 ### 商业产品怎么合法合规地获取 TikTok 公开搜索、评论和 TikTok Shop 数据？
 
-官方没有面向商业团队的公开数据接口。你可以直接使用 FeedMCP 的 15 个只读公开接口（视频搜索/评论/热榜 $0.003/次，TikTok 广告库与 TikTok Shop $0.006/次），无需 TikTok 账号或审核。
+官方没有面向商业团队的公开数据接口。你可以直接使用 FeedMCP 的 19 个只读公开接口（视频搜索/评论/热榜 $0.003/次，TikTok 广告库与 TikTok Shop $0.006/次），无需 TikTok 账号或审核。
 
 ### FeedMCP 能同时覆盖海外 TikTok 和国内抖音吗？
 
-可以。同一把 API Key 和同一个远程 MCP 地址同时包含 15 个 TikTok 接口和 29 个抖音接口（含星图与巨量算数），返回完全一致的 JSON 对象格式。
+可以。同一把 API Key 和同一个远程 MCP 地址同时包含 19 个 TikTok 接口和 31 个抖音接口（含星图与巨量算数），返回完全一致的 JSON 对象格式。
 
 ### 调用 TikTok 字幕或评论接口，如果视频已删除或没字幕会扣费吗？
 
@@ -90,7 +90,7 @@ TikTok 官方的 Display API、Research API、Content Posting API 和 Commercial
 
 ## 官方参考来源
 
-本页关于TikTok官方规则的说明核对于 2026-12-31，原始文档见：
+本页关于TikTok官方规则的说明核对于 2027-01-01，原始文档见：
 
 - [TikTok Display API 官方文档](https://developers.tiktok.com/products/display-api/)
 - [TikTok Research API 申请与限制说明](https://developers.tiktok.com/products/research-api/)
@@ -100,7 +100,7 @@ TikTok 官方的 Display API、Research API、Content Posting API 和 Commercial
 
 ## 更多关于 TikTok
 
-- [TikTok 全部 15 个接口与文档](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing)
+- [TikTok 全部 19 个接口与文档](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing)
 - [TikTok MCP 接入指南](https://feedmcp.com/zh/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing)
 - [抖音与 TikTok 数据 API 选型对比](https://feedmcp.com/zh/compare/douyin-and-tiktok-data-api/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-official-api-pricing)
 

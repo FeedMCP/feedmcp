@@ -1,6 +1,6 @@
 ---
 title: "Postman / Apifox 导入 OpenAPI：调试小红书、抖音、公众号数据接口 | FeedMCP"
-description: "FeedMCP 的 237 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众"
+description: "FeedMCP 的 311 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众"
 canonical: "https://feedmcp.com/zh/integrations/postman-apifox/"
 ---
 [客户端接入](../integrations.md) / Postman / Apifox
@@ -8,14 +8,14 @@ canonical: "https://feedmcp.com/zh/integrations/postman-apifox/"
 
 # Postman / Apifox 导入 OpenAPI：调试小红书、抖音、公众号数据接口
 
-FeedMCP 的 237 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众号、TikTok、YouTube 等平台的接口，调通后再生成 Python、Node.js 或 curl 代码。
+FeedMCP 的 311 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（`https://feedmcp.com/openapi.json`）。在 Postman 或 Apifox 里用 URL 导入它，就能看到每个接口的参数和返回字段，填一次 Bearer Key 就能调试小红书、抖音、公众号、TikTok、YouTube 等平台的接口，调通后再生成 Python、Node.js 或 curl 代码。
 
 | 项目 | 说明 |
 | --- | --- |
 | 支持方式 | URL 导入 OpenAPI 3.1（`/openapi.json`） |
 | MCP URL | `https://api.feedmcp.com/mcp` |
 | OpenAPI | https://feedmcp.com/openapi.json |
-| 覆盖范围 | 33 个平台 · 237 个接口 |
+| 覆盖范围 | 45 个平台 · 311 个接口 |
 | 计费 | 按次付费（$0.0005 起），失败不收费，注册送 $0.10（$10 起充，支持微信支付和支付宝） |
 
 ## 接入步骤
@@ -70,11 +70,11 @@ FeedMCP 的 237 个数据接口都写在一份公开的 OpenAPI 3.1 文件里（
 
 ### 在 Postman / Apifox 里能读哪些平台的数据？
 
-全部 33 个平台、237 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、1688、拼多多、闲鱼、亚马逊、eBay、Etsy、Temu、速卖通、沃尔玛、阿里国际站、AI 回答。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
+全部 45 个平台、311 个接口：TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、淘宝、1688、拼多多、闲鱼、得物、亚马逊、eBay、Etsy、Temu、Shopee、速卖通、沃尔玛、阿里国际站、Google 购物、Shopify、Google 搜索、Google 趋势、Similarweb、Ahrefs、Semrush、SEO 关键词和外链、网页检测、AI 回答。见[全部接口](https://feedmcp.com/zh/apis/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-integrations)。
 
 ### 导入后有多少个请求？
 
-全部 237 个数据接口，都是 GET 请求。免费的查接口、价格和状态接口（`/v1/catalog/search`、`/v1/catalog/prices`、`/v1/catalog/status`）不在文件里，需要时自己新建请求。
+全部 311 个数据接口，都是 GET 请求。免费的查接口、价格和状态接口（`/v1/catalog/search`、`/v1/catalog/prices`、`/v1/catalog/status`）不在文件里，需要时自己新建请求。
 
 ## 其他 AI 客户端接入
 

@@ -1,4 +1,4 @@
-# FeedMCP Full Documentation Mirror (21 Platforms · 237 Endpoints)
+# FeedMCP Full Documentation Mirror (21 Platforms · 311 Endpoints)
 
 > Mirrored daily from [feedmcp.com](https://feedmcp.com/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-index) (English & Simplified Chinese are mirrored in this repo; Traditional Chinese is on feedmcp.com). Looking for Chinese docs? See **[中文完整文档索引 (`docs/zh/README.md`)](./zh/README.md)**.
 >
@@ -15,37 +15,49 @@
 
 ## 1. Platform MCP Guides (21 Platforms)
 
-- [AI answer MCP Server: 6 Endpoints for AI Agents](./mcp/ai_answers.md)
+- [Ahrefs MCP Server: DR, Backlinks & Keywords for AI Agents](./mcp/ahrefs.md)
+- [AI answer MCP Server: 14 Endpoints for AI Agents](./mcp/ai_answers.md)
 - [Alibaba.com MCP Server: 2 Endpoints for AI Agents](./mcp/alibaba.md)
-- [1688 MCP Server: 6 Endpoints for AI Agents](./mcp/alibaba1688.md)
+- [1688 MCP Server: 9 Endpoints for AI Agents](./mcp/alibaba1688.md)
 - [AliExpress MCP Server: 3 Endpoints for AI Agents](./mcp/aliexpress.md)
-- [Amazon MCP Server: 5 Endpoints for AI Agents](./mcp/amazon.md)
+- [Amazon MCP Server: 9 Endpoints for AI Agents](./mcp/amazon.md)
 - [Bilibili MCP Server: 8 Endpoints for AI Agents](./mcp/bilibili.md)
-- [Douyin MCP Server: 30 Endpoints for AI Agents](./mcp/douyin.md)
+- [Dewu (POIZON) MCP Server: 3 Endpoints for AI Agents](./mcp/dewu.md)
+- [Douyin MCP Server: 31 Endpoints for AI Agents](./mcp/douyin.md)
 - [eBay MCP Server: 3 Endpoints for AI Agents](./mcp/ebay.md)
-- [Etsy MCP Server: 2 Endpoints for AI Agents](./mcp/etsy.md)
+- [Etsy MCP Server: 3 Endpoints for AI Agents](./mcp/etsy.md)
 - [Facebook MCP Server: 7 Endpoints for AI Agents](./mcp/facebook.md)
 - [Google Ads Transparency MCP Server: 3 Endpoints for AI Agents](./mcp/google.md)
+- [Google Search MCP Server: Google Rankings for AI Agents](./mcp/google_search.md)
+- [Google Shopping MCP Server: 4 Endpoints for AI Agents](./mcp/google_shopping.md)
+- [Google Trends MCP Server: Keyword Research for AI Agents](./mcp/google_trends.md)
 - [Instagram MCP Server (Hosted OAuth 2.1, No Login): 9 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/instagram.md)
-- [JD.com MCP Server: 3 Endpoints for AI Agents](./mcp/jd.md)
-- [Kuaishou MCP Server: 8 Endpoints for AI Agents](./mcp/kuaishou.md)
+- [JD.com MCP Server: 6 Endpoints for AI Agents](./mcp/jd.md)
+- [Kuaishou MCP Server: 9 Endpoints for AI Agents](./mcp/kuaishou.md)
 - [LinkedIn MCP Server (Hosted OAuth 2.1, No Login): 8 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/linkedin.md)
 - [Meta Ad Library MCP Server: 5 Endpoints for AI Agents](./mcp/meta.md)
-- [Pinduoduo MCP Server: 2 Endpoints for AI Agents](./mcp/pinduoduo.md)
+- [Pinduoduo MCP Server: 3 Endpoints for AI Agents](./mcp/pinduoduo.md)
 - [Pinterest MCP Server: 3 Endpoints for AI Agents](./mcp/pinterest.md)
 - [Reddit MCP Server (Hosted OAuth 2.1, No Login): 6 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/reddit.md)
+- [Semrush MCP Server: Website & Keyword Research for AI Agents](./mcp/semrush.md)
+- [SEO Keywords & Backlinks MCP Server: Keywords & Backlinks for AI Agents](./mcp/seo.md)
+- [Shopee MCP Server: 3 Endpoints for AI Agents](./mcp/shopee.md)
+- [Shopify MCP Server: 1 Endpoints for AI Agents](./mcp/shopify.md)
+- [Similarweb MCP Server: Website Traffic for AI Agents](./mcp/similarweb.md)
+- [Taobao MCP Server: 2 Endpoints for AI Agents](./mcp/taobao.md)
 - [Telegram MCP Server: 3 Endpoints for AI Agents](./mcp/telegram.md)
 - [Temu MCP Server: 2 Endpoints for AI Agents](./mcp/temu.md)
 - [Threads MCP Server: 5 Endpoints for AI Agents](./mcp/threads.md)
-- [TikTok MCP Server (Hosted OAuth 2.1, No Login): 15 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/tiktok.md)
-- [Walmart MCP Server: 2 Endpoints for AI Agents](./mcp/walmart.md)
+- [TikTok MCP Server (Hosted OAuth 2.1, No Login): 19 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/tiktok.md)
+- [Walmart MCP Server: 4 Endpoints for AI Agents](./mcp/walmart.md)
+- [Web Page Checks MCP Server: SEO Audits & Speed Tests for AI Agents](./mcp/web.md)
 - [WeChat Search MCP Server: 3 Endpoints for AI Agents](./mcp/wechat.md)
 - [WeChat Channels MCP Server: 7 Endpoints for AI Agents](./mcp/wechat_channels.md)
 - [WeChat Official Accounts MCP Server: 8 Endpoints for AI Agents](./mcp/wechat_mp.md)
 - [Weibo MCP Server: 8 Endpoints for AI Agents](./mcp/weibo.md)
 - [X (Twitter) MCP Server (Hosted OAuth 2.1, No Login): 21 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/x.md)
-- [Xianyu (Goofish) MCP Server: 2 Endpoints for AI Agents](./mcp/xianyu.md)
-- [Xiaohongshu (RedNote) MCP Server: 24 Endpoints for AI Agents](./mcp/xiaohongshu.md)
+- [Xianyu (Goofish) MCP Server: 4 Endpoints for AI Agents](./mcp/xianyu.md)
+- [Xiaohongshu (RedNote) MCP Server: 25 Endpoints for AI Agents](./mcp/xiaohongshu.md)
 - [YouTube MCP Server (Hosted OAuth 2.1, No Login): 8 Public Data Endpoints for Claude, ChatGPT & Cursor](./mcp/youtube.md)
 - [Zhihu MCP Server: 10 Endpoints for AI Agents](./mcp/zhihu.md)
 
@@ -81,12 +93,12 @@
 ## 4. Browse by Capability Role
 
 - [Cross-Platform Ad Library API (Meta, Google, TikTok & LinkedIn)（12 endpoints，$0.006 and up）](./roles/ads.md)
-- [Cross-Platform Social Media Comments & Replies API（31 endpoints，$0.003 and up）](./roles/comments.md)
+- [Cross-Platform Social Media Comments & Replies API（35 endpoints，$0.003 and up）](./roles/comments.md)
 - [Creator Marketing & Influencer Rate Card API (Douyin Xingtu & Xiaohongshu PGY)（27 endpoints，$0.003 and up）](./roles/creators.md)
-- [E-commerce Product & Buyer Review API (Amazon, Walmart, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)（41 endpoints，$0.003 and up）](./roles/ecommerce.md)
-- [Multi-Platform Social Media Search & Brand Mention API（35 endpoints，$0.0006 and up）](./roles/search.md)
+- [E-commerce Product & Buyer Review API (Amazon, Walmart, Shopify, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)（77 endpoints，$0.003 and up）](./roles/ecommerce.md)
+- [Multi-Platform Social Media Search & Brand Mention API（37 endpoints，$0.0006 and up）](./roles/search.md)
 - [Video Transcript & Subtitle Extraction API（8 endpoints，$0.006 and up）](./roles/transcripts.md)
-- [Real-Time Trending Topics & Search Index API（19 endpoints，$0.003 and up）](./roles/trends.md)
+- [Real-Time Trending Topics & Search Index API（24 endpoints，$0.003 and up）](./roles/trends.md)
 
 ## 5. Guides & Comparisons
 
@@ -134,12 +146,12 @@
 - [Douyin (Chinese TikTok) Comment Exporter (Free): CSV, Excel & Replies](./tools/douyin-comment-export.md)
 - [Douyin Creator Videos Exporter (Free): Export a Creator’s Videos to CSV](./tools/douyin-creator-videos-export.md)
 - [Hot Search Today & Daily Archives](./tools/hot-search.md)
-- [2026-12-31 Bilibili Hot Search](./tools/hot-search/bilibili.md)
-- [2026-12-31 Douyin Hot Search](./tools/hot-search/douyin.md)
-- [2026-12-31 Kuaishou Trending](./tools/hot-search/kuaishou.md)
-- [2026-12-31 Weibo Hot Search](./tools/hot-search/weibo.md)
-- [2026-12-31 X (Twitter) Trends](./tools/hot-search/x.md)
-- [2026-12-31 Zhihu Hot List](./tools/hot-search/zhihu.md)
+- [2027-01-01 Bilibili Hot Search](./tools/hot-search/bilibili.md)
+- [2027-01-01 Douyin Hot Search](./tools/hot-search/douyin.md)
+- [2027-01-01 Kuaishou Trending](./tools/hot-search/kuaishou.md)
+- [2027-01-01 Weibo Hot Search](./tools/hot-search/weibo.md)
+- [2027-01-01 X (Twitter) Trends](./tools/hot-search/x.md)
+- [2027-01-01 Zhihu Hot List](./tools/hot-search/zhihu.md)
 - [Export Instagram Comments to Excel / CSV (Free, No Login)](./tools/instagram-comment-export.md)
 - [Kuaishou Comment Exporter (Free): Export Video Comments to Excel / CSV](./tools/kuaishou-comment-export.md)
 - [Export Reddit Comments to Excel / CSV (Free, No API Key)](./tools/reddit-comment-export.md)
@@ -216,33 +228,45 @@
 - [How do I fix Xiaohongshu error 461 or missing xsec_token when fetching notes?](./answers/xiaohongshu-error-461-xsec-token.md)
 - [youtube-transcript-api is blocked on my cloud server IP—how do I fix it?](./answers/youtube-transcript-api-ip-blocked.md)
 
-## 8. All 237 Endpoints across 21 Platforms
+## 8. All 311 Endpoints across 21 Platforms
 
 ### Platform Hubs
-- [AI Answer API for GEO: ChatGPT, Gemini, Perplexity & Google AI Overview Answers with Citations ($0.006)](./apis/ai_answers.md)
+- [Ahrefs Data API (Third-Party): Domain Rating, Backlinks & Keyword Difficulty](./apis/ahrefs.md)
+- [AI Answer API for GEO: ChatGPT, Gemini, Perplexity & Google AI Overview Answers with Citations (from $0.003)](./apis/ai_answers.md)
 - [Alibaba.com Data API (2026): Supplier Search, Price Tiers, MOQ & Certificates](./apis/alibaba.md)
-- [1688 Data API (2026): Supplier Product Search, Image Search, Wholesale Prices & Stock](./apis/alibaba1688.md)
+- [1688 Data API (2026): Product Search, Factory Search, Image Search & Wholesale Prices](./apis/alibaba1688.md)
 - [AliExpress Data API (2026): Product Search, Prices, Variants, Shipping & Reviews](./apis/aliexpress.md)
-- [Amazon Product Data API (2026): Search, Prices, Reviews & Best Sellers](./apis/amazon.md)
+- [Amazon Product Data API (2026): Search, Price History, Offers, Reviews & Best Sellers](./apis/amazon.md)
 - [Bilibili Data API (2026): Video Search, Views/Coins/Favorites & Comments](./apis/bilibili.md)
+- [Dewu (POIZON) Data API (2026): Sneaker Search, Prices by Size & Style Codes](./apis/dewu.md)
 - [Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu](./apis/douyin.md)
 - [eBay Data API (2026): Sold Listings, Live Search & Item Details on 13 Sites](./apis/ebay.md)
-- [Etsy Data API (2026): Listing Search, Prices, Tags, Ratings & Stock](./apis/etsy.md)
+- [Etsy Data API (2026): Listing Search, Shop Listings, Prices, Tags & Stock](./apis/etsy.md)
 - [Facebook API: 7 endpoints, pay per call](./apis/facebook.md)
 - [Google Ads Transparency API: 3 endpoints, pay per call](./apis/google.md)
+- [Google Search API (SERP API): Rankings, People Also Ask & Search Volume](./apis/google_search.md)
+- [Google Shopping API (2026): Search, Store Offers, Reviews & Price History](./apis/google_shopping.md)
+- [Google Trends API (2026): Interest Over Time, Trending Searches, Regions & Related Queries](./apis/google_trends.md)
 - [Instagram Public Data API (2026): Search Reels, Hashtag Posts, Profiles, Comments & Transcripts](./apis/instagram.md)
-- [JD.com Data API (2026): Product Search, Prices & Customer Reviews](./apis/jd.md)
-- [Kuaishou API: 8 endpoints, pay per call](./apis/kuaishou.md)
+- [JD.com Data API (2026): Product Search, Prices, Shop Products & Reviews](./apis/jd.md)
+- [Kuaishou API: 9 endpoints, pay per call](./apis/kuaishou.md)
 - [LinkedIn Public Data & Ad Library API (2026): Profiles, Company Posts & Keyword Search (No Login)](./apis/linkedin.md)
 - [Meta Ad Library API: 5 endpoints, pay per call](./apis/meta.md)
 - [Pinduoduo Data API (2026): Product Search, Prices After Coupons & Shop Products](./apis/pinduoduo.md)
 - [Pinterest API: 3 endpoints, pay per call](./apis/pinterest.md)
 - [Reddit Data API (2026): Sitewide Keyword Search, Subreddit Hot/Rising Feeds, Comments & Video Transcripts](./apis/reddit.md)
+- [Semrush Data API (Third-Party): Authority Score, Organic Traffic & Keyword Data](./apis/semrush.md)
+- [SEO Data API: Ranking Keywords, Keyword Gap, Backlinks & Bulk Search Volume](./apis/seo.md)
+- [Shopee Data API (2026): Product Search, Variants & Buyer Reviews in 9 Stores](./apis/shopee.md)
+- [Shopify Store Data API (2026): Full Catalog, Prices, Variants & New Arrivals](./apis/shopify.md)
+- [Similarweb Website Traffic API (2026): Monthly Visits, Sources, Similar Sites & Audience](./apis/similarweb.md)
+- [Taobao & Tmall Data API (2026): Product Search, Prices, Variants & Stock](./apis/taobao.md)
 - [Telegram API: 3 endpoints, pay per call](./apis/telegram.md)
 - [Temu Data API (2026): Product Search, Prices, Units Sold & Variant Stock](./apis/temu.md)
 - [Threads API: 5 endpoints, pay per call](./apis/threads.md)
 - [Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads](./apis/tiktok.md)
-- [Walmart Data API (2026): Product Search, Prices, Stock & Customer Reviews](./apis/walmart.md)
+- [Walmart Data API (2026): Product Search, Details, Categories & Customer Reviews](./apis/walmart.md)
+- [Web Page SEO Audit & Speed Test API: Indexability, Tags, AI Crawlers & Core Web Vitals](./apis/web.md)
 - [WeChat Search API: 3 endpoints, pay per call](./apis/wechat.md)
 - [WeChat Channels Data API (2026): Creator Videos, Comments & Live Replays](./apis/wechat_channels.md)
 - [WeChat Official Accounts API (2026): Article Search, Full Text, Reads & Comments](./apis/wechat_mp.md)
@@ -253,15 +277,31 @@
 - [YouTube Data API (2026): Search Videos, Channels, Nested Comment Replies & Public Transcripts ($0.003)](./apis/youtube.md)
 - [Zhihu Data API (2026): Search Questions & Answers, Full Text, Comments & Hot List](./apis/zhihu.md)
 
-### AI Answer API for GEO: ChatGPT, Gemini, Perplexity & Google AI Overview Answers with Citations ($0.006) (6 endpoints)
+### Ahrefs Data API (Third-Party): Domain Rating, Backlinks & Keyword Difficulty (4 endpoints)
+
+- **[Platform overview](./apis/ahrefs.md)** · **[MCP guide](./mcp/ahrefs.md)**
+- [Ahrefs backlinks API: $0.0233 a call](./apis/ahrefs/domains/backlinks/list.md)
+- [Ahrefs website overview API: $0.0116 a call](./apis/ahrefs/domains/get.md)
+- [Ahrefs keyword difficulty API: $0.0124 a call](./apis/ahrefs/keywords/get.md)
+- [Ahrefs keyword ideas API: $0.0086 a call](./apis/ahrefs/keywords/related/list.md)
+
+### AI Answer API for GEO: ChatGPT, Gemini, Perplexity & Google AI Overview Answers with Citations (from $0.003) (14 endpoints)
 
 - **[Platform overview](./apis/ai_answers.md)** · **[MCP guide](./mcp/ai_answers.md)**
+- [Bing AI Mode answer and sources API: $0.003 a call](./apis/ai_answers/bing_ai_mode/get.md)
 - [ChatGPT answer and sources API: $0.006 a call](./apis/ai_answers/chatgpt/get.md)
+- [Claude answer and sources API: $0.0145 a call](./apis/ai_answers/claude/get.md)
 - [Copilot answer and sources API: $0.006 a call](./apis/ai_answers/copilot/get.md)
+- [DeepSeek answer and sources API: $0.0355 a call](./apis/ai_answers/deepseek/get.md)
+- [Doubao answer and sources API: $0.0116 a call](./apis/ai_answers/doubao/get.md)
 - [Gemini answer and sources API: $0.006 a call](./apis/ai_answers/gemini/get.md)
 - [Google AI Mode answer and sources API: $0.006 a call](./apis/ai_answers/google_ai_mode/get.md)
 - [Google AI Overview answer and sources API: $0.006 a call](./apis/ai_answers/google_ai_overview/get.md)
+- [Grok answer and sources API: $0.0081 a call](./apis/ai_answers/grok/get.md)
+- [Meta AI answer and sources API: $0.007 a call](./apis/ai_answers/meta_ai/get.md)
 - [Perplexity answer and sources API: $0.006 a call](./apis/ai_answers/perplexity/get.md)
+- [Qwen answer and sources API: $0.0116 a call](./apis/ai_answers/qwen/get.md)
+- [Yuanbao answer and sources API: $0.0355 a call](./apis/ai_answers/yuanbao/get.md)
 
 ### Alibaba.com Data API (2026): Supplier Search, Price Tiers, MOQ & Certificates (2 endpoints)
 
@@ -269,12 +309,15 @@
 - [Alibaba.com product API: $0.003 a call](./apis/alibaba/products/get.md)
 - [Alibaba.com search API: $0.006 a call](./apis/alibaba/products/search.md)
 
-### 1688 Data API (2026): Supplier Product Search, Image Search, Wholesale Prices & Stock (6 endpoints)
+### 1688 Data API (2026): Product Search, Factory Search, Image Search & Wholesale Prices (9 endpoints)
 
 - **[Platform overview](./apis/alibaba1688.md)** · **[MCP guide](./mcp/alibaba1688.md)**
 - [1688 factory profile API: $0.006 a call](./apis/alibaba1688/factories/get.md)
+- [1688 factory products API: $0.0079 a call](./apis/alibaba1688/factories/products/list.md)
+- [1688 factory search API: $0.025 a call](./apis/alibaba1688/factories/search.md)
 - [1688 product API: $0.01 a call](./apis/alibaba1688/products/get.md)
 - [1688 image search API: $0.025 a call](./apis/alibaba1688/products/image/search.md)
+- [1688 product reviews API: $0.025 a call](./apis/alibaba1688/products/reviews/list.md)
 - [1688 product search API: $0.01 a call](./apis/alibaba1688/products/search.md)
 - [1688 shop API: $0.006 a call](./apis/alibaba1688/shops/get.md)
 - [1688 shop products API: $0.025 a call](./apis/alibaba1688/shops/products/list.md)
@@ -286,14 +329,18 @@
 - [AliExpress product reviews API: $0.006 a call](./apis/aliexpress/products/reviews/list.md)
 - [AliExpress search API: $0.006 a call](./apis/aliexpress/products/search.md)
 
-### Amazon Product Data API (2026): Search, Prices, Reviews & Best Sellers (5 endpoints)
+### Amazon Product Data API (2026): Search, Price History, Offers, Reviews & Best Sellers (9 endpoints)
 
 - **[Platform overview](./apis/amazon.md)** · **[MCP guide](./mcp/amazon.md)**
 - [Amazon best sellers API: $0.006 a call](./apis/amazon/bestsellers/list.md)
 - [Amazon category products API: $0.03 a call](./apis/amazon/categories/products/list.md)
 - [Amazon product API: $0.006 a call](./apis/amazon/products/get.md)
+- [Amazon offers API: $0.025 a call](./apis/amazon/products/offers/list.md)
+- [Amazon price history API: $0.025 a call](./apis/amazon/products/price_history/get.md)
 - [Amazon product reviews API: $0.006 a call](./apis/amazon/products/reviews/list.md)
 - [Amazon search API: $0.01 a call](./apis/amazon/products/search.md)
+- [Amazon product stock API: $0.0087 a call](./apis/amazon/products/stock/get.md)
+- [Amazon seller products API: $0.003 a call](./apis/amazon/sellers/products/list.md)
 
 ### Bilibili Data API (2026): Video Search, Views/Coins/Favorites & Comments (8 endpoints)
 
@@ -307,7 +354,14 @@
 - [Bilibili video API: $0.003 a call](./apis/bilibili/videos/get.md)
 - [Bilibili video search API: $0.003 a call](./apis/bilibili/videos/search.md)
 
-### Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu (30 endpoints)
+### Dewu (POIZON) Data API (2026): Sneaker Search, Prices by Size & Style Codes (3 endpoints)
+
+- **[Platform overview](./apis/dewu.md)** · **[MCP guide](./mcp/dewu.md)**
+- [Dewu (POIZON) product price API: $0.025 a call](./apis/dewu/products/get.md)
+- [Dewu (POIZON) search API: $0.0159 a call](./apis/dewu/products/search.md)
+- [Dewu (POIZON) price by size API: $0.003 a call](./apis/dewu/products/sizes/get.md)
+
+### Douyin Data API (2026): Keyword Video Search, Comments, Views & Xingtu (31 endpoints)
 
 - **[Platform overview](./apis/douyin.md)** · **[MCP guide](./mcp/douyin.md)**
 - [Douyin creator audience (Ocean Engine) API: $0.003 a call](./apis/douyin/index/creators/audience/get.md)
@@ -319,6 +373,7 @@
 - [Douyin live topics API: $0.003 a call](./apis/douyin/index/trends/list.md)
 - [Douyin high-index videos API: $0.003 a call](./apis/douyin/index/videos/search.md)
 - [Douyin shop product API: $0.025 a call](./apis/douyin/shop/products/get.md)
+- [Douyin shop product search API: $0.0124 a call](./apis/douyin/shop/products/search.md)
 - [Douyin trending list API: $0.003 a call](./apis/douyin/trends/list.md)
 - [Douyin account API: $0.003 a call](./apis/douyin/users/get.md)
 - [Douyin account daily figures API: $0.003 a call](./apis/douyin/users/history.md)
@@ -348,11 +403,12 @@
 - [eBay search API: $0.006 a call](./apis/ebay/products/search.md)
 - [eBay sold listings API: $0.006 a call](./apis/ebay/products/sold/search.md)
 
-### Etsy Data API (2026): Listing Search, Prices, Tags, Ratings & Stock (2 endpoints)
+### Etsy Data API (2026): Listing Search, Shop Listings, Prices, Tags & Stock (3 endpoints)
 
 - **[Platform overview](./apis/etsy.md)** · **[MCP guide](./mcp/etsy.md)**
 - [Etsy listing API: $0.006 a call](./apis/etsy/products/get.md)
 - [Etsy search API: $0.006 a call](./apis/etsy/products/search.md)
+- [Etsy shop listings API: $0.003 a call](./apis/etsy/shops/products/list.md)
 
 ### Facebook API: 7 endpoints, pay per call (7 endpoints)
 
@@ -372,6 +428,31 @@
 - [Google advertiser ads API: $0.006 a call](./apis/google/advertisers/ads/list.md)
 - [Google advertiser search API: $0.006 a call](./apis/google/advertisers/search.md)
 
+### Google Search API (SERP API): Rankings, People Also Ask & Search Volume (3 endpoints)
+
+- **[Platform overview](./apis/google_search.md)** · **[MCP guide](./mcp/google_search.md)**
+- [Google related questions and searches API: $0.003 a call](./apis/google_search/keywords/related/list.md)
+- [Google keyword search volume in bulk API: $0.2511 a call](./apis/google_search/keywords/volume/list.md)
+- [Google search results API: $0.003 a call](./apis/google_search/results/search.md)
+
+### Google Shopping API (2026): Search, Store Offers, Reviews & Price History (4 endpoints)
+
+- **[Platform overview](./apis/google_shopping.md)** · **[MCP guide](./mcp/google_shopping.md)**
+- [Google Shopping offers API: $0.003 a call](./apis/google_shopping/products/offers/list.md)
+- [Google Shopping price history API: $0.003 a call](./apis/google_shopping/products/price_history/get.md)
+- [Google Shopping product reviews API: $0.003 a call](./apis/google_shopping/products/reviews/list.md)
+- [Google Shopping search API: $0.003 a call](./apis/google_shopping/products/search.md)
+
+### Google Trends API (2026): Interest Over Time, Trending Searches, Regions & Related Queries (6 endpoints)
+
+- **[Platform overview](./apis/google_trends.md)** · **[MCP guide](./mcp/google_trends.md)**
+- [Google Trends comparison API: $0.0062 a call](./apis/google_trends/keywords/compare/list.md)
+- [Google Trends interest over time API: $0.0062 a call](./apis/google_trends/keywords/history/get.md)
+- [Google Trends interest by region API: $0.003 a call](./apis/google_trends/keywords/regions/list.md)
+- [Google Trends related queries API: $0.003 a call](./apis/google_trends/keywords/related/list.md)
+- [Google autocomplete suggestions API: $0.003 a call](./apis/google_trends/suggestions/list.md)
+- [Google trending searches API: $0.003 a call](./apis/google_trends/trending/list.md)
+
 ### Instagram Public Data API (2026): Search Reels, Hashtag Posts, Profiles, Comments & Transcripts (9 endpoints)
 
 - **[Platform overview](./apis/instagram.md)** · **[MCP guide](./mcp/instagram.md)**
@@ -385,16 +466,20 @@
 - [Instagram account posts API: $0.006 a call](./apis/instagram/users/posts/list.md)
 - [Instagram account search API: $0.006 a call](./apis/instagram/users/search.md)
 
-### JD.com Data API (2026): Product Search, Prices & Customer Reviews (3 endpoints)
+### JD.com Data API (2026): Product Search, Prices, Shop Products & Reviews (6 endpoints)
 
 - **[Platform overview](./apis/jd.md)** · **[MCP guide](./mcp/jd.md)**
+- [JD.com product API: $0.01 a call](./apis/jd/products/get.md)
 - [JD.com product description images API: $0.025 a call](./apis/jd/products/images/get.md)
 - [JD.com product reviews API: $0.025 a call](./apis/jd/products/reviews/list.md)
 - [JD.com product search API: $0.03 a call](./apis/jd/products/search.md)
+- [JD.com product variants API: $0.0038 per item](./apis/jd/products/skus/list.md)
+- [JD.com shop products API: $0.0079 a call](./apis/jd/shops/products/list.md)
 
-### Kuaishou API: 8 endpoints, pay per call (8 endpoints)
+### Kuaishou API: 9 endpoints, pay per call (9 endpoints)
 
 - **[Platform overview](./apis/kuaishou.md)** · **[MCP guide](./mcp/kuaishou.md)**
+- [Kuaishou Shop best sellers API: $0.003 a call](./apis/kuaishou/shop/bestsellers/list.md)
 - [Kuaishou trending API: $0.003 a call](./apis/kuaishou/trends/list.md)
 - [Kuaishou profile API: $0.03 a call](./apis/kuaishou/users/get.md)
 - [Kuaishou account search API: $0.03 a call](./apis/kuaishou/users/search.md)
@@ -425,10 +510,11 @@
 - [Meta advertiser ads API: $0.006 a call](./apis/meta/advertisers/ads/list.md)
 - [Meta advertiser search API: $0.006 a call](./apis/meta/advertisers/search.md)
 
-### Pinduoduo Data API (2026): Product Search, Prices After Coupons & Shop Products (2 endpoints)
+### Pinduoduo Data API (2026): Product Search, Prices After Coupons & Shop Products (3 endpoints)
 
 - **[Platform overview](./apis/pinduoduo.md)** · **[MCP guide](./mcp/pinduoduo.md)**
 - [Pinduoduo product search API: $0.025 a call](./apis/pinduoduo/products/search.md)
+- [Pinduoduo subsidy check API: $0.0093 a call](./apis/pinduoduo/products/subsidy/list.md)
 - [Pinduoduo shop products API: $0.025 a call](./apis/pinduoduo/shops/products/list.md)
 
 ### Pinterest API: 3 endpoints, pay per call (3 endpoints)
@@ -447,6 +533,51 @@
 - [Reddit video transcript API: $0.006 a call](./apis/reddit/posts/transcript/get.md)
 - [Subreddit API: $0.006 a call](./apis/reddit/subreddits/get.md)
 - [Subreddit posts API: $0.006 a call](./apis/reddit/subreddits/posts/list.md)
+
+### Semrush Data API (Third-Party): Authority Score, Organic Traffic & Keyword Data (2 endpoints)
+
+- **[Platform overview](./apis/semrush.md)** · **[MCP guide](./mcp/semrush.md)**
+- [Semrush website overview API: $0.0124 a call](./apis/semrush/domains/get.md)
+- [Semrush keyword overview API: $0.0124 a call](./apis/semrush/keywords/get.md)
+
+### SEO Data API: Ranking Keywords, Keyword Gap, Backlinks & Bulk Search Volume (10 endpoints)
+
+- **[Platform overview](./apis/seo.md)** · **[MCP guide](./mcp/seo.md)**
+- [Anchor text of a website API: $0.062 a call](./apis/seo/domains/anchors/list.md)
+- [Backlinks in detail API: $0.0775 a call](./apis/seo/domains/backlinks/list.md)
+- [Organic competitors of a website API: $0.0465 a call](./apis/seo/domains/competitors/list.md)
+- [Keyword gap with a competitor API: $0.0543 a call](./apis/seo/domains/keyword_gap/list.md)
+- [Keywords a website ranks for API: $0.1008 a call](./apis/seo/domains/keywords/list.md)
+- [Top pages of a website API: $0.0698 a call](./apis/seo/domains/pages/list.md)
+- [Referring domains of a website API: $0.062 a call](./apis/seo/domains/referring_domains/list.md)
+- [AI prompt volume API: $0.0558 a call](./apis/seo/keywords/ai_volume/list.md)
+- [Keyword volume and difficulty in bulk API: $0.0698 a call](./apis/seo/keywords/metrics/list.md)
+- [Long-tail keyword suggestions API: $0.0698 a call](./apis/seo/keywords/suggestions/list.md)
+
+### Shopee Data API (2026): Product Search, Variants & Buyer Reviews in 9 Stores (3 endpoints)
+
+- **[Platform overview](./apis/shopee.md)** · **[MCP guide](./mcp/shopee.md)**
+- [Shopee product content API: $0.003 a call](./apis/shopee/products/get.md)
+- [Shopee product reviews API: $0.0203 a call](./apis/shopee/products/reviews/list.md)
+- [Shopee search API: $0.0099 a call](./apis/shopee/products/search.md)
+
+### Shopify Store Data API (2026): Full Catalog, Prices, Variants & New Arrivals (1 endpoints)
+
+- **[Platform overview](./apis/shopify.md)** · **[MCP guide](./mcp/shopify.md)**
+- [Shopify store products API: $0.003 a call](./apis/shopify/shops/products/list.md)
+
+### Similarweb Website Traffic API (2026): Monthly Visits, Sources, Similar Sites & Audience (3 endpoints)
+
+- **[Platform overview](./apis/similarweb.md)** · **[MCP guide](./mcp/similarweb.md)**
+- [Similarweb website audience API: $0.006 a call](./apis/similarweb/sites/audience/get.md)
+- [Similarweb website traffic API: $0.006 a call](./apis/similarweb/sites/get.md)
+- [Similarweb similar sites API: $0.003 a call](./apis/similarweb/sites/similar/list.md)
+
+### Taobao & Tmall Data API (2026): Product Search, Prices, Variants & Stock (2 endpoints)
+
+- **[Platform overview](./apis/taobao.md)** · **[MCP guide](./mcp/taobao.md)**
+- [Taobao product API: $0.007 a call](./apis/taobao/products/get.md)
+- [Taobao product search API: $0.0209 a call](./apis/taobao/products/search.md)
 
 ### Telegram API: 3 endpoints, pay per call (3 endpoints)
 
@@ -470,11 +601,15 @@
 - [Threads profile API: $0.006 a call](./apis/threads/users/get.md)
 - [Threads user posts API: $0.006 a call](./apis/threads/users/posts/list.md)
 
-### Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads (15 endpoints)
+### Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads (19 endpoints)
 
 - **[Platform overview](./apis/tiktok.md)** · **[MCP guide](./mcp/tiktok.md)**
 - [TikTok ad API: $0.006 a call](./apis/tiktok/ads/get.md)
 - [TikTok ad search API: $0.006 a call](./apis/tiktok/ads/search.md)
+- [TikTok Shop best sellers API: $0.003 a call](./apis/tiktok/shop/bestsellers/list.md)
+- [TikTok Shop categories API: $0.003 a call](./apis/tiktok/shop/categories/list.md)
+- [TikTok Shop category products API: $0.003 a call](./apis/tiktok/shop/categories/products/list.md)
+- [TikTok Shop creator API: $0.003 a call](./apis/tiktok/shop/creators/get.md)
 - [TikTok Shop product API: $0.006 a call](./apis/tiktok/shop/products/get.md)
 - [TikTok Shop product reviews API: $0.006 a call](./apis/tiktok/shop/products/reviews/list.md)
 - [TikTok Shop product search API: $0.006 a call](./apis/tiktok/shop/products/search.md)
@@ -489,11 +624,19 @@
 - [TikTok video search API: $0.003 a call](./apis/tiktok/videos/search.md)
 - [TikTok transcript API: $0.006 a call](./apis/tiktok/videos/transcript/get.md)
 
-### Walmart Data API (2026): Product Search, Prices, Stock & Customer Reviews (2 endpoints)
+### Walmart Data API (2026): Product Search, Details, Categories & Customer Reviews (4 endpoints)
 
 - **[Platform overview](./apis/walmart.md)** · **[MCP guide](./mcp/walmart.md)**
+- [Walmart category products API: $0.003 a call](./apis/walmart/categories/products/list.md)
+- [Walmart product API: $0.003 a call](./apis/walmart/products/get.md)
 - [Walmart product reviews API: $0.006 a call](./apis/walmart/products/reviews/list.md)
 - [Walmart search API: $0.006 a call](./apis/walmart/products/search.md)
+
+### Web Page SEO Audit & Speed Test API: Indexability, Tags, AI Crawlers & Core Web Vitals (2 endpoints)
+
+- **[Platform overview](./apis/web.md)** · **[MCP guide](./mcp/web.md)**
+- [Web page SEO audit API: $0.003 a call](./apis/web/pages/audit/get.md)
+- [Web page speed test API: $0.0155 a call](./apis/web/pages/speed/get.md)
 
 ### WeChat Search API: 3 endpoints, pay per call (3 endpoints)
 
@@ -562,13 +705,15 @@
 - [X account posts API: $0.003 a call](./apis/x/users/posts/list.md)
 - [X account search API: $0.0006 per item](./apis/x/users/search.md)
 
-### Xianyu (Goofish) Data API (2026): Second-Hand Listing Search, Prices & Item Details (2 endpoints)
+### Xianyu (Goofish) Data API (2026): Second-Hand Listing Search, Prices & Item Details (4 endpoints)
 
 - **[Platform overview](./apis/xianyu.md)** · **[MCP guide](./mcp/xianyu.md)**
 - [Xianyu listing API: $0.025 a call](./apis/xianyu/products/get.md)
 - [Xianyu listing search API: $0.025 a call](./apis/xianyu/products/search.md)
+- [Xianyu seller listings API: $0.003 a call](./apis/xianyu/sellers/products/list.md)
+- [Xianyu trending searches API: $0.003 a call](./apis/xianyu/trends/list.md)
 
-### Xiaohongshu (RedNote) Data API (2026): Search Notes, Comments, Likes & PGY (24 endpoints)
+### Xiaohongshu (RedNote) Data API (2026): Search Notes, Comments, Likes & PGY (25 endpoints)
 
 - **[Platform overview](./apis/xiaohongshu.md)** · **[MCP guide](./mcp/xiaohongshu.md)**
 - [Xiaohongshu note comments API: from $0.03 a call](./apis/xiaohongshu/notes/comments/list.md)
@@ -591,6 +736,7 @@
 - [PGY note figures API: $0.06 a call](./apis/xiaohongshu/pgy/notes/get.md)
 - [PGY trending notes API: $0.06 a call](./apis/xiaohongshu/pgy/notes/trending.md)
 - [Xiaohongshu shop product API: $0.025 a call](./apis/xiaohongshu/shop/products/get.md)
+- [Xiaohongshu product reviews API: $0.0086 a call](./apis/xiaohongshu/shop/products/reviews/list.md)
 - [Xiaohongshu shop product search API: $0.025 a call](./apis/xiaohongshu/shop/products/search.md)
 - [Xiaohongshu creator profile API: $0.03 a call](./apis/xiaohongshu/users/get.md)
 - [Xiaohongshu creator notes API: $0.03 a call](./apis/xiaohongshu/users/notes/list.md)

@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/apis/ai_answers/gemini/get/"
 | 返回 | 一个 AI 回答对象 |
 | 认证 | `Authorization: Bearer $FEEDMCP_API_KEY` |
 
-> 一般一两分钟答完。45 秒内没答完，会先返回 `status: "processing"` 和 `task_id`，这时不收费；过 20 秒只传 `task_id` 再调一次，还没好就隔一会儿再取。调用方的超时时间设 60 秒。
+> 一般十到三十秒答完。45 秒内没答完，会先返回 `status: "processing"` 和 `task_id`，这时不收费；过 20 秒只传 `task_id` 再调一次，还没好就隔一会儿再取。调用方的超时时间设 60 秒。
 
 ## 参数
 
@@ -43,10 +43,11 @@ canonical: "https://feedmcp.com/zh/apis/ai_answers/gemini/get/"
 | `retry_after_seconds` | number | 建议隔多少秒再来取（只有 processing 时有） |
 | `prompt` | string \| null | 问的问题 |
 | `text` | string | 回答正文，纯文字 |
-| `markdown` | string \| null | 回答正文，保留标题、列表和表格 |
-| `country` | string \| null | 从哪个国家提问的（Perplexity 和 Copilot 不能选国家，这里是 null） |
-| `citations` | object[] | 回答标出的来源：position 第几条、url、title、site 网站。Google 的两个只给到网站，不到具体页面 |
-| `links` | object[] | 回答正文里带的链接：url、text、site |
+| `markdown` | string \| null | 回答正文，保留标题、列表和表格（Bing AI 模式、Grok、Meta AI、豆包和千问没有，是 null） |
+| `country` | string \| null | 从哪个国家提问的（不能选国家的 AI，这里是 null） |
+| `citations` | object[] | 回答的来源：position 第几条、url、title、site 网站。Google 的两个有时只给到网站，不到具体页面；豆包、千问和 Grok 给的是它参考的网页，不分有没有在正文里引用 |
+| `links` | object[] | 回答里带的链接：url、text、site。豆包、千问和元宝的是回答里展示的视频 |
+| `search_queries` | string[] | 它搜过的词（现在豆包、千问和 Grok 有，别家是空的） |
 | `answered_at` | string \| null | 回答的时间，ISO 8601，UTC |
 
 ## 什么时候扣费
@@ -149,6 +150,7 @@ console.log(await res.json());
           "site": "example.com"
         }
       ],
+      "search_queries": [],
       "answered_at": "2025-11-18T10:00:00.000Z"
     }
   },
@@ -159,7 +161,7 @@ console.log(await res.json());
     "platform": "ai_answers",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -179,6 +181,14 @@ console.log(await res.json());
 - [Google AI 模式的回答和来源](https://feedmcp.com/zh/apis/ai_answers/google_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [Perplexity 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/perplexity/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [Copilot 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [Bing AI 模式的回答和来源](https://feedmcp.com/zh/apis/ai_answers/bing_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [Claude 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/claude/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0145
+- [Grok 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/grok/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0081
+- [Meta AI 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/meta_ai/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.007
+- [豆包的回答和来源](https://feedmcp.com/zh/apis/ai_answers/doubao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0116
+- [DeepSeek 的回答和来源](https://feedmcp.com/zh/apis/ai_answers/deepseek/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0355
+- [元宝的回答和来源](https://feedmcp.com/zh/apis/ai_answers/yuanbao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0355
+- [千问的回答和来源](https://feedmcp.com/zh/apis/ai_answers/qwen/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0116
 
 ## 常见问题
 

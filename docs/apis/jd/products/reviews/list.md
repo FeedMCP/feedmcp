@@ -48,9 +48,9 @@ A JD.com product's buyer reviews: text, stars, time, variant bought, images, vid
 | `rating` | number \| null | Stars, 1–5 (product reviews only) |
 | `variant` | string \| null | Variant bought (product reviews only) |
 | `images` | string[] | Buyer photos (product reviews only) |
-| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon and Walmart reviews) |
-| `videos` | string[] | Buyer videos (JD.com reviews only, when there are any) |
-| `location` | string | Reviewer's province or country (JD.com, Amazon and AliExpress) |
+| `verified_purchase` | boolean \| null | Verified purchase (TikTok Shop, Amazon, Walmart and Shopee reviews) |
+| `videos` | string[] | Buyer videos (JD.com and Shopee reviews, when there are any) |
+| `location` | string | Reviewer's province or country (JD.com, 1688, Amazon and AliExpress) |
 | `follow_up` | {text, created_at} | Follow-up review (JD.com and AliExpress, when the buyer wrote one) |
 
 ## When you are charged
@@ -172,7 +172,7 @@ The data below is made up; the shape is the real one.
     "platform": "jd",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.025",
@@ -188,6 +188,9 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 ## Other JD.com endpoints
 
 - [JD.com product search](https://feedmcp.com/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.03
+- [JD.com product](https://feedmcp.com/apis/jd/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
+- [JD.com product variants](https://feedmcp.com/apis/jd/products/skus/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0038 per item ($0.0038–0.076 a call)
+- [JD.com shop products](https://feedmcp.com/apis/jd/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0079
 - [JD.com product description images](https://feedmcp.com/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 
 ## Questions

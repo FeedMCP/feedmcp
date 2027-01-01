@@ -1,6 +1,6 @@
 ---
 title: "How can I use an API for TikTok Shop product research, store tracking and review mining? | FeedMCP"
-description: "Use FeedMCP's 4 TikTok Shop endpoints ($0.006/call each): search products (tiktok.shop.products.search), track competitor store catalogs…"
+description: "Start with FeedMCP's best-seller list (tiktok.shop.bestsellers.list) and category products (tiktok.shop.categories.products.list) at $0.003/call. Then, at…"
 canonical: "https://feedmcp.com/answers/tiktok-shop-competitor-research-api/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/tiktok-shop-competitor-research-api/"
 
 # How can I use an API for TikTok Shop product research, store tracking and review mining?
 
-Use FeedMCP's 4 TikTok Shop endpoints (**$0.006/call** each): search products (`tiktok.shop.products.search`), track competitor store catalogs (`tiktok.shop.sellers.products.list`), read product details (`tiktok.shop.products.get`) and mine verified buyer reviews with star ratings and variants (`tiktok.shop.products.reviews.list`).
+Start with FeedMCP's best-seller list (`tiktok.shop.bestsellers.list`) and category products (`tiktok.shop.categories.products.list`) at **$0.003/call**. Then, at **$0.006/call**, search products (`tiktok.shop.products.search`), track competitor store catalogs (`tiktok.shop.sellers.products.list`), read product details (`tiktok.shop.products.get`) and mine verified buyer reviews with star ratings and variants (`tiktok.shop.products.reviews.list`).
 
 Pair with `tiktok.videos.search` and `tiktok.ads.search` to connect best-selling SKUs, winning video creatives, active ads and buyer review gaps.
 
@@ -16,6 +16,8 @@ Pair with `tiktok.videos.search` and `tiktok.ads.search` to connect best-selling
 
 | Endpoint | ID | Price | What it returns |
 | --- | --- | --- | --- |
+| [TikTok Shop best sellers](https://feedmcp.com/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.bestsellers.list` | $0.003 | Hot-selling products of one country store by total units sold, the whole list in one call (up to 50): rank, title, price, list price, units sold, rating, reviews, shop and image. Mexico, Japan and six Southeast Asian countries |
+| [TikTok Shop category products](https://feedmcp.com/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.categories.products.list` | $0.003 | Products in one TikTok Shop category: title, price, list price, units sold, rating, reviews, shop and image, by country store, 10–20 a page, page by page |
 | [TikTok Shop product search](https://feedmcp.com/apis/tiktok/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.search` | $0.006 | Search TikTok Shop products by keyword: title, price, rating, review count, units sold, shop and image, by country, page by page |
 | [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.sellers.products.list` | $0.006 | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page |
 | [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) | `tiktok.shop.products.get` | $0.006 | One TikTok Shop product: title, description, images, price, list price, price and stock of each variant, units sold, rating, reviews, category, and the shop's rating, followers and total sales |
@@ -36,16 +38,16 @@ Pay per call with failed calls free. Verify live prices for free via `GET https:
 ### Option 2: Call the HTTP API directly
 
 ```bash
-curl "https://api.feedmcp.com/v1/tiktok/shop/products/search" \
+curl "https://api.feedmcp.com/v1/tiktok/shop/bestsellers/list" \
   -H "Authorization: Bearer $FEEDMCP_API_KEY" \
-  -H "X-Max-Price: 0.006"
+  -H "X-Max-Price: 0.003"
 ```
 
 ## Key facts at a glance
 
 | Item | Detail |
 | --- | --- |
-| Starting price | $0.006 and up (pay per call, no subscription) |
+| Starting price | $0.003 and up (pay per call, no subscription) |
 | Failed calls | Free (`charged: false`) |
 | Spend guardrails | Per-key spend cap + `X-Max-Price` + `Idempotency-Key` |
 | Data scope | Public data only; no platform account login required |
@@ -55,11 +57,11 @@ curl "https://api.feedmcp.com/v1/tiktok/shop/products/search" \
 
 ### How can I use an API for TikTok Shop product research, store tracking and review mining?
 
-Use FeedMCP's 4 TikTok Shop endpoints (**$0.006/call** each): search products (`tiktok.shop.products.search`), track competitor store catalogs (`tiktok.shop.sellers.products.list`), read product details (`tiktok.shop.products.get`) and mine verified buyer reviews with star ratings and variants (`tiktok.shop.products.reviews.list`).
+Start with FeedMCP's best-seller list (`tiktok.shop.bestsellers.list`) and category products (`tiktok.shop.categories.products.list`) at **$0.003/call**. Then, at **$0.006/call**, search products (`tiktok.shop.products.search`), track competitor store catalogs (`tiktok.shop.sellers.products.list`), read product details (`tiktok.shop.products.get`) and mine verified buyer reviews with star ratings and variants (`tiktok.shop.products.reviews.list`).
 
 ### How much do these endpoints cost? Are failed calls billed?
 
-Endpoints on this page start at $0.006 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
+Endpoints on this page start at $0.003 per call with no monthly subscription and non-expiring balances. Bad parameters, timeouts, upstream errors and missing objects are free. New accounts receive $0.10 trial credit, no card required.
 
 ### Do I need my own platform account or cookies?
 

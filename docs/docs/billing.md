@@ -15,13 +15,14 @@ You pay only on success; `meta.billing` and the `X-Charged` header say whether a
 - Data returned: the listed price
 - Empty search results: charged (still an answer), except Xiaohongshu note search
 - Empty trending list: free, treated as a platform error; retry
+- No data from some SEO endpoints (keywords, backlinks, interest over time and others): charged, as their pages say
 - No data from other endpoints, not found: free
 - Bad parameters, platform errors, timeouts: free
 - Each page of a list is billed on its own
 
 ## Per-item pricing
 
-A few endpoints (`x.posts.quotes.list`, `x.users.mentions.list`, `x.posts.thread.list`, `x.users.search`) charge per item returned: unit price × items, never below the floor or above the cap of a call, shown as "$0.0005 per item ($0.0005–0.01 a call)". The cap is held when the call starts; once the result is in, the actual amount is charged and the rest returned at once. In `meta.billing`, `unit` is `item`, `items` the count and `amount` what was charged. X-Max-Price compares against the cap.
+A few endpoints (`x.posts.quotes.list`, `x.users.mentions.list`, `x.posts.thread.list`, `x.users.search`, `jd.products.skus.list`) charge per item returned: unit price × items, never below the floor or above the cap of a call, shown as "$0.0005 per item ($0.0005–0.01 a call)". The cap is held when the call starts; once the result is in, the actual amount is charged and the rest returned at once. In `meta.billing`, `unit` is `item`, `items` the count and `amount` what was charged. X-Max-Price compares against the cap.
 
 Some endpoints have multiple price tiers. With no maximum, routing is automatic within your credit and key cap. Trials may use a higher tier first. Set the limit to the base rate to avoid higher tiers. For cross-platform searches the limit applies to the entire request.
 

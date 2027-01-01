@@ -1,6 +1,6 @@
 ---
-title: "快手 MCP 服务：8 个接口，让 Claude、Cursor 读快手 | FeedMCP"
-description: "快手远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 8 个快手接口，每次 $0.003 起，免登录无封号风险。"
+title: "快手 MCP 服务：9 个接口，让 Claude、Cursor 读快手 | FeedMCP"
+description: "快手远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 9 个快手接口，每次 $0.003 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/kuaishou/"
 ---
 [MCP](../mcp.md) / [快手](../apis/kuaishou.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/kuaishou/"
 
 # 快手 MCP 服务：让 Claude、Cursor 与 AI 直接读快手数据
 
-一行配置把 **快手 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **8 个快手公开数据接口**。每次 **$0.003 起**，按次付费，失败不收费，无需快手账号或 Cookie。
+一行配置把 **快手 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **9 个快手公开数据接口**。每次 **$0.003 起**，按次付费，失败不收费，无需快手账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -36,7 +36,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
-## 2. 在 AI 里可以覆盖的 8 个快手接口
+## 2. 在 AI 里可以覆盖的 9 个快手接口
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
@@ -46,6 +46,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 | [快手账号资料](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `kuaishou.users.get` | 账号的昵称、快手号、简介、头像、认证，以及粉丝、关注、作品和获赞数 | $0.03 |
 | [快手账号的作品](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `kuaishou.users.videos.list` | 一个账号发过的作品，从新到旧，带播放量，可翻页 | $0.03 |
 | [快手热榜](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `kuaishou.trends.list` | 快手此刻的热榜词和热度 | $0.003 |
+| [快手带货榜](https://feedmcp.com/zh/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `kuaishou.shop.bestsellers.list` | 快手此刻的热销商品榜，一次给整张榜（最多 50 个）：名次、标题、价格、人气值、好评率、店铺 ID 和主图 | $0.003 |
 | [快手评论的回复](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `kuaishou.videos.comments.replies.list` | 一条快手评论下面的回复（楼中楼）：内容、时间、回复者和点赞数，可往后翻页 | $0.003 |
 | [快手账号搜索](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `kuaishou.users.search` | 按关键词找快手账号：数字用户 ID、昵称、头像、简介、认证，以及粉丝和作品数，每页 20 个 | $0.03 |
 

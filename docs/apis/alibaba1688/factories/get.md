@@ -40,9 +40,10 @@ One 1688 factory: address, founding date, staff, floor area, production lines an
 | `rating` | number \| null | Service rating out of 5 |
 | `followers` | number \| null | Followers (shop endpoint only) |
 | `years` | number \| null | Years on the platform |
-| `badges` | string[] | Platform badges, in Chinese: 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship) |
+| `badges` | string[] | Platform badges, in Chinese, such as 超级工厂 (super factory), 实力商家 (strength merchant), 源头旗舰 (source flagship) and 金牌制造 (gold manufacturer) |
 | `description` | string \| null | About the factory |
-| `location / address` | string \| null | City and full address |
+| `location` | string \| null | City |
+| `address` | string \| null | Full address |
 | `established_at` | string \| null | Founding date |
 | `main_products` | string[] | Main products |
 | `employees` | string \| null | Staff, such as 101~200人 |
@@ -53,7 +54,8 @@ One 1688 factory: address, founding date, staff, floor area, production lines an
 | `min_order` | string \| null | Minimum order |
 | `annual_sales / monthly_output` | string \| null | Yearly sales and monthly output |
 | `own_brands / patent_count` | string[] / number | Own brands and patents |
-| `certifications / audits` | string[] | Certificates and third-party audits |
+| `certifications` | string[] | Certificates |
+| `audits` | string[] | Third-party audits, such as sgs or tuv |
 | `vat_invoice` | boolean \| null | Issues VAT invoices or not |
 | `repurchase_rate / response_rate / fulfillment_rate` | number \| null | Repurchase, response and fulfilment rates, 0–1 |
 | `rankings` | {name, rank}[] | Rankings it is on, with position |
@@ -203,7 +205,7 @@ The data below is made up; the shape is the real one.
     "platform": "alibaba1688",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -220,9 +222,12 @@ Errors are described in [Errors](https://feedmcp.com/docs/errors/?utm_source=git
 
 - [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
 - [1688 product](https://feedmcp.com/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.01
+- [1688 product reviews](https://feedmcp.com/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 - [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
 - [1688 shop](https://feedmcp.com/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.006
 - [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [1688 factory search](https://feedmcp.com/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.025
+- [1688 factory products](https://feedmcp.com/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis)：$0.0079
 
 ## Questions
 

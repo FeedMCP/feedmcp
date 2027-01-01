@@ -1,6 +1,6 @@
 ---
 title: "小红书数据 API（2026 第三方免爬虫）：关键词搜笔记、评论点赞收藏与蒲公英 | FeedMCP"
-description: "免登录、免 Cookie、免 461 滑块的第三方小红书 API（24 个接口）：按关键词搜笔记（$0.04）、读详情与翻页采集评论及楼中楼（$0.03）、15 个蒲公英达人与热词接口，失败扣费 $0.00，注册送 $0.10。"
+description: "免登录、免 Cookie、免 461 滑块的第三方小红书 API（25 个接口）：按关键词搜笔记（$0.04）、读详情与翻页采集评论及楼中楼（$0.03）、15 个蒲公英达人与热词接口，商城商品和买家评价，失败扣费 $0.00，注册送 $0.10。"
 canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 ---
 [数据接口](../apis.md) / 小红书
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 
 # 小红书数据 API
 
-通过统一第三方 REST API 和远程 MCP 调用 24 个小红书公开数据接口，覆盖内容、评论、账号、商品、搜索和热榜，每次 **$0.025 起**，纯按次付费（无月费）、**失败不收费**。不需要小红书账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
+通过统一第三方 REST API 和远程 MCP 调用 25 个小红书公开数据接口，覆盖内容、评论、账号、商品、搜索和热榜，每次 **$0.0086 起**，纯按次付费（无月费）、**失败不收费**。不需要小红书账号、Cookie 或维护爬虫；新用户免绑卡注册即送 **$0.10** 试用额度，支持 [OAuth 免 Key 接入 ChatGPT / Claude](https://feedmcp.com/zh/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) 与 [查看实时状态](https://feedmcp.com/zh/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)。
 
 ## 按关键词搜小红书笔记，拿评论、点赞和收藏
 
@@ -20,7 +20,7 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 | 查博主资料 | [小红书博主资料](https://feedmcp.com/zh/apis/xiaohongshu/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 昵称、简介，以及粉丝、获赞与收藏数 | $0.03 |
 | 看关键词热度变化 | [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动 | $0.06 |
 
-## 24 个接口
+## 25 个接口
 
 ### 内容（3）
 
@@ -64,12 +64,13 @@ canonical: "https://feedmcp.com/zh/apis/xiaohongshu/"
 | [蒲公英关键词每日指数](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个关键词最近约 3 个月每天的搜索指数、笔记数、创作者数、曝光、阅读和互动 | $0.06 |
 | [蒲公英关键词关联词](https://feedmcp.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 用户搜这个词之前和之后还搜了什么：每个词的搜索指数，用来扩选题。冷门词可能没有关联词，这时返回空列表、不扣费 | $0.06 |
 
-### 商品（2）
+### 商品（3）
 
 | 接口 | 能拿到什么 | 每次 |
 | --- | --- | --- |
 | [小红书商品搜索](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 按关键词搜小红书商城的商品：标题、售价、原价、销量、是否有货、店铺和主图，每页约 20 个，可往后翻页 | $0.025 |
 | [小红书商品详情](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个小红书商品的标题、售价、原价、销量、各规格的价格和有没有货、商品参数、主图和详情图、优惠，以及店铺评分和总销量 | $0.025 |
+| [小红书商品评价](https://feedmcp.com/zh/apis/xiaohongshu/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis) | 一个小红书商品的买家评价：内容、星级、日期、买的规格、图片、印象标签、点赞数和回复数，每页 20 条，可往后翻页 | $0.0086 |
 
 ## 用 Python 跑通：搜笔记、读评论
 
@@ -177,7 +178,7 @@ for n in notes[:3]:
 
 ### 小红书接口多少钱？
 
-每次 $0.025 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
+每次 $0.0086 起，每个接口单独标价，见上表。失败、超时、对象不存在都不收费。新用户注册送试用额度，不用绑卡。
 
 ### 需要小红书账号或者登录吗？
 

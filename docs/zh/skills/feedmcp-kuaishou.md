@@ -1,17 +1,18 @@
 ---
 title: "快手数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「快手数据」Agent Skill：用户需要快手的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 8 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「快手数据」Agent Skill：用户需要快手的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 9 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-kuaishou/"
 ---
 # 快手数据（Agent Skill）
 
-FeedMCP 的「快手数据」Agent Skill：用户需要快手的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 8 个接口拿到真实数据。失败不收费。
+FeedMCP 的「快手数据」Agent Skill：用户需要快手的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 9 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 在快手搜一下这个关键词
 - 这个快手博主最近的作品
 - 快手热榜现在是什么？
+- 快手上现在什么商品卖得最好？
 
 ## 用到的接口
 
@@ -23,6 +24,7 @@ FeedMCP 的「快手数据」Agent Skill：用户需要快手的公开数据时�
 | [`kuaishou.users.get`](https://feedmcp.com/zh/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 快手账号资料 | $0.03 |
 | [`kuaishou.users.videos.list`](https://feedmcp.com/zh/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 快手账号的作品 | $0.03 |
 | [`kuaishou.trends.list`](https://feedmcp.com/zh/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 快手热榜 | $0.003 |
+| [`kuaishou.shop.bestsellers.list`](https://feedmcp.com/zh/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 快手带货榜 | $0.003 |
 | [`kuaishou.videos.comments.replies.list`](https://feedmcp.com/zh/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 快手评论的回复 | $0.003 |
 | [`kuaishou.users.search`](https://feedmcp.com/zh/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | 快手账号搜索 | $0.03 |
 

@@ -1,5 +1,5 @@
 ---
-title: "多平台社媒关键词搜索与品牌提及监测 API（35 个接口，$0.0006 起） | FeedMCP"
+title: "多平台社媒关键词搜索与品牌提及监测 API（37 个接口，$0.0006 起） | FeedMCP"
 description: "按关键词在小红书、抖音、快手、微信、微博、知乎、B 站、TikTok、YouTube、Instagram、X、Reddit、LinkedIn、Pinterest 等平台搜索帖子、视频与账号。"
 canonical: "https://feedmcp.com/zh/roles/search/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/roles/search/"
 
 想看全网在怎么讨论你的品牌、竞品或某个新品类？使用各平台的 `*.search` 接口，一次请求即可按综合热度、最新发布或最多点赞检索公开帖子与账号，所有结果均采用统一的 `post` 或 `account` 对象结构返回。
 
-## 全部 35 个接口与价格
+## 全部 37 个接口与价格
 
 | 平台 | 接口 | ID | 每次价格 |
 | --- | --- | --- | --- |
@@ -49,6 +49,8 @@ canonical: "https://feedmcp.com/zh/roles/search/"
 | [视频号](https://feedmcp.com/zh/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [视频号视频搜索](https://feedmcp.com/zh/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `wechat_channels.videos.search` | $0.03（自动选择备用线路时 $0.11） |
 | [微信搜一搜](https://feedmcp.com/zh/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `wechat.accounts.search` | $0.03（自动选择备用线路时 $0.05） |
 | [X（Twitter）](https://feedmcp.com/zh/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [X 账号搜索](https://feedmcp.com/zh/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `x.users.search` | $0.0006/条（每次 $0.0006–0.012） |
+| [1688](https://feedmcp.com/zh/apis/alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [1688 工厂搜索](https://feedmcp.com/zh/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `alibaba1688.factories.search` | $0.025 |
+| [Google 搜索](https://feedmcp.com/zh/apis/google_search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 搜索结果](https://feedmcp.com/zh/apis/google_search/results/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google_search.results.search` | $0.003 |
 
 ## 在 AI（MCP）里直接这样说
 
@@ -60,7 +62,7 @@ canonical: "https://feedmcp.com/zh/roles/search/"
 
 ### 多平台社媒关键词搜索与品牌提及监测 API覆盖哪些平台？多少钱一次？
 
-共包含 **35 个跨平台统一接口**，单次调用 **$0.0006 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
+共包含 **37 个跨平台统一接口**，单次调用 **$0.0006 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
 
 ### 不同平台返回的字段格式一样吗？
 

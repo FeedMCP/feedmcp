@@ -1,17 +1,18 @@
 ---
 title: "Etsy数据 Skill：让 AI 直接拉取数据 | FeedMCP"
-description: "FeedMCP 的「Etsy数据」Agent Skill：用户需要Etsy的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。"
+description: "FeedMCP 的「Etsy数据」Agent Skill：用户需要Etsy的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 3 个接口拿到真实数据。失败不收费。"
 canonical: "https://feedmcp.com/zh/skills/feedmcp-etsy/"
 ---
 # Etsy数据（Agent Skill）
 
-FeedMCP 的「Etsy数据」Agent Skill：用户需要Etsy的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 2 个接口拿到真实数据。失败不收费。
+FeedMCP 的「Etsy数据」Agent Skill：用户需要Etsy的公开数据时，让 Claude、Codex、Cursor 等 AI 按步骤调用 3 个接口拿到真实数据。失败不收费。
 
 ## 用户会这样问
 
 - 在 Etsy 搜陶瓷杯，看价格和店铺评分
 - 这个 Etsy 商品用了哪些标签？
 - 同类 Etsy 商品都卖多少钱？
+- 这家 Etsy 店铺最近上了什么新品？
 
 ## 用到的接口
 
@@ -19,10 +20,11 @@ FeedMCP 的「Etsy数据」Agent Skill：用户需要Etsy的公开数据时，�
 | --- | --- | --- |
 | [`etsy.products.search`](https://feedmcp.com/zh/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Etsy 商品搜索 | $0.006 |
 | [`etsy.products.get`](https://feedmcp.com/zh/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Etsy 商品详情 | $0.006 |
+| [`etsy.shops.products.list`](https://feedmcp.com/zh/apis/etsy/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-skills) | Etsy 店铺商品 | $0.003 |
 
 ## 做法
 
-1. 先看用户给的是什么。商品 ID 是商品链接 /listing/ 后面的数字；也可以直接传商品链接
+1. 先看用户给的是什么。商品 ID 是商品链接 /listing/ 后面的数字；店铺用店铺名，在链接 /shop/ 后面；也可以直接传链接
 2. 从表里选和问题对应的接口；通过 MCP 时，用 `describe` 免费查看参数。
 3. 列表类接口用返回的 cursor 翻页，够用就停。
 4. 用结果里的数据和链接回答，并说明花了多少钱。

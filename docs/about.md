@@ -5,11 +5,11 @@ canonical: "https://feedmcp.com/about/"
 ---
 # What we are building
 
-AI can write reports and track competitors, but it cannot read TikTok, Instagram, Xiaohongshu or Douyin: official APIs are hard to get and limited, and open-source scrapers break every few weeks. FeedMCP turns public data from TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, 1688, Pinduoduo, Xianyu (Goofish), Amazon, eBay, Etsy, Temu, AliExpress, Walmart, Alibaba.com and AI answers (GEO) into one interface that AI agents and developers can call per use.
+AI can write reports and track competitors, but it cannot read TikTok, Instagram, Xiaohongshu or Douyin: official APIs are hard to get and limited, and open-source scrapers break every few weeks. FeedMCP turns public data from TikTok, YouTube, Instagram, X, Threads, Telegram, Reddit, LinkedIn, Facebook, Pinterest, Meta Ad Library, Google Ads Transparency, Xiaohongshu (RedNote), Douyin, Kuaishou, WeChat Official Accounts, WeChat Channels, WeChat Search, Weibo, Zhihu, Bilibili, JD.com, Taobao, 1688, Pinduoduo, Xianyu (Goofish), Dewu (POIZON), Amazon, eBay, Etsy, Temu, Shopee, AliExpress, Walmart, Alibaba.com, Google Shopping, Shopify, Google Search, Google Trends, Similarweb, Ahrefs, Semrush, SEO Keywords & Backlinks, Web Page Checks and AI answers (GEO) into one interface that AI agents and developers can call per use.
 
 ## What we do
 
-- 237 endpoints on 33 platforms, one response shape
+- 311 endpoints on 45 platforms, one response shape
 - Pay per call, failures free, prices on every page
 - An MCP server so AI agents can ask in plain words
 

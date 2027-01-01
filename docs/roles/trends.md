@@ -1,5 +1,5 @@
 ---
-title: "Real-Time Trending Topics & Search Index API（19 endpoints，$0.003 and up） | FeedMCP"
+title: "Real-Time Trending Topics & Search Index API（24 endpoints，$0.003 and up） | FeedMCP"
 description: "Query live trending lists across Douyin, Weibo, Xiaohongshu, Bilibili, Zhihu, Kuaishou, X and Reddit, plus Douyin Ocean Engine and WeChat Index keyword trends."
 canonical: "https://feedmcp.com/roles/trends/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/roles/trends/"
 
 Pipe live cultural and market trends straight into your AI content workflow: fetch real-time hot search boards from $0.003/call, or track daily keyword momentum with Douyin Ocean Engine Index (`douyin.index.*`) and WeChat Index (`wechat.index.history`).
 
-## All 19 endpoints and prices
+## All 24 endpoints and prices
 
 | Platform | Endpoint | ID | Price |
 | --- | --- | --- | --- |
@@ -33,6 +33,11 @@ Pipe live cultural and market trends straight into your AI content workflow: fet
 | [WeChat Search](https://feedmcp.com/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `wechat.accounts.search` | $0.03 ($0.05 on automatic fallback) |
 | [WeChat Search](https://feedmcp.com/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [WeChat Index](https://feedmcp.com/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `wechat.index.history` | $0.22 |
 | [WeChat Search](https://feedmcp.com/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [WeChat Search suggestions](https://feedmcp.com/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `wechat.keywords.related` | $0.22 |
+| [Xianyu (Goofish)](https://feedmcp.com/apis/xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Xianyu trending searches](https://feedmcp.com/apis/xianyu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `xianyu.trends.list` | $0.003 |
+| [Google Search](https://feedmcp.com/apis/google_search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Google related questions and searches](https://feedmcp.com/apis/google_search/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `google_search.keywords.related.list` | $0.003 |
+| [Google Trends](https://feedmcp.com/apis/google_trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Google autocomplete suggestions](https://feedmcp.com/apis/google_trends/suggestions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `google_trends.suggestions.list` | $0.003 |
+| [Google Trends](https://feedmcp.com/apis/google_trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Google trending searches](https://feedmcp.com/apis/google_trends/trending/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `google_trends.trending.list` | $0.003 |
+| [Google Trends](https://feedmcp.com/apis/google_trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Google Trends related queries](https://feedmcp.com/apis/google_trends/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `google_trends.keywords.related.list` | $0.003 |
 
 ## Ask your AI via MCP
 
@@ -44,7 +49,7 @@ With the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&ut
 
 ### Which platforms are covered by the Real-Time Trending Topics & Search Index API, and how much does it cost?
 
-Covers **19 normalized endpoints** starting at **$0.003 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
+Covers **24 normalized endpoints** starting at **$0.003 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
 
 ### Do all platforms return the same JSON field structure?
 
@@ -57,7 +62,7 @@ Yes. FeedMCP normalizes every platform into shared [standard objects](https://fe
 - [Cross-Platform Ad Library API (Meta, Google, TikTok & LinkedIn)](https://feedmcp.com/roles/ads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Creator Marketing & Influencer Rate Card API (Douyin Xingtu & Xiaohongshu PGY)](https://feedmcp.com/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Multi-Platform Social Media Search & Brand Mention API](https://feedmcp.com/roles/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
-- [E-commerce Product & Buyer Review API (Amazon, Walmart, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
+- [E-commerce Product & Buyer Review API (Amazon, Walmart, Shopify, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 
 ---
 

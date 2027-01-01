@@ -15,7 +15,7 @@ canonical: "https://feedmcp.com/zh/compare/xiaohongshu-data-api/"
 | 维度 | FeedMCP | 小红书官方开放平台 | 开源爬虫（如 MediaCrawler） | 传统网页 SaaS（千瓜等） |
 | --- | --- | --- | --- | --- |
 | 准入门槛 | 邮箱注册即用（送 $0.10 试用） | 需企业资质、商业投放/店铺审核 | 需自配 Playwright + 代理 + 扫码 | 通常需按年付费会员 |
-| 覆盖能力 | 24 个接口（笔记/评论/搜索/博主/15 个蒲公英接口） | 仅限自有商业/店铺授权数据 | 笔记/评论基础字段，无蒲公英商业库 | 网页报表为主，API 需企业定制 |
+| 覆盖能力 | 25 个接口（笔记/评论/搜索/博主/15 个蒲公英接口） | 仅限自有商业/店铺授权数据 | 笔记/评论基础字段，无蒲公英商业库 | 网页报表为主，API 需企业定制 |
 | 费用 | $0.03/次（笔记搜索 $0.04 起，蒲公英 $0.06），无月费，失败免费 | 需配合商业合作/投放门槛 | 免费代码 + 住宅代理与维护人力 | 数千元至数万元/年 |
 | 461 / 封号风险 | 无（不经过你的个人账号） | 合规无封号风险 | 高（Cookie 过期、461 滑块、封小号） | 无 |
 | AI / MCP 支持 | 原生远程 MCP + OpenAPI | 无 | 需自行二次封装 | 基本无 |
@@ -32,7 +32,7 @@ canonical: "https://feedmcp.com/zh/compare/xiaohongshu-data-api/"
 
 ## 进一步了解
 
-- [小红书 24 个接口列表](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [小红书 25 个接口列表](https://feedmcp.com/zh/apis/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [Python 导出小红书评论教程](https://feedmcp.com/zh/guides/xiaohongshu-api-python/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [小红书 461 报错解决方案](https://feedmcp.com/zh/answers/xiaohongshu-error-461-xsec-token/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 

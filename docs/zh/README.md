@@ -1,4 +1,4 @@
-# FeedMCP 中文完整文档索引（21 平台 · 237 接口）
+# FeedMCP 中文完整文档索引（21 平台 · 311 接口）
 
 > 本目录由 [FeedMCP 官网](https://feedmcp.com/zh/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-index) 每日自动镜像同步（GitHub 仓库保留中英双语核心文档，其余 12 种语言请直接访问官网对应语种版本）。
 >
@@ -14,37 +14,49 @@
 
 ## 1. 21 个平台 MCP 服务指南
 
-- [AI 回答 MCP 服务：6 个接口，去问 ChatGPT、Gemini 和 Perplexity](./mcp/ai_answers.md)
+- [Ahrefs MCP 服务：4 个接口，让 Claude、Cursor 查 DR 和外链](./mcp/ahrefs.md)
+- [AI 回答 MCP 服务：14 个接口，去问豆包、DeepSeek 和 ChatGPT](./mcp/ai_answers.md)
 - [阿里国际站 MCP 服务：2 个接口，让 Claude、Cursor 读阿里国际站](./mcp/alibaba.md)
-- [1688 MCP 服务：6 个接口，让 Claude、Cursor 读1688](./mcp/alibaba1688.md)
+- [1688 MCP 服务：9 个接口，让 Claude、Cursor 读1688](./mcp/alibaba1688.md)
 - [速卖通 MCP 服务：3 个接口，让 Claude、Cursor 读速卖通](./mcp/aliexpress.md)
-- [亚马逊 MCP 服务：5 个接口，让 Claude、Cursor 读亚马逊](./mcp/amazon.md)
+- [亚马逊 MCP 服务：9 个接口，让 Claude、Cursor 读亚马逊](./mcp/amazon.md)
 - [B 站 MCP 服务：8 个接口，让 Claude、Cursor 读 B 站](./mcp/bilibili.md)
-- [抖音 MCP 服务：30 个接口，让 Claude、Cursor 读抖音](./mcp/douyin.md)
+- [得物 MCP 服务：3 个接口，让 Claude、Cursor 读得物](./mcp/dewu.md)
+- [抖音 MCP 服务：31 个接口，让 Claude、Cursor 读抖音](./mcp/douyin.md)
 - [eBay MCP 服务：3 个接口，让 Claude、Cursor 读 eBay](./mcp/ebay.md)
-- [Etsy MCP 服务：2 个接口，让 Claude、Cursor 读 Etsy](./mcp/etsy.md)
+- [Etsy MCP 服务：3 个接口，让 Claude、Cursor 读 Etsy](./mcp/etsy.md)
 - [Facebook MCP 服务：7 个接口，让 Claude、Cursor 读 Facebook](./mcp/facebook.md)
 - [Google 广告透明中心 MCP 服务：3 个接口，让 Claude、Cursor 读 Google 广告透明中心](./mcp/google.md)
+- [Google 搜索 MCP 服务：3 个接口，让 Claude、Cursor 查 Google 排名](./mcp/google_search.md)
+- [Google 购物 MCP 服务：4 个接口，让 Claude、Cursor 读 Google 购物](./mcp/google_shopping.md)
+- [Google 趋势 MCP 服务：6 个接口，让 Claude、Cursor 查热搜和关键词](./mcp/google_trends.md)
 - [Instagram MCP 服务：9 个接口，让 Claude、Cursor 读 Instagram](./mcp/instagram.md)
-- [京东 MCP 服务：3 个接口，让 Claude、Cursor 读京东](./mcp/jd.md)
-- [快手 MCP 服务：8 个接口，让 Claude、Cursor 读快手](./mcp/kuaishou.md)
+- [京东 MCP 服务：6 个接口，让 Claude、Cursor 读京东](./mcp/jd.md)
+- [快手 MCP 服务：9 个接口，让 Claude、Cursor 读快手](./mcp/kuaishou.md)
 - [LinkedIn MCP 服务：8 个接口，让 Claude、Cursor 读 LinkedIn](./mcp/linkedin.md)
 - [Meta 广告库 MCP 服务：5 个接口，让 Claude、Cursor 读 Meta 广告库](./mcp/meta.md)
-- [拼多多 MCP 服务：2 个接口，让 Claude、Cursor 读拼多多](./mcp/pinduoduo.md)
+- [拼多多 MCP 服务：3 个接口，让 Claude、Cursor 读拼多多](./mcp/pinduoduo.md)
 - [Pinterest MCP 服务：3 个接口，让 Claude、Cursor 读 Pinterest](./mcp/pinterest.md)
 - [Reddit MCP 服务：6 个接口，让 Claude、Cursor 读 Reddit](./mcp/reddit.md)
+- [Semrush MCP 服务：2 个接口，让 Claude、Cursor 查网站和关键词](./mcp/semrush.md)
+- [SEO 关键词和外链 MCP 服务：10 个接口，让 Claude、Cursor 查排名词和外链](./mcp/seo.md)
+- [Shopee MCP 服务：3 个接口，让 Claude、Cursor 读 Shopee](./mcp/shopee.md)
+- [Shopify MCP 服务：1 个接口，让 Claude、Cursor 读 Shopify](./mcp/shopify.md)
+- [Similarweb MCP 服务：3 个接口，让 Claude、Cursor 查网站流量](./mcp/similarweb.md)
+- [淘宝 MCP 服务：2 个接口，让 Claude、Cursor 读淘宝](./mcp/taobao.md)
 - [Telegram MCP 服务：3 个接口，让 Claude、Cursor 读 Telegram](./mcp/telegram.md)
 - [Temu MCP 服务：2 个接口，让 Claude、Cursor 读 Temu](./mcp/temu.md)
 - [Threads MCP 服务：5 个接口，让 Claude、Cursor 读 Threads](./mcp/threads.md)
-- [TikTok MCP 服务：15 个接口，让 Claude、Cursor 读 TikTok](./mcp/tiktok.md)
-- [沃尔玛 MCP 服务：2 个接口，让 Claude、Cursor 读沃尔玛](./mcp/walmart.md)
+- [TikTok MCP 服务：19 个接口，让 Claude、Cursor 读 TikTok](./mcp/tiktok.md)
+- [沃尔玛 MCP 服务：4 个接口，让 Claude、Cursor 读沃尔玛](./mcp/walmart.md)
+- [网页检测 MCP 服务：2 个接口，让 Claude、Cursor 查网页的 SEO 和速度](./mcp/web.md)
 - [微信搜一搜 MCP 服务：3 个接口，让 Claude、Cursor 读微信搜一搜](./mcp/wechat.md)
 - [视频号 MCP 服务：7 个接口，让 Claude、Cursor 读视频号](./mcp/wechat_channels.md)
 - [微信公众号 MCP 服务：8 个接口，让 Claude、Cursor 读微信公众号](./mcp/wechat_mp.md)
 - [微博 MCP 服务：8 个接口，让 Claude、Cursor 读微博](./mcp/weibo.md)
 - [X（Twitter） MCP 服务：21 个接口，让 Claude、Cursor 读 X（Twitter）](./mcp/x.md)
-- [闲鱼 MCP 服务：2 个接口，让 Claude、Cursor 读闲鱼](./mcp/xianyu.md)
-- [小红书 MCP 服务：24 个接口，让 Claude、Cursor 读小红书](./mcp/xiaohongshu.md)
+- [闲鱼 MCP 服务：4 个接口，让 Claude、Cursor 读闲鱼](./mcp/xianyu.md)
+- [小红书 MCP 服务：25 个接口，让 Claude、Cursor 读小红书](./mcp/xiaohongshu.md)
 - [YouTube MCP 服务：8 个接口，让 Claude、Cursor 读 YouTube](./mcp/youtube.md)
 - [知乎 MCP 服务：10 个接口，让 Claude、Cursor 读知乎](./mcp/zhihu.md)
 
@@ -80,12 +92,12 @@
 ## 4. 按数据类型浏览（评论 / 字幕 / 热榜 / 广告库 / 达人报价 / 电商）
 
 - [跨平台竞品广告库检索 API（Meta / Google / TikTok / LinkedIn）（12 个接口，$0.006 起）](./roles/ads.md)
-- [跨平台社媒评论与楼中楼回复提取 API（31 个接口，$0.003 起）](./roles/comments.md)
+- [跨平台社媒评论与楼中楼回复提取 API（35 个接口，$0.003 起）](./roles/comments.md)
 - [达人营销与博主报价 API（抖音星图 & 小红书蒲公英）（27 个接口，$0.003 起）](./roles/creators.md)
-- [电商商品与买家评价 API（京东、1688、拼多多、闲鱼、亚马逊、eBay、TikTok Shop 等）（41 个接口，$0.003 起）](./roles/ecommerce.md)
-- [多平台社媒关键词搜索与品牌提及监测 API（35 个接口，$0.0006 起）](./roles/search.md)
+- [电商商品与买家评价 API（京东、1688、拼多多、闲鱼、亚马逊、eBay、TikTok Shop 等）（77 个接口，$0.003 起）](./roles/ecommerce.md)
+- [多平台社媒关键词搜索与品牌提及监测 API（37 个接口，$0.0006 起）](./roles/search.md)
 - [短视频与长视频字幕/逐字稿提取 API（8 个接口，$0.006 起）](./roles/transcripts.md)
-- [全网实时热搜榜与关键词趋势指数 API（19 个接口，$0.003 起）](./roles/trends.md)
+- [全网实时热搜榜与关键词趋势指数 API（24 个接口，$0.003 起）](./roles/trends.md)
 
 ## 5. 实战教程与方案对比
 
@@ -133,12 +145,12 @@
 - [抖音评论导出（免费）：免登录导出 CSV / Excel，支持楼中楼与 AI 分析](./tools/douyin-comment-export.md)
 - [抖音博主作品导出（免费）：免登录导出作品列表 CSV / Excel](./tools/douyin-creator-videos-export.md)
 - [今日全网热搜榜与每日存档](./tools/hot-search.md)
-- [2026-12-31 B 站热搜榜](./tools/hot-search/bilibili.md)
-- [2026-12-31 抖音热搜榜](./tools/hot-search/douyin.md)
-- [2026-12-31 快手热榜](./tools/hot-search/kuaishou.md)
-- [2026-12-31 微博热搜榜](./tools/hot-search/weibo.md)
-- [2026-12-31 X (Twitter) 热门趋势](./tools/hot-search/x.md)
-- [2026-12-31 知乎热榜](./tools/hot-search/zhihu.md)
+- [2027-01-01 B 站热搜榜](./tools/hot-search/bilibili.md)
+- [2027-01-01 抖音热搜榜](./tools/hot-search/douyin.md)
+- [2027-01-01 快手热榜](./tools/hot-search/kuaishou.md)
+- [2027-01-01 微博热搜榜](./tools/hot-search/weibo.md)
+- [2027-01-01 X (Twitter) 热门趋势](./tools/hot-search/x.md)
+- [2027-01-01 知乎热榜](./tools/hot-search/zhihu.md)
 - [快手评论导出（免费）：贴视频链接导出快手评论到 Excel / CSV](./tools/kuaishou-comment-export.md)
 - [微信公众号文章导出：历史文章批量下载、转 Markdown、查阅读数和点赞在看](./tools/wechat-article-export.md)
 - [公众号文章阅读数查询：贴链接查阅读、点赞、在看和精选留言数，可批量](./tools/wechat-article-reads.md)
@@ -211,33 +223,45 @@
 - [小红书接口报 461 或提示缺少 xsec_token 怎么解决？](./answers/xiaohongshu-error-461-xsec-token.md)
 - [云服务器跑 youtube-transcript-api 被封 IP 了怎么办？](./answers/youtube-transcript-api-ip-blocked.md)
 
-## 8. 21 平台 237 个数据接口明细
+## 8. 21 平台 311 个数据接口明细
 
 ### 平台总览页
-- [AI 回答 API（GEO）：ChatGPT、Gemini、Perplexity 的回答和引用来源，每次 $0.006](./apis/ai_answers.md)
+- [Ahrefs 数据 API（第三方）：域名评分 DR、外链、关键词难度 KD](./apis/ahrefs.md)
+- [AI 回答 API（GEO）：豆包、DeepSeek、ChatGPT、Gemini 的回答和引用来源，每次 $0.003 起](./apis/ai_answers.md)
 - [阿里国际站数据 API（2026 第三方）：找供应商、阶梯价、起订量和认证](./apis/alibaba.md)
-- [1688 数据 API（2026 第三方）：关键词找货源、以图搜货、批发价与库存](./apis/alibaba1688.md)
+- [1688 数据 API（2026 第三方）：关键词找货源、找工厂、以图搜货与批发价](./apis/alibaba1688.md)
 - [速卖通数据 API（2026 第三方）：商品搜索、价格、规格库存、运费和买家评价](./apis/aliexpress.md)
-- [亚马逊数据 API（2026 第三方）：11 个国家站的商品搜索、详情、评价与畅销榜](./apis/amazon.md)
+- [亚马逊数据 API（2026 第三方）：商品搜索、历史价格、各卖家报价、评价与畅销榜](./apis/amazon.md)
 - [B站（Bilibili）数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论](./apis/bilibili.md)
+- [得物数据 API（2026 第三方）：商品搜索、价格、发售价、货号和各尺码价格](./apis/dewu.md)
 - [抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人](./apis/douyin.md)
 - [eBay 数据 API（2026 第三方）：在售商品搜索、已成交价格和商品详情](./apis/ebay.md)
-- [Etsy 数据 API（2026 第三方）：商品搜索、价格、标签、评分和库存](./apis/etsy.md)
+- [Etsy 数据 API（2026 第三方）：商品搜索、店铺商品、价格、标签和库存](./apis/etsy.md)
 - [Facebook API：7 个接口，按次付费](./apis/facebook.md)
 - [Google 广告透明中心 API：3 个接口，按次付费](./apis/google.md)
+- [Google 搜索结果 API（SERP API）：查排名、相关问题和关键词搜索量](./apis/google_search.md)
+- [Google 购物 API（2026 第三方）：商品搜索、各店报价、评价和历史价格](./apis/google_shopping.md)
+- [Google 趋势 API（2026 第三方）：热度走势、热搜榜、分地区热度和相关词](./apis/google_trends.md)
 - [Instagram API：9 个接口，按次付费](./apis/instagram.md)
-- [京东数据 API（2026 第三方）：按关键词搜商品价格、采集商品评价与差评](./apis/jd.md)
-- [快手 API：8 个接口，按次付费](./apis/kuaishou.md)
+- [京东数据 API（2026 第三方）：商品搜索、价格详情、规格、店铺商品与差评采集](./apis/jd.md)
+- [快手 API：9 个接口，按次付费](./apis/kuaishou.md)
 - [LinkedIn API：8 个接口，按次付费](./apis/linkedin.md)
 - [Meta 广告库 API：5 个接口，按次付费](./apis/meta.md)
 - [拼多多数据 API（2026 第三方）：按关键词搜商品价格、券后价、销量和店铺商品](./apis/pinduoduo.md)
 - [Pinterest API：3 个接口，按次付费](./apis/pinterest.md)
 - [Reddit API：6 个接口，按次付费](./apis/reddit.md)
+- [Semrush 数据 API（第三方）：权威分、自然流量、关键词难度和搜索量](./apis/semrush.md)
+- [SEO 数据 API：网站排名词、关键词差距、外链查询和批量搜索量](./apis/seo.md)
+- [Shopee 数据 API（2026 第三方）：东南亚各站商品搜索、规格和买家评价](./apis/shopee.md)
+- [Shopify 店铺数据 API（2026 第三方）：独立站全部商品、价格、规格和上新](./apis/shopify.md)
+- [Similarweb 网站流量 API（2026 第三方）：月访问量、流量来源、同类网站和受众](./apis/similarweb.md)
+- [淘宝数据 API（2026 第三方）：关键词搜商品，查淘宝天猫价格、规格库存和图片](./apis/taobao.md)
 - [Telegram API：3 个接口，按次付费](./apis/telegram.md)
 - [Temu 数据 API（2026 第三方）：商品搜索、价格、销量和规格库存](./apis/temu.md)
 - [Threads API：5 个接口，按次付费](./apis/threads.md)
-- [TikTok API：15 个接口，按次付费](./apis/tiktok.md)
-- [沃尔玛数据 API（2026 第三方）：商品搜索、价格、库存和买家评价](./apis/walmart.md)
+- [TikTok API：19 个接口，按次付费](./apis/tiktok.md)
+- [沃尔玛数据 API（2026 第三方）：商品搜索、详情、类目商品和买家评价](./apis/walmart.md)
+- [网页 SEO 体检和测速 API：收录、标签、AI 爬虫和打开速度](./apis/web.md)
 - [微信搜一搜 API：3 个接口，按次付费](./apis/wechat.md)
 - [微信视频号数据 API（2026 第三方）：账号作品、评论与直播回放列表](./apis/wechat_channels.md)
 - [微信公众号数据 API（2026 第三方）：关键词搜文章、正文、阅读数与精选留言](./apis/wechat_mp.md)
@@ -248,15 +272,31 @@
 - [YouTube API：8 个接口，按次付费](./apis/youtube.md)
 - [知乎数据 API（2026 第三方）：关键词搜问题回答、全文、评论与知乎热榜](./apis/zhihu.md)
 
-### AI 回答 API（GEO）：ChatGPT、Gemini、Perplexity 的回答和引用来源，每次 $0.006（6 个接口）
+### Ahrefs 数据 API（第三方）：域名评分 DR、外链、关键词难度 KD（4 个接口）
+
+- **[平台总览](./apis/ahrefs.md)** · **[MCP 接入](./mcp/ahrefs.md)**
+- [Ahrefs 外链 API：每次 $0.0233](./apis/ahrefs/domains/backlinks/list.md)
+- [Ahrefs 网站概况 API：每次 $0.0116](./apis/ahrefs/domains/get.md)
+- [Ahrefs 关键词难度 API：每次 $0.0124](./apis/ahrefs/keywords/get.md)
+- [Ahrefs 关键词建议 API：每次 $0.0086](./apis/ahrefs/keywords/related/list.md)
+
+### AI 回答 API（GEO）：豆包、DeepSeek、ChatGPT、Gemini 的回答和引用来源，每次 $0.003 起（14 个接口）
 
 - **[平台总览](./apis/ai_answers.md)** · **[MCP 接入](./mcp/ai_answers.md)**
+- [Bing AI 模式的回答和来源 API：每次 $0.003](./apis/ai_answers/bing_ai_mode/get.md)
 - [ChatGPT 的回答和来源 API：每次 $0.006](./apis/ai_answers/chatgpt/get.md)
+- [Claude 的回答和来源 API：每次 $0.0145](./apis/ai_answers/claude/get.md)
 - [Copilot 的回答和来源 API：每次 $0.006](./apis/ai_answers/copilot/get.md)
+- [DeepSeek 的回答和来源 API：每次 $0.0355](./apis/ai_answers/deepseek/get.md)
+- [豆包的回答和来源 API：每次 $0.0116](./apis/ai_answers/doubao/get.md)
 - [Gemini 的回答和来源 API：每次 $0.006](./apis/ai_answers/gemini/get.md)
 - [Google AI 模式的回答和来源 API：每次 $0.006](./apis/ai_answers/google_ai_mode/get.md)
 - [Google AI 概览的回答和来源 API：每次 $0.006](./apis/ai_answers/google_ai_overview/get.md)
+- [Grok 的回答和来源 API：每次 $0.0081](./apis/ai_answers/grok/get.md)
+- [Meta AI 的回答和来源 API：每次 $0.007](./apis/ai_answers/meta_ai/get.md)
 - [Perplexity 的回答和来源 API：每次 $0.006](./apis/ai_answers/perplexity/get.md)
+- [千问的回答和来源 API：每次 $0.0116](./apis/ai_answers/qwen/get.md)
+- [元宝的回答和来源 API：每次 $0.0355](./apis/ai_answers/yuanbao/get.md)
 
 ### 阿里国际站数据 API（2026 第三方）：找供应商、阶梯价、起订量和认证（2 个接口）
 
@@ -264,12 +304,15 @@
 - [阿里国际站商品详情 API：每次 $0.003](./apis/alibaba/products/get.md)
 - [阿里国际站商品搜索 API：每次 $0.006](./apis/alibaba/products/search.md)
 
-### 1688 数据 API（2026 第三方）：关键词找货源、以图搜货、批发价与库存（6 个接口）
+### 1688 数据 API（2026 第三方）：关键词找货源、找工厂、以图搜货与批发价（9 个接口）
 
 - **[平台总览](./apis/alibaba1688.md)** · **[MCP 接入](./mcp/alibaba1688.md)**
 - [1688 工厂档案 API：每次 $0.006](./apis/alibaba1688/factories/get.md)
+- [1688 工厂的商品 API：每次 $0.0079](./apis/alibaba1688/factories/products/list.md)
+- [1688 工厂搜索 API：每次 $0.025](./apis/alibaba1688/factories/search.md)
 - [1688 商品详情 API：每次 $0.01](./apis/alibaba1688/products/get.md)
 - [1688 以图搜货 API：每次 $0.025](./apis/alibaba1688/products/image/search.md)
+- [1688 商品评价 API：每次 $0.025](./apis/alibaba1688/products/reviews/list.md)
 - [1688 商品搜索 API：每次 $0.01](./apis/alibaba1688/products/search.md)
 - [1688 店铺资料 API：每次 $0.006](./apis/alibaba1688/shops/get.md)
 - [1688 店铺的商品 API：每次 $0.025](./apis/alibaba1688/shops/products/list.md)
@@ -281,14 +324,18 @@
 - [速卖通商品评价 API：每次 $0.006](./apis/aliexpress/products/reviews/list.md)
 - [速卖通商品搜索 API：每次 $0.006](./apis/aliexpress/products/search.md)
 
-### 亚马逊数据 API（2026 第三方）：11 个国家站的商品搜索、详情、评价与畅销榜（5 个接口）
+### 亚马逊数据 API（2026 第三方）：商品搜索、历史价格、各卖家报价、评价与畅销榜（9 个接口）
 
 - **[平台总览](./apis/amazon.md)** · **[MCP 接入](./mcp/amazon.md)**
 - [亚马逊畅销榜 API：每次 $0.006](./apis/amazon/bestsellers/list.md)
 - [亚马逊类目商品 API：每次 $0.03](./apis/amazon/categories/products/list.md)
 - [亚马逊商品详情 API：每次 $0.006](./apis/amazon/products/get.md)
+- [亚马逊各卖家报价 API：每次 $0.025](./apis/amazon/products/offers/list.md)
+- [亚马逊商品历史价格 API：每次 $0.025](./apis/amazon/products/price_history/get.md)
 - [亚马逊商品评价 API：每次 $0.006](./apis/amazon/products/reviews/list.md)
 - [亚马逊商品搜索 API：每次 $0.01](./apis/amazon/products/search.md)
+- [亚马逊商品库存 API：每次 $0.0087](./apis/amazon/products/stock/get.md)
+- [亚马逊卖家的商品 API：每次 $0.003](./apis/amazon/sellers/products/list.md)
 
 ### B站（Bilibili）数据 API（2026 第三方免爬虫）：关键词搜视频、播放投币收藏与评论（8 个接口）
 
@@ -302,7 +349,14 @@
 - [B 站视频详情 API：每次 $0.003](./apis/bilibili/videos/get.md)
 - [B 站视频搜索 API：每次 $0.003](./apis/bilibili/videos/search.md)
 
-### 抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人（30 个接口）
+### 得物数据 API（2026 第三方）：商品搜索、价格、发售价、货号和各尺码价格（3 个接口）
+
+- **[平台总览](./apis/dewu.md)** · **[MCP 接入](./mcp/dewu.md)**
+- [得物商品价格 API：每次 $0.025](./apis/dewu/products/get.md)
+- [得物商品搜索 API：每次 $0.0159](./apis/dewu/products/search.md)
+- [得物各尺码价格 API：每次 $0.003](./apis/dewu/products/sizes/get.md)
+
+### 抖音数据 API（2026 第三方免爬虫）：关键词搜视频、评论、播放量与星图达人（31 个接口）
 
 - **[平台总览](./apis/douyin.md)** · **[MCP 接入](./mcp/douyin.md)**
 - [巨量算数达人粉丝画像 API：每次 $0.003](./apis/douyin/index/creators/audience/get.md)
@@ -314,6 +368,7 @@
 - [巨量算数实时热点 API：每次 $0.003](./apis/douyin/index/trends/list.md)
 - [巨量算数高指数视频 API：每次 $0.003](./apis/douyin/index/videos/search.md)
 - [抖音商品详情 API：每次 $0.025](./apis/douyin/shop/products/get.md)
+- [抖音商品搜索 API：每次 $0.0124](./apis/douyin/shop/products/search.md)
 - [抖音热榜 API：每次 $0.003](./apis/douyin/trends/list.md)
 - [抖音账号资料 API：每次 $0.003](./apis/douyin/users/get.md)
 - [抖音账号每日数据 API：每次 $0.003](./apis/douyin/users/history.md)
@@ -343,11 +398,12 @@
 - [eBay 商品搜索 API：每次 $0.006](./apis/ebay/products/search.md)
 - [eBay 已成交商品 API：每次 $0.006](./apis/ebay/products/sold/search.md)
 
-### Etsy 数据 API（2026 第三方）：商品搜索、价格、标签、评分和库存（2 个接口）
+### Etsy 数据 API（2026 第三方）：商品搜索、店铺商品、价格、标签和库存（3 个接口）
 
 - **[平台总览](./apis/etsy.md)** · **[MCP 接入](./mcp/etsy.md)**
 - [Etsy 商品详情 API：每次 $0.006](./apis/etsy/products/get.md)
 - [Etsy 商品搜索 API：每次 $0.006](./apis/etsy/products/search.md)
+- [Etsy 店铺商品 API：每次 $0.003](./apis/etsy/shops/products/list.md)
 
 ### Facebook API：7 个接口，按次付费（7 个接口）
 
@@ -367,6 +423,31 @@
 - [Google 广告主的广告 API：每次 $0.006](./apis/google/advertisers/ads/list.md)
 - [Google 广告主搜索 API：每次 $0.006](./apis/google/advertisers/search.md)
 
+### Google 搜索结果 API（SERP API）：查排名、相关问题和关键词搜索量（3 个接口）
+
+- **[平台总览](./apis/google_search.md)** · **[MCP 接入](./mcp/google_search.md)**
+- [Google 相关问题和相关搜索 API：每次 $0.003](./apis/google_search/keywords/related/list.md)
+- [Google 关键词搜索量（批量） API：每次 $0.2511](./apis/google_search/keywords/volume/list.md)
+- [Google 搜索结果 API：每次 $0.003](./apis/google_search/results/search.md)
+
+### Google 购物 API（2026 第三方）：商品搜索、各店报价、评价和历史价格（4 个接口）
+
+- **[平台总览](./apis/google_shopping.md)** · **[MCP 接入](./mcp/google_shopping.md)**
+- [Google 购物各店报价 API：每次 $0.003](./apis/google_shopping/products/offers/list.md)
+- [Google 购物历史价格 API：每次 $0.003](./apis/google_shopping/products/price_history/get.md)
+- [Google 购物商品评价 API：每次 $0.003](./apis/google_shopping/products/reviews/list.md)
+- [Google 购物搜索 API：每次 $0.003](./apis/google_shopping/products/search.md)
+
+### Google 趋势 API（2026 第三方）：热度走势、热搜榜、分地区热度和相关词（6 个接口）
+
+- **[平台总览](./apis/google_trends.md)** · **[MCP 接入](./mcp/google_trends.md)**
+- [Google 趋势对比 API：每次 $0.0062](./apis/google_trends/keywords/compare/list.md)
+- [Google 趋势走势 API：每次 $0.0062](./apis/google_trends/keywords/history/get.md)
+- [Google 趋势分地区热度 API：每次 $0.003](./apis/google_trends/keywords/regions/list.md)
+- [Google 趋势相关词 API：每次 $0.003](./apis/google_trends/keywords/related/list.md)
+- [Google 搜索联想词 API：每次 $0.003](./apis/google_trends/suggestions/list.md)
+- [Google 热搜榜 API：每次 $0.003](./apis/google_trends/trending/list.md)
+
 ### Instagram API：9 个接口，按次付费（9 个接口）
 
 - **[平台总览](./apis/instagram.md)** · **[MCP 接入](./mcp/instagram.md)**
@@ -380,16 +461,20 @@
 - [Instagram 账号的帖子 API：每次 $0.006](./apis/instagram/users/posts/list.md)
 - [Instagram 账号搜索 API：每次 $0.006](./apis/instagram/users/search.md)
 
-### 京东数据 API（2026 第三方）：按关键词搜商品价格、采集商品评价与差评（3 个接口）
+### 京东数据 API（2026 第三方）：商品搜索、价格详情、规格、店铺商品与差评采集（6 个接口）
 
 - **[平台总览](./apis/jd.md)** · **[MCP 接入](./mcp/jd.md)**
+- [京东商品详情 API：每次 $0.01](./apis/jd/products/get.md)
 - [京东商品详情图 API：每次 $0.025](./apis/jd/products/images/get.md)
 - [京东商品评价 API：每次 $0.025](./apis/jd/products/reviews/list.md)
 - [京东商品搜索 API：每次 $0.03](./apis/jd/products/search.md)
+- [京东商品各规格价格和库存 API：每条 $0.0038](./apis/jd/products/skus/list.md)
+- [京东店铺的商品 API：每次 $0.0079](./apis/jd/shops/products/list.md)
 
-### 快手 API：8 个接口，按次付费（8 个接口）
+### 快手 API：9 个接口，按次付费（9 个接口）
 
 - **[平台总览](./apis/kuaishou.md)** · **[MCP 接入](./mcp/kuaishou.md)**
+- [快手带货榜 API：每次 $0.003](./apis/kuaishou/shop/bestsellers/list.md)
 - [快手热榜 API：每次 $0.003](./apis/kuaishou/trends/list.md)
 - [快手账号资料 API：每次 $0.03](./apis/kuaishou/users/get.md)
 - [快手账号搜索 API：每次 $0.03](./apis/kuaishou/users/search.md)
@@ -420,10 +505,11 @@
 - [Meta 广告主的广告 API：每次 $0.006](./apis/meta/advertisers/ads/list.md)
 - [Meta 广告主搜索 API：每次 $0.006](./apis/meta/advertisers/search.md)
 
-### 拼多多数据 API（2026 第三方）：按关键词搜商品价格、券后价、销量和店铺商品（2 个接口）
+### 拼多多数据 API（2026 第三方）：按关键词搜商品价格、券后价、销量和店铺商品（3 个接口）
 
 - **[平台总览](./apis/pinduoduo.md)** · **[MCP 接入](./mcp/pinduoduo.md)**
 - [拼多多商品搜索 API：每次 $0.025](./apis/pinduoduo/products/search.md)
+- [拼多多百亿补贴查询 API：每次 $0.0093](./apis/pinduoduo/products/subsidy/list.md)
 - [拼多多店铺的商品 API：每次 $0.025](./apis/pinduoduo/shops/products/list.md)
 
 ### Pinterest API：3 个接口，按次付费（3 个接口）
@@ -442,6 +528,51 @@
 - [Reddit 视频字幕 API：每次 $0.006](./apis/reddit/posts/transcript/get.md)
 - [Reddit 版块资料 API：每次 $0.006](./apis/reddit/subreddits/get.md)
 - [Reddit 版块的帖子 API：每次 $0.006](./apis/reddit/subreddits/posts/list.md)
+
+### Semrush 数据 API（第三方）：权威分、自然流量、关键词难度和搜索量（2 个接口）
+
+- **[平台总览](./apis/semrush.md)** · **[MCP 接入](./mcp/semrush.md)**
+- [Semrush 网站概况 API：每次 $0.0124](./apis/semrush/domains/get.md)
+- [Semrush 关键词数据 API：每次 $0.0124](./apis/semrush/keywords/get.md)
+
+### SEO 数据 API：网站排名词、关键词差距、外链查询和批量搜索量（10 个接口）
+
+- **[平台总览](./apis/seo.md)** · **[MCP 接入](./mcp/seo.md)**
+- [外链锚文本 API：每次 $0.062](./apis/seo/domains/anchors/list.md)
+- [外链明细 API：每次 $0.0775](./apis/seo/domains/backlinks/list.md)
+- [网站的搜索竞争对手 API：每次 $0.0465](./apis/seo/domains/competitors/list.md)
+- [和竞品的关键词差距 API：每次 $0.0543](./apis/seo/domains/keyword_gap/list.md)
+- [网站排名的关键词 API：每次 $0.1008](./apis/seo/domains/keywords/list.md)
+- [网站流量最多的网页 API：每次 $0.0698](./apis/seo/domains/pages/list.md)
+- [链接过来的网站 API：每次 $0.062](./apis/seo/domains/referring_domains/list.md)
+- [AI 提问量 API：每次 $0.0558](./apis/seo/keywords/ai_volume/list.md)
+- [关键词搜索量和难度（批量） API：每次 $0.0698](./apis/seo/keywords/metrics/list.md)
+- [长尾关键词 API：每次 $0.0698](./apis/seo/keywords/suggestions/list.md)
+
+### Shopee 数据 API（2026 第三方）：东南亚各站商品搜索、规格和买家评价（3 个接口）
+
+- **[平台总览](./apis/shopee.md)** · **[MCP 接入](./mcp/shopee.md)**
+- [Shopee 商品资料和规格 API：每次 $0.003](./apis/shopee/products/get.md)
+- [Shopee 商品评价 API：每次 $0.0203](./apis/shopee/products/reviews/list.md)
+- [Shopee 商品搜索 API：每次 $0.0099](./apis/shopee/products/search.md)
+
+### Shopify 店铺数据 API（2026 第三方）：独立站全部商品、价格、规格和上新（1 个接口）
+
+- **[平台总览](./apis/shopify.md)** · **[MCP 接入](./mcp/shopify.md)**
+- [Shopify 店铺商品 API：每次 $0.003](./apis/shopify/shops/products/list.md)
+
+### Similarweb 网站流量 API（2026 第三方）：月访问量、流量来源、同类网站和受众（3 个接口）
+
+- **[平台总览](./apis/similarweb.md)** · **[MCP 接入](./mcp/similarweb.md)**
+- [Similarweb 网站受众 API：每次 $0.006](./apis/similarweb/sites/audience/get.md)
+- [Similarweb 网站流量 API：每次 $0.006](./apis/similarweb/sites/get.md)
+- [Similarweb 同类网站 API：每次 $0.003](./apis/similarweb/sites/similar/list.md)
+
+### 淘宝数据 API（2026 第三方）：关键词搜商品，查淘宝天猫价格、规格库存和图片（2 个接口）
+
+- **[平台总览](./apis/taobao.md)** · **[MCP 接入](./mcp/taobao.md)**
+- [淘宝商品详情 API：每次 $0.007](./apis/taobao/products/get.md)
+- [淘宝商品搜索 API：每次 $0.0209](./apis/taobao/products/search.md)
 
 ### Telegram API：3 个接口，按次付费（3 个接口）
 
@@ -465,11 +596,15 @@
 - [Threads 账号资料 API：每次 $0.006](./apis/threads/users/get.md)
 - [Threads 账号的帖子 API：每次 $0.006](./apis/threads/users/posts/list.md)
 
-### TikTok API：15 个接口，按次付费（15 个接口）
+### TikTok API：19 个接口，按次付费（19 个接口）
 
 - **[平台总览](./apis/tiktok.md)** · **[MCP 接入](./mcp/tiktok.md)**
 - [TikTok 广告详情 API：每次 $0.006](./apis/tiktok/ads/get.md)
 - [TikTok 广告搜索 API：每次 $0.006](./apis/tiktok/ads/search.md)
+- [TikTok Shop 热销榜 API：每次 $0.003](./apis/tiktok/shop/bestsellers/list.md)
+- [TikTok Shop 类目表 API：每次 $0.003](./apis/tiktok/shop/categories/list.md)
+- [TikTok Shop 类目商品 API：每次 $0.003](./apis/tiktok/shop/categories/products/list.md)
+- [TikTok Shop 带货达人 API：每次 $0.003](./apis/tiktok/shop/creators/get.md)
 - [TikTok Shop 商品详情 API：每次 $0.006](./apis/tiktok/shop/products/get.md)
 - [TikTok Shop 商品评价 API：每次 $0.006](./apis/tiktok/shop/products/reviews/list.md)
 - [TikTok Shop 商品搜索 API：每次 $0.006](./apis/tiktok/shop/products/search.md)
@@ -484,11 +619,19 @@
 - [TikTok 视频搜索 API：每次 $0.003](./apis/tiktok/videos/search.md)
 - [TikTok 视频字幕 API：每次 $0.006](./apis/tiktok/videos/transcript/get.md)
 
-### 沃尔玛数据 API（2026 第三方）：商品搜索、价格、库存和买家评价（2 个接口）
+### 沃尔玛数据 API（2026 第三方）：商品搜索、详情、类目商品和买家评价（4 个接口）
 
 - **[平台总览](./apis/walmart.md)** · **[MCP 接入](./mcp/walmart.md)**
+- [沃尔玛类目商品 API：每次 $0.003](./apis/walmart/categories/products/list.md)
+- [沃尔玛商品详情 API：每次 $0.003](./apis/walmart/products/get.md)
 - [沃尔玛商品评价 API：每次 $0.006](./apis/walmart/products/reviews/list.md)
 - [沃尔玛商品搜索 API：每次 $0.006](./apis/walmart/products/search.md)
+
+### 网页 SEO 体检和测速 API：收录、标签、AI 爬虫和打开速度（2 个接口）
+
+- **[平台总览](./apis/web.md)** · **[MCP 接入](./mcp/web.md)**
+- [网页 SEO 体检 API：每次 $0.003](./apis/web/pages/audit/get.md)
+- [网页测速 API：每次 $0.0155](./apis/web/pages/speed/get.md)
 
 ### 微信搜一搜 API：3 个接口，按次付费（3 个接口）
 
@@ -557,13 +700,15 @@
 - [X 账号的帖子 API：每次 $0.003](./apis/x/users/posts/list.md)
 - [X 账号搜索 API：每条 $0.0006](./apis/x/users/search.md)
 
-### 闲鱼数据 API（2026 第三方）：二手商品搜索、价格行情、成色和想要人数（2 个接口）
+### 闲鱼数据 API（2026 第三方）：二手商品搜索、价格行情、成色和想要人数（4 个接口）
 
 - **[平台总览](./apis/xianyu.md)** · **[MCP 接入](./mcp/xianyu.md)**
 - [闲鱼商品详情 API：每次 $0.025](./apis/xianyu/products/get.md)
 - [闲鱼商品搜索 API：每次 $0.025](./apis/xianyu/products/search.md)
+- [闲鱼卖家在售商品 API：每次 $0.003](./apis/xianyu/sellers/products/list.md)
+- [闲鱼热搜词 API：每次 $0.003](./apis/xianyu/trends/list.md)
 
-### 小红书数据 API（2026 第三方免爬虫）：关键词搜笔记、评论点赞收藏与蒲公英（24 个接口）
+### 小红书数据 API（2026 第三方免爬虫）：关键词搜笔记、评论点赞收藏与蒲公英（25 个接口）
 
 - **[平台总览](./apis/xiaohongshu.md)** · **[MCP 接入](./mcp/xiaohongshu.md)**
 - [小红书笔记评论 API：每次 $0.03 起](./apis/xiaohongshu/notes/comments/list.md)
@@ -586,6 +731,7 @@
 - [蒲公英笔记数据 API：每次 $0.06](./apis/xiaohongshu/pgy/notes/get.md)
 - [蒲公英内容广场热门笔记 API：每次 $0.06](./apis/xiaohongshu/pgy/notes/trending.md)
 - [小红书商品详情 API：每次 $0.025](./apis/xiaohongshu/shop/products/get.md)
+- [小红书商品评价 API：每次 $0.0086](./apis/xiaohongshu/shop/products/reviews/list.md)
 - [小红书商品搜索 API：每次 $0.025](./apis/xiaohongshu/shop/products/search.md)
 - [小红书博主资料 API：每次 $0.03](./apis/xiaohongshu/users/get.md)
 - [小红书博主的笔记 API：每次 $0.03](./apis/xiaohongshu/users/notes/list.md)

@@ -1,17 +1,18 @@
 ---
 title: "Kuaishou data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's Kuaishou data Agent Skill: use it when the user needs public Kuaishou data. Claude, Codex, Cursor and other agents call 8 endpoints step by step. Failed calls are free."
+description: "FeedMCP's Kuaishou data Agent Skill: use it when the user needs public Kuaishou data. Claude, Codex, Cursor and other agents call 9 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-kuaishou/"
 ---
 # Kuaishou data (Agent Skill)
 
-FeedMCP's Kuaishou data Agent Skill: use it when the user needs public Kuaishou data. Claude, Codex, Cursor and other agents call 8 endpoints step by step. Failed calls are free.
+FeedMCP's Kuaishou data Agent Skill: use it when the user needs public Kuaishou data. Claude, Codex, Cursor and other agents call 9 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
 - Search Kuaishou for this keyword
 - This Kuaishou creator's recent videos
 - What is on Kuaishou's trending list?
+- Which products sell best on Kuaishou right now?
 
 ## Endpoints used
 
@@ -23,6 +24,7 @@ FeedMCP's Kuaishou data Agent Skill: use it when the user needs public Kuaishou 
 | [`kuaishou.users.get`](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Kuaishou profile | $0.03 |
 | [`kuaishou.users.videos.list`](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Kuaishou account videos | $0.03 |
 | [`kuaishou.trends.list`](https://feedmcp.com/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Kuaishou trending | $0.003 |
+| [`kuaishou.shop.bestsellers.list`](https://feedmcp.com/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Kuaishou Shop best sellers | $0.003 |
 | [`kuaishou.videos.comments.replies.list`](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Kuaishou comment replies | $0.003 |
 | [`kuaishou.users.search`](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | Kuaishou account search | $0.03 |
 

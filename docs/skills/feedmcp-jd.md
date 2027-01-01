@@ -1,24 +1,30 @@
 ---
 title: "JD.com data Agent Skill for Claude, Codex & Cursor | FeedMCP"
-description: "FeedMCP's JD.com data Agent Skill: use it when the user needs public JD.com data. Claude, Codex, Cursor and other agents call 3 endpoints step by step. Failed calls are free."
+description: "FeedMCP's JD.com data Agent Skill: use it when the user needs public JD.com data. Claude, Codex, Cursor and other agents call 6 endpoints step by step. Failed calls are free."
 canonical: "https://feedmcp.com/skills/feedmcp-jd/"
 ---
 # JD.com data (Agent Skill)
 
-FeedMCP's JD.com data Agent Skill: use it when the user needs public JD.com data. Claude, Codex, Cursor and other agents call 3 endpoints step by step. Failed calls are free.
+FeedMCP's JD.com data Agent Skill: use it when the user needs public JD.com data. Claude, Codex, Cursor and other agents call 6 endpoints step by step. Failed calls are free.
 
 ## Typical requests
 
 - Search JD.com for vacuum flasks with prices and positive-review rates
+- What does this JD.com product cost, and is it in stock?
 - What do the negative reviews of this JD.com product say?
 - Which of these JD.com products is reviewed better?
+- Price and availability of every variant of this JD.com product
+- What does this JD.com shop sell?
 
 ## Endpoints used
 
 | Endpoint | Returns | Price |
 | --- | --- | --- |
 | [`jd.products.search`](https://feedmcp.com/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | JD.com product search | $0.03 |
+| [`jd.products.get`](https://feedmcp.com/apis/jd/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | JD.com product | $0.01 |
+| [`jd.products.skus.list`](https://feedmcp.com/apis/jd/products/skus/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | JD.com product variants | $0.076 |
 | [`jd.products.reviews.list`](https://feedmcp.com/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | JD.com product reviews | $0.025 |
+| [`jd.shops.products.list`](https://feedmcp.com/apis/jd/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | JD.com shop products | $0.0079 |
 | [`jd.products.images.get`](https://feedmcp.com/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-skills) | JD.com product description images | $0.025 |
 
 ## Steps

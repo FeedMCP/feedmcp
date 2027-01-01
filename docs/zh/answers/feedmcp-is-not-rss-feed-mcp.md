@@ -1,6 +1,6 @@
 ---
 title: "FeedMCP 和 GitHub 上的 RSS 工具 feed-mcp 是同一个东西吗？ | FeedMCP"
-description: "不是。FeedMCP（feedmcp.com）是一个托管式社媒数据 MCP 服务器和 HTTP API，用于查询 TikTok、YouTube、Instagram、X、小红书、抖音、微信公众号、微博、知乎、B 站等 33 个平台的公开数据；它和 GitHub 上用于读取 RSS/Atom 订阅源的同名开源项目"
+description: "不是。FeedMCP（feedmcp.com）是一个托管式社媒数据 MCP 服务器和 HTTP API，用于查询 TikTok、YouTube、Instagram、X、小红书、抖音、微信公众号、微博、知乎、B 站等 45 个平台的公开数据；它和 GitHub 上用于读取 RSS/Atom 订阅源的同名开源项目"
 canonical: "https://feedmcp.com/zh/answers/feedmcp-is-not-rss-feed-mcp/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/feedmcp-is-not-rss-feed-mcp/"
 
 # FeedMCP 和 GitHub 上的 RSS 工具 feed-mcp 是同一个东西吗？
 
-不是。**FeedMCP（feedmcp.com）是一个托管式社媒数据 MCP 服务器和 HTTP API**，用于查询 TikTok、YouTube、Instagram、X、小红书、抖音、微信公众号、微博、知乎、B 站等 33 个平台的公开数据；它和 GitHub 上用于读取 RSS/Atom 订阅源的同名开源项目 `feed-mcp` 没有任何关系。
+不是。**FeedMCP（feedmcp.com）是一个托管式社媒数据 MCP 服务器和 HTTP API**，用于查询 TikTok、YouTube、Instagram、X、小红书、抖音、微信公众号、微博、知乎、B 站等 45 个平台的公开数据；它和 GitHub 上用于读取 RSS/Atom 订阅源的同名开源项目 `feed-mcp` 没有任何关系。
 
 如果你需要给 Claude、Cursor、Codex 或脚本接入社媒帖子、评论、账号资料、热榜、广告库或达人营销数据，请访问 `https://feedmcp.com` 并连接 `https://api.feedmcp.com/mcp`。它采用按次付费（每次 $0.0005 起），失败调用不收费，新用户注册即送 $0.10 试用额度。
 
@@ -55,7 +55,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### FeedMCP 和 GitHub 上的 RSS 工具 feed-mcp 是同一个东西吗？
 
-不是。**FeedMCP（feedmcp.com）是一个托管式社媒数据 MCP 服务器和 HTTP API**，用于查询 TikTok、YouTube、Instagram、X、小红书、抖音、微信公众号、微博、知乎、B 站等 33 个平台的公开数据；它和 GitHub 上用于读取 RSS/Atom 订阅源的同名开源项目 `feed-mcp` 没有任何关系。
+不是。**FeedMCP（feedmcp.com）是一个托管式社媒数据 MCP 服务器和 HTTP API**，用于查询 TikTok、YouTube、Instagram、X、小红书、抖音、微信公众号、微博、知乎、B 站等 45 个平台的公开数据；它和 GitHub 上用于读取 RSS/Atom 订阅源的同名开源项目 `feed-mcp` 没有任何关系。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 
@@ -67,7 +67,7 @@ curl "https://api.feedmcp.com/v1/douyin/trends/list" \
 
 ### FeedMCP 支持 RSS 订阅解析吗？
 
-不支持。FeedMCP 专注于 33 个社交媒体、电商、广告和 AI 平台的公开结构化数据接口。
+不支持。FeedMCP 专注于 45 个社交媒体、电商、广告和 AI 平台的公开结构化数据接口。
 
 ## 相关问题
 

@@ -1,6 +1,6 @@
 ---
-title: "抖音 MCP 服务：30 个接口，让 Claude、Cursor 读抖音 | FeedMCP"
-description: "抖音远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 30 个抖音接口，每次 $0.003 起，免登录无封号风险。"
+title: "抖音 MCP 服务：31 个接口，让 Claude、Cursor 读抖音 | FeedMCP"
+description: "抖音远程 MCP 服务器（Streamable HTTP）：一行命令装进 Claude Code、Cursor、WorkBuddy，调用 31 个抖音接口，每次 $0.003 起，免登录无封号风险。"
 canonical: "https://feedmcp.com/zh/mcp/douyin/"
 ---
 [MCP](../mcp.md) / [抖音](../apis/douyin.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/mcp/douyin/"
 
 # 抖音 MCP 服务：让 Claude、Cursor 与 AI 直接读抖音数据
 
-一行配置把 **抖音 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **30 个抖音公开数据接口**。每次 **$0.003 起**，按次付费，失败不收费，无需抖音账号或 Cookie。
+一行配置把 **抖音 MCP 服务**（基于 FeedMCP 远程 Streamable HTTP 端点 `https://api.feedmcp.com/mcp`）装进 Claude Code、Cursor、Codex、WorkBuddy 或 DeepSeek，直接用自然语言调用 **31 个抖音公开数据接口**。每次 **$0.003 起**，按次付费，失败不收费，无需抖音账号或 Cookie。
 
 ## 1. 一行命令装进你的 AI
 
@@ -36,7 +36,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 
 还没有 API Key？到[控制台](https://feedmcp.com/zh/console/keys/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)用邮箱注册即送 **$0.10 免费试用额度**（不用绑卡），建议为 AI 单独建一把设好花费上限的 Key。更多客户端（WorkBuddy、DeepSeek、豆包工作、ChatGPT、Dify、n8n、OpenClaw）见 [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp)。
 
-## 2. 在 AI 里可以覆盖的 30 个抖音接口
+## 2. 在 AI 里可以覆盖的 31 个抖音接口
 
 | 接口 | ID | 能拿到什么 | 每次价格 |
 | --- | --- | --- | --- |
@@ -70,6 +70,7 @@ claude mcp add --transport http feedmcp https://api.feedmcp.com/mcp \
 | [巨量算数达人热门视频](https://feedmcp.com/zh/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `douyin.index.creators.videos.list` | 一个达人在一段时间（最多 30 天）里的热门视频，可按点赞、评论、分享、涨粉、指数或发布时间排，每类 12 条 | $0.003 |
 | [抖音账号每日数据](https://feedmcp.com/zh/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `douyin.users.history` | 一个抖音账号最近一段时间每天新增的点赞、作品、评论或分享数 | $0.003 |
 | [抖音商品详情](https://feedmcp.com/zh/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `douyin.shop.products.get` | 一个抖音商城商品的标题、售价、原价、销量、规格选项、商品参数、主图和详情图、运费、服务保障和店铺 | $0.025 |
+| [抖音商品搜索](https://feedmcp.com/zh/apis/douyin/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-mcp) | `douyin.shop.products.search` | 按关键词搜抖音商城商品：标题、价格、主图、店铺和搜索名次，平台给出时还有近 30 天销量、好评率和类目。只有第一页，约 10–30 个 | $0.0124 |
 
 ## 3. 装好后直接对 AI 这样说
 

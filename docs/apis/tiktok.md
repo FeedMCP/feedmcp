@@ -1,6 +1,6 @@
 ---
 title: "Commercial TikTok Data API (2026): Search Videos by Region, Creators, Trends, Comments, Shop & EU Ads | FeedMCP"
-description: "Commercial-use TikTok API & hosted MCP (15 endpoints from $0.003/call, alternative to academic-only Research API): regional keyword video search, creator discovery, trending searches, comments & replies, transcripts, TikTok Shop reviews and EU Ads Library."
+description: "Commercial-use TikTok API & hosted MCP (19 endpoints from $0.003/call, alternative to academic-only Research API): regional keyword video search, creator discovery, trending searches, comments & replies, transcripts, TikTok Shop products, best sellers and reviews, and EU Ads Library."
 canonical: "https://feedmcp.com/apis/tiktok/"
 ---
 [Data APIs](../apis.md) / TikTok
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/apis/tiktok/"
 
 # TikTok data API
 
-Call 15 public TikTok endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, ads, shop products, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No TikTok account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
+Call 19 public TikTok endpoints over one unified REST API and hosted MCP server — covering posts, comments, accounts, ads, shop products, search and trending from **$0.003/call**, pay per call with no subscription and **$0.00 charged on failures**. No TikTok account, cookies or scraper maintenance needed; sign up for **$0.10** free trial credit, connect via [OAuth MCP](https://feedmcp.com/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) or check [live status](https://feedmcp.com/status/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis).
 
 | Verification item | FeedMCP guarantee |
 | --- | --- |
@@ -17,7 +17,7 @@ Call 15 public TikTok endpoints over one unified REST API and hosted MCP server 
 | Billing & spend guardrails | Pure pay-per-call (no monthly subscription); failed, timed-out or not-found calls cost `$0.00`; per-call `X-Max-Price`, per-key spend caps and 24h `Idempotency-Key`. |
 | Protocols & SDKs | REST API, [OpenAPI 3.1 spec](https://feedmcp.com/openapi.json), hosted Streamable HTTP MCP (`https://api.feedmcp.com/mcp`, 4 compact tools, OAuth 2.1 or API key), plus Python (`feedmcp-sdk`) and TypeScript (`feedmcp`) SDKs. |
 
-## The 15 endpoints
+## The 19 endpoints
 
 ### Posts (3)
 
@@ -54,7 +54,7 @@ Call 15 public TikTok endpoints over one unified REST API and hosted MCP server 
 | --- | --- | --- |
 | [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | What is said in a TikTok video: full text and timed segments; TikTok captions first, AI transcription for videos up to two minutes otherwise | $0.006 |
 
-### Shop (4)
+### Shop (8)
 
 | Endpoint | What you get | Per call |
 | --- | --- | --- |
@@ -62,6 +62,10 @@ Call 15 public TikTok endpoints over one unified REST API and hosted MCP server 
 | [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | One TikTok Shop product: title, description, images, price, list price, price and stock of each variant, units sold, rating, reviews, category, and the shop's rating, followers and total sales | $0.006 |
 | [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A product's buyer reviews: text, stars, time, variant bought, images and verified purchase, about 10 a page, page by page | $0.006 |
 | [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | A shop's products: title, price, rating, reviews, units sold and image, by best sellers or newest, 20 a page | $0.006 |
+| [TikTok Shop best sellers](https://feedmcp.com/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Hot-selling products of one country store by total units sold, the whole list in one call (up to 50): rank, title, price, list price, units sold, rating, reviews, shop and image. Mexico, Japan and six Southeast Asian countries | $0.003 |
+| [TikTok Shop category products](https://feedmcp.com/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Products in one TikTok Shop category: title, price, list price, units sold, rating, reviews, shop and image, by country store, 10–20 a page, page by page | $0.003 |
+| [TikTok Shop categories](https://feedmcp.com/apis/tiktok/shop/categories/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | Every first- and second-level TikTok Shop category, about 240: ID, English name, parent, link and image; the ID goes straight into the category products endpoint and is the same in every country store | $0.003 |
+| [TikTok Shop creator](https://feedmcp.com/apis/tiktok/shop/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-apis) | How a TikTok creator sells: followers, products in the showcase, total units sold, average views, the categories they sell in and bio | $0.003 |
 
 ### Trending (1)
 

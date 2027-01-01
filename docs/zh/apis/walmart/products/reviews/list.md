@@ -45,8 +45,8 @@ canonical: "https://feedmcp.com/zh/apis/walmart/products/reviews/list/"
 | `rating` | number \| null | 星级，1–5（只有商品评价） |
 | `variant` | string \| null | 买的规格（只有商品评价） |
 | `images` | string[] | 买家晒图（只有商品评价） |
-| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊和沃尔玛的商品评价） |
-| `title` | string | 评价标题（亚马逊和沃尔玛） |
+| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊、沃尔玛和 Shopee 的商品评价） |
+| `title` | string | 评价标题（亚马逊、沃尔玛和 Google 购物） |
 
 ## 什么时候扣费
 
@@ -150,7 +150,7 @@ console.log(await res.json());
     "platform": "walmart",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -166,6 +166,8 @@ console.log(await res.json());
 ## 沃尔玛的其他接口
 
 - [沃尔玛商品搜索](https://feedmcp.com/zh/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
+- [沃尔玛商品详情](https://feedmcp.com/zh/apis/walmart/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
+- [沃尔玛类目商品](https://feedmcp.com/zh/apis/walmart/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.003
 
 ## 常见问题
 
@@ -179,7 +181,7 @@ console.log(await res.json());
 
 ### ID 或链接怎么找？
 
-商品 ID 是商品链接 /ip/ 后面的数字；也可以直接传商品链接。
+商品 ID 是商品链接 /ip/ 后面的数字；类目是类目链接末尾的数字，例如 3944_1089430_37807；也可以直接传链接。
 
 ### 怎么取更多条？
 

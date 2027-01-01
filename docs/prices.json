@@ -127,7 +127,7 @@
       "charge_rule": "Each platform that answers is charged at price_by_platform or a listed automatic backup tier within the total limit, even with no results (Xiaohongshu with no results is free); platforms that fail or time out are free."
     }
   ],
-  "revision": "b9df6b08efe95614",
+  "revision": "a0cc8800aa84cbc8",
   "price_book": 11,
   "currency": "USD",
   "base_url": "https://api.feedmcp.com",
@@ -490,6 +490,38 @@
       "price": "0.006",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/tiktok/shop/sellers/products/list/"
+    },
+    {
+      "id": "tiktok.shop.bestsellers.list",
+      "path": "/v1/tiktok/shop/bestsellers/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/bestsellers/list/"
+    },
+    {
+      "id": "tiktok.shop.categories.products.list",
+      "path": "/v1/tiktok/shop/categories/products/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/categories/products/list/"
+    },
+    {
+      "id": "tiktok.shop.categories.list",
+      "path": "/v1/tiktok/shop/categories/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/categories/list/"
+    },
+    {
+      "id": "tiktok.shop.creators.get",
+      "path": "/v1/tiktok/shop/creators/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/tiktok/shop/creators/get/"
     },
     {
       "id": "youtube.videos.search",
@@ -946,6 +978,14 @@
       "price": "0.003",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/kuaishou/trends/list/"
+    },
+    {
+      "id": "kuaishou.shop.bestsellers.list",
+      "path": "/v1/kuaishou/shop/bestsellers/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/kuaishou/shop/bestsellers/list/"
     },
     {
       "id": "wechat_channels.users.get",
@@ -1768,12 +1808,28 @@
       "docs": "https://feedmcp.com/apis/xiaohongshu/shop/products/get/"
     },
     {
+      "id": "xiaohongshu.shop.products.reviews.list",
+      "path": "/v1/xiaohongshu/shop/products/reviews/list",
+      "unit": "call",
+      "price": "0.0086",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xiaohongshu/shop/products/reviews/list/"
+    },
+    {
       "id": "douyin.shop.products.get",
       "path": "/v1/douyin/shop/products/get",
       "unit": "call",
       "price": "0.025",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/douyin/shop/products/get/"
+    },
+    {
+      "id": "douyin.shop.products.search",
+      "path": "/v1/douyin/shop/products/search",
+      "unit": "call",
+      "price": "0.0124",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/douyin/shop/products/search/"
     },
     {
       "id": "jd.products.search",
@@ -1784,12 +1840,54 @@
       "docs": "https://feedmcp.com/apis/jd/products/search/"
     },
     {
+      "id": "jd.products.get",
+      "path": "/v1/jd/products/get",
+      "unit": "call",
+      "price": "0.01",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/jd/products/get/"
+    },
+    {
+      "id": "jd.products.skus.list",
+      "path": "/v1/jd/products/skus/list",
+      "unit": "item",
+      "price": "0.0038",
+      "min_per_call": "0.0038",
+      "max_per_call": "0.076",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/jd/products/skus/list/"
+    },
+    {
       "id": "jd.products.reviews.list",
       "path": "/v1/jd/products/reviews/list",
       "unit": "call",
       "price": "0.025",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/jd/products/reviews/list/"
+    },
+    {
+      "id": "jd.shops.products.list",
+      "path": "/v1/jd/shops/products/list",
+      "unit": "call",
+      "price": "0.0079",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/jd/shops/products/list/"
+    },
+    {
+      "id": "taobao.products.search",
+      "path": "/v1/taobao/products/search",
+      "unit": "call",
+      "price": "0.0209",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/taobao/products/search/"
+    },
+    {
+      "id": "taobao.products.get",
+      "path": "/v1/taobao/products/get",
+      "unit": "call",
+      "price": "0.007",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/taobao/products/get/"
     },
     {
       "id": "alibaba1688.products.search",
@@ -1806,6 +1904,14 @@
       "price": "0.01",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/alibaba1688/products/get/"
+    },
+    {
+      "id": "alibaba1688.products.reviews.list",
+      "path": "/v1/alibaba1688/products/reviews/list",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/products/reviews/list/"
     },
     {
       "id": "alibaba1688.products.image.search",
@@ -1830,6 +1936,38 @@
       "price": "0.006",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/amazon/products/get/"
+    },
+    {
+      "id": "amazon.products.price_history.get",
+      "path": "/v1/amazon/products/price_history/get",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/products/price_history/get/"
+    },
+    {
+      "id": "amazon.products.offers.list",
+      "path": "/v1/amazon/products/offers/list",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/products/offers/list/"
+    },
+    {
+      "id": "amazon.products.stock.get",
+      "path": "/v1/amazon/products/stock/get",
+      "unit": "call",
+      "price": "0.0087",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/products/stock/get/"
+    },
+    {
+      "id": "amazon.sellers.products.list",
+      "path": "/v1/amazon/sellers/products/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/amazon/sellers/products/list/"
     },
     {
       "id": "amazon.products.reviews.list",
@@ -1880,6 +2018,22 @@
       "docs": "https://feedmcp.com/apis/alibaba1688/shops/products/list/"
     },
     {
+      "id": "alibaba1688.factories.search",
+      "path": "/v1/alibaba1688/factories/search",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/factories/search/"
+    },
+    {
+      "id": "alibaba1688.factories.products.list",
+      "path": "/v1/alibaba1688/factories/products/list",
+      "unit": "call",
+      "price": "0.0079",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/alibaba1688/factories/products/list/"
+    },
+    {
       "id": "alibaba1688.factories.get",
       "path": "/v1/alibaba1688/factories/get",
       "unit": "call",
@@ -1894,6 +2048,14 @@
       "price": "0.025",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/pinduoduo/products/search/"
+    },
+    {
+      "id": "pinduoduo.products.subsidy.list",
+      "path": "/v1/pinduoduo/products/subsidy/list",
+      "unit": "call",
+      "price": "0.0093",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/pinduoduo/products/subsidy/list/"
     },
     {
       "id": "pinduoduo.shops.products.list",
@@ -1918,6 +2080,46 @@
       "price": "0.025",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/xianyu/products/get/"
+    },
+    {
+      "id": "xianyu.sellers.products.list",
+      "path": "/v1/xianyu/sellers/products/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xianyu/sellers/products/list/"
+    },
+    {
+      "id": "xianyu.trends.list",
+      "path": "/v1/xianyu/trends/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/xianyu/trends/list/"
+    },
+    {
+      "id": "dewu.products.search",
+      "path": "/v1/dewu/products/search",
+      "unit": "call",
+      "price": "0.0159",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/dewu/products/search/"
+    },
+    {
+      "id": "dewu.products.sizes.get",
+      "path": "/v1/dewu/products/sizes/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/dewu/products/sizes/get/"
+    },
+    {
+      "id": "dewu.products.get",
+      "path": "/v1/dewu/products/get",
+      "unit": "call",
+      "price": "0.025",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/dewu/products/get/"
     },
     {
       "id": "ebay.products.search",
@@ -1960,6 +2162,14 @@
       "docs": "https://feedmcp.com/apis/etsy/products/get/"
     },
     {
+      "id": "etsy.shops.products.list",
+      "path": "/v1/etsy/shops/products/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/etsy/shops/products/list/"
+    },
+    {
       "id": "temu.products.search",
       "path": "/v1/temu/products/search",
       "unit": "call",
@@ -1974,6 +2184,30 @@
       "price": "0.01",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/temu/products/get/"
+    },
+    {
+      "id": "shopee.products.search",
+      "path": "/v1/shopee/products/search",
+      "unit": "call",
+      "price": "0.0099",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/shopee/products/search/"
+    },
+    {
+      "id": "shopee.products.get",
+      "path": "/v1/shopee/products/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/shopee/products/get/"
+    },
+    {
+      "id": "shopee.products.reviews.list",
+      "path": "/v1/shopee/products/reviews/list",
+      "unit": "call",
+      "price": "0.0203",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/shopee/products/reviews/list/"
     },
     {
       "id": "facebook.marketplace.products.search",
@@ -2024,6 +2258,22 @@
       "docs": "https://feedmcp.com/apis/walmart/products/search/"
     },
     {
+      "id": "walmart.products.get",
+      "path": "/v1/walmart/products/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/walmart/products/get/"
+    },
+    {
+      "id": "walmart.categories.products.list",
+      "path": "/v1/walmart/categories/products/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/walmart/categories/products/list/"
+    },
+    {
       "id": "walmart.products.reviews.list",
       "path": "/v1/walmart/products/reviews/list",
       "unit": "call",
@@ -2046,6 +2296,286 @@
       "price": "0.003",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/alibaba/products/get/"
+    },
+    {
+      "id": "google_shopping.products.search",
+      "path": "/v1/google_shopping/products/search",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_shopping/products/search/"
+    },
+    {
+      "id": "google_shopping.products.offers.list",
+      "path": "/v1/google_shopping/products/offers/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_shopping/products/offers/list/"
+    },
+    {
+      "id": "google_shopping.products.reviews.list",
+      "path": "/v1/google_shopping/products/reviews/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_shopping/products/reviews/list/"
+    },
+    {
+      "id": "google_shopping.products.price_history.get",
+      "path": "/v1/google_shopping/products/price_history/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_shopping/products/price_history/get/"
+    },
+    {
+      "id": "shopify.shops.products.list",
+      "path": "/v1/shopify/shops/products/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/shopify/shops/products/list/"
+    },
+    {
+      "id": "google_search.results.search",
+      "path": "/v1/google_search/results/search",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.003",
+      "docs": "https://feedmcp.com/apis/google_search/results/search/"
+    },
+    {
+      "id": "google_search.keywords.related.list",
+      "path": "/v1/google_search/keywords/related/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_search/keywords/related/list/"
+    },
+    {
+      "id": "google_search.keywords.volume.list",
+      "path": "/v1/google_search/keywords/volume/list",
+      "unit": "call",
+      "price": "0.2511",
+      "charge_when_empty": "0.2511",
+      "docs": "https://feedmcp.com/apis/google_search/keywords/volume/list/"
+    },
+    {
+      "id": "similarweb.sites.get",
+      "path": "/v1/similarweb/sites/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/similarweb/sites/get/"
+    },
+    {
+      "id": "similarweb.sites.similar.list",
+      "path": "/v1/similarweb/sites/similar/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/similarweb/sites/similar/list/"
+    },
+    {
+      "id": "similarweb.sites.audience.get",
+      "path": "/v1/similarweb/sites/audience/get",
+      "unit": "call",
+      "price": "0.006",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/similarweb/sites/audience/get/"
+    },
+    {
+      "id": "google_trends.keywords.history.get",
+      "path": "/v1/google_trends/keywords/history/get",
+      "unit": "call",
+      "price": "0.0062",
+      "charge_when_empty": "0.0062",
+      "docs": "https://feedmcp.com/apis/google_trends/keywords/history/get/"
+    },
+    {
+      "id": "google_trends.keywords.compare.list",
+      "path": "/v1/google_trends/keywords/compare/list",
+      "unit": "call",
+      "price": "0.0062",
+      "charge_when_empty": "0.0062",
+      "docs": "https://feedmcp.com/apis/google_trends/keywords/compare/list/"
+    },
+    {
+      "id": "google_trends.suggestions.list",
+      "path": "/v1/google_trends/suggestions/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_trends/suggestions/list/"
+    },
+    {
+      "id": "google_trends.trending.list",
+      "path": "/v1/google_trends/trending/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_trends/trending/list/"
+    },
+    {
+      "id": "google_trends.keywords.regions.list",
+      "path": "/v1/google_trends/keywords/regions/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_trends/keywords/regions/list/"
+    },
+    {
+      "id": "google_trends.keywords.related.list",
+      "path": "/v1/google_trends/keywords/related/list",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/google_trends/keywords/related/list/"
+    },
+    {
+      "id": "ahrefs.domains.get",
+      "path": "/v1/ahrefs/domains/get",
+      "unit": "call",
+      "price": "0.0116",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ahrefs/domains/get/"
+    },
+    {
+      "id": "ahrefs.domains.backlinks.list",
+      "path": "/v1/ahrefs/domains/backlinks/list",
+      "unit": "call",
+      "price": "0.0233",
+      "charge_when_empty": "0.0233",
+      "docs": "https://feedmcp.com/apis/ahrefs/domains/backlinks/list/"
+    },
+    {
+      "id": "ahrefs.keywords.get",
+      "path": "/v1/ahrefs/keywords/get",
+      "unit": "call",
+      "price": "0.0124",
+      "charge_when_empty": "0.0124",
+      "docs": "https://feedmcp.com/apis/ahrefs/keywords/get/"
+    },
+    {
+      "id": "ahrefs.keywords.related.list",
+      "path": "/v1/ahrefs/keywords/related/list",
+      "unit": "call",
+      "price": "0.0086",
+      "charge_when_empty": "0.0086",
+      "docs": "https://feedmcp.com/apis/ahrefs/keywords/related/list/"
+    },
+    {
+      "id": "semrush.domains.get",
+      "path": "/v1/semrush/domains/get",
+      "unit": "call",
+      "price": "0.0124",
+      "charge_when_empty": "0.0124",
+      "docs": "https://feedmcp.com/apis/semrush/domains/get/"
+    },
+    {
+      "id": "semrush.keywords.get",
+      "path": "/v1/semrush/keywords/get",
+      "unit": "call",
+      "price": "0.0124",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/semrush/keywords/get/"
+    },
+    {
+      "id": "seo.domains.keywords.list",
+      "path": "/v1/seo/domains/keywords/list",
+      "unit": "call",
+      "price": "0.1008",
+      "charge_when_empty": "0.1008",
+      "docs": "https://feedmcp.com/apis/seo/domains/keywords/list/"
+    },
+    {
+      "id": "seo.domains.pages.list",
+      "path": "/v1/seo/domains/pages/list",
+      "unit": "call",
+      "price": "0.0698",
+      "charge_when_empty": "0.0698",
+      "docs": "https://feedmcp.com/apis/seo/domains/pages/list/"
+    },
+    {
+      "id": "seo.domains.competitors.list",
+      "path": "/v1/seo/domains/competitors/list",
+      "unit": "call",
+      "price": "0.0465",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/seo/domains/competitors/list/"
+    },
+    {
+      "id": "seo.domains.keyword_gap.list",
+      "path": "/v1/seo/domains/keyword_gap/list",
+      "unit": "call",
+      "price": "0.0543",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/seo/domains/keyword_gap/list/"
+    },
+    {
+      "id": "seo.domains.backlinks.list",
+      "path": "/v1/seo/domains/backlinks/list",
+      "unit": "call",
+      "price": "0.0775",
+      "charge_when_empty": "0.0775",
+      "docs": "https://feedmcp.com/apis/seo/domains/backlinks/list/"
+    },
+    {
+      "id": "seo.domains.referring_domains.list",
+      "path": "/v1/seo/domains/referring_domains/list",
+      "unit": "call",
+      "price": "0.062",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/seo/domains/referring_domains/list/"
+    },
+    {
+      "id": "seo.domains.anchors.list",
+      "path": "/v1/seo/domains/anchors/list",
+      "unit": "call",
+      "price": "0.062",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/seo/domains/anchors/list/"
+    },
+    {
+      "id": "seo.keywords.metrics.list",
+      "path": "/v1/seo/keywords/metrics/list",
+      "unit": "call",
+      "price": "0.0698",
+      "charge_when_empty": "0.0698",
+      "docs": "https://feedmcp.com/apis/seo/keywords/metrics/list/"
+    },
+    {
+      "id": "seo.keywords.suggestions.list",
+      "path": "/v1/seo/keywords/suggestions/list",
+      "unit": "call",
+      "price": "0.0698",
+      "charge_when_empty": "0.0698",
+      "docs": "https://feedmcp.com/apis/seo/keywords/suggestions/list/"
+    },
+    {
+      "id": "seo.keywords.ai_volume.list",
+      "path": "/v1/seo/keywords/ai_volume/list",
+      "unit": "call",
+      "price": "0.0558",
+      "charge_when_empty": "0.0558",
+      "docs": "https://feedmcp.com/apis/seo/keywords/ai_volume/list/"
+    },
+    {
+      "id": "web.pages.audit.get",
+      "path": "/v1/web/pages/audit/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/web/pages/audit/get/"
+    },
+    {
+      "id": "web.pages.speed.get",
+      "path": "/v1/web/pages/speed/get",
+      "unit": "call",
+      "price": "0.0155",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/web/pages/speed/get/"
     },
     {
       "id": "ai_answers.chatgpt.get",
@@ -2094,6 +2624,70 @@
       "price": "0.006",
       "charge_when_empty": "0.00",
       "docs": "https://feedmcp.com/apis/ai_answers/copilot/get/"
+    },
+    {
+      "id": "ai_answers.bing_ai_mode.get",
+      "path": "/v1/ai_answers/bing_ai_mode/get",
+      "unit": "call",
+      "price": "0.003",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/bing_ai_mode/get/"
+    },
+    {
+      "id": "ai_answers.claude.get",
+      "path": "/v1/ai_answers/claude/get",
+      "unit": "call",
+      "price": "0.0145",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/claude/get/"
+    },
+    {
+      "id": "ai_answers.grok.get",
+      "path": "/v1/ai_answers/grok/get",
+      "unit": "call",
+      "price": "0.0081",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/grok/get/"
+    },
+    {
+      "id": "ai_answers.meta_ai.get",
+      "path": "/v1/ai_answers/meta_ai/get",
+      "unit": "call",
+      "price": "0.007",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/meta_ai/get/"
+    },
+    {
+      "id": "ai_answers.doubao.get",
+      "path": "/v1/ai_answers/doubao/get",
+      "unit": "call",
+      "price": "0.0116",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/doubao/get/"
+    },
+    {
+      "id": "ai_answers.deepseek.get",
+      "path": "/v1/ai_answers/deepseek/get",
+      "unit": "call",
+      "price": "0.0355",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/deepseek/get/"
+    },
+    {
+      "id": "ai_answers.yuanbao.get",
+      "path": "/v1/ai_answers/yuanbao/get",
+      "unit": "call",
+      "price": "0.0355",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/yuanbao/get/"
+    },
+    {
+      "id": "ai_answers.qwen.get",
+      "path": "/v1/ai_answers/qwen/get",
+      "unit": "call",
+      "price": "0.0116",
+      "charge_when_empty": "0.00",
+      "docs": "https://feedmcp.com/apis/ai_answers/qwen/get/"
     }
   ]
 }

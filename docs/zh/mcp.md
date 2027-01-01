@@ -1,15 +1,15 @@
 ---
 title: "社媒数据 MCP 服务（OAuth 免 Key）：让 ChatGPT、Claude、Cursor 读小红书、抖音、公众号 | FeedMCP"
-description: "一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor、WorkBuddy 直接读取微博、知乎、B 站、小红书、抖音、公众号、TikTok 等 33 个平台公开数据。支持 OAuth 2.1 一键登录（不用填 API Key），低至 $0.003/次起（72% 接口 ≤ $0.006/次，小红书/公众号按上游成本 $0.03–$0.04/次），注册送 $0.10 试用，失败不收费。"
+description: "一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor、WorkBuddy 直接读取微博、知乎、B 站、小红书、抖音、公众号、TikTok 等 45 个平台公开数据。支持 OAuth 2.1 一键登录（不用填 API Key），低至 $0.003/次起（64% 接口 ≤ $0.006/次，小红书/公众号按上游成本 $0.03–$0.04/次），注册送 $0.10 试用，失败不收费。"
 canonical: "https://feedmcp.com/zh/mcp/"
 ---
 # 社媒数据 MCP 服务（OAuth 免 Key）：让 ChatGPT、Claude、Cursor 读小红书、抖音、公众号
 
 [![FeedMCP MCP connector](https://glama.ai/mcp/connectors/com.feedmcp/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.feedmcp/mcp)
 
-一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor、WorkBuddy 直接读取微博、知乎、B 站、小红书、抖音、公众号、TikTok 等 33 个平台公开数据。支持 OAuth 2.1 一键登录（不用填 API Key），低至 $0.003/次起（72% 接口 ≤ $0.006/次，小红书/公众号按上游成本 $0.03–$0.04/次），注册送 $0.10 试用，失败不收费。
+一个远程 MCP 地址（https://api.feedmcp.com/mcp）让 ChatGPT、Claude、Cursor、WorkBuddy 直接读取微博、知乎、B 站、小红书、抖音、公众号、TikTok 等 45 个平台公开数据。支持 OAuth 2.1 一键登录（不用填 API Key），低至 $0.003/次起（64% 接口 ≤ $0.006/次，小红书/公众号按上游成本 $0.03–$0.04/次），注册送 $0.10 试用，失败不收费。
 
-在 **ChatGPT、Claude（网页版 / 桌面版）或豆包工作**中只填一个地址 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**，或在 Cursor、Claude Code、Codex、Cherry Studio、WorkBuddy 中接入同一地址，直接说你要什么数据，AI 就能自动找到接口、查看价格并调用。共 237 个接口，按次付费低至 **$0.0005/条、$0.003/次起**（72% 接口 ≤ $0.006/次，微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论均 $0.003/次；小红书/抖音主搜索/公众号按上游风控成本透明计价 $0.03–$0.04/次），失败不收费。
+在 **ChatGPT、Claude（网页版 / 桌面版）或豆包工作**中只填一个地址 `https://api.feedmcp.com/mcp` 用 **OAuth 登录点「允许」（不用填 API Key）**，或在 Cursor、Claude Code、Codex、Cherry Studio、WorkBuddy 中接入同一地址，直接说你要什么数据，AI 就能自动找到接口、查看价格并调用。共 311 个接口，按次付费低至 **$0.0005/条、$0.003/次起**（64% 接口 ≤ $0.006/次，微博/知乎/B 站/TikTok/YouTube 搜索与抖音评论均 $0.003/次；小红书/抖音主搜索/公众号按上游风控成本透明计价 $0.03–$0.04/次），失败不收费。
 
 | 项目 | 值 |
 | --- | --- |
@@ -18,7 +18,7 @@ canonical: "https://feedmcp.com/zh/mcp/"
 | 认证 | OAuth 2.1 一键登录（PKCE S256 + 动态注册，不用填 Key），或 `Authorization: Bearer fmk_live_…` |
 | OAuth 发现元数据 | `https://api.feedmcp.com/.well-known/oauth-protected-resource/mcp` · `https://api.feedmcp.com/.well-known/oauth-authorization-server` |
 | 工具 | `find` · `describe` · `call` · `account` |
-| 参考单价 | 低至 $0.0005/条、**$0.003/次起**（72% 接口 ≤ $0.006/次；小红书/抖音主搜索/公众号 $0.03–$0.04/次），失败 $0.00，详见[定价](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
+| 参考单价 | 低至 $0.0005/条、**$0.003/次起**（64% 接口 ≤ $0.006/次；小红书/抖音主搜索/公众号 $0.03–$0.04/次），失败 $0.00，详见[定价](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) |
 
 专门看 ChatGPT / Claude 免 Key 读小红书和抖音步骤：[不用填 API Key：用 OAuth 让 ChatGPT、Claude 读小红书和抖音（2026）](https://feedmcp.com/zh/answers/chatgpt-claude-oauth-mcp-xiaohongshu-douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
@@ -95,11 +95,11 @@ http_headers = { Authorization = "Bearer fmk_live_你的Key" }
 
 完整说明见 [MCP 参考](https://feedmcp.com/zh/docs/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site)。
 
-## 按平台查看 MCP 接入与接口（33 个平台）
+## 按平台查看 MCP 接入与接口（45 个平台）
 
 | 平台 MCP 专页 | 接口数 | 起步价 |
 | --- | --- | --- |
-| [TikTok MCP](https://feedmcp.com/zh/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 15 | $0.003 |
+| [TikTok MCP](https://feedmcp.com/zh/mcp/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 19 | $0.003 |
 | [YouTube MCP](https://feedmcp.com/zh/mcp/youtube/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | $0.003 |
 | [Instagram MCP](https://feedmcp.com/zh/mcp/instagram/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 9 | $0.003 |
 | [X（Twitter） MCP](https://feedmcp.com/zh/mcp/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 21 | $0.0005 |
@@ -111,27 +111,39 @@ http_headers = { Authorization = "Bearer fmk_live_你的Key" }
 | [Pinterest MCP](https://feedmcp.com/zh/mcp/pinterest/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.006 |
 | [Meta 广告库 MCP](https://feedmcp.com/zh/mcp/meta/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | $0.006 |
 | [Google 广告透明中心 MCP](https://feedmcp.com/zh/mcp/google/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.006 |
-| [小红书 MCP](https://feedmcp.com/zh/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 24 | $0.025 |
-| [抖音 MCP](https://feedmcp.com/zh/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 30 | $0.003 |
-| [快手 MCP](https://feedmcp.com/zh/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | $0.003 |
+| [小红书 MCP](https://feedmcp.com/zh/mcp/xiaohongshu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 25 | $0.0086 |
+| [抖音 MCP](https://feedmcp.com/zh/mcp/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 31 | $0.003 |
+| [快手 MCP](https://feedmcp.com/zh/mcp/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 9 | $0.003 |
 | [微信公众号 MCP](https://feedmcp.com/zh/mcp/wechat_mp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | $0.03 |
 | [视频号 MCP](https://feedmcp.com/zh/mcp/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 7 | $0.025 |
 | [微信搜一搜 MCP](https://feedmcp.com/zh/mcp/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.03 |
 | [微博 MCP](https://feedmcp.com/zh/mcp/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | $0.003 |
 | [知乎 MCP](https://feedmcp.com/zh/mcp/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 10 | $0.003 |
 | [B 站 MCP](https://feedmcp.com/zh/mcp/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 8 | $0.003 |
-| [京东 MCP](https://feedmcp.com/zh/mcp/jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.025 |
-| [1688 MCP](https://feedmcp.com/zh/mcp/alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 6 | $0.006 |
-| [拼多多 MCP](https://feedmcp.com/zh/mcp/pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.025 |
-| [闲鱼 MCP](https://feedmcp.com/zh/mcp/xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.025 |
-| [亚马逊 MCP](https://feedmcp.com/zh/mcp/amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 5 | $0.006 |
+| [京东 MCP](https://feedmcp.com/zh/mcp/jd/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 6 | $0.0038 |
+| [淘宝 MCP](https://feedmcp.com/zh/mcp/taobao/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.007 |
+| [1688 MCP](https://feedmcp.com/zh/mcp/alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 9 | $0.006 |
+| [拼多多 MCP](https://feedmcp.com/zh/mcp/pinduoduo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.0093 |
+| [闲鱼 MCP](https://feedmcp.com/zh/mcp/xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 4 | $0.003 |
+| [得物 MCP](https://feedmcp.com/zh/mcp/dewu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.003 |
+| [亚马逊 MCP](https://feedmcp.com/zh/mcp/amazon/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 9 | $0.003 |
 | [eBay MCP](https://feedmcp.com/zh/mcp/ebay/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.003 |
-| [Etsy MCP](https://feedmcp.com/zh/mcp/etsy/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.006 |
+| [Etsy MCP](https://feedmcp.com/zh/mcp/etsy/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.003 |
 | [Temu MCP](https://feedmcp.com/zh/mcp/temu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.006 |
+| [Shopee MCP](https://feedmcp.com/zh/mcp/shopee/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.003 |
 | [速卖通 MCP](https://feedmcp.com/zh/mcp/aliexpress/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.006 |
-| [沃尔玛 MCP](https://feedmcp.com/zh/mcp/walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.006 |
+| [沃尔玛 MCP](https://feedmcp.com/zh/mcp/walmart/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 4 | $0.003 |
 | [阿里国际站 MCP](https://feedmcp.com/zh/mcp/alibaba/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.003 |
-| [AI 回答（GEO） MCP](https://feedmcp.com/zh/mcp/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 6 | $0.006 |
+| [Google 购物 MCP](https://feedmcp.com/zh/mcp/google_shopping/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 4 | $0.003 |
+| [Shopify MCP](https://feedmcp.com/zh/mcp/shopify/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 1 | $0.003 |
+| [Google 搜索 MCP](https://feedmcp.com/zh/mcp/google_search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.003 |
+| [Google 趋势 MCP](https://feedmcp.com/zh/mcp/google_trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 6 | $0.003 |
+| [Similarweb MCP](https://feedmcp.com/zh/mcp/similarweb/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 3 | $0.003 |
+| [Ahrefs MCP](https://feedmcp.com/zh/mcp/ahrefs/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 4 | $0.0086 |
+| [Semrush MCP](https://feedmcp.com/zh/mcp/semrush/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.0124 |
+| [SEO 关键词和外链 MCP](https://feedmcp.com/zh/mcp/seo/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 10 | $0.0465 |
+| [网页检测 MCP](https://feedmcp.com/zh/mcp/web/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 2 | $0.003 |
+| [AI 回答（GEO） MCP](https://feedmcp.com/zh/mcp/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-site) | 14 | $0.003 |
 
 ## 常见问题
 

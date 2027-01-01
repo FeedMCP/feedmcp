@@ -1,5 +1,5 @@
 ---
-title: "全网实时热搜榜与关键词趋势指数 API（19 个接口，$0.003 起） | FeedMCP"
+title: "全网实时热搜榜与关键词趋势指数 API（24 个接口，$0.003 起） | FeedMCP"
 description: "获取抖音、微博、小红书、B 站、知乎、快手、X（Twitter）、Reddit 实时热搜榜，以及抖音巨量算数与微信指数历史趋势。"
 canonical: "https://feedmcp.com/zh/roles/trends/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/zh/roles/trends/"
 
 把全网热点接进你的 AI 日报或选题工作流：一次调用（$0.003 起）即可拿到各平台当下热搜榜词条与热度值；配合抖音巨量算数（`douyin.index.*`）和微信指数（`wechat.index.history`），还能定量对比关键词的历史热度走势与搜索人群画像。
 
-## 全部 19 个接口与价格
+## 全部 24 个接口与价格
 
 | 平台 | 接口 | ID | 每次价格 |
 | --- | --- | --- | --- |
@@ -33,6 +33,11 @@ canonical: "https://feedmcp.com/zh/roles/trends/"
 | [微信搜一搜](https://feedmcp.com/zh/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [微信账号搜索](https://feedmcp.com/zh/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `wechat.accounts.search` | $0.03（自动选择备用线路时 $0.05） |
 | [微信搜一搜](https://feedmcp.com/zh/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [微信指数](https://feedmcp.com/zh/apis/wechat/index/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `wechat.index.history` | $0.22 |
 | [微信搜一搜](https://feedmcp.com/zh/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [微信搜一搜联想词](https://feedmcp.com/zh/apis/wechat/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `wechat.keywords.related` | $0.22 |
+| [闲鱼](https://feedmcp.com/zh/apis/xianyu/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [闲鱼热搜词](https://feedmcp.com/zh/apis/xianyu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `xianyu.trends.list` | $0.003 |
+| [Google 搜索](https://feedmcp.com/zh/apis/google_search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 相关问题和相关搜索](https://feedmcp.com/zh/apis/google_search/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google_search.keywords.related.list` | $0.003 |
+| [Google 趋势](https://feedmcp.com/zh/apis/google_trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 搜索联想词](https://feedmcp.com/zh/apis/google_trends/suggestions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google_trends.suggestions.list` | $0.003 |
+| [Google 趋势](https://feedmcp.com/zh/apis/google_trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 热搜榜](https://feedmcp.com/zh/apis/google_trends/trending/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google_trends.trending.list` | $0.003 |
+| [Google 趋势](https://feedmcp.com/zh/apis/google_trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | [Google 趋势相关词](https://feedmcp.com/zh/apis/google_trends/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-roles) | `google_trends.keywords.related.list` | $0.003 |
 
 ## 在 AI（MCP）里直接这样说
 
@@ -44,7 +49,7 @@ canonical: "https://feedmcp.com/zh/roles/trends/"
 
 ### 全网实时热搜榜与关键词趋势指数 API覆盖哪些平台？多少钱一次？
 
-共包含 **19 个跨平台统一接口**，单次调用 **$0.003 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
+共包含 **24 个跨平台统一接口**，单次调用 **$0.003 起**，按次付费、无月费，失败或超时不扣费。新用户注册即送 $0.10 免费试用额度。
 
 ### 不同平台返回的字段格式一样吗？
 

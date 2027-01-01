@@ -1,6 +1,6 @@
 ---
 title: "How can Claude or Cursor read TikTok videos, transcripts, comments, ads and TikTok Shop? | FeedMCP"
-description: "With the FeedMCP MCP server installed, Claude and Cursor can call 15 TikTok endpoints (failures free): video search, details, comments, profiles and…"
+description: "With the FeedMCP MCP server installed, Claude and Cursor can call 19 TikTok endpoints (failures free): video search, details, comments, profiles and…"
 canonical: "https://feedmcp.com/answers/can-claude-read-tiktok/"
 ---
 [Answers](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/answers/can-claude-read-tiktok/"
 
 # How can Claude or Cursor read TikTok videos, transcripts, comments, ads and TikTok Shop?
 
-With the FeedMCP [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) installed, Claude and Cursor can call **15 TikTok endpoints** (failures free): video search, details, comments, profiles and trending at **$0.003/call**, TikTok Ads Library and TikTok Shop products & reviews at **$0.006/call**, and video transcripts at **$0.006/call**.
+With the FeedMCP [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) installed, Claude and Cursor can call **19 TikTok endpoints** (failures free): video search, details, comments, profiles and trending at **$0.003/call**, TikTok Ads Library and TikTok Shop products & reviews at **$0.006/call**, and video transcripts at **$0.006/call**.
 
 The free $0.10 sign-up credit covers 50 core TikTok API calls with no card required. Responses share the exact same schema as YouTube, Instagram and Douyin—ideal for cross-border e-commerce and growth teams. See [TikTok APIs](https://feedmcp.com/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers).
 
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559
 
 ### How can Claude or Cursor read TikTok videos, transcripts, comments, ads and TikTok Shop?
 
-With the FeedMCP [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) installed, Claude and Cursor can call **15 TikTok endpoints** (failures free): video search, details, comments, profiles and trending at **$0.003/call**, TikTok Ads Library and TikTok Shop products & reviews at **$0.006/call**, and video transcripts at **$0.006/call**.
+With the FeedMCP [MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-answers) installed, Claude and Cursor can call **19 TikTok endpoints** (failures free): video search, details, comments, profiles and trending at **$0.003/call**, TikTok Ads Library and TikTok Shop products & reviews at **$0.006/call**, and video transcripts at **$0.006/call**.
 
 ### How much do these endpoints cost? Are failed calls billed?
 

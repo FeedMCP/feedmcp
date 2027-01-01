@@ -1,5 +1,5 @@
 ---
-title: "Multi-Platform Social Media Search & Brand Mention API（35 endpoints，$0.0006 and up） | FeedMCP"
+title: "Multi-Platform Social Media Search & Brand Mention API（37 endpoints，$0.0006 and up） | FeedMCP"
 description: "Search posts, videos, notes, accounts and products by keyword across 18+ global and Chinese social platforms behind one API key."
 canonical: "https://feedmcp.com/roles/search/"
 ---
@@ -10,7 +10,7 @@ canonical: "https://feedmcp.com/roles/search/"
 
 Track how users discuss your brand, competitors or category across global and Chinese social networks. Every `*.search` endpoint returns normalized `post` or `account` objects with consistent engagement and author fields.
 
-## All 35 endpoints and prices
+## All 37 endpoints and prices
 
 | Platform | Endpoint | ID | Price |
 | --- | --- | --- | --- |
@@ -49,6 +49,8 @@ Track how users discuss your brand, competitors or category across global and Ch
 | [WeChat Channels](https://feedmcp.com/apis/wechat_channels/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [WeChat Channels video search](https://feedmcp.com/apis/wechat_channels/videos/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `wechat_channels.videos.search` | $0.03 ($0.11 on automatic fallback) |
 | [WeChat Search](https://feedmcp.com/apis/wechat/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [WeChat account search](https://feedmcp.com/apis/wechat/accounts/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `wechat.accounts.search` | $0.03 ($0.05 on automatic fallback) |
 | [X (Twitter)](https://feedmcp.com/apis/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [X account search](https://feedmcp.com/apis/x/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `x.users.search` | $0.0006 per item ($0.0006–0.012 a call) |
+| [1688](https://feedmcp.com/apis/alibaba1688/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [1688 factory search](https://feedmcp.com/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `alibaba1688.factories.search` | $0.025 |
+| [Google Search](https://feedmcp.com/apis/google_search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | [Google search results](https://feedmcp.com/apis/google_search/results/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles) | `google_search.results.search` | $0.003 |
 
 ## Ask your AI via MCP
 
@@ -60,7 +62,7 @@ With the [FeedMCP MCP server](https://feedmcp.com/mcp/?utm_source=github-docs&ut
 
 ### Which platforms are covered by the Multi-Platform Social Media Search & Brand Mention API, and how much does it cost?
 
-Covers **35 normalized endpoints** starting at **$0.0006 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
+Covers **37 normalized endpoints** starting at **$0.0006 per call** with no subscription and failed calls free. New accounts get $0.10 free trial credit.
 
 ### Do all platforms return the same JSON field structure?
 
@@ -73,7 +75,7 @@ Yes. FeedMCP normalizes every platform into shared [standard objects](https://fe
 - [Real-Time Trending Topics & Search Index API](https://feedmcp.com/roles/trends/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Cross-Platform Ad Library API (Meta, Google, TikTok & LinkedIn)](https://feedmcp.com/roles/ads/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 - [Creator Marketing & Influencer Rate Card API (Douyin Xingtu & Xiaohongshu PGY)](https://feedmcp.com/roles/creators/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
-- [E-commerce Product & Buyer Review API (Amazon, Walmart, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
+- [E-commerce Product & Buyer Review API (Amazon, Walmart, Shopify, AliExpress, eBay, TikTok Shop, JD.com, 1688 & More)](https://feedmcp.com/roles/ecommerce/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-roles)
 
 ---
 

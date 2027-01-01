@@ -40,9 +40,10 @@ canonical: "https://feedmcp.com/zh/apis/alibaba1688/factories/get/"
 | `rating` | number \| null | 服务评分，满分 5 |
 | `followers` | number \| null | 粉丝数（只有店铺资料） |
 | `years` | number \| null | 开店年数 |
-| `badges` | string[] | 平台给的标识：超级工厂、实力商家、源头旗舰 |
+| `badges` | string[] | 平台给的标识，例如超级工厂、实力商家、源头旗舰、金牌制造 |
 | `description` | string \| null | 工厂介绍 |
-| `location / address` | string \| null | 所在城市和详细地址 |
+| `location` | string \| null | 所在城市 |
+| `address` | string \| null | 详细地址 |
 | `established_at` | string \| null | 成立日期 |
 | `main_products` | string[] | 主营产品 |
 | `employees` | string \| null | 员工人数，例如 101~200人 |
@@ -53,7 +54,8 @@ canonical: "https://feedmcp.com/zh/apis/alibaba1688/factories/get/"
 | `min_order` | string \| null | 起订量 |
 | `annual_sales / monthly_output` | string \| null | 年交易额和月产量 |
 | `own_brands / patent_count` | string[] / number | 自有品牌和专利数 |
-| `certifications / audits` | string[] | 资质证书和第三方验厂 |
+| `certifications` | string[] | 资质证书 |
+| `audits` | string[] | 第三方验厂，例如 sgs、tuv |
 | `vat_invoice` | boolean \| null | 能不能开增值税专用发票 |
 | `repurchase_rate / response_rate / fulfillment_rate` | number \| null | 回头率、响应率、履约率，0–1 |
 | `rankings` | {name, rank}[] | 上了哪些榜、第几名 |
@@ -203,7 +205,7 @@ console.log(await res.json());
     "platform": "alibaba1688",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",
@@ -220,9 +222,12 @@ console.log(await res.json());
 
 - [1688 商品搜索](https://feedmcp.com/zh/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.01
 - [1688 商品详情](https://feedmcp.com/zh/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.01
+- [1688 商品评价](https://feedmcp.com/zh/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 - [1688 以图搜货](https://feedmcp.com/zh/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 - [1688 店铺资料](https://feedmcp.com/zh/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.006
 - [1688 店铺的商品](https://feedmcp.com/zh/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [1688 工厂搜索](https://feedmcp.com/zh/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
+- [1688 工厂的商品](https://feedmcp.com/zh/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0079
 
 ## 常见问题
 

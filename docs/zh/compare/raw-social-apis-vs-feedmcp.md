@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/"
 
 # 原始社媒 API 与 FeedMCP 怎么选？统一返回格式、MCP 与费用控制
 
-原始社媒接口往往按 Web 和 App 版本分别提供，返回结构及字段随平台变化。**FeedMCP 在整合多家海内外数据源的基础上，把 33 个平台洗成 14 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
+原始社媒接口往往按 Web 和 App 版本分别提供，返回结构及字段随平台变化。**FeedMCP 在整合多家海内外数据源的基础上，把 45 个平台洗成 24 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
 
 ## 核心维度对比
 
@@ -16,13 +16,13 @@ canonical: "https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/"
 | --- | --- | --- |
 | 数据源覆盖 | 整合 **多家海内外数据源**：中国社媒 + 微信指数/主体 + 海外社媒 + 四大广告库 + TikTok Shop + 视频字幕 | 通常以特定平台的原始接口为主，广告库及垂直功能覆盖因服务而异 |
 | 返回 JSON 结构 | **所有平台统一 Schema**（`id, text, likes, author` 等字段一致），极省大模型 Token | 原样返回各平台 App/Web 内部私有 JSON（数百个嵌套字段，AI 极易超上下文） |
-| 接口选型成本 | 每个业务动作精选 **1 个最稳接口**（共 237 个，全部经真实返回核验） | 同一动作可能有多个 Web 和 App 版本，需要选型并维护适配 |
+| 接口选型成本 | 每个业务动作精选 **1 个最稳接口**（共 311 个，全部经真实返回核验） | 同一动作可能有多个 Web 和 App 版本，需要选型并维护适配 |
 | MCP 与 AI 接入 | 原生远程 `https://api.feedmcp.com/mcp`（仅 4 个精简元工具，任何客户端一行接入） | 如需接入 AI Agent，通常要另外封装与筛选工具 |
 | 防刷爆与幂等保护 | 支持 `X-Max-Price` 单次限价、`Idempotency-Key` 24h 防重扣、单 Key 预算上限 | 单次限价与幂等支持视服务而定 |
 
 ## 什么时候适合用 FeedMCP
 
-- 你想让 Claude、Cursor、WorkBuddy、Dify 或业务后端用一套代码通吃 33 个平台，不想为每个平台写几百行 JSON 清洗逻辑
+- 你想让 Claude、Cursor、WorkBuddy、Dify 或业务后端用一套代码通吃 45 个平台，不想为每个平台写几百行 JSON 清洗逻辑
 - 你需要微信指数、公众号认证主体、Meta/Google/LinkedIn 广告库或 X 按条计费（$0.0005/条）等单一上游覆盖不到的数据
 
 ## 什么时候更适合其他方案
@@ -33,13 +33,13 @@ canonical: "https://feedmcp.com/zh/compare/raw-social-apis-vs-feedmcp/"
 
 - [查看统一返回对象字段定义](https://feedmcp.com/zh/docs/objects/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 - [15 个 AI 客户端接入指南](https://feedmcp.com/zh/integrations/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
-- [全部 237 个接口价格表](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
+- [全部 311 个接口价格表](https://feedmcp.com/zh/pricing/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-compare)
 
 ## 常见问题
 
 ### 原始社媒 API 与 FeedMCP 怎么选？统一返回格式、MCP 与费用控制
 
-原始社媒接口往往按 Web 和 App 版本分别提供，返回结构及字段随平台变化。**FeedMCP 在整合多家海内外数据源的基础上，把 33 个平台洗成 14 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
+原始社媒接口往往按 Web 和 App 版本分别提供，返回结构及字段随平台变化。**FeedMCP 在整合多家海内外数据源的基础上，把 45 个平台洗成 24 种统一对象（Post / Comment / Account / Trend / Ad 等），原生提供远程 Streamable HTTP MCP、单次限价护栏与失败免扣费，是 AI Agent 与业务研发更省心的选择。**
 
 ### 可以先免费对比体验 FeedMCP 的数据质量吗？
 

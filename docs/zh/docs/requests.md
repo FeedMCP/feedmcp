@@ -59,7 +59,7 @@ canonical: "https://feedmcp.com/zh/docs/requests/"
 
 ## 要等一会儿的回答
 
-[AI 回答接口](https://feedmcp.com/zh/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)要等 AI 答完，有时超过 45 秒。这时先返回 `data.item.status: "processing"` 和 `task_id`，不收费；过 20 秒只传 `task_id` 再调同一个接口。`task_id` 24 小时内有效，同一个回答只收一次钱。
+[AI 回答接口](https://feedmcp.com/zh/apis/ai_answers/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)要等 AI 答完，有时超过 45 秒。这时先返回 `data.item.status: "processing"` 和 `task_id`，不收费；过 20 秒只传 `task_id` 再调同一个接口。`task_id` 24 小时内有效，同一个回答只收一次钱。[网页测速](https://feedmcp.com/zh/apis/web/pages/speed/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-docs)也是这样取结果。
 
 ## view=full
 

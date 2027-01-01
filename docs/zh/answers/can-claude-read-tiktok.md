@@ -1,6 +1,6 @@
 ---
 title: "怎么让 Claude 或 Cursor 读取 TikTok 视频、字幕、评论、广告和 TikTok Shop？ | FeedMCP"
-description: "安装 FeedMCP 的 MCP 服务 后，Claude 和 Cursor 可以直接调用 15 个 TikTok 接口（失败免费）：视频搜索、详情、评论与楼中楼回复、账号作品与热搜 $0.003/次，TikTok 广告库与 TikTok Shop 商品/评价 $0.006/次，视频字幕 $0.006/次。"
+description: "安装 FeedMCP 的 MCP 服务 后，Claude 和 Cursor 可以直接调用 19 个 TikTok 接口（失败免费）：视频搜索、详情、评论与楼中楼回复、账号作品与热搜 $0.003/次，TikTok 广告库与 TikTok Shop 商品/评价 $0.006/次，视频字幕 $0.006/次。"
 canonical: "https://feedmcp.com/zh/answers/can-claude-read-tiktok/"
 ---
 [问题解答](../answers.md)
@@ -8,7 +8,7 @@ canonical: "https://feedmcp.com/zh/answers/can-claude-read-tiktok/"
 
 # 怎么让 Claude 或 Cursor 读取 TikTok 视频、字幕、评论、广告和 TikTok Shop？
 
-安装 FeedMCP 的 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 后，Claude 和 Cursor 可以直接调用 **15 个 TikTok 接口**（失败免费）：视频搜索、详情、评论与楼中楼回复、账号作品与热搜 **$0.003/次**，TikTok 广告库与 TikTok Shop 商品/评价 **$0.006/次**，视频字幕 **$0.006/次**。
+安装 FeedMCP 的 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 后，Claude 和 Cursor 可以直接调用 **19 个 TikTok 接口**（失败免费）：视频搜索、详情、评论与楼中楼回复、账号作品与热搜 **$0.003/次**，TikTok 广告库与 TikTok Shop 商品/评价 **$0.006/次**，视频字幕 **$0.006/次**。
 
 一次 `$0.10` 的免费试用额度就够你调用 33 次基础 TikTok 接口。所有字段和 YouTube、Instagram、抖音保持统一，非常适合跨境电商选品和出海社媒团队。详见 [TikTok API 页面](https://feedmcp.com/zh/apis/tiktok/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers)。
 
@@ -56,7 +56,7 @@ curl "https://api.feedmcp.com/v1/tiktok/videos/comments/list?id=7700200904678559
 
 ### 怎么让 Claude 或 Cursor 读取 TikTok 视频、字幕、评论、广告和 TikTok Shop？
 
-安装 FeedMCP 的 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 后，Claude 和 Cursor 可以直接调用 **15 个 TikTok 接口**（失败免费）：视频搜索、详情、评论与楼中楼回复、账号作品与热搜 **$0.003/次**，TikTok 广告库与 TikTok Shop 商品/评价 **$0.006/次**，视频字幕 **$0.006/次**。
+安装 FeedMCP 的 [MCP 服务](https://feedmcp.com/zh/mcp/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-answers) 后，Claude 和 Cursor 可以直接调用 **19 个 TikTok 接口**（失败免费）：视频搜索、详情、评论与楼中楼回复、账号作品与热搜 **$0.003/次**，TikTok 广告库与 TikTok Shop 商品/评价 **$0.006/次**，视频字幕 **$0.006/次**。
 
 ### 调用这些接口需要多少钱？失败扣费吗？
 

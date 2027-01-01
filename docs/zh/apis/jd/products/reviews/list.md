@@ -48,9 +48,9 @@ canonical: "https://feedmcp.com/zh/apis/jd/products/reviews/list/"
 | `rating` | number \| null | 星级，1–5（只有商品评价） |
 | `variant` | string \| null | 买的规格（只有商品评价） |
 | `images` | string[] | 买家晒图（只有商品评价） |
-| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊和沃尔玛的商品评价） |
-| `videos` | string[] | 买家视频（只有京东评价，有视频时才有） |
-| `location` | string | 评价者所在省份或国家（京东、亚马逊、速卖通） |
+| `verified_purchase` | boolean \| null | 是否已验证购买（TikTok Shop、亚马逊、沃尔玛和 Shopee 的商品评价） |
+| `videos` | string[] | 买家视频（京东和 Shopee 评价，有视频时才有） |
+| `location` | string | 评价者所在省份或国家（京东、1688、亚马逊、速卖通） |
 | `follow_up` | {text, created_at} | 追评（京东和速卖通，写了追评才有） |
 
 ## 什么时候扣费
@@ -172,7 +172,7 @@ console.log(await res.json());
     "platform": "jd",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.025",
@@ -188,6 +188,9 @@ console.log(await res.json());
 ## 京东的其他接口
 
 - [京东商品搜索](https://feedmcp.com/zh/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.03
+- [京东商品详情](https://feedmcp.com/zh/apis/jd/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.01
+- [京东商品各规格价格和库存](https://feedmcp.com/zh/apis/jd/products/skus/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0038 per item ($0.0038–0.076 a call)
+- [京东店铺的商品](https://feedmcp.com/zh/apis/jd/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.0079
 - [京东商品详情图](https://feedmcp.com/zh/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=zh-apis)：$0.025
 
 ## 常见问题

@@ -5,11 +5,11 @@ canonical: "https://feedmcp.com/zh/about/"
 ---
 # 我们在做什么
 
-AI 已经能帮人写报告、做分析、盯竞品，但它读不到 TikTok、Instagram、小红书、抖音上的内容：官方接口门槛高、限制多，开源爬虫隔几周就失效。FeedMCP 把 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、1688、拼多多、闲鱼、亚马逊、eBay、Etsy、Temu、速卖通、沃尔玛、阿里国际站、AI 回答 的公开数据做成统一的接口，让 AI 和开发者按次取用。
+AI 已经能帮人写报告、做分析、盯竞品，但它读不到 TikTok、Instagram、小红书、抖音上的内容：官方接口门槛高、限制多，开源爬虫隔几周就失效。FeedMCP 把 TikTok、YouTube、Instagram、X、Threads、Telegram、Reddit、LinkedIn、Facebook、Pinterest、Meta 广告库、Google 广告透明中心、小红书、抖音、快手、微信公众号、视频号、微信搜一搜、微博、知乎、B 站、京东、淘宝、1688、拼多多、闲鱼、得物、亚马逊、eBay、Etsy、Temu、Shopee、速卖通、沃尔玛、阿里国际站、Google 购物、Shopify、Google 搜索、Google 趋势、Similarweb、Ahrefs、Semrush、SEO 关键词和外链、网页检测、AI 回答 的公开数据做成统一的接口，让 AI 和开发者按次取用。
 
 ## 我们做的
 
-- 33 个平台、237 个接口，同一种返回格式
+- 45 个平台、311 个接口，同一种返回格式
 - 按次付费，失败不收费，价格写在每个接口页上
 - MCP 服务，让 AI 直接用自然语言取数据
 

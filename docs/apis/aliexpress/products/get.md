@@ -36,36 +36,36 @@ One AliExpress product: title, description, price, list price, rating, review co
 | Field | Type | Description |
 | --- | --- | --- |
 | `id` | string | Product ID; pass it to the product and review endpoints |
-| `platform` | string | Platform: tiktok, xiaohongshu, douyin, jd, alibaba1688, pinduoduo, xianyu, amazon, ebay, etsy, temu, aliexpress, walmart, alibaba or facebook |
+| `platform` | string | Platform: tiktok, xiaohongshu, douyin, kuaishou, jd, taobao, alibaba1688, pinduoduo, xianyu, dewu, amazon, ebay, etsy, temu, shopee, aliexpress, walmart, alibaba, google_shopping, shopify or facebook |
 | `url` | string \| null | Product page link |
 | `title` | string \| null | Product title |
 | `images` | string[] | Product images (the main image only in lists) |
 | `price.amount` | number \| null | Price |
 | `price.original` | number \| null | List price (only when discounted) |
-| `price.max` | number | Top of the price range (1688, Xianyu and AliExpress product endpoints, and Alibaba.com, when variants or quantities differ in price; amount is the lowest) |
+| `price.max` | number | Top of the price range (Taobao, 1688, Xianyu, Dewu and AliExpress product endpoints, Alibaba.com and Shopify, when variants or quantities differ in price; amount is the lowest) |
 | `price.currency` | string \| null | Currency, such as USD |
 | `rating` | number \| null | Rating out of 5 |
 | `review_count` | number \| null | Reviews |
 | `sold_count` | number \| null | Units sold |
 | `category` | string \| null | The most specific category |
-| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688 and Pinduoduo, pass it to the shop's product list |
+| `shop.id` | string \| null | Shop ID; on TikTok Shop, 1688, Pinduoduo, Xianyu and Amazon, pass it to the shop's product list |
 | `shop.name` | string \| null | Shop name |
-| `shop.rating` | number \| null | Shop rating (product endpoint only) |
+| `shop.rating` | number \| null | Shop rating (product endpoints, Amazon and Google Shopping offers, and Etsy) |
 | `shop.followers` | number \| null | Shop followers (product endpoint only) |
 | `shop.sold_count` | number \| null | Shop units sold (product endpoint only) |
 | `country` | string \| null | Country store, such as US |
-| `description` | string \| null | Description (product endpoint only) |
-| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoint only) |
+| `description` | string \| null | Description (product endpoints and Shopify store products) |
+| `variants[].options` | object | Variant options, such as {"Color": "Black"} (product endpoints and Shopify store products) |
 | `variants[].price` | number \| null | Price of this variant; list price in original, currency as in price.currency |
 | `variants[].stock` | number \| null | Units in stock for this variant |
 | `variants[].image` | string \| null | Picture of this variant |
-| `stock` | number | Total units in stock |
+| `stock` | number \| null | Total units in stock; for this variant on JD.com variants, and what the default seller has left on Amazon |
 | `shop.url` | string | Link of the shop or seller |
-| `shop.good_rate` | number | Positive feedback rate of the shop or seller, 0–1 (eBay, and AliExpress product endpoint) |
+| `shop.good_rate` | number | Positive feedback rate of the shop or seller, 0–1 (eBay, AliExpress product endpoint and Amazon offers) |
 | `shop.country` | string | Country of the shop or supplier |
-| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"} |
+| `attributes` | {name, value}[] | Product specs, such as {"name": "Material", "value": "Stainless steel"}; the variant name on JD.com variants |
 | `detail_images` | string[] | Pictures in the product description |
-| `videos` | string[] | Product videos (Temu, AliExpress and Alibaba.com product endpoints) |
+| `videos` | string[] | Product videos (Temu, Shopee, AliExpress and Alibaba.com product endpoints) |
 | `shipping` | {fee, from, text} | Shipping fee, origin and note; a fee of 0 is free shipping |
 
 ## When you are charged
@@ -94,7 +94,7 @@ r = requests.get(
     "https://api.feedmcp.com/v1/aliexpress/products/get",
     params={"id": "1005008148860952"},
     headers={"Authorization": f"Bearer {os.environ['FEEDMCP_API_KEY']}"},
-    timeout=30,
+    timeout=60,
 )
 print(r.json())
 ```
@@ -199,7 +199,7 @@ The data below is made up; the shape is the real one.
     "platform": "aliexpress",
     "fetched_at": "2026-11-19T08:00:00.000Z",
     "source": "FeedMCP",
-    "catalog_revision": "b9df6b08efe95614",
+    "catalog_revision": "a0cc8800aa84cbc8",
     "billing": {
       "charged": true,
       "amount": "0.006",

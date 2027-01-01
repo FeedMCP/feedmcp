@@ -1,11 +1,11 @@
 ---
 title: "Social Media API Pricing: From $0.003/Call ($0.0005/Item), $0.10 Free Trial, Failures Free | FeedMCP"
-description: "Pay-per-call social media API with no monthly subscription and balances that never expire. From $0.0005/item and $0.003/call (72% ≤ $0.006: TikTok, YouTube, Weibo, Zhihu, Bilibili & Douyin comments $0.003; Xiaohongshu/WeChat $0.03–$0.04). $0.10 free trial (no card, up to 33 calls), $10 min top-up, failed calls $0.00."
+description: "Pay-per-call social media API with no monthly subscription and balances that never expire. From $0.0005/item and $0.003/call (64% ≤ $0.006: TikTok, YouTube, Weibo, Zhihu, Bilibili & Douyin comments $0.003; Xiaohongshu/WeChat $0.03–$0.04). $0.10 free trial (no card, up to 33 calls), $10 min top-up, failed calls $0.00."
 canonical: "https://feedmcp.com/pricing/"
 ---
 # Social Media Data API Pricing
 
-Pure pay-per-call pricing from **$0.0005/item and $0.003/call (72% of endpoints ≤ $0.006/call)** — TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends are **$0.003/call** (~$0.0001/item across 20–50 normalized items/page), while Xiaohongshu, Douyin main search and WeChat are transparently priced by upstream cost ($0.03–$0.04/call). No monthly subscription, balances never expire, and **failed calls cost $0.00**. Sign up with email for **$0.10 free trial credit** (no card required, up to 33 calls on `$0.003` endpoints). Self-serve top-ups start at **$10** (card, WeChat Pay, Alipay, Apple Pay); top-ups from $25 get 5% extra, up to 20%, and your first top-up of $25+ gets another $5. Every $100 in net payments across orders, including past payments, earns another $5.
+Pure pay-per-call pricing from **$0.0005/item and $0.003/call (64% of endpoints ≤ $0.006/call)** — TikTok, YouTube, Weibo, Zhihu and Bilibili search plus Douyin comments/trends are **$0.003/call** (~$0.0001/item across 20–50 normalized items/page), while Xiaohongshu, Douyin main search and WeChat are transparently priced by upstream cost ($0.03–$0.04/call). No monthly subscription, balances never expire, and **failed calls cost $0.00**. Sign up with email for **$0.10 free trial credit** (no card required, up to 33 calls on `$0.003` endpoints). Self-serve top-ups start at **$10** (card, WeChat Pay, Alipay, Apple Pay); top-ups from $25 get 5% extra, up to 20%, and your first top-up of $25+ gets another $5. Every $100 in net payments across orders, including past payments, earns another $5.
 
 > **Price book 11** · Examples use base rates. Some endpoints switch automatically to higher backup tiers. Trial accounts may use a higher tier first. Set X-Max-Price or MCP max_price to limit charges. Without a limit, available credit and key caps determine eligible tiers. See meta.billing for actual charges.
 
@@ -14,12 +14,12 @@ Pure pay-per-call pricing from **$0.0005/item and $0.003/call (72% of endpoints 
 | Item | Details |
 | --- | --- |
 | Popular base rates | Weibo/Zhihu/Bilibili (including search) **$0.003**; Douyin details/comments/trends/index video search **$0.003**, main search **$0.03**; TikTok/YouTube/Instagram base **$0.003**; Xiaohongshu comments **$0.03**, search **$0.04**; WeChat **$0.03** |
-| Starting & per-item cost | From **$0.0005/item** (X) and **$0.003/call** (**72% ≤ $0.006/call**); each page returns 20–50 normalized items (~**$0.0001/item** on $0.003 endpoints) |
+| Starting & per-item cost | From **$0.0005/item** (X) and **$0.003/call** (**64% ≤ $0.006/call**); each page returns 20–50 normalized items (~**$0.0001/item** on $0.003 endpoints) |
 | Free trial | **$0.10** on sign-up (no card): 33 calls to `$0.003` endpoints (TikTok, YouTube, Douyin comments/trends, Weibo, Zhihu, Bilibili) or 3 calls to `$0.03` endpoints (Xiaohongshu comments, WeChat, Douyin search) |
 | Minimum top-up | **$10 minimum** (never expires, no subscription) via card, WeChat Pay, Alipay, Apple Pay or Google Pay; instant credit |
 | Top-up bonuses | First top-up of $25+ gets **$5** extra, stacked with **5%–20%** tier bonuses (e.g. first $25 top-up credits $31.25) |
 | Failures & guardrails | **$0.00** on errors, timeouts and missing objects; protected by per-key spend caps, `X-Max-Price` and 24h `Idempotency-Key` |
-| Base rates per call | $0.003 / $0.006 / $0.01 / $0.025 / $0.03 / $0.04 / $0.06 / $0.09 / $0.22 (per-item $0.0005 / $0.0006) |
+| Base rates per call | $0.003 / $0.006 / $0.0062 / $0.007 / $0.0079 / $0.0081 / $0.0086 / $0.0087 / $0.0093 / $0.0099 / $0.01 / $0.0116 / $0.0124 / $0.0145 / $0.0155 / $0.0159 / $0.0203 / $0.0209 / $0.0233 / $0.025 / $0.03 / $0.0355 / $0.04 / $0.0465 / $0.0543 / $0.0558 / $0.06 / $0.062 / $0.0698 / $0.0775 / $0.09 / $0.1008 / $0.22 / $0.2511 (per-item $0.0005 / $0.0006 / $0.0038) |
 | Cross-platform search | All 16 platforms at base rates $0.215, up to $0.455 with automatic fallback. Only successful platforms are billed. |
 | Backup rates | $0.05 / $0.06 / $0.07 / $0.08 / $0.09 / $0.10 / $0.11 / $0.12 / $0.15 (only when high-friction endpoints auto-failover; see below) |
 
@@ -64,7 +64,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | Pagination | Each page is billed |
 | Per-item endpoints | Per item returned, with a floor and a cap per call |
 
-## Price of all 237 endpoints
+## Price of all 311 endpoints
 
 ### TikTok
 
@@ -82,6 +82,10 @@ Every $100 in net payments across orders, including past payments, earns another
 | [TikTok Shop product](https://feedmcp.com/apis/tiktok/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.products.get` | $0.006 |
 | [TikTok Shop product reviews](https://feedmcp.com/apis/tiktok/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.products.reviews.list` | $0.006 |
 | [TikTok Shop seller products](https://feedmcp.com/apis/tiktok/shop/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.sellers.products.list` | $0.006 |
+| [TikTok Shop best sellers](https://feedmcp.com/apis/tiktok/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.bestsellers.list` | $0.003 |
+| [TikTok Shop category products](https://feedmcp.com/apis/tiktok/shop/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.categories.products.list` | $0.003 |
+| [TikTok Shop categories](https://feedmcp.com/apis/tiktok/shop/categories/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.categories.list` | $0.003 |
+| [TikTok Shop creator](https://feedmcp.com/apis/tiktok/shop/creators/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.shop.creators.get` | $0.003 |
 | [TikTok comment replies](https://feedmcp.com/apis/tiktok/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.videos.comments.replies.list` | $0.003 |
 | [TikTok account search](https://feedmcp.com/apis/tiktok/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.users.search` | $0.003 |
 | [TikTok transcript](https://feedmcp.com/apis/tiktok/videos/transcript/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `tiktok.videos.transcript.get` | $0.006 |
@@ -247,6 +251,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | [PGY related keywords](https://feedmcp.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.pgy.keywords.related` | $0.06 |
 | [Xiaohongshu shop product search](https://feedmcp.com/apis/xiaohongshu/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.shop.products.search` | $0.025 |
 | [Xiaohongshu shop product](https://feedmcp.com/apis/xiaohongshu/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.shop.products.get` | $0.025 |
+| [Xiaohongshu product reviews](https://feedmcp.com/apis/xiaohongshu/shop/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xiaohongshu.shop.products.reviews.list` | $0.0086 |
 
 ### Douyin
 
@@ -282,6 +287,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | [Douyin creator top videos](https://feedmcp.com/apis/douyin/index/creators/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.index.creators.videos.list` | $0.003 |
 | [Douyin account daily figures](https://feedmcp.com/apis/douyin/users/history/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.users.history` | $0.003 |
 | [Douyin shop product](https://feedmcp.com/apis/douyin/shop/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.shop.products.get` | $0.025 |
+| [Douyin shop product search](https://feedmcp.com/apis/douyin/shop/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `douyin.shop.products.search` | $0.0124 |
 
 ### Kuaishou
 
@@ -293,6 +299,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | [Kuaishou profile](https://feedmcp.com/apis/kuaishou/users/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.users.get` | $0.03 |
 | [Kuaishou account videos](https://feedmcp.com/apis/kuaishou/users/videos/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.users.videos.list` | $0.03 |
 | [Kuaishou trending](https://feedmcp.com/apis/kuaishou/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.trends.list` | $0.003 |
+| [Kuaishou Shop best sellers](https://feedmcp.com/apis/kuaishou/shop/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.shop.bestsellers.list` | $0.003 |
 | [Kuaishou comment replies](https://feedmcp.com/apis/kuaishou/videos/comments/replies/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.videos.comments.replies.list` | $0.003 |
 | [Kuaishou account search](https://feedmcp.com/apis/kuaishou/users/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `kuaishou.users.search` | $0.03 |
 
@@ -375,8 +382,18 @@ Every $100 in net payments across orders, including past payments, earns another
 | Endpoint | ID | Per call |
 | --- | --- | --- |
 | [JD.com product search](https://feedmcp.com/apis/jd/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `jd.products.search` | $0.03 |
+| [JD.com product](https://feedmcp.com/apis/jd/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `jd.products.get` | $0.01 |
+| [JD.com product variants](https://feedmcp.com/apis/jd/products/skus/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `jd.products.skus.list` | $0.0038 per item ($0.0038–0.076 a call) |
 | [JD.com product reviews](https://feedmcp.com/apis/jd/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `jd.products.reviews.list` | $0.025 |
+| [JD.com shop products](https://feedmcp.com/apis/jd/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `jd.shops.products.list` | $0.0079 |
 | [JD.com product description images](https://feedmcp.com/apis/jd/products/images/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `jd.products.images.get` | $0.025 |
+
+### Taobao
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Taobao product search](https://feedmcp.com/apis/taobao/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `taobao.products.search` | $0.0209 |
+| [Taobao product](https://feedmcp.com/apis/taobao/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `taobao.products.get` | $0.007 |
 
 ### 1688
 
@@ -384,9 +401,12 @@ Every $100 in net payments across orders, including past payments, earns another
 | --- | --- | --- |
 | [1688 product search](https://feedmcp.com/apis/alibaba1688/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.products.search` | $0.01 |
 | [1688 product](https://feedmcp.com/apis/alibaba1688/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.products.get` | $0.01 |
+| [1688 product reviews](https://feedmcp.com/apis/alibaba1688/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.products.reviews.list` | $0.025 |
 | [1688 image search](https://feedmcp.com/apis/alibaba1688/products/image/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.products.image.search` | $0.025 |
 | [1688 shop](https://feedmcp.com/apis/alibaba1688/shops/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.shops.get` | $0.006 |
 | [1688 shop products](https://feedmcp.com/apis/alibaba1688/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.shops.products.list` | $0.025 |
+| [1688 factory search](https://feedmcp.com/apis/alibaba1688/factories/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.factories.search` | $0.025 |
+| [1688 factory products](https://feedmcp.com/apis/alibaba1688/factories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.factories.products.list` | $0.0079 |
 | [1688 factory profile](https://feedmcp.com/apis/alibaba1688/factories/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba1688.factories.get` | $0.006 |
 
 ### Pinduoduo
@@ -394,6 +414,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | Endpoint | ID | Per call |
 | --- | --- | --- |
 | [Pinduoduo product search](https://feedmcp.com/apis/pinduoduo/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `pinduoduo.products.search` | $0.025 |
+| [Pinduoduo subsidy check](https://feedmcp.com/apis/pinduoduo/products/subsidy/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `pinduoduo.products.subsidy.list` | $0.0093 |
 | [Pinduoduo shop products](https://feedmcp.com/apis/pinduoduo/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `pinduoduo.shops.products.list` | $0.025 |
 
 ### Xianyu (Goofish)
@@ -402,6 +423,16 @@ Every $100 in net payments across orders, including past payments, earns another
 | --- | --- | --- |
 | [Xianyu listing search](https://feedmcp.com/apis/xianyu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xianyu.products.search` | $0.025 |
 | [Xianyu listing](https://feedmcp.com/apis/xianyu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xianyu.products.get` | $0.025 |
+| [Xianyu seller listings](https://feedmcp.com/apis/xianyu/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xianyu.sellers.products.list` | $0.003 |
+| [Xianyu trending searches](https://feedmcp.com/apis/xianyu/trends/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `xianyu.trends.list` | $0.003 |
+
+### Dewu (POIZON)
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Dewu (POIZON) search](https://feedmcp.com/apis/dewu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `dewu.products.search` | $0.0159 |
+| [Dewu (POIZON) price by size](https://feedmcp.com/apis/dewu/products/sizes/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `dewu.products.sizes.get` | $0.003 |
+| [Dewu (POIZON) product price](https://feedmcp.com/apis/dewu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `dewu.products.get` | $0.025 |
 
 ### Amazon
 
@@ -409,6 +440,10 @@ Every $100 in net payments across orders, including past payments, earns another
 | --- | --- | --- |
 | [Amazon search](https://feedmcp.com/apis/amazon/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.products.search` | $0.01 |
 | [Amazon product](https://feedmcp.com/apis/amazon/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.products.get` | $0.006 |
+| [Amazon price history](https://feedmcp.com/apis/amazon/products/price_history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.products.price_history.get` | $0.025 |
+| [Amazon offers](https://feedmcp.com/apis/amazon/products/offers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.products.offers.list` | $0.025 |
+| [Amazon product stock](https://feedmcp.com/apis/amazon/products/stock/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.products.stock.get` | $0.0087 |
+| [Amazon seller products](https://feedmcp.com/apis/amazon/sellers/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.sellers.products.list` | $0.003 |
 | [Amazon product reviews](https://feedmcp.com/apis/amazon/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.products.reviews.list` | $0.006 |
 | [Amazon best sellers](https://feedmcp.com/apis/amazon/bestsellers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.bestsellers.list` | $0.006 |
 | [Amazon category products](https://feedmcp.com/apis/amazon/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `amazon.categories.products.list` | $0.03 |
@@ -427,6 +462,7 @@ Every $100 in net payments across orders, including past payments, earns another
 | --- | --- | --- |
 | [Etsy search](https://feedmcp.com/apis/etsy/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `etsy.products.search` | $0.006 |
 | [Etsy listing](https://feedmcp.com/apis/etsy/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `etsy.products.get` | $0.006 |
+| [Etsy shop listings](https://feedmcp.com/apis/etsy/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `etsy.shops.products.list` | $0.003 |
 
 ### Temu
 
@@ -434,6 +470,14 @@ Every $100 in net payments across orders, including past payments, earns another
 | --- | --- | --- |
 | [Temu search](https://feedmcp.com/apis/temu/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `temu.products.search` | $0.006 |
 | [Temu product](https://feedmcp.com/apis/temu/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `temu.products.get` | $0.01 |
+
+### Shopee
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Shopee search](https://feedmcp.com/apis/shopee/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `shopee.products.search` | $0.0099 |
+| [Shopee product content](https://feedmcp.com/apis/shopee/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `shopee.products.get` | $0.003 |
+| [Shopee product reviews](https://feedmcp.com/apis/shopee/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `shopee.products.reviews.list` | $0.0203 |
 
 ### AliExpress
 
@@ -448,6 +492,8 @@ Every $100 in net payments across orders, including past payments, earns another
 | Endpoint | ID | Per call |
 | --- | --- | --- |
 | [Walmart search](https://feedmcp.com/apis/walmart/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `walmart.products.search` | $0.006 |
+| [Walmart product](https://feedmcp.com/apis/walmart/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `walmart.products.get` | $0.003 |
+| [Walmart category products](https://feedmcp.com/apis/walmart/categories/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `walmart.categories.products.list` | $0.003 |
 | [Walmart product reviews](https://feedmcp.com/apis/walmart/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `walmart.products.reviews.list` | $0.006 |
 
 ### Alibaba.com
@@ -456,6 +502,86 @@ Every $100 in net payments across orders, including past payments, earns another
 | --- | --- | --- |
 | [Alibaba.com search](https://feedmcp.com/apis/alibaba/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba.products.search` | $0.006 |
 | [Alibaba.com product](https://feedmcp.com/apis/alibaba/products/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `alibaba.products.get` | $0.003 |
+
+### Google Shopping
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Google Shopping search](https://feedmcp.com/apis/google_shopping/products/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_shopping.products.search` | $0.003 |
+| [Google Shopping offers](https://feedmcp.com/apis/google_shopping/products/offers/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_shopping.products.offers.list` | $0.003 |
+| [Google Shopping product reviews](https://feedmcp.com/apis/google_shopping/products/reviews/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_shopping.products.reviews.list` | $0.003 |
+| [Google Shopping price history](https://feedmcp.com/apis/google_shopping/products/price_history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_shopping.products.price_history.get` | $0.003 |
+
+### Shopify
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Shopify store products](https://feedmcp.com/apis/shopify/shops/products/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `shopify.shops.products.list` | $0.003 |
+
+### Google Search
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Google search results](https://feedmcp.com/apis/google_search/results/search/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_search.results.search` | $0.003 |
+| [Google related questions and searches](https://feedmcp.com/apis/google_search/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_search.keywords.related.list` | $0.003 |
+| [Google keyword search volume in bulk](https://feedmcp.com/apis/google_search/keywords/volume/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_search.keywords.volume.list` | $0.2511 |
+
+### Google Trends
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Google Trends interest over time](https://feedmcp.com/apis/google_trends/keywords/history/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_trends.keywords.history.get` | $0.0062 |
+| [Google Trends comparison](https://feedmcp.com/apis/google_trends/keywords/compare/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_trends.keywords.compare.list` | $0.0062 |
+| [Google autocomplete suggestions](https://feedmcp.com/apis/google_trends/suggestions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_trends.suggestions.list` | $0.003 |
+| [Google trending searches](https://feedmcp.com/apis/google_trends/trending/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_trends.trending.list` | $0.003 |
+| [Google Trends interest by region](https://feedmcp.com/apis/google_trends/keywords/regions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_trends.keywords.regions.list` | $0.003 |
+| [Google Trends related queries](https://feedmcp.com/apis/google_trends/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `google_trends.keywords.related.list` | $0.003 |
+
+### Similarweb
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Similarweb website traffic](https://feedmcp.com/apis/similarweb/sites/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `similarweb.sites.get` | $0.006 |
+| [Similarweb similar sites](https://feedmcp.com/apis/similarweb/sites/similar/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `similarweb.sites.similar.list` | $0.003 |
+| [Similarweb website audience](https://feedmcp.com/apis/similarweb/sites/audience/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `similarweb.sites.audience.get` | $0.006 |
+
+### Ahrefs
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Ahrefs website overview](https://feedmcp.com/apis/ahrefs/domains/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ahrefs.domains.get` | $0.0116 |
+| [Ahrefs backlinks](https://feedmcp.com/apis/ahrefs/domains/backlinks/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ahrefs.domains.backlinks.list` | $0.0233 |
+| [Ahrefs keyword difficulty](https://feedmcp.com/apis/ahrefs/keywords/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ahrefs.keywords.get` | $0.0124 |
+| [Ahrefs keyword ideas](https://feedmcp.com/apis/ahrefs/keywords/related/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ahrefs.keywords.related.list` | $0.0086 |
+
+### Semrush
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Semrush website overview](https://feedmcp.com/apis/semrush/domains/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `semrush.domains.get` | $0.0124 |
+| [Semrush keyword overview](https://feedmcp.com/apis/semrush/keywords/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `semrush.keywords.get` | $0.0124 |
+
+### SEO Keywords & Backlinks
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Keywords a website ranks for](https://feedmcp.com/apis/seo/domains/keywords/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.domains.keywords.list` | $0.1008 |
+| [Top pages of a website](https://feedmcp.com/apis/seo/domains/pages/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.domains.pages.list` | $0.0698 |
+| [Organic competitors of a website](https://feedmcp.com/apis/seo/domains/competitors/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.domains.competitors.list` | $0.0465 |
+| [Keyword gap with a competitor](https://feedmcp.com/apis/seo/domains/keyword_gap/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.domains.keyword_gap.list` | $0.0543 |
+| [Backlinks in detail](https://feedmcp.com/apis/seo/domains/backlinks/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.domains.backlinks.list` | $0.0775 |
+| [Referring domains of a website](https://feedmcp.com/apis/seo/domains/referring_domains/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.domains.referring_domains.list` | $0.062 |
+| [Anchor text of a website](https://feedmcp.com/apis/seo/domains/anchors/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.domains.anchors.list` | $0.062 |
+| [Keyword volume and difficulty in bulk](https://feedmcp.com/apis/seo/keywords/metrics/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.keywords.metrics.list` | $0.0698 |
+| [Long-tail keyword suggestions](https://feedmcp.com/apis/seo/keywords/suggestions/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.keywords.suggestions.list` | $0.0698 |
+| [AI prompt volume](https://feedmcp.com/apis/seo/keywords/ai_volume/list/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `seo.keywords.ai_volume.list` | $0.0558 |
+
+### Web Page Checks
+
+| Endpoint | ID | Per call |
+| --- | --- | --- |
+| [Web page SEO audit](https://feedmcp.com/apis/web/pages/audit/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `web.pages.audit.get` | $0.003 |
+| [Web page speed test](https://feedmcp.com/apis/web/pages/speed/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `web.pages.speed.get` | $0.0155 |
 
 ### AI answers (GEO)
 
@@ -467,6 +593,14 @@ Every $100 in net payments across orders, including past payments, earns another
 | [Gemini answer and sources](https://feedmcp.com/apis/ai_answers/gemini/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.gemini.get` | $0.006 |
 | [Perplexity answer and sources](https://feedmcp.com/apis/ai_answers/perplexity/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.perplexity.get` | $0.006 |
 | [Copilot answer and sources](https://feedmcp.com/apis/ai_answers/copilot/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.copilot.get` | $0.006 |
+| [Bing AI Mode answer and sources](https://feedmcp.com/apis/ai_answers/bing_ai_mode/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.bing_ai_mode.get` | $0.003 |
+| [Claude answer and sources](https://feedmcp.com/apis/ai_answers/claude/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.claude.get` | $0.0145 |
+| [Grok answer and sources](https://feedmcp.com/apis/ai_answers/grok/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.grok.get` | $0.0081 |
+| [Meta AI answer and sources](https://feedmcp.com/apis/ai_answers/meta_ai/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.meta_ai.get` | $0.007 |
+| [Doubao answer and sources](https://feedmcp.com/apis/ai_answers/doubao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.doubao.get` | $0.0116 |
+| [DeepSeek answer and sources](https://feedmcp.com/apis/ai_answers/deepseek/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.deepseek.get` | $0.0355 |
+| [Yuanbao answer and sources](https://feedmcp.com/apis/ai_answers/yuanbao/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.yuanbao.get` | $0.0355 |
+| [Qwen answer and sources](https://feedmcp.com/apis/ai_answers/qwen/get/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-site) | `ai_answers.qwen.get` | $0.0116 |
 
 Machine-readable: [prices.json](https://feedmcp.com/prices.json), or `GET https://api.feedmcp.com/v1/catalog/prices` (free, no key).
 

@@ -8,93 +8,93 @@ canonical: "https://feedmcp.com/tools/hot-search/"
 
 Daily trending snapshots across Douyin, Weibo, Bilibili, Zhihu, Kuaishou and X (Twitter), updated every day at 04:00 UTC with 90-day archives.
 
-## Douyin Hot Search (2026-12-31)
+## Douyin Hot Search (2027-01-01)
 
-0. 总书记新年贺词里的大国重器
-1. 2026年最后一天 (11.4M)
-2. 利物浦5:2逆转维拉 (11.2M)
-3. 各地节日市场供应物丰价稳 (11.1M)
-4. 阿森纳2:1富勒姆 (11.1M)
-5. 再见2026你好2027 (10.5M)
-6. 俄美商定1月举行乌克兰问题谈判 (10.5M)
-7. 听永乐大钟108响迎新年 (9.4M)
-8. 隐藏在抖音评论区的神级高中生 (9.4M)
-9. 2027就要吃喝玩乐喜羊羊 (9.4M)
+0. 时隔11年 习主席再提“人”字之喻
+1. 查收习近平主席的新年祝福 (11.8M)
+2. 2026硬核成绩单 (11.1M)
+3. 幸福需要大家一起创造和守护 (11.0M)
+4. 2027年的第一条祝福 (10.9M)
+5. 长春大冬会火炬传递仪式 (10.3M)
+6. 2027年第一场升旗仪式 (10.2M)
+7. 北京永乐大钟敲响108声迎新年 (9.1M)
+8. 这是辞旧迎新的最美画卷 (9.1M)
+9. 好好生活的你就很了不起 (9.1M)
 
 Full list: https://feedmcp.com/tools/hot-search/douyin/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `douyin.trends.list`
 
-## Weibo Hot Search (2026-12-31)
+## Weibo Hot Search (2027-01-01)
 
-0. 新年贺词里的中国
-1. 吴宜泽成为世界第一后的采访 (2.0M)
-2. 浙江卫视跨年节目单官宣
-3. 九张海报看见非遗中国 (787.7K)
-4. 双手做羊蹄美甲要800元 (747.9K)
-5. 华为Mate90系列降价 (744.0K)
-6. 吴宜泽藏了十三年的秘密 (738.9K)
-7. 金价700多专柜1000多的原因 (734.2K)
-8. 2027江苏卫视跨年节目单官宣
-9. 个税确认今日截止 (725.7K)
+0. 跟着总书记看2027两件大事
+1. 2027新年贺词 (1.0M)
+2. 跨年演唱会各卫视收视率
+3. 新年贺词温暖人心凝聚奋进力量 (616.0K)
+4. 特斯拉第三代人形机器人亮相 (442.5K)
+5. 车厘子自由了但不好吃了 (349.6K)
+6. 王俊凯王源易烊千玺快本2027回信
+7. 湖南卫视杀疯了
+8. 吴宜泽出席见面会 (336.7K)
+9. 库里感谢格林 (332.3K)
 
 Full list: https://feedmcp.com/tools/hot-search/weibo/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `weibo.trends.list`
 
-## Bilibili Hot Search (2026-12-31)
+## Bilibili Hot Search (2027-01-01)
 
-1. 王骁给2026的关键词是独立 (6.4M)
-2. 鸣潮哀莫西什实机演示 (5.9M)
-3. 中国AI应该停止开源吗 (1.9M)
-4. 东北天然脆皮捏捏沉浸式体验 (855.4K)
-5. 假如全国大学校徽赛跑谁最快 (738.5K)
-6. 任小粟开启壁垒内新生活 (489.5K)
-7. 反对Anthropic到底在反对什么 (415.2K)
-8. AI快速迭代我们怎么过好生活 (404.3K)
-9. 俄美商定1月举行乌克兰问题谈判 (396.6K)
-10. Grok 4.8灰测建模能力 (395.0K)
+1. 2027新年贺词 (13.7M)
+2. B站跨年晚会全程回顾 (13.1M)
+3. 天安门广场升旗仪式 (12.5M)
+4. OpenAI称突破理论物理 (3.7M)
+5. 国防部的新年祝福有多硬核 (2.0M)
+6. 剧版哈利波特的字幕有何缺失 (1.8M)
+7. 邓超跨年自己玩爽了 (1.2M)
+8. 一万个梗的2026 (923.3K)
+9. 新年快乐 影视剧温馨混剪 (919.8K)
+10. 五月天阿信BLG战队跨晚惊喜互动 (906.2K)
 
 Full list: https://feedmcp.com/tools/hot-search/bilibili/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `bilibili.trends.list`
 
-## Zhihu Hot List (2026-12-31)
+## Zhihu Hot List (2027-01-01)
 
-1. 小米SU7碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？ (11.8M)
-2. 动保组织称白虎宫百万吞咽功能受损，且伤害或不可逆，单从视频能判断出它目前的健康情况如何吗？ (6.3M)
-3. 如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemini 权重是随机数？ (5.3M)
-4. 如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？ (3.4M)
-5. 外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？ (2.8M)
-6. 怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？ (2.7M)
-7. 美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？ (2.2M)
-8. 如何看待「大查理论」趋势？你认为对科研来说是好事还是坏事？ (1.4M)
-9. 如何评价周杰伦12月30日零点发布的新的单曲《摇滚圣徒》？ (1.4M)
-10. 如果给自己颁一个 2026 年度大奖，奖项名称由你自己决定，你会给自己颁什么奖？ (1.3M)
+1. 听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？ (13.3M)
+2. 给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？ (8.3M)
+3. 为什么中国人能占据着世界最好的一块土地？ (6.0M)
+4. 如何评价DeepSeek Harness理科学习插件DSH-Grind？ (3.8M)
+5. 怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？ (2.7M)
+6. 法院裁定恒大地产集团破产，哪些信息值得关注？那些欠下的债款该怎么办？ (1.4M)
+7. 华为徐直军称算力基础设施是「确定性的大机会」，并强调坚持硬件战略，为什么AI越发展，硬件反而越重要？ (1.2M)
+8. 如何看待12月31日长江存储科创板IPO中止审核？ (1.1M)
+9. 国防部回应「中国航母已有远离本土作战部署能力」，称辽宁舰编队远海实战化训练是年度例行性安排，怎样解读？ (1.1M)
+10. DeepSeek 比Kimi 好在哪里？ (1.0M)
 
 Full list: https://feedmcp.com/tools/hot-search/zhihu/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `zhihu.trends.list`
 
-## Kuaishou Trending (2026-12-31)
+## Kuaishou Trending (2027-01-01)
 
-0. 胸怀天下 大道同行
-1. 2026年最后一天 (11.8M)
-2. 俄美商定1月举行乌克兰问题谈判 (11.8M)
-3. 2026文化生活你“体验”了吗 (11.8M)
-4. 再见2026你好2027 (11.8M)
-5. 德国黑客清空7.5万偷窥视频 (11.8M)
-6. 听永乐大钟108响迎新年 (11.4M)
-7. 俄库尔斯克州遭袭18死40伤 (11.2M)
-8. 万宁模仿媳妇醉酒回家 (11.0M)
-9. 印尼爪哇岛海域发生6.0级地震 (10.8M)
+0. 一起奔赴2027
+1. 2027新年贺词 (11.1M)
+2. 新年贺词中的暖心话 (11.1M)
+3. 带着热爱和期许一起奔赴2027 (11.1M)
+4. 新年快乐 (11.1M)
+5. 我在快手看烟花 (11.1M)
+6. 幸福需要大家一起创造和守护 (11.1M)
+7. 在快手看2027第一次升旗 (11.1M)
+8. 中华儿女血脉始终相连 (11.1M)
+9. 元旦文案装满了新一年的期待 (11.1M)
 
 Full list: https://feedmcp.com/tools/hot-search/kuaishou/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `kuaishou.trends.list`
 
-## X (Twitter) Trends (2026-12-31)
+## X (Twitter) Trends (2027-01-01)
 
-1. Mensah (12.7K)
-2. Utah (46.8K)
-3. Pro Bowl (19.8K)
-4. Miami (167.4K)
-5. Wayshawn Parker
-6. Dampier
-7. Utes
-8. Dawson
-9. Toney
-10. Grok 5
+1. Happy New Year (7.2M)
+2. Bengals (37.2K)
+3. Al Golden
+4. Baylor
+5. Derrick Henry
+6. TJ Tampa
+7. Joe Burrow
+8. #CNNNYE
+9. Tee Higgins
+10. Happy 2027 (113.3K)
 
 Full list: https://feedmcp.com/tools/hot-search/x/?utm_source=github-docs&utm_medium=docs&utm_campaign=en-tools · API: `x.trends.list`
 
