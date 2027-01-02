@@ -45,8 +45,7 @@ test("bundled skill has valid frontmatter and dsh_plugin attribution link", () =
   assert.match(front[1], /^name: feedmcp-data$/m);
   assert.match(front[1], /^description: .+/m);
   assert.match(front[1], /^whenToUse: .+/m);
-  assert.ok(text.includes("https://feedmcp.com/zh/console/keys/?utm_source=dsh_plugin"));
-  assert.ok(text.includes("https://feedmcp.com/console/keys/?utm_source=dsh_plugin"));
+  assert.ok(text.includes("https://feedmcp.com/go/dsh"));
 });
 
 async function rpc(id, method, params) {

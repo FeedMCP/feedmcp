@@ -25,7 +25,7 @@ dsh plugin --profile desktop add @feedmcp/dsh
 
 `find`（搜接口）和 `describe`（看参数与价格）**无需 Key、完全免费**。实际调用 `call` 拉取数据时：
 
-1. 前往 **[FeedMCP 控制台](https://feedmcp.com/zh/console/keys/?utm_source=dsh_plugin)** 用邮箱验证码登录，新用户即送 **$0.10 免费试用额度**（无需绑卡，余额永不过期）；
+1. 前往 **[FeedMCP 控制台](https://feedmcp.com/go/dsh)** 用邮箱验证码登录，新用户即送 **$0.10 免费试用额度**（无需绑卡，余额永不过期）；
 2. 建一把专门给 DSH 使用的 API Key（建议设置单 Key 花费上限）；
 3. 启动 DSH 前在环境变量中设置 `FEEDMCP_API_KEY`（不会写入配置文件，也不会拼进 URL）：
 
@@ -52,7 +52,7 @@ npm test
 
 ## 相关链接
 
-- 免费领 Key（送 $0.10）：https://feedmcp.com/zh/console/keys/?utm_source=dsh_plugin
+- 免费领 Key（送 $0.10）：https://feedmcp.com/go/dsh
 - 接口列表与定价：https://feedmcp.com/zh/pricing/?utm_source=dsh_plugin
 - AI 文档索引：https://feedmcp.com/zh/llms.txt
 - 问题反馈：https://github.com/FeedMCP/feedmcp/issues 或 support@feedmcp.com

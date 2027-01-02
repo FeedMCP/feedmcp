@@ -23,7 +23,7 @@ Replace `desktop` with your active profile name (`web`, `tui`, etc.).
 
 `find` and `describe` work with **no key and no charge**. To fetch data with `call`:
 
-1. Sign up at **[FeedMCP Console](https://feedmcp.com/console/keys/?utm_source=dsh_plugin)** for **$0.10 free trial credit** (no card required, balances never expire).
+1. Sign up at **[FeedMCP Console](https://feedmcp.com/go/dsh)** for **$0.10 free trial credit** (no card required, balances never expire).
 2. Create a dedicated API key for DSH with a per-key spend cap.
 3. Export `FEEDMCP_API_KEY` in the environment before starting DeepSeek Harness:
 
@@ -43,7 +43,7 @@ Validates the `dsh.bundle` manifest, `cordis.patch.yml`, `SKILL.md` frontmatter,
 
 ## Links
 
-- Get a free API key ($0.10 credit): https://feedmcp.com/console/keys/?utm_source=dsh_plugin
+- Get a free API key ($0.10 credit): https://feedmcp.com/go/dsh
 - Endpoints & pricing: https://feedmcp.com/pricing/?utm_source=dsh_plugin
 - `llms.txt`: https://feedmcp.com/llms.txt
 - Issues & support: https://github.com/FeedMCP/feedmcp/issues or support@feedmcp.com
